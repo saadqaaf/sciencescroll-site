@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 20:01:11 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 21:01:44 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Deciphering the Electron‐Donating Effect in Cosolvent Chemistry to Engineer Weak Interactions for High‐Performance Aqueous Potassium‐Ion Batteries</title>
+<link>https://doi.org/10.1002/adma.75850</link>
+<guid isPermaLink="false">10.1002/adma.75850</guid>
+<pubDate>Sat, 28 Nov 2026 21:01:12 GMT</pubDate>
+<description>با اصل الکترون‌دهندگی کوسالونت‌ها، الکترولیت آبی غیرقابل اشتعال برای باتری پتاسیم‌یون طراحی شد که چگالی انرژی ۱۲۴ Wh/kg و پایداری ۶۵۰۰۰ چرخه را ممکن کرد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an electron-donating ability-guided cosolvent screening principle that tailors electrostatic interactions, enabling an inorganic-rich SEI, suppressed cathode dissolution, and inhibited water decomposition. Significance: a non-flammable, low-concentration electrolyte with a 3.9 V window enables the first Mn-rich Prussian blue/KTi₂(PO₄)₃ full cell, delivering 124 Wh kg⁻¹, 65,000 cycles, and −40 to +60 °C operation.&lt;br&gt;🏷 aqueous potassium-ion battery · cosolvent electrolyte · electron-donating effect · solid electrolyte interphase · Prussian blue cathode</description>
+<category>aqueous potassium-ion battery</category>
+<category>cosolvent electrolyte</category>
+<category>electron-donating effect</category>
+<category>solid electrolyte interphase</category>
+<category>Prussian blue cathode</category>
+</item>
 <item>
 <title>Suppressed polarization saturation and enhanced breakdown strength enabling ultrahigh energy storage in bismuth ferrite-based ceramics</title>
 <link>https://doi.org/10.1039/d6ta06456f</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in ident
 <category>Co3O4/TiO2</category>
 <category>supercapacitor</category>
 <category>electrochemical energy storage</category>
-</item>
-<item>
-<title>Multifunctional nitrate–graphene oxide protective layer for stabilizing lithium metal anodes in highly concentrated fluorosulfonyl electrolytes</title>
-<link>https://doi.org/10.1016/j.est.2026.125771</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125771</guid>
-<pubDate>Fri, 27 Nov 2026 01:01:24 GMT</pubDate>
-<description>یک لایه محافظ multifunctional از نیترات و گرافن اکساید، آند فلز لیتیوم را در الکترولیت‌های فلوروسولفونیل غلیظ پایدار می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium metal anode · nitrate additive · graphene oxide · fluorosulfonyl electrolyte · protective layer</description>
-<category>lithium metal anode</category>
-<category>nitrate additive</category>
-<category>graphene oxide</category>
-<category>fluorosulfonyl electrolyte</category>
-<category>protective layer</category>
 </item>
 </channel>
 </rss>
