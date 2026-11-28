@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 17:00:59 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 18:01:05 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Crystalline Germanium Josephson Junctions</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c04001</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c04001</guid>
+<pubDate>Sat, 28 Nov 2026 18:01:01 GMT</pubDate>
+<description>پژوهشگران پیوندهای جوزفسون کاملاً اپیتاکسیال بر پایه ژرمانیوم آلاییده با گالیم ساختند که رابطهای بلوری و پیوند ضعیف Si دارند و افزایش غیرمعمول جریان سوئیچینگ در میدان مغناطیسی را نشان میدهند.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;🏷 germanium Josephson junction · epitaxial growth · molecular beam epitaxy · superconductivity · transmon qubit</description>
+<category>germanium Josephson junction</category>
+<category>epitaxial growth</category>
+<category>molecular beam epitaxy</category>
+<category>superconductivity</category>
+<category>transmon qubit</category>
+</item>
 <item>
 <title>SaGDB: An Integrated Genomic and Transcriptomic Database Facilitating Salt-Tolerance Insights in Spartina alterniflora</title>
 <link>https://doi.org/10.1016/j.eng.2026.10.024</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 aryl radicals · amino ra
 <category>scanning electrochemical microscopy</category>
 <category>basal plane activity</category>
 <category>2D TMD</category>
-</item>
-<item>
-<title>Self‐Rectifying ZnO/PZT Ferroelectric Synapses With Polarization‐Modulated Transport for Read–Penalty‐Resilient Neuromorphic Computing</title>
-<link>https://doi.org/10.1002/smll.76781</link>
-<guid isPermaLink="false">10.1002/smll.76781</guid>
-<pubDate>Sat, 28 Nov 2026 06:01:25 GMT</pubDate>
-<description>این مقاله سیناپس‌های فروالکتریک خودیکسوساز ZnO/PZT با انتقال مدوله‌شده با قطبش را می‌سازد که دقت استنتاج و تحمل به جریمه خواندن را در محاسبات نورومورفیک بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 ferroelectric synapse · ZnO/PZT · self-rectifying · neuromorphic computing · polarization-modulated transport</description>
-<category>ferroelectric synapse</category>
-<category>ZnO/PZT</category>
-<category>self-rectifying</category>
-<category>neuromorphic computing</category>
-<category>polarization-modulated transport</category>
 </item>
 </channel>
 </rss>
