@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 19:01:17 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 20:01:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tuning interstitial solutes for strong-yet-ductile titanium-based alloys: Advances in microstructure design and mechanical properties</title>
+<link>https://doi.org/10.1016/j.pmatsci.2026.101897</link>
+<guid isPermaLink="false">10.1016/j.pmatsci.2026.101897</guid>
+<pubDate>Sat, 28 Nov 2026 20:01:09 GMT</pubDate>
+<description>این مقاله مروری به بررسی تنظیم املاح بین‌نشینی برای طراحی ریزساختار و دستیابی به آلیاژهای تیتانیومی مستحکم و در عین حال شکل‌پذیر می‌پردازد.&lt;br&gt;Progress in Materials Science | ⭐ Review&lt;br&gt;🏷 titanium alloys · interstitial solutes · microstructure design · ductility · strength-ductility tradeoff</description>
+<category>titanium alloys</category>
+<category>interstitial solutes</category>
+<category>microstructure design</category>
+<category>ductility</category>
+<category>strength-ductility tradeoff</category>
+</item>
 <item>
 <title>Suppressed polarization saturation and enhanced breakdown strength enabling ultrahigh energy storage in bismuth ferrite-based ceramics</title>
 <link>https://doi.org/10.1039/d6ta06456f</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 aryl radicals · amino ra
 <category>pyridinium redox species</category>
 <category>two-electron transfer</category>
 <category>non-aqueous electrolyte</category>
-</item>
-<item>
-<title>From Ionic Liquids to Multifunctional Poly(Ionic Liquid)s: Materials Evolution and Functional Integration in Electrochromic Devices</title>
-<link>https://doi.org/10.1002/smll.76869</link>
-<guid isPermaLink="false">10.1002/smll.76869</guid>
-<pubDate>Sat, 28 Nov 2026 06:01:31 GMT</pubDate>
-<description>این مرور تحول از ionic liquidها به poly(ionic liquid)های چندکاره را بررسی می‌کند و نقش طراحی الکترولیت در عملکرد و پایداری دستگاه‌های الکتروکرومیک را نشان می‌دهد.&lt;br&gt;Small | ⭐ Review&lt;br&gt;🏷 poly(ionic liquid) · electrochromic device · ionic liquid electrolyte · ion transport · multifunctional materials</description>
-<category>poly(ionic liquid)</category>
-<category>electrochromic device</category>
-<category>ionic liquid electrolyte</category>
-<category>ion transport</category>
-<category>multifunctional materials</category>
 </item>
 </channel>
 </rss>
