@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 15:01:08 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 16:03:37 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Atomic‐Scale Insights Into Electrolyte Modulation of Pseudocapacitive Behavior in Ag 29 Nanoclusters</title>
+<link>https://doi.org/10.1002/smll.76880</link>
+<guid isPermaLink="false">10.1002/smll.76880</guid>
+<pubDate>Sat, 28 Nov 2026 16:03:15 GMT</pubDate>
+<description>رفتار شبه‌خازنی نانوخوشه‌های Ag29 در الکترولیت آبی بررسی و با DFT نشان داده شد که جایگاه‌های پوسته Ag برای جذب OH مطلوب‌ترین‌اند.&lt;br&gt;Small | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This study provides atomic-scale insight into electrolyte modulation of pseudocapacitive behavior in atomically precise Ag29(BDT)12 nanoclusters, a material class rarely explored for supercapacitors. DFT reveals Ag shell sites as optimal OH adsorption centers, linking structure to charge storage. The work establishes ligand-protected nanoclusters as promising tunable electrodes for next-generation flexible energy storage devices.&lt;br&gt;🏷 Ag29 nanoclusters · pseudocapacitance · supercapacitor · electrolyte modulation · DFT</description>
+<category>Ag29 nanoclusters</category>
+<category>pseudocapacitance</category>
+<category>supercapacitor</category>
+<category>electrolyte modulation</category>
+<category>DFT</category>
+</item>
+<item>
+<title>Tellurium‐Induced Amorphization of NiMoO 4 for High‐Energy Supercapattery‐Type Asymmetric Supercapacitors</title>
+<link>https://doi.org/10.1002/smll.76895</link>
+<guid isPermaLink="false">10.1002/smll.76895</guid>
+<pubDate>Sat, 28 Nov 2026 16:02:40 GMT</pubDate>
+<description>آمورف‌سازی NiMoO4 آبدار با تلوریم، نانوساختار غنی از جای خالی اکسیژن ایجاد کرده و ابرخازن نامتقارن با انرژی 93.5 Wh/kg و پایداری بالا حاصل می‌شود.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Tellurium incorporation controllably amorphizes hydrated NiMoO₄ nanorods into oxygen-vacancy-rich nanoflowers, yielding 4245.5 F g⁻¹ and 93.3% rate retention. The resulting asymmetric supercapacitor delivers 2.0 V, 93.5 Wh kg⁻¹, low self-discharge, and 84.4% retention over 10,000 cycles. This establishes controlled amorphization and defect engineering as a viable route to high-energy hydrated metal oxide electrodes.&lt;br&gt;🏷 NiMoO4 · tellurium amorphization · supercapattery · oxygen vacancies · asymmetric supercapacitor</description>
+<category>NiMoO4</category>
+<category>tellurium amorphization</category>
+<category>supercapattery</category>
+<category>oxygen vacancies</category>
+<category>asymmetric supercapacitor</category>
+</item>
+<item>
+<title>High-Entropy High-Density Single-Atom Synergy Inducing Axial Oxygen Coordination for Superior Bifunctional Oxygen Electrocatalysis</title>
+<link>https://doi.org/10.1021/acscatal.6c07739</link>
+<guid isPermaLink="false">10.1021/acscatal.6c07739</guid>
+<pubDate>Sat, 28 Nov 2026 16:02:00 GMT</pubDate>
+<description>کاتالیزور تک‌اتمی پرآنتروپی با هماهنگی محوری اکسیژن (O-Co-N4) فعالیت دوکاره ORR/OER را بهبود می‌دهد و باتری Zn-air با ظرفیت بالا و پایداری بیش از ۱۰۰۰ ساعت ارائه می‌کند.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using high-entropy, high-density single-atom synergy to induce spontaneous axial oxygen coordination (O-Co-N4) at Co centers, tuning electronic structure and intermediate adsorption. This resolves ORR/OER activity imbalance, enabling superior bifunctional catalysis and zinc-air batteries with 809.6 mAh g−1Zn, 253.8 mW cm−2, and &amp;gt;1000 h cycling. It reveals entropy-interaction-driven coordination reconstruction, offering design principles for advanced electrocatalysts.&lt;br&gt;🏷 single-atom catalyst · high-entropy · oxygen electrocatalysis · axial oxygen coordination · zinc-air battery</description>
+<category>single-atom catalyst</category>
+<category>high-entropy</category>
+<category>oxygen electrocatalysis</category>
+<category>axial oxygen coordination</category>
+<category>zinc-air battery</category>
+</item>
 <item>
 <title>Applications and Challenges of Polyoxometalate‐Based Functional Materials in Electrochemical Energy Storage and Conversion</title>
 <link>https://doi.org/10.1002/aenm.71872</link>
@@ -1171,42 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in ident
 <category>zincophilic coating</category>
 <category>hydroxyl coordination</category>
 <category>dendrite suppression</category>
-</item>
-<item>
-<title>Cooperative Multication Interlayer Chemistry Enables Fast Zn 2+ /H + Storage and Highly Reversible Mn Redox in Layered δ‐MnO 2 Cathodes</title>
-<link>https://doi.org/10.1002/smll.76935</link>
-<guid isPermaLink="false">10.1002/smll.76935</guid>
-<pubDate>Fri, 27 Nov 2026 00:02:38 GMT</pubDate>
-<description>شیمی چندکاتیونی میان‌لایه در δ-MnO2، ذخیره‌سازی سریع Zn2+/H+ و ردوکس برگشت‌پذیر منگنز را در کاتد باتری آبی روی-یون ممکن کرده و ظرفیت و پایداری چرخه‌ای را بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Stepwise incorporation of Na⁺, K⁺, Mg²⁺, Zn²⁺, and Ni²⁺ into δ-MnO₂ reorganizes hydrated interlayers cooperatively, boosting surface area (25.74→103.49 m² g⁻¹) and delivering 445 mAh g⁻¹ with ~82% retention over 5000 cycles. It reveals coupled Zn²⁺/H⁺ storage with reversible Mn⁴⁺/Mn³⁺ redox and enables flexible, wide-temperature devices—advancing multication design for durable layered MnO₂ cathodes.&lt;br&gt;🏷 zinc-ion battery · delta-MnO2 cathode · multication interlayer · Zn2+/H+ storage · Mn redox</description>
-<category>zinc-ion battery</category>
-<category>delta-MnO2 cathode</category>
-<category>multication interlayer</category>
-<category>Zn2+/H+ storage</category>
-<category>Mn redox</category>
-</item>
-<item>
-<title>Orchestrating Ni─O─Ti Covalent Heterointerfaces with Reinforced Built‐In Electric Fields for Durable Lithium–Sulfur Catalysis</title>
-<link>https://doi.org/10.1002/smll.76919</link>
-<guid isPermaLink="false">10.1002/smll.76919</guid>
-<pubDate>Fri, 27 Nov 2026 00:02:17 GMT</pubDate>
-<description>ساخت هترواینترفیس Ni─O─Ti روی MXene با میدان الکتریکی درونی تقویت‌شده، سینتیک ردوکس گوگرد و مهار شاتل پلی‌سولفیدها را در باتری Li-S بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in constructing Ni─O─Ti covalent bonding at Ni(OH)₂/MXene heterointerfaces via spontaneous hydroxyl dehydration condensation, which reinforces the built-in electric field and enables directional electron redistribution. This significantly accelerates sulfur redox kinetics and suppresses polysulfide shuttling, delivering durable Li─S batteries (800 cycles, 0.0149% decay/cycle) and stable pouch cells—offering a programmable interfacial engineering paradigm.&lt;br&gt;🏷 lithium-sulfur battery · MXene heterostructure · built-in electric field · polysulfide catalysis · Ni-O-Ti bonding</description>
-<category>lithium-sulfur battery</category>
-<category>MXene heterostructure</category>
-<category>built-in electric field</category>
-<category>polysulfide catalysis</category>
-<category>Ni-O-Ti bonding</category>
-</item>
-<item>
-<title>Electrode–Electrolyte Synergy Enables Fast and Durable Sodium Storage in Amorphous Sb 2 (S,Se) 3 Anodes via Solvation and Interface Engineering</title>
-<link>https://doi.org/10.1002/smll.76920</link>
-<guid isPermaLink="false">10.1002/smll.76920</guid>
-<pubDate>Fri, 27 Nov 2026 00:02:11 GMT</pubDate>
-<description>همافزایی الکترود-الکترولیت با آند آمورف Sb2(S,Se)3 و حلالهای گلیم، بازده اولیه ۸۱.۶٪ و ظرفیت ۵۱۱.۳ mAh g−1 با پایداری ۴۰۰ چرخه در باتری سدیمی فراهم میکند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in integrating amorphous Sb₂(S,Se)₃ anode design with mixed-glyme solvation engineering to build a robust, chemically balanced SEI. This synergy enables fast Na⁺ kinetics, high ICE (81.6%), and durable cycling. Significance: provides an efficient paradigm combining heteroatom doping, amorphous matrices, and electrolyte design for high-rate, long-life sodium storage, validated in a full sodium-ion capacitor.&lt;br&gt;🏷 sodium-ion battery · Sb2(S,Se)3 anode · solvation engineering · SEI · amorphous anode</description>
-<category>sodium-ion battery</category>
-<category>Sb2(S,Se)3 anode</category>
-<category>solvation engineering</category>
-<category>SEI</category>
-<category>amorphous anode</category>
 </item>
 </channel>
 </rss>
