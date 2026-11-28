@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 18:01:05 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 19:01:17 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Suppressed polarization saturation and enhanced breakdown strength enabling ultrahigh energy storage in bismuth ferrite-based ceramics</title>
+<link>https://doi.org/10.1039/d6ta06456f</link>
+<guid isPermaLink="false">10.1039/d6ta06456f</guid>
+<pubDate>Sat, 28 Nov 2026 19:01:15 GMT</pubDate>
+<description>با سرکوب اشباع قطبش و افزایش استحکام شکست، سرامیک‌های بر پایه BiFeO3 برای ذخیره‌سازی انرژی فوق‌بالا در خازن‌های دی‌الکتریک مهندسی شدند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in suppressing polarization saturation while enhancing breakdown strength in bismuth ferrite-based ceramics, overcoming the trade-off that limits energy density and efficiency. This enables ultrahigh recoverable energy density and efficiency simultaneously, advancing high-performance dielectric capacitors for pulsed power systems.&lt;br&gt;🏷 bismuth ferrite · dielectric capacitor · energy storage · breakdown strength · polarization saturation</description>
+<category>bismuth ferrite</category>
+<category>dielectric capacitor</category>
+<category>energy storage</category>
+<category>breakdown strength</category>
+<category>polarization saturation</category>
+</item>
 <item>
 <title>Atomic‐Scale Insights Into Electrolyte Modulation of Pseudocapacitive Behavior in Ag 29 Nanoclusters</title>
 <link>https://doi.org/10.1002/smll.76880</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in ident
 <category>graphene oxide</category>
 <category>fluorosulfonyl electrolyte</category>
 <category>protective layer</category>
-</item>
-<item>
-<title>Zincophilic Conductive Networks With Hydroxyl‐Mediated Ion Regulation for Highly Reversible Zinc Powder Anodes</title>
-<link>https://doi.org/10.1002/smll.76955</link>
-<guid isPermaLink="false">10.1002/smll.76955</guid>
-<pubDate>Fri, 27 Nov 2026 00:02:50 GMT</pubDate>
-<description>ترکیب پوشش روی‌دوست Cu و شبکه CNT/CNF غنی از هیدروکسیل، دندریت و تولید هیدروژن را در آند پودر روی باتری آبی روی-یون سرکوب کرده و برگشت‌پذیری را بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combining a zincophilic Cu coating (interfacial regulation) with a hydroxyl-rich CNT/cellulose nanofiber scaffold (bulk regulation) for zinc powder anodes. This synergy lowers nucleation overpotential, suppresses dendrites and hydrogen evolution, and mediates Zn²⁺ flux via Zn–OH coordination, enabling highly reversible, stable cycling—offering a design strategy for high-performance aqueous zinc-ion batteries.&lt;br&gt;🏷 zinc powder anode · aqueous zinc-ion battery · zincophilic coating · hydroxyl coordination · dendrite suppression</description>
-<category>zinc powder anode</category>
-<category>aqueous zinc-ion battery</category>
-<category>zincophilic coating</category>
-<category>hydroxyl coordination</category>
-<category>dendrite suppression</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 18:01:05 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 19:01:17 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Suppressed polarization saturation and enhanced breakdown strength enabling ultrahigh energy storage in bismuth ferrite-based ceramics</title>
+<link>https://doi.org/10.1039/d6ta06456f</link>
+<guid isPermaLink="false">10.1039/d6ta06456f</guid>
+<pubDate>Sat, 28 Nov 2026 19:01:15 GMT</pubDate>
+<description>با سرکوب اشباع قطبش و افزایش استحکام شکست، سرامیک‌های بر پایه BiFeO3 برای ذخیره‌سازی انرژی فوق‌بالا در خازن‌های دی‌الکتریک مهندسی شدند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in suppressing polarization saturation while enhancing breakdown strength in bismuth ferrite-based ceramics, overcoming the trade-off that limits energy density and efficiency. This enables ultrahigh recoverable energy density and efficiency simultaneously, advancing high-performance dielectric capacitors for pulsed power systems.&lt;br&gt;🏷 bismuth ferrite · dielectric capacitor · energy storage · breakdown strength · polarization saturation</description>
+<category>bismuth ferrite</category>
+<category>dielectric capacitor</category>
+<category>energy storage</category>
+<category>breakdown strength</category>
+<category>polarization saturation</category>
+</item>
 <item>
 <title>Crystalline Germanium Josephson Junctions</title>
 <link>https://doi.org/10.1021/acs.nanolett.6c04001</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 aryl radicals · amino ra
 <category>ionic liquid electrolyte</category>
 <category>ion transport</category>
 <category>multifunctional materials</category>
-</item>
-<item>
-<title>Active Basal Plane of 2D WS 2‐x Se x Alloy for Enhanced Hydrogen Evolution Probed In Situ by Scanning Electrochemical Microscopy</title>
-<link>https://doi.org/10.1002/smll.76949</link>
-<guid isPermaLink="false">10.1002/smll.76949</guid>
-<pubDate>Sat, 28 Nov 2026 06:01:28 GMT</pubDate>
-<description>این مقاله با SECM درجا نشان می‌دهد آلیاژسازی مونولایه WS2-xSex صفحه پایه را فعال‌تر کرده و انتقال الکترون و فعالیت HER را نسبت به WS2 افزایش می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 WS2-xSex alloy · hydrogen evolution · scanning electrochemical microscopy · basal plane activity · 2D TMD</description>
-<category>WS2-xSex alloy</category>
-<category>hydrogen evolution</category>
-<category>scanning electrochemical microscopy</category>
-<category>basal plane activity</category>
-<category>2D TMD</category>
 </item>
 </channel>
 </rss>
