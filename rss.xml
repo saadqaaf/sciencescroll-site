@@ -5,8 +5,33 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 14:00:59 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 15:01:08 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Facile Aryl Radical Generation via ART Process Enables Diverse 1,2-Aryl Heteroatom Functionalization of Alkenes</title>
+<link>https://doi.org/10.1021/jacs.6c15471</link>
+<guid isPermaLink="false">10.1021/jacs.6c15471</guid>
+<pubDate>Sat, 28 Nov 2026 15:01:06 GMT</pubDate>
+<description>تولید رادیکالهای آریل از بورونیک اسیدها با فرایند ART و N-chlorodialkylamines امکان‌پذیر شد و واکنش سه‌جزئی ۱,۲-آریل‌هترواتم‌دار کردن آلکن‌ها را فراهم کرد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;🏷 aryl radicals · amino radical transfer · alkene functionalization · radical-polar crossover · N-chlorodialkylamines</description>
+<category>aryl radicals</category>
+<category>amino radical transfer</category>
+<category>alkene functionalization</category>
+<category>radical-polar crossover</category>
+<category>N-chlorodialkylamines</category>
+</item>
+<item>
+<title>Molecular-Reinforced Framework of FAPbI3 Quantum Dots for High-Performance Near-Infrared Light-Emitting Diodes</title>
+<link>https://doi.org/10.1021/acsnano.6c16081</link>
+<guid isPermaLink="false">10.1021/acsnano.6c16081</guid>
+<pubDate>Sat, 28 Nov 2026 15:01:02 GMT</pubDate>
+<description>با تقویت شبکه FAPbI3 quantum dots توسط TFBH، بازده کوانتومی نزدیک به یک و EQE برابر ۲۴.۸٪ در LEDهای NIR و عمر عملیاتی ۱۸ برابر بهبود یافت.&lt;br&gt;ACS Nano | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 FAPbI3 quantum dots · near-infrared LED · surface passivation · lattice reinforcement · perovskite</description>
+<category>FAPbI3 quantum dots</category>
+<category>near-infrared LED</category>
+<category>surface passivation</category>
+<category>lattice reinforcement</category>
+<category>perovskite</category>
+</item>
 <item>
 <title>Transient localized joule heating beyond melting-point constraints for thermally conductive graphene/aluminum heterostructures</title>
 <link>https://doi.org/10.1007/s42114-026-02194-8</link>
@@ -1183,30 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 ammoni
 <category>N,S-doped carbon nanotubes</category>
 <category>bifunctional electrocatalyst</category>
 <category>oxygen electrocatalysis</category>
-</item>
-<item>
-<title>Forward design of thick Fe–N–C cathodes via decoupled self-humidification and anti-flooding</title>
-<link>https://doi.org/10.1039/d6ee04441g</link>
-<guid isPermaLink="false">10.1039/d6ee04441g</guid>
-<pubDate>Sat, 28 Nov 2026 01:01:09 GMT</pubDate>
-<description>طراحی کاتد شیاردار الهام‌گرفته از سد، خودمرطوب‌سازی و ضدسیل‌زدگی را هم‌زمان ممکن می‌کند و انتقال پروتون-اکسیژن و عملکرد PEMFC را در لایه‌های ضخیم Fe-N-C بهبود می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;🏷 Fe-N-C cathode · PEMFC · thick catalyst layer · self-humidification · anti-flooding</description>
-<category>Fe-N-C cathode</category>
-<category>PEMFC</category>
-<category>thick catalyst layer</category>
-<category>self-humidification</category>
-<category>anti-flooding</category>
-</item>
-<item>
-<title>Catalyst-ionomer co-assembly engineering enables uniform electrode architectures for durable anion-exchange membrane electrolysis</title>
-<link>https://doi.org/10.1039/d6ee04479d</link>
-<guid isPermaLink="false">10.1039/d6ee04479d</guid>
-<pubDate>Sat, 28 Nov 2026 01:01:06 GMT</pubDate>
-<description>مهندسی هم‌آرایی کاتالیست و یونومر ساختار الکترود یکنواخت برای الکترولیز غشای تبادل آنیون ایجاد می‌کند و پایداری آن را در جریان بالا بهبود می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;🏷 anion-exchange membrane · water electrolysis · catalyst-ionomer assembly · electrode architecture · durability</description>
-<category>anion-exchange membrane</category>
-<category>water electrolysis</category>
-<category>catalyst-ionomer assembly</category>
-<category>electrode architecture</category>
-<category>durability</category>
 </item>
 </channel>
 </rss>
