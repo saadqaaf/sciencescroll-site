@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 11:00:58 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 12:02:43 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Mesoporous Electrode‐Electrolyte Co‐Design Decouples Bulk Mg 2+ Diffusion From Interfacial Storage Kinetics</title>
+<link>https://doi.org/10.1002/advs.78822</link>
+<guid isPermaLink="false">10.1002/advs.78822</guid>
+<pubDate>Sun, 29 Nov 2026 12:01:33 GMT</pubDate>
+<description>طراحی همزمان الکترود مزوپور ZIF-8/MXene و الکترولیت LiNO3 در خازن منیزیمی آبی، سینتیک سطحی را از نفوذ تودهای Mg2+ جدا کرده و ظرفیت ۲۱۷.۲ mAh/g را ممکن ساخت.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in decoupling bulk Mg2+ diffusion from interfacial storage kinetics via mesoporous ZIF-8/MXene electrodes plus LiNO3 solvation regulation. Significance: interfacial solvation, not bulk diffusivity, is the decisive kinetic descriptor, yielding 217.2 mAh g−1, 173.7 Wh kg−1, and 97.8% retention over 50,000 cycles—a general co-design principle for multivalent-ion storage.&lt;br&gt;🏷 magnesium-ion capacitor · MXene · solvation regulation · mesoporous electrode · interfacial kinetics</description>
+<category>magnesium-ion capacitor</category>
+<category>MXene</category>
+<category>solvation regulation</category>
+<category>mesoporous electrode</category>
+<category>interfacial kinetics</category>
+</item>
 <item>
 <title>Cement‐Based Energy Storage: Fundamentals, Challenges, and Opportunities</title>
 <link>https://doi.org/10.1002/sus2.70109</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in ident
 <category>oxygen vacancies</category>
 <category>cation disorder</category>
 <category>Li-ion battery</category>
-</item>
-<item>
-<title>Tuning Electron Delocalization via Valence‐Adjustable Copper Active Sites for Electrocatalytic Ammonia Synthesis and Zinc‐Nitrate Batteries</title>
-<link>https://doi.org/10.1002/adfm.79899</link>
-<guid isPermaLink="false">10.1002/adfm.79899</guid>
-<pubDate>Fri, 27 Nov 2026 08:03:00 GMT</pubDate>
-<description>تنظیم ظرفیت و جابه‌جایی الکترونی در سایت‌های Cu روی نانودات کربنی، بازده NO3−RR به آمونیاک را افزایش داده و باتری Zn-nitrate با توان 3.01 mW cm−2 ساخته می‌شود.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Valence-tunable Cu sites on carbon nanodots enable valence-dependent coordination (Cu⁺O₂N₁ vs Cu²⁺O₁N₂). The extra N ligand in Cu²⁺ triggers strong electron delocalization, optimizing nitrate adsorption, lowering the rate-determining barrier, suppressing HER, and boosting NH₃ synthesis. A Zn-nitrate battery achieves 3.01 mW·cm⁻², offering new insight into tuning delocalization for efficient electrocatalysis.&lt;br&gt;🏷 nitrate reduction · copper active sites · electron delocalization · ammonia synthesis · Zn-nitrate battery</description>
-<category>nitrate reduction</category>
-<category>copper active sites</category>
-<category>electron delocalization</category>
-<category>ammonia synthesis</category>
-<category>Zn-nitrate battery</category>
 </item>
 </channel>
 </rss>
