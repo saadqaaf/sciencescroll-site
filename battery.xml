@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 00:04:12 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 01:01:29 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Unlocking the Potential of Electrolyte Additives via In Situ Chemical Activation for Stable High-Temperature Lithium Metal Batteries</title>
+<link>https://doi.org/10.1021/acsnano.6c18053</link>
+<guid isPermaLink="false">10.1021/acsnano.6c18053</guid>
+<pubDate>Sun, 29 Nov 2026 01:01:26 GMT</pubDate>
+<description>فعال‌سازی درجای افزودنی‌ها گونه‌های واکنش‌پذیر تولید می‌کند که SEI غنی از Li3N/LiCl/Li3PO4 ساخته و پایداری NCM811||Li را در دمای بالا بهبود می‌دهد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using an in situ reaction between 2-chlorophenyl dichlorophosphate and LiNO3 to convert poorly soluble additives into reactive metastable species (2-chlorophenyl nitrate and LiPO2Cl2). This unlocks latent additive functionality, forming inorganic-rich interphases and scavenging H2O/HF, enabling stable high-temperature, high-voltage NCM811||Li batteries. It establishes an additive activation paradigm overcoming intrinsic solubility and reactivity limits.&lt;br&gt;🏷 lithium metal battery · electrolyte additive · in situ activation · solid electrolyte interphase · high-temperature cycling</description>
+<category>lithium metal battery</category>
+<category>electrolyte additive</category>
+<category>in situ activation</category>
+<category>solid electrolyte interphase</category>
+<category>high-temperature cycling</category>
+</item>
+<item>
+<title>In Situ Mn–Fe Redox Coupling Enables Nanoscale Elemental Homogeneity and Crystal Reconstruction of Spent LiFePO4 into High-Performance LiMn x Fe1– x PO4</title>
+<link>https://doi.org/10.1021/acsnano.6c19436</link>
+<guid isPermaLink="false">10.1021/acsnano.6c19436</guid>
+<pubDate>Sun, 29 Nov 2026 01:01:21 GMT</pubDate>
+<description>جفت‌شدگی ردوکس Mn-Fe با MnO2، LiFePO4 مستعمل را به کاتد LiMnxFe1-xPO4 با همگنی نانومقیاس و انرژی 432 Wh/kg تبدیل می‌کند.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using MnO2-driven Mn–Fe redox coupling to directly upcycle spent LiFePO4 into high-voltage LiMnxFe1–xPO4, achieving nanoscale homogeneity and crystal reconstruction. It delivers 432 Wh kg−1 (36% higher) with 95.06% retention over 1000 cycles and 330% revenue versus hydrometallurgy, offering a scalable, sustainable route for value-added cathode regeneration.&lt;br&gt;🏷 LiFePO4 upcycling · LiMnxFe1-xPO4 · Mn-Fe redox coupling · cathode regeneration · spent lithium battery</description>
+<category>LiFePO4 upcycling</category>
+<category>LiMnxFe1-xPO4</category>
+<category>Mn-Fe redox coupling</category>
+<category>cathode regeneration</category>
+<category>spent lithium battery</category>
+</item>
+<item>
+<title>Nonplanar Electron-Deficient Intermediate-Driven Controllable Growth of Carbon Nanosheets toward Enhanced Sodium-Ion Transport Kinetics</title>
+<link>https://doi.org/10.1016/j.nanoen.2026.112668</link>
+<guid isPermaLink="false">10.1016/j.nanoen.2026.112668</guid>
+<pubDate>Sun, 29 Nov 2026 01:01:08 GMT</pubDate>
+<description>رشد کنترل‌پذیر نانوصفحات کربنی با واسطه الکترون‌کمبود غیرمسطح برای بهبود سینتیک انتقال یون سدیم در آند باتری سدیم-یون ارائه می‌شود.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 sodium-ion battery · carbon nanosheets · anode material · electron-deficient intermediate · ion transport kinetics</description>
+<category>sodium-ion battery</category>
+<category>carbon nanosheets</category>
+<category>anode material</category>
+<category>electron-deficient intermediate</category>
+<category>ion transport kinetics</category>
+</item>
 <item>
 <title>Cellulose Crystallinity‐Microstructure Coupling for Carbon‐Sulfur Interface Evolution and Sodium Storage</title>
 <link>https://doi.org/10.1002/adfm.79917</link>
@@ -1171,42 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in ident
 <category>sodium storage</category>
 <category>spatial confinement</category>
 <category>anode</category>
-</item>
-<item>
-<title>Surface engineering of rGO/chitosan-based protective layer on Zn anode for stable aqueous Zn-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.125823</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125823</guid>
-<pubDate>Fri, 27 Nov 2026 01:01:56 GMT</pubDate>
-<description>یک لایه محافظ rGO/chitosan بر آند Zn برای پایدارسازی باتری آبی Zn-ion با مهندسی سطح ایجاد می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Zn anode · rGO/chitosan · protective layer · aqueous Zn-ion battery · surface engineering</description>
-<category>Zn anode</category>
-<category>rGO/chitosan</category>
-<category>protective layer</category>
-<category>aqueous Zn-ion battery</category>
-<category>surface engineering</category>
-</item>
-<item>
-<title>Zonal large-eddy simulation of vortex structures in a transonic compressor within a compressed air energy storage system</title>
-<link>https://doi.org/10.1016/j.est.2026.125806</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125806</guid>
-<pubDate>Fri, 27 Nov 2026 01:01:52 GMT</pubDate>
-<description>ساختارهای گردابه‌ای در یک کمپرسور ترانسونیک سیستم ذخیره‌سازی انرژی هوای فشرده را با شبیه‌سازی گردابه‌ای بزرگ ناحیه‌ای بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 compressed air energy storage · transonic compressor · large-eddy simulation · vortex structures · zonal simulation</description>
-<category>compressed air energy storage</category>
-<category>transonic compressor</category>
-<category>large-eddy simulation</category>
-<category>vortex structures</category>
-<category>zonal simulation</category>
-</item>
-<item>
-<title>Predicting battery cycle life from single-cycle data for capacity grading using an enhanced transformer framework</title>
-<link>https://doi.org/10.1016/j.est.2026.125722</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125722</guid>
-<pubDate>Fri, 27 Nov 2026 01:01:47 GMT</pubDate>
-<description>یک چارچوب ترانسفورمر بهبودیافته برای پیش‌بینی عمر چرخه باتری از داده‌های تک‌چرخه به‌منظور درجه‌بندی ظرفیت ارائه می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 battery cycle life · transformer model · capacity grading · single-cycle data · life prediction</description>
-<category>battery cycle life</category>
-<category>transformer model</category>
-<category>capacity grading</category>
-<category>single-cycle data</category>
-<category>life prediction</category>
 </item>
 </channel>
 </rss>
