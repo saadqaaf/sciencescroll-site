@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 08:00:56 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 09:01:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cement‐Based Energy Storage: Fundamentals, Challenges, and Opportunities</title>
+<link>https://doi.org/10.1002/sus2.70109</link>
+<guid isPermaLink="false">10.1002/sus2.70109</guid>
+<pubDate>Sun, 29 Nov 2026 09:01:08 GMT</pubDate>
+<description>این مرور جامع، فناوری‌های ذخیره‌سازی انرژی مبتنی بر سیمان شامل باتری‌ها و ابرخازن‌های سازه‌ای را بررسی کرده و چالش‌ها، امکان‌سنجی اقتصادی و نقشه راه تجاری‌سازی آن‌ها را ارائه می‌دهد.&lt;br&gt;SusMat | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review is novel in comprehensively integrating cement-based energy storage technologies—structural batteries and supercapacitors—into building materials, covering electrochemical mechanisms, electrode/electrolyte optimization, and techno-economic feasibility. Its significance lies in addressing safety, durability, and cost challenges while providing a technology roadmap from self-powered monitoring to smart grid integration, guiding future research and commercial development in sustainable construction.&lt;br&gt;🏷 cement-based energy storage · structural batteries · supercapacitors · construction materials · smart grids</description>
+<category>cement-based energy storage</category>
+<category>structural batteries</category>
+<category>supercapacitors</category>
+<category>construction materials</category>
+<category>smart grids</category>
+</item>
 <item>
 <title>State of charge estimation for lithium-ion batteries based on adaptive electrochemical-circuit model fusion and residual compensation</title>
 <link>https://doi.org/10.1016/j.est.2026.125993</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in ident
 <category>electron delocalization</category>
 <category>ammonia synthesis</category>
 <category>Zn-nitrate battery</category>
-</item>
-<item>
-<title>Mechanochemical Coordination of Coupled Defect Repair for Upcycling Degraded Ni‐Rich Cathodes</title>
-<link>https://doi.org/10.1002/adfm.79877</link>
-<guid isPermaLink="false">10.1002/adfm.79877</guid>
-<pubDate>Fri, 27 Nov 2026 08:02:44 GMT</pubDate>
-<description>استراتژی ترمیم نقص پیش از بازبلورسازی با پیش‌لیتیاسیون دما-بالا، کاتدهای Ni-rich تخریب‌شده را به تک‌کریستال‌های ساختاریافته تبدیل کرده و ظرفیت و پایداری را بازیابی می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a defect-guided strategy that repairs Li vacancies and local coordination via high-temperature prelithiation before mechanical homogenization, preventing ball-milling-induced irreversible damage. This enables direct conversion of degraded polycrystalline Ni-rich cathodes into uniform single crystals, achieving 181.96 mAh g⁻¹ and 87.34% retention after 100 cycles, establishing a framework for high-value cathode upcycling.&lt;br&gt;🏷 Ni-rich cathode · cathode upcycling · single-crystal · defect repair · prelithiation</description>
-<category>Ni-rich cathode</category>
-<category>cathode upcycling</category>
-<category>single-crystal</category>
-<category>defect repair</category>
-<category>prelithiation</category>
 </item>
 </channel>
 </rss>

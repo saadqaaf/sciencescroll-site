@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 08:00:56 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 09:01:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cement‐Based Energy Storage: Fundamentals, Challenges, and Opportunities</title>
+<link>https://doi.org/10.1002/sus2.70109</link>
+<guid isPermaLink="false">10.1002/sus2.70109</guid>
+<pubDate>Sun, 29 Nov 2026 09:01:08 GMT</pubDate>
+<description>این مرور جامع، فناوری‌های ذخیره‌سازی انرژی مبتنی بر سیمان شامل باتری‌ها و ابرخازن‌های سازه‌ای را بررسی کرده و چالش‌ها، امکان‌سنجی اقتصادی و نقشه راه تجاری‌سازی آن‌ها را ارائه می‌دهد.&lt;br&gt;SusMat | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review is novel in comprehensively integrating cement-based energy storage technologies—structural batteries and supercapacitors—into building materials, covering electrochemical mechanisms, electrode/electrolyte optimization, and techno-economic feasibility. Its significance lies in addressing safety, durability, and cost challenges while providing a technology roadmap from self-powered monitoring to smart grid integration, guiding future research and commercial development in sustainable construction.&lt;br&gt;🏷 cement-based energy storage · structural batteries · supercapacitors · construction materials · smart grids</description>
+<category>cement-based energy storage</category>
+<category>structural batteries</category>
+<category>supercapacitors</category>
+<category>construction materials</category>
+<category>smart grids</category>
+</item>
+<item>
+<title>Protective Dissolution Converts Lignocellulose Into High‐Performance Bioplastics</title>
+<link>https://doi.org/10.1002/sus2.70116</link>
+<guid isPermaLink="false">10.1002/sus2.70116</guid>
+<pubDate>Sun, 29 Nov 2026 09:01:03 GMT</pubDate>
+<description>با حلال DES مشتق از مایع یونی و راهبرد انحلال محافظتی، لیگنوسلولز تقریباً کامل حل شده و بیوپلاستیک‌های شفاف با استحکام کششی و چقرمگی بالا تولید می‌شود.&lt;br&gt;SusMat | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 lignocellulose · bioplastics · ionic liquid DES · protective dissolution · biomass valorization</description>
+<category>lignocellulose</category>
+<category>bioplastics</category>
+<category>ionic liquid DES</category>
+<category>protective dissolution</category>
+<category>biomass valorization</category>
+</item>
 <item>
 <title>An AI and damage-mechanism driven concurrent multiscale method incorporating microscopic path-dependent modeling</title>
 <link>https://doi.org/10.1016/j.compositesb.2026.114423</link>
@@ -1182,30 +1206,6 @@
 <category>interface protection</category>
 <category>Fermi-level pinning</category>
 <category>2D electronics</category>
-</item>
-<item>
-<title>Vapor‐Phase Synthesis of High‐Purity Nanodiamonds With Silicon‐Vacancy Centers for Live‐Cell Bioimaging</title>
-<link>https://doi.org/10.1002/smll.76969</link>
-<guid isPermaLink="false">10.1002/smll.76969</guid>
-<pubDate>Sat, 28 Nov 2026 16:03:07 GMT</pubDate>
-<description>نانوالماس‌های حاوی مراکز SiV با CVD سنتز شدند و برای تصویربرداری فلورسانس با وضوح بالا از سلول‌های HeLa به کار رفتند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 nanodiamonds · silicon-vacancy centers · CVD synthesis · bioimaging · fluorescence</description>
-<category>nanodiamonds</category>
-<category>silicon-vacancy centers</category>
-<category>CVD synthesis</category>
-<category>bioimaging</category>
-<category>fluorescence</category>
-</item>
-<item>
-<title>Highly Stable CuCoMo‐LDH@Prussian Blue‐Derived Medium‐Entropy Material Sustaining Industrial Current Densities for Hydrogen Production via Methanol Oxidation‐Assisted Hybrid Water Electrolysis</title>
-<link>https://doi.org/10.1002/smll.76939</link>
-<guid isPermaLink="false">10.1002/smll.76939</guid>
-<pubDate>Sat, 28 Nov 2026 16:03:03 GMT</pubDate>
-<description>کاتالیزور ناهم‌ساختار آنتروپی متوسط CuCoMo-P@Fe-P برای تولید H2 از طریق الکترولیز هیبریدی آب و اکسیداسیون متانول با پایداری در چگالی جریان صنعتی معرفی شد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 medium-entropy catalyst · hybrid water electrolysis · methanol oxidation · hydrogen production · Prussian blue</description>
-<category>medium-entropy catalyst</category>
-<category>hybrid water electrolysis</category>
-<category>methanol oxidation</category>
-<category>hydrogen production</category>
-<category>Prussian blue</category>
 </item>
 </channel>
 </rss>
