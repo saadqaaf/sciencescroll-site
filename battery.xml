@@ -5,8 +5,188 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 02:01:22 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 03:02:24 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>State of charge estimation for lithium-ion batteries based on adaptive electrochemical-circuit model fusion and residual compensation</title>
+<link>https://doi.org/10.1016/j.est.2026.125993</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125993</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:21 GMT</pubDate>
+<description>این مقاله روشی مبتنی بر همجوشی تطبیقی مدل الکتروشیمیایی-مداری و جبران باقیمانده را برای تخمین وضعیت شارژ باتری‌های لیتیوم-یونی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state of charge · electrochemical-circuit model · model fusion · residual compensation · lithium-ion battery</description>
+<category>state of charge</category>
+<category>electrochemical-circuit model</category>
+<category>model fusion</category>
+<category>residual compensation</category>
+<category>lithium-ion battery</category>
+</item>
+<item>
+<title>Joint prediction of lithium-ion battery state of health and remaining useful life via a multi-stage large-small collaborative network with charging data and historical health information</title>
+<link>https://doi.org/10.1016/j.est.2026.125930</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125930</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:18 GMT</pubDate>
+<description>این پژوهش شبکه‌ای بزرگ-کوچک چندمرحله‌ای با داده‌های شارژ و تاریخچه سلامت را برای پیش‌بینی هم‌زمان وضعیت سلامت و عمر مفید باقیمانده باتری لیتیوم-یونی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state of health · remaining useful life · lithium-ion battery · collaborative network · joint prediction</description>
+<category>state of health</category>
+<category>remaining useful life</category>
+<category>lithium-ion battery</category>
+<category>collaborative network</category>
+<category>joint prediction</category>
+</item>
+<item>
+<title>Core temperature informed anisotropic thermal conductivity inversion of prismatic lithium-ion batteries using an empirically constrained physics-informed neural networks</title>
+<link>https://doi.org/10.1016/j.est.2026.125989</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125989</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:13 GMT</pubDate>
+<description>این مقاله با استفاده از شبکه عصبی فیزیک‌محور و دمای هسته، رسانایی گرمایی ناهمسانگرد باتری لیتیوم-یونی منشوری را وارون‌سازی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 thermal conductivity · prismatic lithium-ion battery · physics-informed neural network · core temperature · inverse estimation</description>
+<category>thermal conductivity</category>
+<category>prismatic lithium-ion battery</category>
+<category>physics-informed neural network</category>
+<category>core temperature</category>
+<category>inverse estimation</category>
+</item>
+<item>
+<title>Metallic bipolar plates for vanadium redox flow batteries with bidirectional dual-level anchoring interfaces</title>
+<link>https://doi.org/10.1016/j.est.2026.125842</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125842</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:09 GMT</pubDate>
+<description>این پژوهش صفحات دوقطبی فلزی با سطوح لنگرگاه دوگانه دوجهته را برای باتری‌های جریان ردوکس وانادیوم طراحی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 vanadium redox flow battery · bipolar plates · metallic plates · anchoring interfaces · corrosion resistance</description>
+<category>vanadium redox flow battery</category>
+<category>bipolar plates</category>
+<category>metallic plates</category>
+<category>anchoring interfaces</category>
+<category>corrosion resistance</category>
+</item>
+<item>
+<title>Engineering Co-MnFeO heteroarchitecture as efficient oxygen catalysts electrode for rechargeable seawater Zn-air batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.125949</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125949</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:05 GMT</pubDate>
+<description>این مقاله ناهم‌ساختار Co-MnFeO را به‌عنوان کاتالیزور اکسیژن کارآمد برای الکترود باتری‌های روی-هوا قابل شارژ در آب دریا مهندسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Zn-air battery · seawater electrolyte · oxygen electrocatalyst · Co-MnFeO heterostructure · rechargeable battery</description>
+<category>Zn-air battery</category>
+<category>seawater electrolyte</category>
+<category>oxygen electrocatalyst</category>
+<category>Co-MnFeO heterostructure</category>
+<category>rechargeable battery</category>
+</item>
+<item>
+<title>Physics-guided device-level open-circuit fault localization for three-level NPC energy-storage converters in energy storage applications</title>
+<link>https://doi.org/10.1016/j.est.2026.125984</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125984</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:01 GMT</pubDate>
+<description>این پژوهش یک روش مکان‌یابی خطای مدار باز مبتنی بر فیزیک برای مبدل‌های NPC سه‌سطحی در کاربردهای ذخیره‌سازی انرژی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 open-circuit fault · NPC converters · energy storage · fault localization · physics-guided model</description>
+<category>open-circuit fault</category>
+<category>NPC converters</category>
+<category>energy storage</category>
+<category>fault localization</category>
+<category>physics-guided model</category>
+</item>
+<item>
+<title>A two-stage unsupervised domain adaptation framework for state-of-health evaluation and forecasting of lithium-ion batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.125959</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125959</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:54 GMT</pubDate>
+<description>این پژوهش یک چارچوب یادگیری انتقال دومرحله‌ای بدون نظارت برای ارزیابی و پیش‌بینی وضعیت سلامت باتری‌های لیتیوم-یونی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 domain adaptation · state of health · lithium-ion batteries · unsupervised learning · health forecasting</description>
+<category>domain adaptation</category>
+<category>state of health</category>
+<category>lithium-ion batteries</category>
+<category>unsupervised learning</category>
+<category>health forecasting</category>
+</item>
+<item>
+<title>Conjugated microporous polymers as advanced electrode materials for batteries: Opportunities, limitations, and design strategies</title>
+<link>https://doi.org/10.1016/j.est.2026.125946</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125946</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:49 GMT</pubDate>
+<description>این مقاله مروری، پلیمرهای میکروپروس کانژوگه را به‌عنوان مواد الکترودی پیشرفته باتری‌ها بررسی کرده و فرصت‌ها، محدودیت‌ها و راهبردهای طراحی آن‌ها را ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 conjugated microporous polymers · battery electrodes · redox-active polymers · design strategies · energy storage</description>
+<category>conjugated microporous polymers</category>
+<category>battery electrodes</category>
+<category>redox-active polymers</category>
+<category>design strategies</category>
+<category>energy storage</category>
+</item>
+<item>
+<title>Electrochemical and statistical insights into aging mechanisms and cell performance variations governed by cycle depth and voltage limits in lithium-ion cells</title>
+<link>https://doi.org/10.1016/j.est.2026.125414</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125414</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:43 GMT</pubDate>
+<description>این مقاله بینش‌های الکتروشیمیایی و آماری درباره مکانیسم‌های پیرشدن و تغییرات عملکرد سلول‌های لیتیوم-یون تحت عمق چرخه و محدودیت ولتاژ ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 aging mechanisms · cycle depth · voltage limits · lithium-ion cells · cell-to-cell variation</description>
+<category>aging mechanisms</category>
+<category>cycle depth</category>
+<category>voltage limits</category>
+<category>lithium-ion cells</category>
+<category>cell-to-cell variation</category>
+</item>
+<item>
+<title>Thermodynamic analysis and advantages investigation of Carnot battery energy storage systems using asymmetric thermal cycles</title>
+<link>https://doi.org/10.1016/j.est.2026.126012</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126012</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:38 GMT</pubDate>
+<description>این پژوهش تحلیل ترمودینامیکی و مزایای سیستم‌های ذخیره‌سازی انرژی باتری کارنو با چرخه‌های حرارتی نامتقارن را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Carnot battery · asymmetric thermal cycles · thermodynamic analysis · thermal energy storage · heat pump</description>
+<category>Carnot battery</category>
+<category>asymmetric thermal cycles</category>
+<category>thermodynamic analysis</category>
+<category>thermal energy storage</category>
+<category>heat pump</category>
+</item>
+<item>
+<title>A data-driven economic assessment model for retired battery energy storage systems with cross-scale validation</title>
+<link>https://doi.org/10.1016/j.est.2026.125968</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125968</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:34 GMT</pubDate>
+<description>این مقاله یک مدل ارزیابی اقتصادی داده‌محور برای سیستم‌های ذخیره‌سازی انرژی باتری‌های بازنشسته با اعتبارسنجی چندمقیاسی ارائه می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 retired battery storage · economic assessment · data-driven model · cross-scale validation · second-life batteries</description>
+<category>retired battery storage</category>
+<category>economic assessment</category>
+<category>data-driven model</category>
+<category>cross-scale validation</category>
+<category>second-life batteries</category>
+</item>
+<item>
+<title>Dual-Level Physically Constrained State-of-Health Estimation and Degradation Attribution for lithium-ion batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.125808</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125808</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:30 GMT</pubDate>
+<description>این پژوهش روشی داده‌محور با قیود فیزیکی دوسطحی برای تخمین وضعیت سلامت و انتساب تخریب باتری‌های لیتیوم-یون ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state-of-health estimation · degradation attribution · lithium-ion batteries · physical constraints · data-driven modeling</description>
+<category>state-of-health estimation</category>
+<category>degradation attribution</category>
+<category>lithium-ion batteries</category>
+<category>physical constraints</category>
+<category>data-driven modeling</category>
+</item>
+<item>
+<title>Evidence-bounded selection of alternative battery chemistries for transportation and grid storage</title>
+<link>https://doi.org/10.1016/j.est.2026.125894</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125894</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:26 GMT</pubDate>
+<description>این مقاله دیدگاهی، انتخاب مستند و مبتنی بر شواهد شیمی‌های جایگزین باتری را برای حمل‌ونقل و ذخیره‌سازی شبکه برق ارائه می‌کند.&lt;br&gt;Journal of Energy Storage | 💭 Perspective&lt;br&gt;🏷 alternative battery chemistries · grid storage · transportation electrification · evidence-bounded selection · technology assessment</description>
+<category>alternative battery chemistries</category>
+<category>grid storage</category>
+<category>transportation electrification</category>
+<category>evidence-bounded selection</category>
+<category>technology assessment</category>
+</item>
+<item>
+<title>Gas-phase combustion kinetics, flame instability and hazards of thermal runaway vent gases from lithium-ion and sodium-ion batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.126075</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126075</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:22 GMT</pubDate>
+<description>این مقاله سینتیک احتراق فاز گازی، ناپایداری شعله و خطرات گازهای خروجی از فرار حرارتی باتری‌های لیتیوم-یون و سدیم-یون را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 thermal runaway vent gases · gas-phase combustion kinetics · flame instability · lithium-ion batteries · sodium-ion batteries</description>
+<category>thermal runaway vent gases</category>
+<category>gas-phase combustion kinetics</category>
+<category>flame instability</category>
+<category>lithium-ion batteries</category>
+<category>sodium-ion batteries</category>
+</item>
+<item>
+<title>Achieving superior high-temperature capacitive energy storage enabled by all-organic laminated nanocomposites with carboxylated cellulose nanocrystals</title>
+<link>https://doi.org/10.1016/j.est.2026.126000</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126000</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:17 GMT</pubDate>
+<description>این پژوهش با نانوکامپوزیت‌های تمام‌آلی لایه‌ای حاوی نانوبلورهای سلولز کربوکسیله، ذخیره‌سازی انرژی خازنی با کارایی بالا در دمای بالا را محقق می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 capacitive energy storage · carboxylated cellulose nanocrystals · all-organic nanocomposites · high-temperature dielectrics · laminated films</description>
+<category>capacitive energy storage</category>
+<category>carboxylated cellulose nanocrystals</category>
+<category>all-organic nanocomposites</category>
+<category>high-temperature dielectrics</category>
+<category>laminated films</category>
+</item>
 <item>
 <title>Unlocking the Potential of Electrolyte Additives via In Situ Chemical Activation for Stable High-Temperature Lithium Metal Batteries</title>
 <link>https://doi.org/10.1021/acsnano.6c18053</link>
@@ -1027,186 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in ident
 <category>single-crystal</category>
 <category>defect repair</category>
 <category>prelithiation</category>
-</item>
-<item>
-<title>Coherent Zig‐Zag/P2 Heterostructures Suppressing Jahn–Teller Distortion Driven Degradation in Mn‐Based Layered Cathodes</title>
-<link>https://doi.org/10.1002/adfm.79824</link>
-<guid isPermaLink="false">10.1002/adfm.79824</guid>
-<pubDate>Fri, 27 Nov 2026 08:02:39 GMT</pubDate>
-<description>ساخت هترواستروکتور همدوس zig-zag/P2 در کاتد لایه‌ای Mn-based باتری سدیم-یون، اعوجاج Jahn-Teller و واپاشی ساختاری را سرکوب کرده و پایداری چرخه‌ای را به‌شدت بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in constructing an atomically interlocked zig-zag/P2 heterostructure with coherent, lattice-matched interfaces that geometrically constrain MnO6 distortion propagation, suppressing Jahn–Teller-driven slab gliding and high-voltage phase transitions. This mitigates degradation at its origin, enabling 93.5% capacity retention over 200 cycles versus 63.9% for the single phase, establishing coherent heterostructure engineering as a significant strategy for stable Mn-based sodium-ion cathodes.&lt;br&gt;🏷 sodium-ion battery · Mn-based cathode · zig-zag/P2 heterostructure · Jahn-Teller distortion · coherent interface</description>
-<category>sodium-ion battery</category>
-<category>Mn-based cathode</category>
-<category>zig-zag/P2 heterostructure</category>
-<category>Jahn-Teller distortion</category>
-<category>coherent interface</category>
-</item>
-<item>
-<title>Electron‐Deficient Fused‐Ring Polymer Enables Twenty‐Four‐Electron Proton Storage for Ultrafast Batteries at Extreme Temperatures</title>
-<link>https://doi.org/10.1002/adfm.79564</link>
-<guid isPermaLink="false">10.1002/adfm.79564</guid>
-<pubDate>Fri, 27 Nov 2026 08:02:23 GMT</pubDate>
-<description>پلیمر مزدوج حلقه‌جوشیده الکترون‌کم‌یاب با ۲۴ الکترون ذخیره پروتون، باتری پروتونی فوق‌سریع در دمای بسیار پایین را ممکن کرد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an electron-deficient fused-ring conjugated polymer (CAPT) enabling 24-electron C═O/C═N proton storage with low activation energy (10.31 kJ mol⁻¹). Its significance: high capacity (558.2 mAh g⁻¹), ultrafast rate (180.7 mAh g⁻¹ at 30 A g⁻¹), and exceptional performance at extreme temperatures (−60°C: 83.88 Wh kg⁻¹; −80°C: 95.6% retention over 8000 cycles), advancing organic proton battery design.&lt;br&gt;🏷 proton battery · organic anode · fused-ring polymer · low-temperature storage · 24-electron redox</description>
-<category>proton battery</category>
-<category>organic anode</category>
-<category>fused-ring polymer</category>
-<category>low-temperature storage</category>
-<category>24-electron redox</category>
-</item>
-<item>
-<title>A Geminal Dimethyl Lock in a Hydrogel Electrolyte Decouples Solvation from Deposition for Durable Zn–V Batteries and Self-Powered Sensing</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105690</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105690</guid>
-<pubDate>Fri, 27 Nov 2026 07:02:00 GMT</pubDate>
-<description>الکترولیت هیدروژلی با قفل ژمینال دی‌متیل، حل‌پذیری را از رسوب‌گذاری روی جدا کرده و باتری Zn-V پایدار و حسگر خودتوان را ممکن می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Zn-V battery · hydrogel electrolyte · geminal dimethyl lock · solvation structure · zinc deposition</description>
-<category>Zn-V battery</category>
-<category>hydrogel electrolyte</category>
-<category>geminal dimethyl lock</category>
-<category>solvation structure</category>
-<category>zinc deposition</category>
-</item>
-<item>
-<title>Impact-Resistant and Flame-Retardant Ionogels with Wide-Temperature Stability for Flexible Energy Storage</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105692</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105692</guid>
-<pubDate>Fri, 27 Nov 2026 07:01:56 GMT</pubDate>
-<description>آیونوژل‌های مقاوم به ضربه و کندسوز با پایداری دمایی گسترده برای ذخیره‌سازی انرژی انعطاف‌پذیر توسعه می‌یابند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 ionogel · flexible energy storage · flame retardancy · impact resistance · wide-temperature stability</description>
-<category>ionogel</category>
-<category>flexible energy storage</category>
-<category>flame retardancy</category>
-<category>impact resistance</category>
-<category>wide-temperature stability</category>
-</item>
-<item>
-<title>Chemical Prelithiation-Induced Robust NaF/LiF Hybrid SEI for Durable Anode-Free Sodium Batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105687</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105687</guid>
-<pubDate>Fri, 27 Nov 2026 07:01:52 GMT</pubDate>
-<description>پیش‌لیتیاسیون شیمیایی یک SEI هیبریدی NaF/LiF پایدار ایجاد می‌کند و باتری‌های سدیمی بدون آند را بادوام می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 anode-free sodium battery · prelithiation · hybrid SEI · NaF/LiF · cycling stability</description>
-<category>anode-free sodium battery</category>
-<category>prelithiation</category>
-<category>hybrid SEI</category>
-<category>NaF/LiF</category>
-<category>cycling stability</category>
-</item>
-<item>
-<title>Covalent–Ionic Bonding Regulation Enables Chemo‐Mechanical Stabilization of High‐Voltage O3‐Type Sodium Layered Oxide Cathodes</title>
-<link>https://doi.org/10.1002/adma.75884</link>
-<guid isPermaLink="false">10.1002/adma.75884</guid>
-<pubDate>Fri, 27 Nov 2026 05:01:45 GMT</pubDate>
-<description>تنظیم پیوند کووالانسی-یونی با Mg، Ti و F، گذارهای فازی و آزادسازی اکسیژن شبکه را در کاتد لایه‌ای O3 سدیم-یون پرولتاژ سرکوب کرده و پایداری چرخه‌ای را بهبود می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a covalent–ionic dual-pathway decoupling strategy guided by HSAB theory: Ti─O covalent frameworks suppress detrimental phase transitions, while Mg─F ionic coordination anchors lattice oxygen. This bonding regulation decouples chemo-mechanical degradation, enabling high-voltage O3-type sodium layered cathodes with 76.32% retention over 400 cycles and wide-temperature cyclability, offering a paradigm for stable high-energy-density cathodes.&lt;br&gt;🏷 O3-type layered oxide · sodium-ion battery · covalent-ionic bonding · lattice oxygen · phase transition</description>
-<category>O3-type layered oxide</category>
-<category>sodium-ion battery</category>
-<category>covalent-ionic bonding</category>
-<category>lattice oxygen</category>
-<category>phase transition</category>
-</item>
-<item>
-<title>Synergistic Water‐Deficient Inner Helmholtz Plane and Asymmetric Dual‐Site Nonmetal Catalysts Enable Stable Ah‐Level Aqueous Zn–I 2 Batteries at Elevated Temperatures</title>
-<link>https://doi.org/10.1002/adma.75872</link>
-<guid isPermaLink="false">10.1002/adma.75872</guid>
-<pubDate>Fri, 27 Nov 2026 05:01:39 GMT</pubDate>
-<description>لایه اصلاح‌شده آب‌گریز و کاتالیست‌های غیرفلزی دو‌جایگاه نامتقارن، واکنش‌های جانبی آب و انحلال ید را در باتری آبی Zn–I2 در دمای بالا سرکوب کرده و پایداری Ah-level را ممکن می‌سازند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The work creates a water-deficient inner Helmholtz plane via a hydrophilic conductive layer, suppressing side reactions and dendrite growth, while asymmetric dual-site nonmetal single-atom–cluster cathodes enhance iodine adsorption and conversion. This synergy enables 60,000-cycle coin cells and stable Ah-level pouch cells at 50°C, advancing practical high-temperature aqueous Zn–I₂ batteries.&lt;br&gt;🏷 aqueous Zn-I2 battery · inner Helmholtz plane · single-atom catalyst · iodine dissolution · high temperature</description>
-<category>aqueous Zn-I2 battery</category>
-<category>inner Helmholtz plane</category>
-<category>single-atom catalyst</category>
-<category>iodine dissolution</category>
-<category>high temperature</category>
-</item>
-<item>
-<title>Interface Engineering to Unlock Multi‐Electron S n+ /S 2− Redox Reaction and High Lithium Anode Utilization</title>
-<link>https://doi.org/10.1002/adma.75827</link>
-<guid isPermaLink="false">10.1002/adma.75827</guid>
-<pubDate>Fri, 27 Nov 2026 05:01:35 GMT</pubDate>
-<description>مهندسی دوگانه فصل مشترک با مهاجرت آنیون هالوژن، میکرو‌راکتورهای موضعی ساخته و واکنش چندالکترونی S2−/Sn+ و استفاده بالا از آند لیتیوم را فعال می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-interface engineering using halogen anion migration to in situ form localized electrochemical microreactors at both electrodes, activating multi-electron S²⁻/Sⁿ⁺ redox beyond conventional S²⁻/S⁰ and confining Li plating to suppress dendrites. Significance: 86.3% retention after 450 cycles, 80% after 70 cycles at 7.5 mAh cm⁻² with N/P 0.78, and 32.8 mAh cm⁻² areal capacity, advancing high-energy ASSLSBs.&lt;br&gt;🏷 all-solid-state Li-S battery · interface engineering · multi-electron redox · lithium dendrite · anion migration</description>
-<category>all-solid-state Li-S battery</category>
-<category>interface engineering</category>
-<category>multi-electron redox</category>
-<category>lithium dendrite</category>
-<category>anion migration</category>
-</item>
-<item>
-<title>Reversible liquid-phase lithium transfer across the battery lifecycle</title>
-<link>https://doi.org/10.1039/d6ee06870g</link>
-<guid isPermaLink="false">10.1039/d6ee06870g</guid>
-<pubDate>Fri, 27 Nov 2026 05:01:25 GMT</pubDate>
-<description>این مرور، کمپلکس‌های لیتیوم-آرن را به‌عنوان حامل لیتیوم مایع برگشت‌پذیر معرفی می‌کند که استخراج و اهدای لیتیوم در چرخه عمر باتری را ممکن می‌سازد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | ⭐ Review&lt;br&gt;💡 The novelty lies in identifying lithium–arene complexes (LACs) as versatile liquid lithium sources and pairing them with polycyclic aromatic hydrocarbons (PAHs) to create a reversible lithium carrier. This enables bidirectional lithium transfer—extraction and donation—across the battery lifecycle, offering a new route for sustainable lithium recovery and reuse.&lt;br&gt;🏷 lithium-arene complexes · lithium transfer · battery recycling · PAH · liquid lithium source</description>
-<category>lithium-arene complexes</category>
-<category>lithium transfer</category>
-<category>battery recycling</category>
-<category>PAH</category>
-<category>liquid lithium source</category>
-</item>
-<item>
-<title>Anode-free configurations through separator-mediated interfacial regulation for practical sodium metal batteries</title>
-<link>https://doi.org/10.1039/d6ee07003e</link>
-<guid isPermaLink="false">10.1039/d6ee07003e</guid>
-<pubDate>Fri, 27 Nov 2026 05:01:20 GMT</pubDate>
-<description>جداسازهای مهندسی‌شده با تنظیم شار یون و شیمی سطح، SEI را پایدار و دندریت‌ها را سرکوب کرده و بازگشت‌پذیری باتری سدیم بدون آند را بهبود می‌دهند.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 Functionally engineered separators regulate Na+ transport and interfacial chemistry, homogenizing ion flux, stabilizing the SEI, and suppressing dendrites. This interfacial regulation enables reversible anode-free sodium metal batteries, addressing a key barrier to practical high-energy Na battery deployment.&lt;br&gt;🏷 anode-free sodium battery · separator engineering · sodium metal anode · SEI stabilization · dendrite suppression</description>
-<category>anode-free sodium battery</category>
-<category>separator engineering</category>
-<category>sodium metal anode</category>
-<category>SEI stabilization</category>
-<category>dendrite suppression</category>
-</item>
-<item>
-<title>Dual-functional dulcitol mediates (101)-textured zinc deposition and solvation sheath reconstruction for durable aqueous zinc-ion batteries</title>
-<link>https://doi.org/10.1039/d6ta07366b</link>
-<guid isPermaLink="false">10.1039/d6ta07366b</guid>
-<pubDate>Fri, 27 Nov 2026 03:01:18 GMT</pubDate>
-<description>دولسیتول با تنظیم بافت بلوری (101) رسوب روی و بازسازی پوسته حل‌پوشی Zn2+، واکنش‌های جانبی را مهار کرده و پایداری چرخه باتری آبی یون روی را بهبود می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 Dulcitol dual-functionally regulates Zn deposition: it induces (101)-preferred crystallographic texture and reconstructs the Zn2+ solvation sheath, simultaneously suppressing interfacial side reactions. This integrated texture-and-solvation strategy is novel, offering a simple additive route to dendrite-free, corrosion-resistant Zn anodes and enabling durable aqueous zinc-ion batteries.&lt;br&gt;🏷 aqueous zinc-ion battery · dulcitol additive · zinc texture · solvation sheath · dendrite suppression</description>
-<category>aqueous zinc-ion battery</category>
-<category>dulcitol additive</category>
-<category>zinc texture</category>
-<category>solvation sheath</category>
-<category>dendrite suppression</category>
-</item>
-<item>
-<title>Reversible Fluorination of Ti 2 O Anode with Suppressed Volume Change for All-Solid-State Fluoride-Ion Batteries</title>
-<link>https://doi.org/10.1039/d6ta07798f</link>
-<guid isPermaLink="false">10.1039/d6ta07798f</guid>
-<pubDate>Fri, 27 Nov 2026 03:01:13 GMT</pubDate>
-<description>آند Ti2O با فلوئوردارسازی برگشت‌پذیر و کاهش تغییر حجم، برای باتری‌های یون فلوئورید تمام‌جامد با پایداری بهبودیافته طراحی شده است.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in reversible fluorination of a Ti₂O anode with suppressed volume change for all-solid-state fluoride-ion batteries. Its significance is enabling a conversion-type anode that mitigates the large volume changes that typically degrade cycling stability, advancing high-energy-density post-lithium FIBs.&lt;br&gt;🏷 fluoride-ion battery · Ti2O anode · reversible fluorination · volume change · all-solid-state</description>
-<category>fluoride-ion battery</category>
-<category>Ti2O anode</category>
-<category>reversible fluorination</category>
-<category>volume change</category>
-<category>all-solid-state</category>
-</item>
-<item>
-<title>Multiscale transport–reaction optimization for high-throughput roll-to-roll spatial atomic layer deposition process of battery separators</title>
-<link>https://doi.org/10.1016/j.est.2026.125751</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125751</guid>
-<pubDate>Fri, 27 Nov 2026 01:02:10 GMT</pubDate>
-<description>بهینه‌سازی چندمقیاسی انتقال-واکنش برای فرآیند رسوب لایه اتمی فضایی رول‌به‌رول پرمحصول جداکننده باتری انجام می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 spatial atomic layer deposition · battery separator · roll-to-roll · multiscale modeling · transport-reaction optimization</description>
-<category>spatial atomic layer deposition</category>
-<category>battery separator</category>
-<category>roll-to-roll</category>
-<category>multiscale modeling</category>
-<category>transport-reaction optimization</category>
-</item>
-<item>
-<title>Physics-informed data augmentation and time-aligned classification for early warning of lithium-ion battery thermal runaway</title>
-<link>https://doi.org/10.1016/j.est.2026.125895</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125895</guid>
-<pubDate>Fri, 27 Nov 2026 01:02:06 GMT</pubDate>
-<description>افزایش داده مبتنی بر فیزیک و طبقه‌بندی هم‌تراز زمانی برای هشدار زودهنگام فرار حرارتی باتری لیتیوم-یون ارائه می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 thermal runaway · lithium-ion battery · data augmentation · early warning · physics-informed model</description>
-<category>thermal runaway</category>
-<category>lithium-ion battery</category>
-<category>data augmentation</category>
-<category>early warning</category>
-<category>physics-informed model</category>
-</item>
-<item>
-<title>Mutually reinforced FeS2 nanoparticles and sulfurized polyacrylonitrile via in-situ spatial confinement for robust sodium storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126027</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126027</guid>
-<pubDate>Fri, 27 Nov 2026 01:02:01 GMT</pubDate>
-<description>نانوذرات FeS2 و پلی‌آکریلونیتریل سولفوره‌شده با محدودسازی فضایی درجا برای ذخیره‌سازی پایدار سدیم تقویت متقابل می‌شوند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 FeS2 nanoparticles · sulfurized polyacrylonitrile · sodium storage · spatial confinement · anode</description>
-<category>FeS2 nanoparticles</category>
-<category>sulfurized polyacrylonitrile</category>
-<category>sodium storage</category>
-<category>spatial confinement</category>
-<category>anode</category>
 </item>
 </channel>
 </rss>

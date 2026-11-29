@@ -5,8 +5,236 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 02:01:22 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 03:02:24 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>State of charge estimation for lithium-ion batteries based on adaptive electrochemical-circuit model fusion and residual compensation</title>
+<link>https://doi.org/10.1016/j.est.2026.125993</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125993</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:21 GMT</pubDate>
+<description>این مقاله روشی مبتنی بر همجوشی تطبیقی مدل الکتروشیمیایی-مداری و جبران باقیمانده را برای تخمین وضعیت شارژ باتری‌های لیتیوم-یونی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state of charge · electrochemical-circuit model · model fusion · residual compensation · lithium-ion battery</description>
+<category>state of charge</category>
+<category>electrochemical-circuit model</category>
+<category>model fusion</category>
+<category>residual compensation</category>
+<category>lithium-ion battery</category>
+</item>
+<item>
+<title>Joint prediction of lithium-ion battery state of health and remaining useful life via a multi-stage large-small collaborative network with charging data and historical health information</title>
+<link>https://doi.org/10.1016/j.est.2026.125930</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125930</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:18 GMT</pubDate>
+<description>این پژوهش شبکه‌ای بزرگ-کوچک چندمرحله‌ای با داده‌های شارژ و تاریخچه سلامت را برای پیش‌بینی هم‌زمان وضعیت سلامت و عمر مفید باقیمانده باتری لیتیوم-یونی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state of health · remaining useful life · lithium-ion battery · collaborative network · joint prediction</description>
+<category>state of health</category>
+<category>remaining useful life</category>
+<category>lithium-ion battery</category>
+<category>collaborative network</category>
+<category>joint prediction</category>
+</item>
+<item>
+<title>Core temperature informed anisotropic thermal conductivity inversion of prismatic lithium-ion batteries using an empirically constrained physics-informed neural networks</title>
+<link>https://doi.org/10.1016/j.est.2026.125989</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125989</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:13 GMT</pubDate>
+<description>این مقاله با استفاده از شبکه عصبی فیزیک‌محور و دمای هسته، رسانایی گرمایی ناهمسانگرد باتری لیتیوم-یونی منشوری را وارون‌سازی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 thermal conductivity · prismatic lithium-ion battery · physics-informed neural network · core temperature · inverse estimation</description>
+<category>thermal conductivity</category>
+<category>prismatic lithium-ion battery</category>
+<category>physics-informed neural network</category>
+<category>core temperature</category>
+<category>inverse estimation</category>
+</item>
+<item>
+<title>Metallic bipolar plates for vanadium redox flow batteries with bidirectional dual-level anchoring interfaces</title>
+<link>https://doi.org/10.1016/j.est.2026.125842</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125842</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:09 GMT</pubDate>
+<description>این پژوهش صفحات دوقطبی فلزی با سطوح لنگرگاه دوگانه دوجهته را برای باتری‌های جریان ردوکس وانادیوم طراحی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 vanadium redox flow battery · bipolar plates · metallic plates · anchoring interfaces · corrosion resistance</description>
+<category>vanadium redox flow battery</category>
+<category>bipolar plates</category>
+<category>metallic plates</category>
+<category>anchoring interfaces</category>
+<category>corrosion resistance</category>
+</item>
+<item>
+<title>Engineering Co-MnFeO heteroarchitecture as efficient oxygen catalysts electrode for rechargeable seawater Zn-air batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.125949</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125949</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:05 GMT</pubDate>
+<description>این مقاله ناهم‌ساختار Co-MnFeO را به‌عنوان کاتالیزور اکسیژن کارآمد برای الکترود باتری‌های روی-هوا قابل شارژ در آب دریا مهندسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Zn-air battery · seawater electrolyte · oxygen electrocatalyst · Co-MnFeO heterostructure · rechargeable battery</description>
+<category>Zn-air battery</category>
+<category>seawater electrolyte</category>
+<category>oxygen electrocatalyst</category>
+<category>Co-MnFeO heterostructure</category>
+<category>rechargeable battery</category>
+</item>
+<item>
+<title>Physics-guided device-level open-circuit fault localization for three-level NPC energy-storage converters in energy storage applications</title>
+<link>https://doi.org/10.1016/j.est.2026.125984</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125984</guid>
+<pubDate>Sun, 29 Nov 2026 03:02:01 GMT</pubDate>
+<description>این پژوهش یک روش مکان‌یابی خطای مدار باز مبتنی بر فیزیک برای مبدل‌های NPC سه‌سطحی در کاربردهای ذخیره‌سازی انرژی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 open-circuit fault · NPC converters · energy storage · fault localization · physics-guided model</description>
+<category>open-circuit fault</category>
+<category>NPC converters</category>
+<category>energy storage</category>
+<category>fault localization</category>
+<category>physics-guided model</category>
+</item>
+<item>
+<title>Hierarchical porous carbon from pine sawdust via redox-assisted CuBr₂ activation for durable supercapacitor electrodes</title>
+<link>https://doi.org/10.1016/j.est.2026.125954</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125954</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:57 GMT</pubDate>
+<description>این مقاله کربن متخلخل سلسله‌مراتبی را از خاک‌اره کاج با فعال‌سازی CuBr2 به روش ردوکس برای الکترودهای پایدار ابرخازن تهیه می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 porous carbon · pine sawdust · CuBr2 activation · supercapacitor electrodes · biomass carbon</description>
+<category>porous carbon</category>
+<category>pine sawdust</category>
+<category>CuBr2 activation</category>
+<category>supercapacitor electrodes</category>
+<category>biomass carbon</category>
+</item>
+<item>
+<title>A two-stage unsupervised domain adaptation framework for state-of-health evaluation and forecasting of lithium-ion batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.125959</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125959</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:54 GMT</pubDate>
+<description>این پژوهش یک چارچوب یادگیری انتقال دومرحله‌ای بدون نظارت برای ارزیابی و پیش‌بینی وضعیت سلامت باتری‌های لیتیوم-یونی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 domain adaptation · state of health · lithium-ion batteries · unsupervised learning · health forecasting</description>
+<category>domain adaptation</category>
+<category>state of health</category>
+<category>lithium-ion batteries</category>
+<category>unsupervised learning</category>
+<category>health forecasting</category>
+</item>
+<item>
+<title>Conjugated microporous polymers as advanced electrode materials for batteries: Opportunities, limitations, and design strategies</title>
+<link>https://doi.org/10.1016/j.est.2026.125946</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125946</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:49 GMT</pubDate>
+<description>این مقاله مروری، پلیمرهای میکروپروس کانژوگه را به‌عنوان مواد الکترودی پیشرفته باتری‌ها بررسی کرده و فرصت‌ها، محدودیت‌ها و راهبردهای طراحی آن‌ها را ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 conjugated microporous polymers · battery electrodes · redox-active polymers · design strategies · energy storage</description>
+<category>conjugated microporous polymers</category>
+<category>battery electrodes</category>
+<category>redox-active polymers</category>
+<category>design strategies</category>
+<category>energy storage</category>
+</item>
+<item>
+<title>Effects of molten-salt heat storage and electric heat pump integration on coal-fired combined heat and power units</title>
+<link>https://doi.org/10.1016/j.est.2026.125581</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125581</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:46 GMT</pubDate>
+<description>این پژوهش اثرات ادغام ذخیره‌سازی حرارتی نمک مذاب و پمپ حرارتی الکتریکی را بر واحدهای تولید همزمان برق و حرارت زغال‌سوز بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 molten-salt heat storage · electric heat pump · combined heat and power · coal-fired units · thermal integration</description>
+<category>molten-salt heat storage</category>
+<category>electric heat pump</category>
+<category>combined heat and power</category>
+<category>coal-fired units</category>
+<category>thermal integration</category>
+</item>
+<item>
+<title>Electrochemical and statistical insights into aging mechanisms and cell performance variations governed by cycle depth and voltage limits in lithium-ion cells</title>
+<link>https://doi.org/10.1016/j.est.2026.125414</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125414</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:43 GMT</pubDate>
+<description>این مقاله بینش‌های الکتروشیمیایی و آماری درباره مکانیسم‌های پیرشدن و تغییرات عملکرد سلول‌های لیتیوم-یون تحت عمق چرخه و محدودیت ولتاژ ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 aging mechanisms · cycle depth · voltage limits · lithium-ion cells · cell-to-cell variation</description>
+<category>aging mechanisms</category>
+<category>cycle depth</category>
+<category>voltage limits</category>
+<category>lithium-ion cells</category>
+<category>cell-to-cell variation</category>
+</item>
+<item>
+<title>Thermodynamic analysis and advantages investigation of Carnot battery energy storage systems using asymmetric thermal cycles</title>
+<link>https://doi.org/10.1016/j.est.2026.126012</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126012</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:38 GMT</pubDate>
+<description>این پژوهش تحلیل ترمودینامیکی و مزایای سیستم‌های ذخیره‌سازی انرژی باتری کارنو با چرخه‌های حرارتی نامتقارن را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Carnot battery · asymmetric thermal cycles · thermodynamic analysis · thermal energy storage · heat pump</description>
+<category>Carnot battery</category>
+<category>asymmetric thermal cycles</category>
+<category>thermodynamic analysis</category>
+<category>thermal energy storage</category>
+<category>heat pump</category>
+</item>
+<item>
+<title>A data-driven economic assessment model for retired battery energy storage systems with cross-scale validation</title>
+<link>https://doi.org/10.1016/j.est.2026.125968</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125968</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:34 GMT</pubDate>
+<description>این مقاله یک مدل ارزیابی اقتصادی داده‌محور برای سیستم‌های ذخیره‌سازی انرژی باتری‌های بازنشسته با اعتبارسنجی چندمقیاسی ارائه می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 retired battery storage · economic assessment · data-driven model · cross-scale validation · second-life batteries</description>
+<category>retired battery storage</category>
+<category>economic assessment</category>
+<category>data-driven model</category>
+<category>cross-scale validation</category>
+<category>second-life batteries</category>
+</item>
+<item>
+<title>Dual-Level Physically Constrained State-of-Health Estimation and Degradation Attribution for lithium-ion batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.125808</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125808</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:30 GMT</pubDate>
+<description>این پژوهش روشی داده‌محور با قیود فیزیکی دوسطحی برای تخمین وضعیت سلامت و انتساب تخریب باتری‌های لیتیوم-یون ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state-of-health estimation · degradation attribution · lithium-ion batteries · physical constraints · data-driven modeling</description>
+<category>state-of-health estimation</category>
+<category>degradation attribution</category>
+<category>lithium-ion batteries</category>
+<category>physical constraints</category>
+<category>data-driven modeling</category>
+</item>
+<item>
+<title>Evidence-bounded selection of alternative battery chemistries for transportation and grid storage</title>
+<link>https://doi.org/10.1016/j.est.2026.125894</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125894</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:26 GMT</pubDate>
+<description>این مقاله دیدگاهی، انتخاب مستند و مبتنی بر شواهد شیمی‌های جایگزین باتری را برای حمل‌ونقل و ذخیره‌سازی شبکه برق ارائه می‌کند.&lt;br&gt;Journal of Energy Storage | 💭 Perspective&lt;br&gt;🏷 alternative battery chemistries · grid storage · transportation electrification · evidence-bounded selection · technology assessment</description>
+<category>alternative battery chemistries</category>
+<category>grid storage</category>
+<category>transportation electrification</category>
+<category>evidence-bounded selection</category>
+<category>technology assessment</category>
+</item>
+<item>
+<title>Gas-phase combustion kinetics, flame instability and hazards of thermal runaway vent gases from lithium-ion and sodium-ion batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.126075</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126075</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:22 GMT</pubDate>
+<description>این مقاله سینتیک احتراق فاز گازی، ناپایداری شعله و خطرات گازهای خروجی از فرار حرارتی باتری‌های لیتیوم-یون و سدیم-یون را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 thermal runaway vent gases · gas-phase combustion kinetics · flame instability · lithium-ion batteries · sodium-ion batteries</description>
+<category>thermal runaway vent gases</category>
+<category>gas-phase combustion kinetics</category>
+<category>flame instability</category>
+<category>lithium-ion batteries</category>
+<category>sodium-ion batteries</category>
+</item>
+<item>
+<title>Achieving superior high-temperature capacitive energy storage enabled by all-organic laminated nanocomposites with carboxylated cellulose nanocrystals</title>
+<link>https://doi.org/10.1016/j.est.2026.126000</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126000</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:17 GMT</pubDate>
+<description>این پژوهش با نانوکامپوزیت‌های تمام‌آلی لایه‌ای حاوی نانوبلورهای سلولز کربوکسیله، ذخیره‌سازی انرژی خازنی با کارایی بالا در دمای بالا را محقق می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 capacitive energy storage · carboxylated cellulose nanocrystals · all-organic nanocomposites · high-temperature dielectrics · laminated films</description>
+<category>capacitive energy storage</category>
+<category>carboxylated cellulose nanocrystals</category>
+<category>all-organic nanocomposites</category>
+<category>high-temperature dielectrics</category>
+<category>laminated films</category>
+</item>
+<item>
+<title>Leakage risk assessment of underground hydrogen storage caverns: Insights from China&#x27;s first hard-rock pilot project</title>
+<link>https://doi.org/10.1016/j.est.2026.125903</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125903</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:13 GMT</pubDate>
+<description>این پژوهش ریسک نشت مخازن ذخیره‌سازی زیرزمینی هیدروژن را بر پایه نخستین پروژه پایلوت سنگ سخت چین ارزیابی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 underground hydrogen storage · leakage risk assessment · hard-rock cavern · pilot project · hydrogen containment</description>
+<category>underground hydrogen storage</category>
+<category>leakage risk assessment</category>
+<category>hard-rock cavern</category>
+<category>pilot project</category>
+<category>hydrogen containment</category>
+</item>
+<item>
+<title>Functional coating-engineered acupuncture needles: Mechanisms and applications in neuro-immune-endocrine regulation</title>
+<link>https://doi.org/10.1016/j.nantod.2026.103239</link>
+<guid isPermaLink="false">10.1016/j.nantod.2026.103239</guid>
+<pubDate>Sun, 29 Nov 2026 03:01:10 GMT</pubDate>
+<description>این مقاله مروری مکانیسم‌ها و کاربردهای پوشش‌های عملکردی سوزن‌های طب سوزنی را در تنظیم سیستم عصبی-ایمنی-غدد درون‌ریز بررسی می‌کند.&lt;br&gt;Nano Today | ⭐ Review&lt;br&gt;🏷 acupuncture needle coating · neuro-immune-endocrine regulation · functional coatings · needle-based therapy · biomedical mechanisms</description>
+<category>acupuncture needle coating</category>
+<category>neuro-immune-endocrine regulation</category>
+<category>functional coatings</category>
+<category>needle-based therapy</category>
+<category>biomedical mechanisms</category>
+</item>
 <item>
 <title>Climate–Energy–Food Synergies in Rural Systems Enabled by Straw Gasification Poly-Generation Under Spatiotemporal Constraints</title>
 <link>https://doi.org/10.1016/j.eng.2026.09.017</link>
@@ -978,235 +1206,6 @@
 <category>unidirectional water transport</category>
 <category>superwetting</category>
 <category>water-assisted strategy</category>
-</item>
-<item>
-<title>Hierarchical BiVO 4 /BiOBr Heterostructures With Tandem Fields for Efficient Piezocatalytic H 2 O 2 Synthesis and In Situ Applications</title>
-<link>https://doi.org/10.1002/smll.76970</link>
-<guid isPermaLink="false">10.1002/smll.76970</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:43 GMT</pubDate>
-<description>هتروجانشه سلسله‌مراتبی BiVO4/BiOBr با میدان‌های تاندم و انتقال بار Z-scheme، تولید H2O2 piezocatalytic را 5.8 برابر افزایش داده و در تخریب آلاینده و ضدباکتری کارآمد است.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 piezocatalysis · BiVO4/BiOBr · H2O2 synthesis · Z-scheme · self-Fenton</description>
-<category>piezocatalysis</category>
-<category>BiVO4/BiOBr</category>
-<category>H2O2 synthesis</category>
-<category>Z-scheme</category>
-<category>self-Fenton</category>
-</item>
-<item>
-<title>Tellurium‐Induced Amorphization of NiMoO 4 for High‐Energy Supercapattery‐Type Asymmetric Supercapacitors</title>
-<link>https://doi.org/10.1002/smll.76895</link>
-<guid isPermaLink="false">10.1002/smll.76895</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:40 GMT</pubDate>
-<description>آمورف‌سازی NiMoO4 آبدار با تلوریم، نانوساختار غنی از جای خالی اکسیژن ایجاد کرده و ابرخازن نامتقارن با انرژی 93.5 Wh/kg و پایداری بالا حاصل می‌شود.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Tellurium incorporation controllably amorphizes hydrated NiMoO₄ nanorods into oxygen-vacancy-rich nanoflowers, yielding 4245.5 F g⁻¹ and 93.3% rate retention. The resulting asymmetric supercapacitor delivers 2.0 V, 93.5 Wh kg⁻¹, low self-discharge, and 84.4% retention over 10,000 cycles. This establishes controlled amorphization and defect engineering as a viable route to high-energy hydrated metal oxide electrodes.&lt;br&gt;🏷 NiMoO4 · tellurium amorphization · supercapattery · oxygen vacancies · asymmetric supercapacitor</description>
-<category>NiMoO4</category>
-<category>tellurium amorphization</category>
-<category>supercapattery</category>
-<category>oxygen vacancies</category>
-<category>asymmetric supercapacitor</category>
-</item>
-<item>
-<title>Predicting the Optical Response Properties of Single‐Walled Carbon Nanotubes Using a Combined Quantum Mechanics and Machine Learning Approach</title>
-<link>https://doi.org/10.1002/smll.76793</link>
-<guid isPermaLink="false">10.1002/smll.76793</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:34 GMT</pubDate>
-<description>ترکیب مکانیک کوانتومی و یادگیری ماشین با کدگذاری عددی نانولوله‌های کربنی دارای نقص sp3، طول‌موج و قدرت نوسانگر را با دقت بالا پیش‌بینی می‌کند.&lt;br&gt;Small | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 carbon nanotubes · machine learning · optical transitions · sp3 defects · quantum mechanics</description>
-<category>carbon nanotubes</category>
-<category>machine learning</category>
-<category>optical transitions</category>
-<category>sp3 defects</category>
-<category>quantum mechanics</category>
-</item>
-<item>
-<title>Dual Synergy of Pr Single Atoms and In Situ Oxygen Vacancies Enables Interfacial Water Reorganization and Pathway Switching Toward Efficient Nitrate‐to‐Ammonia Electrosynthesis</title>
-<link>https://doi.org/10.1002/smll.76870</link>
-<guid isPermaLink="false">10.1002/smll.76870</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:31 GMT</pubDate>
-<description>هم‌افزایی Pr تک‌اتمی و جای خالی اکسیژن در Co3O4/CNT، شبکه آب میان‌سطحی را بازآرایی و مسیر NitRR را به سمت *N سوق داده و بازده فارادایک NH3 را به 97.7٪ می‌رساند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 nitrate-to-ammonia · Pr single atoms · oxygen vacancies · Co3O4 · NitRR</description>
-<category>nitrate-to-ammonia</category>
-<category>Pr single atoms</category>
-<category>oxygen vacancies</category>
-<category>Co3O4</category>
-<category>NitRR</category>
-</item>
-<item>
-<title>Tendon‐Inspired High‐Stiffness Adhesive Hydrogel Coating Enabling Efficient Micro‐Bubble Release in High‐Current Hydrogen Evolution</title>
-<link>https://doi.org/10.1002/smll.76940</link>
-<guid isPermaLink="false">10.1002/smll.76940</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:28 GMT</pubDate>
-<description>پوشش هیدروژل چسبنده و سخت الهام‌گرفته از تاندون روی نیکل، با ساختار میکروحفره‌ای، رهایش سریع حباب‌های ریز هیدروژن را در چگالی جریان بالا بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 hydrogel coating · hydrogen evolution · bubble release · high stiffness · nickel electrode</description>
-<category>hydrogel coating</category>
-<category>hydrogen evolution</category>
-<category>bubble release</category>
-<category>high stiffness</category>
-<category>nickel electrode</category>
-</item>
-<item>
-<title>Role of 1,3-Dimethyl-2-phenyl-2,3-dihydro-1H-benzo[d]imidazole (BIH) in the Photo-driven H2 Production: Hydrogen Atom Transfer vs Stepwise Proton-Coupled Electron Transfer?</title>
-<link>https://doi.org/10.1021/acscatal.6c07440</link>
-<guid isPermaLink="false">10.1021/acscatal.6c07440</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:24 GMT</pubDate>
-<description>بازتحلیل داده‌های NMR و EPR و شبیه‌سازی سینتیکی نشان می‌دهد مسیر انتقال اتم هیدروژن از BIH•+ بعید است و واکنش‌پذیری آن با PT-ET توصیف می‌شود.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;🏷 BIH sacrificial donor · hydrogen atom transfer · proton-coupled electron transfer · kinetic simulation · photocatalytic H2</description>
-<category>BIH sacrificial donor</category>
-<category>hydrogen atom transfer</category>
-<category>proton-coupled electron transfer</category>
-<category>kinetic simulation</category>
-<category>photocatalytic H2</category>
-</item>
-<item>
-<title>Interfacial Electronic Synergy in Tandem Catalysts Steers C−C Coupling for Selective CO2 Electroreduction to Ethylene</title>
-<link>https://doi.org/10.1021/acscatal.6c08047</link>
-<guid isPermaLink="false">10.1021/acscatal.6c08047</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:21 GMT</pubDate>
-<description>کاتالیزور تاندم CuO/Ni تک‌اتمی با تقویت پوشش *CO و کوپلاژ الکترونی میان‌سطحی، سد جنبشی جفت‌شدن C-C را کاهش داده و بازده فارادایک 68٪ برای C2H4 حاصل می‌کند.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;🏷 CO2 electroreduction · tandem catalysis · Ni single atoms · C-C coupling · ethylene</description>
-<category>CO2 electroreduction</category>
-<category>tandem catalysis</category>
-<category>Ni single atoms</category>
-<category>C-C coupling</category>
-<category>ethylene</category>
-</item>
-<item>
-<title>Directed Evolution of an α-2,3-Sialyltransferase Enables Efficient Sialylation of Glycoproteins</title>
-<link>https://doi.org/10.1021/acscatal.6c06579</link>
-<guid isPermaLink="false">10.1021/acscatal.6c06579</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:18 GMT</pubDate>
-<description>تکامل هدایت‌شده CstI با اسکن جهشی عمیق، جهش‌یافته M8 با فعالیت هفت‌برابری و دامنه سوبسترای گسترده را ایجاد کرد که سیالیلاسیون گلیکوپروتئین‌ها و نیمه‌عمر سرمی را بهبود می‌دهد.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;🏷 sialyltransferase · directed evolution · deep mutational scanning · glycoprotein sialylation · protein engineering</description>
-<category>sialyltransferase</category>
-<category>directed evolution</category>
-<category>deep mutational scanning</category>
-<category>glycoprotein sialylation</category>
-<category>protein engineering</category>
-</item>
-<item>
-<title>Computational Discovery of Two-Dimensional Carbon Nitride-Supported Single-Atom Catalysts for Efficient Oxygen Evolution and Reduction</title>
-<link>https://doi.org/10.1021/acscatal.6c07896</link>
-<guid isPermaLink="false">10.1021/acscatal.6c07896</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:13 GMT</pubDate>
-<description>با ترکیب محاسبات چندمقیاسی و یادگیری ماشین تفسیرپذیر، تک‌اتم‌های فلز واسطه روی CxNy حفره‌دار غنی از نیتروژن بررسی و ۱۳ کاتالیزور دوکاره با اضافه‌ولتاژ کمتر از IrO2 و Pt شناسایی شد.&lt;br&gt;ACS Catalysis | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 single-atom catalysts · carbon nitride · oxygen evolution · oxygen reduction · machine learning</description>
-<category>single-atom catalysts</category>
-<category>carbon nitride</category>
-<category>oxygen evolution</category>
-<category>oxygen reduction</category>
-<category>machine learning</category>
-</item>
-<item>
-<title>Molecular Coordination Unit-Driven Interfacial Reconstruction for Nitrate Photoconversion to Ammonia</title>
-<link>https://doi.org/10.1021/acscatal.6c07873</link>
-<guid isPermaLink="false">10.1021/acscatal.6c07873</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:10 GMT</pubDate>
-<description>واحد هماهنگی مولکولی فیتات مس روی نانولوله‌های Bi12O17Cl2 ساختار Cu-O-Bi کم‌هماهنگ ایجاد می‌کند و بازده فوتوتبدیل نیترات به آمونیاک را ۳۲ برابر افزایش می‌دهد.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;🏷 nitrate photoreduction · ammonia synthesis · Cu single atoms · interfacial reconstruction · Bi12O17Cl2</description>
-<category>nitrate photoreduction</category>
-<category>ammonia synthesis</category>
-<category>Cu single atoms</category>
-<category>interfacial reconstruction</category>
-<category>Bi12O17Cl2</category>
-</item>
-<item>
-<title>Cluster Breathing Catalysis of Atomically Precise Au8Ru1H4(dppoe)4 for the Hydrogen Carrier</title>
-<link>https://doi.org/10.1021/acscatal.6c07214</link>
-<guid isPermaLink="false">10.1021/acscatal.6c07214</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:06 GMT</pubDate>
-<description>خوشه اتمی دقیق Au8Ru1H4(dppoe)4 با کاتالیز تنفسی، هیدروژن‌دار کردن CO2 به اسید فرمیک و سپس N-فرمیل‌دار کردن آمین‌ها را با TON بالا و در راکتور بستر ثابت انجام می‌دهد.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;🏷 Au8Ru1 cluster · breathing catalysis · CO2 hydrogenation · formic acid · N-formylation</description>
-<category>Au8Ru1 cluster</category>
-<category>breathing catalysis</category>
-<category>CO2 hydrogenation</category>
-<category>formic acid</category>
-<category>N-formylation</category>
-</item>
-<item>
-<title>Nickel-Catalyzed Asymmetric Csp3-B Bond Hydrogenolysis of Sterically Congested gem -Diborylalkanes</title>
-<link>https://doi.org/10.1021/acscatal.6c08304</link>
-<guid isPermaLink="false">10.1021/acscatal.6c08304</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:03 GMT</pubDate>
-<description>هیدروژنولیز نامتقارن پیوند Csp3-B در gem-دی‌بوریل‌آلکان‌ها با کاتالیزور نیکل و لیگاند NHC کایرال، آلکیل‌بورونات‌های کایرال با بازده تا ۹۹٪ و er 99:1 می‌دهد.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;🏷 nickel catalysis · asymmetric hydrogenolysis · gem-diborylalkanes · chiral NHC · alkylboronates</description>
-<category>nickel catalysis</category>
-<category>asymmetric hydrogenolysis</category>
-<category>gem-diborylalkanes</category>
-<category>chiral NHC</category>
-<category>alkylboronates</category>
-</item>
-<item>
-<title>High-Entropy High-Density Single-Atom Synergy Inducing Axial Oxygen Coordination for Superior Bifunctional Oxygen Electrocatalysis</title>
-<link>https://doi.org/10.1021/acscatal.6c07739</link>
-<guid isPermaLink="false">10.1021/acscatal.6c07739</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:00 GMT</pubDate>
-<description>کاتالیزور تک‌اتمی پرآنتروپی با هماهنگی محوری اکسیژن (O-Co-N4) فعالیت دوکاره ORR/OER را بهبود می‌دهد و باتری Zn-air با ظرفیت بالا و پایداری بیش از ۱۰۰۰ ساعت ارائه می‌کند.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using high-entropy, high-density single-atom synergy to induce spontaneous axial oxygen coordination (O-Co-N4) at Co centers, tuning electronic structure and intermediate adsorption. This resolves ORR/OER activity imbalance, enabling superior bifunctional catalysis and zinc-air batteries with 809.6 mAh g−1Zn, 253.8 mW cm−2, and &amp;gt;1000 h cycling. It reveals entropy-interaction-driven coordination reconstruction, offering design principles for advanced electrocatalysts.&lt;br&gt;🏷 single-atom catalyst · high-entropy · oxygen electrocatalysis · axial oxygen coordination · zinc-air battery</description>
-<category>single-atom catalyst</category>
-<category>high-entropy</category>
-<category>oxygen electrocatalysis</category>
-<category>axial oxygen coordination</category>
-<category>zinc-air battery</category>
-</item>
-<item>
-<title>Organocatalytic Enantioselective Isomerization of Propargylamines to Chiral Allenamines</title>
-<link>https://doi.org/10.1021/acscatal.6c07540</link>
-<guid isPermaLink="false">10.1021/acscatal.6c07540</guid>
-<pubDate>Sat, 28 Nov 2026 16:01:54 GMT</pubDate>
-<description>کاتالیزور آلی QD-7 مشتق از آلکالوئید سینکونا، ایزومریزاسیون شیمی‌گزین و انانتیوگزین پروپارژیل‌آمین‌ها به آلن‌آمین‌های کایرال را با بازده و انتخاب‌پذیری بالا ممکن می‌سازد.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;🏷 chiral allenamines · organocatalysis · propargylamines · enantioselective isomerization · cinchona alkaloid</description>
-<category>chiral allenamines</category>
-<category>organocatalysis</category>
-<category>propargylamines</category>
-<category>enantioselective isomerization</category>
-<category>cinchona alkaloid</category>
-</item>
-<item>
-<title>Surface Structure−Enhanced Hydrogen Atom Transfer in Heterogeneous Photocatalytic Isotope Exchange of Pharmaceuticals</title>
-<link>https://doi.org/10.1021/acscatal.6c07732</link>
-<guid isPermaLink="false">10.1021/acscatal.6c07732</guid>
-<pubDate>Sat, 28 Nov 2026 16:01:50 GMT</pubDate>
-<description>ژل کوانتوم‌دات CdS با ساختار بلند روی‌بلند، تبادل ایزوتوپ هیدروژن چندجایگاهی داروها را از طریق مسیرهای دوگانه HAT و به‌ویژه HAT سطحی بهبود می‌بخشد.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;🏷 hydrogen isotope exchange · CdS quantum dots · hydrogen atom transfer · photocatalysis · deuteration</description>
-<category>hydrogen isotope exchange</category>
-<category>CdS quantum dots</category>
-<category>hydrogen atom transfer</category>
-<category>photocatalysis</category>
-<category>deuteration</category>
-</item>
-<item>
-<title>Meta‐ROA: Metasurface‐Mediated Raman Optical Activity From Achiral Molecules on Plasmonic Nanohelices</title>
-<link>https://doi.org/10.1002/advs.78651</link>
-<guid isPermaLink="false">10.1002/advs.78651</guid>
-<pubDate>Sat, 28 Nov 2026 16:01:46 GMT</pubDate>
-<description>نانوهلیس‌های پلاسمونیک با انتقال کایرالیته در میدان نزدیک، سیگنال‌های ROA قوی حدود ۱۰٪ از مولکول‌های آکایرال ایجاد می‌کنند که بسیار بزرگ‌تر از ROA معمولی است.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Raman optical activity · plasmonic nanohelices · chirality transfer · metasurface · polarization-resolved Raman</description>
-<category>Raman optical activity</category>
-<category>plasmonic nanohelices</category>
-<category>chirality transfer</category>
-<category>metasurface</category>
-<category>polarization-resolved Raman</category>
-</item>
-<item>
-<title>A Seal Whisker‐Inspired Optical Flow Sensor Array for Vortex Source Tracking</title>
-<link>https://doi.org/10.1002/advs.78973</link>
-<guid isPermaLink="false">10.1002/advs.78973</guid>
-<pubDate>Sat, 28 Nov 2026 16:01:43 GMT</pubDate>
-<description>آرایه حسگر جریان نوری الهام‌گرفته از سبیل فک با تار نوری و FBG برای ردیابی دقیق موقعیت، اندازه و شکل منابع گردابی زیر آب با کمک شبکه عصبی ارائه شده است.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 optical flow sensor · fiber Bragg grating · vortex tracking · bionic whisker · underwater sensing</description>
-<category>optical flow sensor</category>
-<category>fiber Bragg grating</category>
-<category>vortex tracking</category>
-<category>bionic whisker</category>
-<category>underwater sensing</category>
-</item>
-<item>
-<title>Facile Aryl Radical Generation via ART Process Enables Diverse 1,2-Aryl Heteroatom Functionalization of Alkenes</title>
-<link>https://doi.org/10.1021/jacs.6c15471</link>
-<guid isPermaLink="false">10.1021/jacs.6c15471</guid>
-<pubDate>Sat, 28 Nov 2026 15:01:06 GMT</pubDate>
-<description>تولید رادیکالهای آریل از بورونیک اسیدها با فرایند ART و N-chlorodialkylamines امکان‌پذیر شد و واکنش سه‌جزئی ۱,۲-آریل‌هترواتم‌دار کردن آلکن‌ها را فراهم کرد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 aryl radicals · amino radical transfer · alkene functionalization · radical-polar crossover · N-chlorodialkylamines</description>
-<category>aryl radicals</category>
-<category>amino radical transfer</category>
-<category>alkene functionalization</category>
-<category>radical-polar crossover</category>
-<category>N-chlorodialkylamines</category>
-</item>
-<item>
-<title>Molecular-Reinforced Framework of FAPbI3 Quantum Dots for High-Performance Near-Infrared Light-Emitting Diodes</title>
-<link>https://doi.org/10.1021/acsnano.6c16081</link>
-<guid isPermaLink="false">10.1021/acsnano.6c16081</guid>
-<pubDate>Sat, 28 Nov 2026 15:01:02 GMT</pubDate>
-<description>با تقویت شبکه FAPbI3 quantum dots توسط TFBH، بازده کوانتومی نزدیک به یک و EQE برابر ۲۴.۸٪ در LEDهای NIR و عمر عملیاتی ۱۸ برابر بهبود یافت.&lt;br&gt;ACS Nano | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 FAPbI3 quantum dots · near-infrared LED · surface passivation · lattice reinforcement · perovskite</description>
-<category>FAPbI3 quantum dots</category>
-<category>near-infrared LED</category>
-<category>surface passivation</category>
-<category>lattice reinforcement</category>
-<category>perovskite</category>
 </item>
 </channel>
 </rss>
