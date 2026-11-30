@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 03:00:58 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 04:01:12 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Carbon Corrosion in Electrochemical Energy Storage Systems: The Hidden Barrier to Long‐Term Stability</title>
+<link>https://doi.org/10.1002/aenm.71891</link>
+<guid isPermaLink="false">10.1002/aenm.71891</guid>
+<pubDate>Mon, 30 Nov 2026 04:01:10 GMT</pubDate>
+<description>این مقاله چارچوبی ترمودینامیکی-سینتیکی برای خوردگی کربن در سیستم‌های ذخیره‌سازی انرژی الکتروشیمیایی ارائه می‌دهد و راهبردهای تشخیص و کاهش آن را برای الکترودهای کربنی بادوام بررسی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This work establishes a unified thermodynamic–kinetic framework linking carbon corrosion across aqueous, organic, and conversion-type systems, revealing convergent degradation signatures and a three-stage cascade (metastable protection, symmetry breaking, autocatalysis). It provides a multimodal diagnostic approach to distinguish corrosion from competing pathways and stage-resolved mitigation strategies, enabling predictive design of durable carbon electrodes.&lt;br&gt;🏷 carbon corrosion · electrochemical energy storage · electrode degradation · mitigation strategies · diagnostics</description>
+<category>carbon corrosion</category>
+<category>electrochemical energy storage</category>
+<category>electrode degradation</category>
+<category>mitigation strategies</category>
+<category>diagnostics</category>
+</item>
 <item>
 <title>Mesoporous Electrode‐Electrolyte Co‐Design Decouples Bulk Mg 2+ Diffusion From Interfacial Storage Kinetics</title>
 <link>https://doi.org/10.1002/advs.78822</link>
@@ -1194,18 +1206,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in ident
 <category>anion solvation</category>
 <category>NCM811 cathode</category>
 <category>graphite anode</category>
-<category>Li-ion battery</category>
-</item>
-<item>
-<title>Distinguishing Symptoms From Etiology: A Cascading Degradation Mechanism in Cobalt‐Free Layered Cathodes</title>
-<link>https://doi.org/10.1002/adfm.79697</link>
-<guid isPermaLink="false">10.1002/adfm.79697</guid>
-<pubDate>Fri, 27 Nov 2026 08:03:14 GMT</pubDate>
-<description>مکانیزم تخریب آبشاری در کاتدهای لایه‌ای بدون کبالت نشان می‌دهد که جای خالی اکسیژن علت اصلی و بی‌نظمی کاتیونی نشانه آن است و کاتد بهینه‌شده پایداری طولانی‌مدت دارد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in decoupling initial disorder from dynamic degradation, identifying oxygen vacancies as the root etiology and cation disorder as a symptom via a cascading mechanism. Significance: establishes ΔLi/Ni as a dynamic stability indicator, shifts cathode design from static structure optimization to regulating defect-driven evolution, and enables 92.37% retention after 400 cycles.&lt;br&gt;🏷 cobalt-free cathode · layered oxide · oxygen vacancies · cation disorder · Li-ion battery</description>
-<category>cobalt-free cathode</category>
-<category>layered oxide</category>
-<category>oxygen vacancies</category>
-<category>cation disorder</category>
 <category>Li-ion battery</category>
 </item>
 </channel>

@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 03:00:58 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 04:01:12 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Carbon Corrosion in Electrochemical Energy Storage Systems: The Hidden Barrier to Long‐Term Stability</title>
+<link>https://doi.org/10.1002/aenm.71891</link>
+<guid isPermaLink="false">10.1002/aenm.71891</guid>
+<pubDate>Mon, 30 Nov 2026 04:01:10 GMT</pubDate>
+<description>این مقاله چارچوبی ترمودینامیکی-سینتیکی برای خوردگی کربن در سیستم‌های ذخیره‌سازی انرژی الکتروشیمیایی ارائه می‌دهد و راهبردهای تشخیص و کاهش آن را برای الکترودهای کربنی بادوام بررسی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This work establishes a unified thermodynamic–kinetic framework linking carbon corrosion across aqueous, organic, and conversion-type systems, revealing convergent degradation signatures and a three-stage cascade (metastable protection, symmetry breaking, autocatalysis). It provides a multimodal diagnostic approach to distinguish corrosion from competing pathways and stage-resolved mitigation strategies, enabling predictive design of durable carbon electrodes.&lt;br&gt;🏷 carbon corrosion · electrochemical energy storage · electrode degradation · mitigation strategies · diagnostics</description>
+<category>carbon corrosion</category>
+<category>electrochemical energy storage</category>
+<category>electrode degradation</category>
+<category>mitigation strategies</category>
+<category>diagnostics</category>
+</item>
+<item>
+<title>Dual‐Functional Interfacial Molecular Bridge for Efficient and Stable Inverted Perovskite Solar Cells</title>
+<link>https://doi.org/10.1002/aenm.71884</link>
+<guid isPermaLink="false">10.1002/aenm.71884</guid>
+<pubDate>Mon, 30 Nov 2026 04:01:04 GMT</pubDate>
+<description>با پل مولکولی CBA در سطح تماس Me-4PACz، بلورینگی و انتقال بار در سلول خورشیدی پروسکایتی معکوس بهبود یافته و بازده 26.16% با پایداری حرارتی و عملیاتی بالاتر حاصل شد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;🏷 perovskite solar cells · self-assembled monolayer · interfacial molecular bridging · carboxylic acid · stability</description>
+<category>perovskite solar cells</category>
+<category>self-assembled monolayer</category>
+<category>interfacial molecular bridging</category>
+<category>carboxylic acid</category>
+<category>stability</category>
+</item>
 <item>
 <title>Molecular Knowledge Representations in the Era of Artificial Intelligence</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00450</link>
@@ -1182,30 +1206,6 @@
 <category>synaptic plasticity</category>
 <category>neuromorphic computing</category>
 <category>multilevel states</category>
-</item>
-<item>
-<title>Identification of Annexin as a Factor in High‐Magnesian Calcite Formation in Adult Sea Urchin Hard Tissues</title>
-<link>https://doi.org/10.1002/adfm.79866</link>
-<guid isPermaLink="false">10.1002/adfm.79866</guid>
-<pubDate>Sun, 29 Nov 2026 00:02:11 GMT</pubDate>
-<description>این پژوهش با پروتئومیکس و آزمون‌های تبلور، annexin را به‌عنوان عامل تشکیل calcite پرمنیزیم در بافت سخت جوجه‌تیغی دریایی شناسایی می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 annexin · high-magnesian calcite · biomineralization · sea urchin · proteomics</description>
-<category>annexin</category>
-<category>high-magnesian calcite</category>
-<category>biomineralization</category>
-<category>sea urchin</category>
-<category>proteomics</category>
-</item>
-<item>
-<title>Spatially Partitioned Entropy Engineering for Ultrastrong Yet Highly Extensible Eutectogels</title>
-<link>https://doi.org/10.1002/adfm.79903</link>
-<guid isPermaLink="false">10.1002/adfm.79903</guid>
-<pubDate>Sun, 29 Nov 2026 00:02:08 GMT</pubDate>
-<description>این پژوهش با مهندسی آنتروپی فضایی‌بندی‌شده، eutectogel فوق‌مقاوم و بسیار کشسان با تعادل بی‌سابقه استحکام و کشش‌پذیری برای الکترونیک کشسان ارائه می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 eutectogel · entropy engineering · deep eutectic solvent · strain sensing · mechanical toughness</description>
-<category>eutectogel</category>
-<category>entropy engineering</category>
-<category>deep eutectic solvent</category>
-<category>strain sensing</category>
-<category>mechanical toughness</category>
 </item>
 </channel>
 </rss>
