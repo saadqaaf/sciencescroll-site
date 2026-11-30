@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 12:01:35 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 13:02:52 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Spatially Graded Pr Coordination Engineering in Mesoporous Multishelled Mn 2 O 3 Nanospheres for Overcoming Kinetics‐Stability Trade‐Off</title>
+<link>https://doi.org/10.1002/adma.75879</link>
+<guid isPermaLink="false">10.1002/adma.75879</guid>
+<pubDate>Mon, 30 Nov 2026 13:02:34 GMT</pubDate>
+<description>مهندسی هماهنگی گرادیانی Pr در نانوسفرهای چندپوسته Mn2O3 میدان الکتریکی داخلی ایجاد کرده و با کاهش اعوجاج Jahn-Teller، سینتیک و پایداری کاتد باتری آبی Zn را هم‌زمان بهبود می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 Spatially graded Pr coordination in mesoporous multishelled Mn₂O₃ nanospheres creates shell-dependent electrostatic fields and tuned Mn 3d orbitals, simultaneously boosting Zn²⁺/H⁺ transport and suppressing Jahn–Teller distortion. This overcomes the kinetics–stability trade-off, enabling high rate and cycling performance, and establishes graded rare-earth engineering as a general strategy for manganese-based cathodes.&lt;br&gt;🏷 aqueous zinc-ion battery · Mn2O3 cathode · Pr coordination · Jahn-Teller distortion · multishelled nanospheres</description>
+<category>aqueous zinc-ion battery</category>
+<category>Mn2O3 cathode</category>
+<category>Pr coordination</category>
+<category>Jahn-Teller distortion</category>
+<category>multishelled nanospheres</category>
+</item>
+<item>
+<title>Self‐Assembled Ag‐Decorated ZIF‐L/rGO Host With Fast Zn 2+ Kinetics for Dendrite‐Free Zn Anodes Under Dwell‐Fatigue Conditions</title>
+<link>https://doi.org/10.1002/adma.75927</link>
+<guid isPermaLink="false">10.1002/adma.75927</guid>
+<pubDate>Mon, 30 Nov 2026 13:02:29 GMT</pubDate>
+<description>میزبان آند Zn ابرکشسان AZG از AgZIF-L روی ژل rGO ساخته شد که با سینتیک سریع Zn2+ و پایداری زیر فشار، آند بدون دندریت برای باتری‌های اعماق دریا ارائه می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a self-assembled Ag-decorated ZIF-L/rGO (AZG) superelastic host combining zincophilic Ag nanoclusters with subnanopores to accelerate Zn²⁺ desolvation and kinetics. Its significance is enabling dendrite-free Zn anodes with over 2200 h cycling at 20 mA cm⁻² and stable performance under dwell-fatigue and varying pressure, advancing deep-sea energy storage.&lt;br&gt;🏷 Zn metal anode · Ag-decorated ZIF-L · rGO aerogel · dendrite-free · deep-sea battery</description>
+<category>Zn metal anode</category>
+<category>Ag-decorated ZIF-L</category>
+<category>rGO aerogel</category>
+<category>dendrite-free</category>
+<category>deep-sea battery</category>
+</item>
 <item>
 <title>Tailoring Carbon Felt Surface Chemistry via Plasma Treatment for Durable and High‐Performance Vanadium Redox Flow Batteries</title>
 <link>https://doi.org/10.1002/bte2.70165</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combi
 <category>low-temperature operation</category>
 <category>dual-cation</category>
 <category>battery module</category>
-</item>
-<item>
-<title>Constructing Dual-Carbon-Shielded Hollow Bimetallic Sulfide Heterostructures for High-Stability and Fast-Kinetics Lithium/Sodium-Ion Batteries</title>
-<link>https://doi.org/10.1039/d6ta05798e</link>
-<guid isPermaLink="false">10.1039/d6ta05798e</guid>
-<pubDate>Fri, 27 Nov 2026 13:01:58 GMT</pubDate>
-<description>هتروساختارهای توخالی سولفید دوفلزی با پوشش کربن دوگانه، آندهایی با پایداری بالا و سینتیک سریع برای باتری‌های لیتیوم/سدیم یون فراهم می‌کنند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-carbon-shielded hollow bimetallic sulfide heterostructures, combining void engineering, heterointerfaces, and carbon protection. This design buffers volume changes, boosts conductivity, and accelerates reaction kinetics, enabling high-capacity, stable, and fast-charging anodes for both lithium- and sodium-ion batteries—advancing high-energy-density TMS-based electrode development.&lt;br&gt;🏷 bimetallic sulfide · hollow heterostructure · lithium-ion battery · sodium-ion battery · dual-carbon shielding</description>
-<category>bimetallic sulfide</category>
-<category>hollow heterostructure</category>
-<category>lithium-ion battery</category>
-<category>sodium-ion battery</category>
-<category>dual-carbon shielding</category>
-</item>
-<item>
-<title>Reconciling Pore Closure with Ion Accessibility for High-Rate and Stable Sodium Storage in Hard Carbon</title>
-<link>https://doi.org/10.1039/d6ta08454k</link>
-<guid isPermaLink="false">10.1039/d6ta08454k</guid>
-<pubDate>Fri, 27 Nov 2026 13:01:47 GMT</pubDate>
-<description>هماهنگ‌سازی بسته‌شدن حفره‌ها با دسترسی یون‌ها در کربن سخت، ذخیره‌سازی سدیم با نرخ بالا و پایداری را ممکن می‌سازد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in reconciling pore closure with ion accessibility, revealing that carbon-layer rearrangement creates confined sodium-storage environments whose utility depends on pore accessibility within the current-imposed timescale. This resolves a key trade-off in hard carbon design, enabling high-rate and stable sodium storage and offering mechanistic guidance for optimizing nanopore architecture in sodium-ion battery anodes.&lt;br&gt;🏷 hard carbon · sodium storage · pore closure · ion accessibility · rate capability</description>
-<category>hard carbon</category>
-<category>sodium storage</category>
-<category>pore closure</category>
-<category>ion accessibility</category>
-<category>rate capability</category>
 </item>
 </channel>
 </rss>
