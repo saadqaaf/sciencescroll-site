@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 16:04:20 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 17:04:32 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Stable High-Rate Sodium Storage Enabled by Interfacial Covalent Bonding between Carbon and Confined Nanobismuth</title>
+<link>https://doi.org/10.1021/acsnano.6c19087</link>
+<guid isPermaLink="false">10.1021/acsnano.6c19087</guid>
+<pubDate>Mon, 30 Nov 2026 17:03:14 GMT</pubDate>
+<description>نانوکره‌های Bi در ماتریس کربن دوپه‌شده با نیتروژن و پیوند کووالانسی Bi–O–C قرار گرفتند و آند Bi@NOC ظرفیت ۳۶۱.۶ mAh/g در ۲۰۰ A/g و پایداری ۱۰۰۰۰ چرخه نشان داد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a capillary-force-assisted synthesis confining ultrafine Bi nanospheres (~10 nm) at ~93 wt% in N-doped carbon with covalent Bi–O–C interfacial bonds. These bonds enable exceptional rate capability and stability (361.6 mAh g⁻¹ at 200 A g⁻¹; 344.4 mAh g⁻¹ after 10,000 cycles). Significance: covalent interface engineering reconciles capacity, kinetics, and stability, setting a benchmark for Bi-based sodium-ion anodes.&lt;br&gt;🏷 sodium-ion battery · bismuth anode · covalent interface · N-doped carbon · rate capability</description>
+<category>sodium-ion battery</category>
+<category>bismuth anode</category>
+<category>covalent interface</category>
+<category>N-doped carbon</category>
+<category>rate capability</category>
+</item>
 <item>
 <title>Electrolyte‐Enabled Dual Interphase Stabilization for Practical Lithium‐SPAN Batteries</title>
 <link>https://doi.org/10.1002/adfm.79937</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combi
 <category>ionic liquid</category>
 <category>microphase separation</category>
 <category>lithium metal battery</category>
-</item>
-<item>
-<title>Cyanoethyl Cellulose‐Mediated Polymer Electrolyte With Fast Li + Transport and Stable Interface for Long‐Cycle Solid‑State Lithium Metal Batteries</title>
-<link>https://doi.org/10.1002/aenm.71883</link>
-<guid isPermaLink="false">10.1002/aenm.71883</guid>
-<pubDate>Fri, 27 Nov 2026 16:01:21 GMT</pubDate>
-<description>الکترولیت پلیمری PVDF/LiTFSI اصلاح‌شده با سیانواتیل سلولز، رسانایی یونی و عدد انتقال Li+ را بهبود داده و چرخه‌پذیری طولانی در باتری‌های لیتیوم-فلز حالت جامد فراهم می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using cyanoethyl cellulose to disrupt PVDF chain stacking and modulate Li⁺ coordination via polar cyano groups, enabling fast Li⁺ transport and stable interfaces. This molecular-chain engineering yields high ionic conductivity, dendrite suppression, 5000-cycle stability, and Ah-level pouch cells, advancing practical long-cycle solid-state lithium metal batteries.&lt;br&gt;🏷 solid polymer electrolyte · cyanoethyl cellulose · PVDF · Li+ transport · solid-state lithium battery</description>
-<category>solid polymer electrolyte</category>
-<category>cyanoethyl cellulose</category>
-<category>PVDF</category>
-<category>Li+ transport</category>
-<category>solid-state lithium battery</category>
 </item>
 </channel>
 </rss>
