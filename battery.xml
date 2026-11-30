@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 08:03:47 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 09:02:23 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tailoring Carbon Felt Surface Chemistry via Plasma Treatment for Durable and High‐Performance Vanadium Redox Flow Batteries</title>
+<link>https://doi.org/10.1002/bte2.70165</link>
+<guid isPermaLink="false">10.1002/bte2.70165</guid>
+<pubDate>Mon, 30 Nov 2026 09:02:21 GMT</pubDate>
+<description>این مقاله با اصلاح سطح فلت کربنی به‌وسیله پلاسمای O2 و N2، عملکرد و دوام الکترودهای باتری جریان ردوکس وانادیوم را بهبود می‌بخشد و پلاسمای N2 پایداری بالاتری نشان می‌دهد.&lt;br&gt;Battery Energy | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using O₂- and N₂-plasma to tailor carbon felt surface chemistry and correlating pre/post-cycling XPS, Raman, and SEM with DRT-assisted EIS to link functional groups to durability. Significance: N₂-plasma electrodes achieved 460 mW cm⁻² and retained ~99% peak power after 20 cycles, versus up to 22% loss for pristine/O₂-treated felt, revealing surface chemistry as key to durable, high-performance VRFB electrodes.&lt;br&gt;🏷 vanadium redox flow battery · carbon felt · plasma treatment · surface chemistry · electrochemical impedance</description>
+<category>vanadium redox flow battery</category>
+<category>carbon felt</category>
+<category>plasma treatment</category>
+<category>surface chemistry</category>
+<category>electrochemical impedance</category>
+</item>
 <item>
 <title>Real‐Time Electrochemical Monitoring of Solid Electrolyte Interphase via Lithium Ethoxide Intermediates</title>
 <link>https://doi.org/10.1002/smll.76984</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combi
 <category>pore closure</category>
 <category>ion accessibility</category>
 <category>rate capability</category>
-</item>
-<item>
-<title>Copper-dominated molecule engineering toward tunable crystallinity and pore evolution of resin-derived hard carbon microspheres for boosted sodium storage</title>
-<link>https://doi.org/10.1039/d6ta06738g</link>
-<guid isPermaLink="false">10.1039/d6ta06738g</guid>
-<pubDate>Fri, 27 Nov 2026 13:01:37 GMT</pubDate>
-<description>مهندسی مولکولی مبتنی بر مس، بلورینگی و ساختار حفره میکروسفرهای کربن سخت مشتق از رزین را برای ذخیره‌سازی بهبودیافته سدیم تنظیم می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using copper-dominated molecule engineering to tune crystallinity, surface chemistry, and pore structure of resin-derived hard carbon microspheres. This enables controllable pore evolution and enhanced sodium storage performance, offering a rational design strategy for high-performance hard carbon anodes in sodium-ion batteries.&lt;br&gt;🏷 hard carbon microspheres · sodium-ion battery · copper catalysis · pore engineering · crystallinity tuning</description>
-<category>hard carbon microspheres</category>
-<category>sodium-ion battery</category>
-<category>copper catalysis</category>
-<category>pore engineering</category>
-<category>crystallinity tuning</category>
 </item>
 </channel>
 </rss>
