@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 00:01:08 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 01:01:10 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Molecular Knowledge Representations in the Era of Artificial Intelligence</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00450</link>
+<guid isPermaLink="false">10.1021/acs.chemrev.6c00450</guid>
+<pubDate>Mon, 30 Nov 2026 01:01:08 GMT</pubDate>
+<description>این مرور، بازنمایی‌های مولکولی را بر اساس توپولوژی به شکل‌های گسسته، پیوسته و ترکیبی دسته‌بندی می‌کند و نقش LLM-based agents را در انتخاب و تبدیل این بازنمایی‌ها بررسی می‌کند.&lt;br&gt;Chemical Reviews | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 molecular representations · large language models · chemical knowledge · symbolic representations · neural networks</description>
+<category>molecular representations</category>
+<category>large language models</category>
+<category>chemical knowledge</category>
+<category>symbolic representations</category>
+<category>neural networks</category>
+</item>
 <item>
 <title>Coupling phase–morphology reconstruction and Ni single-atom activation in CdZnS for photocatalytic hydrogen evolution</title>
 <link>https://doi.org/10.1016/j.apcatb.2026.127853</link>
@@ -1194,18 +1206,6 @@
 <category>deep eutectic solvent</category>
 <category>strain sensing</category>
 <category>mechanical toughness</category>
-</item>
-<item>
-<title>Quadruple Roles of Graphene Oxide in Regulating the Properties of Interpenetrating Network Hydrogel Foam for Robust Tactile Sensing and Accurate Gesture Decoding</title>
-<link>https://doi.org/10.1002/adfm.79822</link>
-<guid isPermaLink="false">10.1002/adfm.79822</guid>
-<pubDate>Sun, 29 Nov 2026 00:02:04 GMT</pubDate>
-<description>این پژوهش نقش چهارگانه graphene oxide را در فوم هیدروژل شبکه درهم‌تنیده برای حسگری لمسی حساس و رمزگشایی دقیق حرکات با کمک شبکه عصبی نشان می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 graphene oxide · hydrogel foam · tactile sensing · interpenetrating network · gesture decoding</description>
-<category>graphene oxide</category>
-<category>hydrogel foam</category>
-<category>tactile sensing</category>
-<category>interpenetrating network</category>
-<category>gesture decoding</category>
 </item>
 </channel>
 </rss>
