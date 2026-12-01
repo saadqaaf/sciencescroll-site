@@ -5,8 +5,69 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 22:02:39 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 23:03:43 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dual-Anchoring Solvation Programming in Polymer Electrolytes for Stable Lithium–Metal Batteries</title>
+<link>https://doi.org/10.1021/jacs.6c19766</link>
+<guid isPermaLink="false">10.1021/jacs.6c19766</guid>
+<pubDate>Tue, 01 Dec 2026 23:03:31 GMT</pubDate>
+<description>با ترکیب HM-COF و Pyr13FSI در الکترولیت PVDF، تحرک حلال باقی‌مانده DMF محدود و رسانایی یونی و پایداری فصل مشترک در باتری لیتیوم-فلز بهبود می‌یابد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-anchoring solvation programming: HM-COF confines anions to promote LiTFSI dissociation, while Pyr13FSI anchors residual DMF via ion–dipole interactions, decoupling ionic transport from interfacial reactivity. This enables high conductivity (2.2 mS cm⁻¹), Li⁺ transference of 0.79, and exceptional stability in Li-metal and high-voltage cells, offering a molecular strategy to overcome the transport–stability trade-off in polymer electrolytes.&lt;br&gt;🏷 polymer electrolyte · lithium metal battery · solvation programming · covalent organic framework · ionic conductivity</description>
+<category>polymer electrolyte</category>
+<category>lithium metal battery</category>
+<category>solvation programming</category>
+<category>covalent organic framework</category>
+<category>ionic conductivity</category>
+</item>
+<item>
+<title>Surface-Initiated In Situ Anionic Polymerization Enables Intimate Silicon/Polymer-Electrolyte Integration for Durable Solid-State Batteries</title>
+<link>https://doi.org/10.1021/acsnano.6c18325</link>
+<guid isPermaLink="false">10.1021/acsnano.6c18325</guid>
+<pubDate>Tue, 01 Dec 2026 23:02:14 GMT</pubDate>
+<description>پژوهش با پلیمریزاسیون آنیونی سطح‌آغاز، پیوند کووالانسی و تماس نزدیک سیلیکون با الکترولیت پلیمری را ایجاد کرده و پایداری باتری حالت جامد LiCoO2||Si/C را بهبود می‌دهد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 Surface-initiated anionic polymerization uses organolithium species on alloy anode surfaces (Si, Sn, Ge, In) as intrinsic initiators, creating covalently bonded, integrated silicon/polymer-electrolyte interfaces. This strengthens interfacial adhesion, enhances Li+ transport, and suppresses swelling, enabling 97.1% capacity retention over 300 cycles in pouch cells—a significant advance for durable solid-state batteries.&lt;br&gt;🏷 solid-state battery · silicon anode · polymer electrolyte · anionic polymerization · interfacial contact</description>
+<category>solid-state battery</category>
+<category>silicon anode</category>
+<category>polymer electrolyte</category>
+<category>anionic polymerization</category>
+<category>interfacial contact</category>
+</item>
+<item>
+<title>Failure Diagnosis to Structural Redesign: Mechanistic Understanding and Intelligent Upcycling of Spent Cathodes with Diverse Crystal Architectures</title>
+<link>https://doi.org/10.1016/j.nanoen.2026.112672</link>
+<guid isPermaLink="false">10.1016/j.nanoen.2026.112672</guid>
+<pubDate>Tue, 01 Dec 2026 23:01:50 GMT</pubDate>
+<description>این مقاله با تشخیص خرابی و بازطراحی ساختاری، بازیافت هوشمند کاتدهای مستعمل با معماری‌های بلوری گوناگون را ممکن می‌سازد.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 spent cathodes · cathode upcycling · failure diagnosis · structural redesign · crystal architectures</description>
+<category>spent cathodes</category>
+<category>cathode upcycling</category>
+<category>failure diagnosis</category>
+<category>structural redesign</category>
+<category>crystal architectures</category>
+</item>
+<item>
+<title>Dynamic electron/ion sponge effect in two-dimensional MXenes: Unlocking synergistic electronic-ionic coupling for ultrahigh-rate electrochemical energy storage and conversion</title>
+<link>https://doi.org/10.1016/j.nanoen.2026.112677</link>
+<guid isPermaLink="false">10.1016/j.nanoen.2026.112677</guid>
+<pubDate>Tue, 01 Dec 2026 23:01:46 GMT</pubDate>
+<description>این مقاله اثر اسفنج الکترون/یون در MXeneهای دوبعدی را برای جفت‌شدگی الکترونی-یونی و ذخیره‌سازی انرژی فوق‌سریع بررسی می‌کند.&lt;br&gt;Nano Energy | ⭐ Review&lt;br&gt;🏷 MXene · electron/ion sponge · electronic-ionic coupling · electrochemical energy storage · ultrahigh-rate</description>
+<category>MXene</category>
+<category>electron/ion sponge</category>
+<category>electronic-ionic coupling</category>
+<category>electrochemical energy storage</category>
+<category>ultrahigh-rate</category>
+</item>
+<item>
+<title>From thermodynamics-kinetics decoupling to digital-driven optimization of superior electrodes in lithium-ion batteries</title>
+<link>https://doi.org/10.1093/nsr/nwag747</link>
+<guid isPermaLink="false">10.1093/nsr/nwag747</guid>
+<pubDate>Tue, 01 Dec 2026 23:01:41 GMT</pubDate>
+<description>این مقاله با جداسازی ترمودینامیک و سینتیک و بهینه‌سازی دیجیتال، ناهمگنی واکنش الکترودهای Li-ion را کاهش داده و عملکرد Si-CVD را بهبود می‌بخشد.&lt;br&gt;National Science Review | 🔬 Research Article&lt;br&gt;💡 The novelty lies in revealing a thermodynamic negative-feedback mechanism that mitigates kinetic heterogeneity via overpotential redistribution, and quantifying thermodynamics- versus kinetics-governed regimes. Significance: a digital-driven multi-objective optimization framework offers universal electrode-design guidance, validated by CVD-Si reducing heterogeneity 39% and pouch cells showing 71.7% higher rate capability and 43.4% better stability.&lt;br&gt;🏷 lithium-ion battery · CVD silicon anode · thermodynamics-kinetics decoupling · reaction heterogeneity · digital optimization</description>
+<category>lithium-ion battery</category>
+<category>CVD silicon anode</category>
+<category>thermodynamics-kinetics decoupling</category>
+<category>reaction heterogeneity</category>
+<category>digital optimization</category>
+</item>
 <item>
 <title>Hydrogen-bonding Network-Guided Homogeneous Polymer-Ionic Solvate Electrolyte Enables Fast Charging Solid-State Lithium Metal Batteries</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105701</link>
@@ -1147,66 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>CuZrO3</category>
 <category>hybrid interface</category>
 <category>electrode material</category>
-</item>
-<item>
-<title>Early-stage internal short circuit diagnosis of lithium-ion batteries via coupling electrochemical mechanism and physics-driven machine learning</title>
-<link>https://doi.org/10.1016/j.est.2026.126066</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126066</guid>
-<pubDate>Mon, 30 Nov 2026 19:02:59 GMT</pubDate>
-<description>تشخیص زودهنگام اتصال کوتاه داخلی باتری لیتیوم-یون با ترکیب مکانیزم الکتروشیمیایی و یادگیری ماشین مبتنی بر فیزیک انجام شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · internal short circuit · fault diagnosis · machine learning · electrochemical model</description>
-<category>lithium-ion battery</category>
-<category>internal short circuit</category>
-<category>fault diagnosis</category>
-<category>machine learning</category>
-<category>electrochemical model</category>
-</item>
-<item>
-<title>Interpretable state of health estimation method for lithium-ion batteries via physics-informed neural networks with cross-domain features</title>
-<link>https://doi.org/10.1016/j.est.2026.125826</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125826</guid>
-<pubDate>Mon, 30 Nov 2026 19:02:55 GMT</pubDate>
-<description>روشی تفسیرپذیر با شبکه عصبی فیزیک‌محور و ویژگی‌های میان‌دامنه برای تخمین وضعیت سلامت باتری لیتیوم-یون ارائه شده است.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state of health · lithium-ion battery · physics-informed neural network · cross-domain features · interpretable estimation</description>
-<category>state of health</category>
-<category>lithium-ion battery</category>
-<category>physics-informed neural network</category>
-<category>cross-domain features</category>
-<category>interpretable estimation</category>
-</item>
-<item>
-<title>Stable High-Rate Sodium Storage Enabled by Interfacial Covalent Bonding between Carbon and Confined Nanobismuth</title>
-<link>https://doi.org/10.1021/acsnano.6c19087</link>
-<guid isPermaLink="false">10.1021/acsnano.6c19087</guid>
-<pubDate>Mon, 30 Nov 2026 17:03:14 GMT</pubDate>
-<description>نانوکره‌های Bi در ماتریس کربن دوپه‌شده با نیتروژن و پیوند کووالانسی Bi–O–C قرار گرفتند و آند Bi@NOC ظرفیت ۳۶۱.۶ mAh/g در ۲۰۰ A/g و پایداری ۱۰۰۰۰ چرخه نشان داد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a capillary-force-assisted synthesis confining ultrafine Bi nanospheres (~10 nm) at ~93 wt% in N-doped carbon with covalent Bi–O–C interfacial bonds. These bonds enable exceptional rate capability and stability (361.6 mAh g⁻¹ at 200 A g⁻¹; 344.4 mAh g⁻¹ after 10,000 cycles). Significance: covalent interface engineering reconciles capacity, kinetics, and stability, setting a benchmark for Bi-based sodium-ion anodes.&lt;br&gt;🏷 sodium-ion battery · bismuth anode · covalent interface · N-doped carbon · rate capability</description>
-<category>sodium-ion battery</category>
-<category>bismuth anode</category>
-<category>covalent interface</category>
-<category>N-doped carbon</category>
-<category>rate capability</category>
-</item>
-<item>
-<title>Electrolyte‐Enabled Dual Interphase Stabilization for Practical Lithium‐SPAN Batteries</title>
-<link>https://doi.org/10.1002/adfm.79937</link>
-<guid isPermaLink="false">10.1002/adfm.79937</guid>
-<pubDate>Mon, 30 Nov 2026 16:03:08 GMT</pubDate>
-<description>مهندسی الکترولیت بر پایه EC و BTFE هر دو اینترفاز کاتد و آند را در باتری‌های Li-SPAN تثبیت می‌کند و پاکت‌سل با چگالی انرژی ۱۷۰ Wh kg−1 و چرخه‌پذیری پایدار ۱۵۰ چرخه را ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in electrolyte engineering using an EC-based solvent that enables nucleophilic polysulfide reaction to form a robust CEI, while BTFE cosolvent tunes solvation to stabilize the SEI on Li. This dual interphase strategy is significant because it enables practical Li-SPAN pouch cells (high loading, thin Li, lean electrolyte) to reach 170 Wh kg⁻¹ with stable 150-cycle cycling.&lt;br&gt;🏷 lithium-SPAN battery · electrolyte engineering · CEI · SEI · pouch cell</description>
-<category>lithium-SPAN battery</category>
-<category>electrolyte engineering</category>
-<category>CEI</category>
-<category>SEI</category>
-<category>pouch cell</category>
-</item>
-<item>
-<title>Decoupling Anion Decomposition in Bulk and at Interfaces by an Isocyanate–Silane Additive for Sodium‐Ion Full Batteries</title>
-<link>https://doi.org/10.1002/adfm.79931</link>
-<guid isPermaLink="false">10.1002/adfm.79931</guid>
-<pubDate>Mon, 30 Nov 2026 16:02:55 GMT</pubDate>
-<description>افزودنی IPTMS با جداسازی تجزیه مطلوب آنیون در سطح از هیدرولیز مضر در حجم، پایداری چرخه سلول‌های کامل NFM||HC سدیم‌یونی را بهبود داد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using IPTMS as a bifunctional additive that decouples PF₆⁻ decomposition: its isocyanate group binds PF₆⁻ to promote beneficial NaF-rich interfacial layers, while its trimethoxysilane group scavenges H₂O, HF, and PF₅ to suppress harmful bulk hydrolysis. This enables thin, dual-region interphases and markedly improved cycling stability in coin and 1 Ah pouch cells, offering a design strategy for multifunctional additives.&lt;br&gt;🏷 sodium-ion battery · electrolyte additive · PF6- decomposition · isocyanate-silane · NaF interphase</description>
-<category>sodium-ion battery</category>
-<category>electrolyte additive</category>
-<category>PF6- decomposition</category>
-<category>isocyanate-silane</category>
-<category>NaF interphase</category>
 </item>
 </channel>
 </rss>
