@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 12:03:21 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 13:03:34 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Rechargeable Aluminum–Hydrogen Batteries via Alkali‐Promoted Electrolytes</title>
+<link>https://doi.org/10.1002/anie.1509324</link>
+<guid isPermaLink="false">10.1002/anie.1509324</guid>
+<pubDate>Tue, 01 Dec 2026 13:02:24 GMT</pubDate>
+<description>با الکترولیت ارتقایافته با یون‌های قلیایی، باتری قابل شارژ Al-H2 با بازده انرژی 96 درصد، عمر 1200 ساعت و چگالی انرژی نظری 2250 Wh kg⁻¹ ساخته شد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using alkali metal ions (Li⁺, Na⁺, K⁺) as dual-functional promoters in ionic liquid electrolytes to regulate Al deposition/dissolution and improve chloroaluminate dechlorination kinetics. This enables a rechargeable Al–H₂ battery with 96% energy efficiency, 1200 h cycling, 2250 Wh kg⁻¹ theoretical energy density, and an anode-free design—advancing high-energy metal–hydrogen battery development.&lt;br&gt;🏷 Al-H2 battery · aluminum anode · alkali-promoted electrolyte · ionic liquid · anode-free</description>
+<category>Al-H2 battery</category>
+<category>aluminum anode</category>
+<category>alkali-promoted electrolyte</category>
+<category>ionic liquid</category>
+<category>anode-free</category>
+</item>
 <item>
 <title>Synergistic Tailored Molecular Design and Solvation Structure Optimization of Ternary Polyeutectic Electrolytes for Lithium Metal Batteries</title>
 <link>https://doi.org/10.1002/adfm.80039</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combi
 <category>all-organic nanocomposites</category>
 <category>high-temperature dielectrics</category>
 <category>laminated films</category>
-</item>
-<item>
-<title>Unlocking the Potential of Electrolyte Additives via In Situ Chemical Activation for Stable High-Temperature Lithium Metal Batteries</title>
-<link>https://doi.org/10.1021/acsnano.6c18053</link>
-<guid isPermaLink="false">10.1021/acsnano.6c18053</guid>
-<pubDate>Sun, 29 Nov 2026 01:01:26 GMT</pubDate>
-<description>فعال‌سازی درجای افزودنی‌ها گونه‌های واکنش‌پذیر تولید می‌کند که SEI غنی از Li3N/LiCl/Li3PO4 ساخته و پایداری NCM811||Li را در دمای بالا بهبود می‌دهد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using an in situ reaction between 2-chlorophenyl dichlorophosphate and LiNO3 to convert poorly soluble additives into reactive metastable species (2-chlorophenyl nitrate and LiPO2Cl2). This unlocks latent additive functionality, forming inorganic-rich interphases and scavenging H2O/HF, enabling stable high-temperature, high-voltage NCM811||Li batteries. It establishes an additive activation paradigm overcoming intrinsic solubility and reactivity limits.&lt;br&gt;🏷 lithium metal battery · electrolyte additive · in situ activation · solid electrolyte interphase · high-temperature cycling</description>
-<category>lithium metal battery</category>
-<category>electrolyte additive</category>
-<category>in situ activation</category>
-<category>solid electrolyte interphase</category>
-<category>high-temperature cycling</category>
 </item>
 </channel>
 </rss>
