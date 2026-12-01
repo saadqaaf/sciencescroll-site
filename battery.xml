@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 07:02:29 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 08:02:45 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Hydride-ion batteries integrate electricity and hydrogen storage</title>
+<link>https://doi.org/10.1016/j.joule.2026.102745</link>
+<guid isPermaLink="false">10.1016/j.joule.2026.102745</guid>
+<pubDate>Tue, 01 Dec 2026 08:02:14 GMT</pubDate>
+<description>این مقاله چشم‌انداز باتری‌های یون هیدرید را به‌عنوان سامانه‌ای برای یکپارچه‌سازی ذخیره‌سازی الکتریسیته و هیدروژن معرفی می‌کند.&lt;br&gt;Joule | 💭 Perspective&lt;br&gt;🏷 hydride-ion battery · hydrogen storage · electricity storage · hydride conductors · energy integration</description>
+<category>hydride-ion battery</category>
+<category>hydrogen storage</category>
+<category>electricity storage</category>
+<category>hydride conductors</category>
+<category>energy integration</category>
+</item>
 <item>
 <title>Platinum-Driven Formation of Secondary Phases in Pr₄Ni₃O 10±δ Ruddlesden-Popper Perovskite SOC Air Electrode Material</title>
 <link>https://doi.org/10.1039/d6ta07867b</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combi
 <category>supercapattery</category>
 <category>oxygen vacancies</category>
 <category>asymmetric supercapacitor</category>
-</item>
-<item>
-<title>High-Entropy High-Density Single-Atom Synergy Inducing Axial Oxygen Coordination for Superior Bifunctional Oxygen Electrocatalysis</title>
-<link>https://doi.org/10.1021/acscatal.6c07739</link>
-<guid isPermaLink="false">10.1021/acscatal.6c07739</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:00 GMT</pubDate>
-<description>کاتالیزور تک‌اتمی پرآنتروپی با هماهنگی محوری اکسیژن (O-Co-N4) فعالیت دوکاره ORR/OER را بهبود می‌دهد و باتری Zn-air با ظرفیت بالا و پایداری بیش از ۱۰۰۰ ساعت ارائه می‌کند.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using high-entropy, high-density single-atom synergy to induce spontaneous axial oxygen coordination (O-Co-N4) at Co centers, tuning electronic structure and intermediate adsorption. This resolves ORR/OER activity imbalance, enabling superior bifunctional catalysis and zinc-air batteries with 809.6 mAh g−1Zn, 253.8 mW cm−2, and &amp;gt;1000 h cycling. It reveals entropy-interaction-driven coordination reconstruction, offering design principles for advanced electrocatalysts.&lt;br&gt;🏷 single-atom catalyst · high-entropy · oxygen electrocatalysis · axial oxygen coordination · zinc-air battery</description>
-<category>single-atom catalyst</category>
-<category>high-entropy</category>
-<category>oxygen electrocatalysis</category>
-<category>axial oxygen coordination</category>
-<category>zinc-air battery</category>
 </item>
 </channel>
 </rss>
