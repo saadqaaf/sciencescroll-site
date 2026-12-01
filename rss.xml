@@ -5,8 +5,92 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 17:02:56 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 18:01:49 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Physics-based, data-driven cell-scale membrane simulations with HMFF</title>
+<link>https://doi.org/10.1038/s41592-026-03248-x</link>
+<guid isPermaLink="false">10.1038/s41592-026-03248-x</guid>
+<pubDate>Tue, 01 Dec 2026 18:01:44 GMT</pubDate>
+<description>روش HMFF داده‌های چگالی تجربی را در شبیه‌سازی فیزیکی غشا ادغام می‌کند و با نرم‌افزار Mosaic شبیه‌سازی غشای سلولی در مقیاس سلول را ممکن می‌سازد.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 membrane simulations · Helfrich Monte Carlo · flexible fitting · cell-scale modeling · Mosaic software</description>
+<category>membrane simulations</category>
+<category>Helfrich Monte Carlo</category>
+<category>flexible fitting</category>
+<category>cell-scale modeling</category>
+<category>Mosaic software</category>
+</item>
+<item>
+<title>SLAy-ing oversplitting errors in high-density electrophysiology spike sorting</title>
+<link>https://doi.org/10.1038/s41592-026-03311-7</link>
+<guid isPermaLink="false">10.1038/s41592-026-03311-7</guid>
+<pubDate>Tue, 01 Dec 2026 18:01:41 GMT</pubDate>
+<description>این مقاله خطای بیش‌تفکیک (oversplitting) را در مرتب‌سازی اسپایک‌های الکتروفیزیولوژی پرچگالی بررسی و ابزاری برای اصلاح آن ارائه می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 spike sorting · electrophysiology · oversplitting errors · SLAy · neural recordings</description>
+<category>spike sorting</category>
+<category>electrophysiology</category>
+<category>oversplitting errors</category>
+<category>SLAy</category>
+<category>neural recordings</category>
+</item>
+<item>
+<title>Tissue reconstruction with generative AI</title>
+<link>https://doi.org/10.1038/s41592-026-03332-2</link>
+<guid isPermaLink="false">10.1038/s41592-026-03332-2</guid>
+<pubDate>Tue, 01 Dec 2026 18:01:38 GMT</pubDate>
+<description>مدل مولد LUNA با یادگیری پیشین‌های فضایی از داده‌های ترانسکریپتومیکس فضایی، معماری بافت را از پروفایل‌های بیان ژن تفکیک‌شده بازسازی می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 spatial transcriptomics · generative AI · tissue reconstruction · LUNA · MERFISH</description>
+<category>spatial transcriptomics</category>
+<category>generative AI</category>
+<category>tissue reconstruction</category>
+<category>LUNA</category>
+<category>MERFISH</category>
+</item>
+<item>
+<title>Key determinants of T cell epitope recognition revealed by TCR specificity profiles</title>
+<link>https://doi.org/10.1038/s41592-026-03328-y</link>
+<guid isPermaLink="false">10.1038/s41592-026-03328-y</guid>
+<pubDate>Tue, 01 Dec 2026 18:01:34 GMT</pubDate>
+<description>چارچوب احتمالاتی TCR specificity profiles عوامل کلیدی تشخیص اپیتوپ توسط TCR را روشن می‌کند و واکنش متقاطع و اثر محدودیت MHC را پیش‌بینی می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 TCR specificity profiles · T cell epitope · cross-reactivity · MHC restriction · AlphaFold3</description>
+<category>TCR specificity profiles</category>
+<category>T cell epitope</category>
+<category>cross-reactivity</category>
+<category>MHC restriction</category>
+<category>AlphaFold3</category>
+</item>
+<item>
+<title>Extracting biological structure and heterogeneity from the nano to the macro scale</title>
+<link>https://doi.org/10.1038/s41592-026-03246-z</link>
+<guid isPermaLink="false">10.1038/s41592-026-03246-z</guid>
+<pubDate>Tue, 01 Dec 2026 18:01:31 GMT</pubDate>
+<description>SQUASSH، رویکردی مبتنی بر شبکه عصبی کانولوشنی، مدل‌های ساختاری را به داده‌های میکروسکوپی فلورسانس برازش می‌دهد و تغییرپذیری زیستی را از نانو تا ماکرو کمی می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 fluorescence microscopy · convolutional neural network · SQUASSH · structural variability · image analysis</description>
+<category>fluorescence microscopy</category>
+<category>convolutional neural network</category>
+<category>SQUASSH</category>
+<category>structural variability</category>
+<category>image analysis</category>
+</item>
+<item>
+<title>Cells as single-molecule protein proximity networks</title>
+<link>https://doi.org/10.1038/s41592-026-03318-0</link>
+<guid isPermaLink="false">10.1038/s41592-026-03318-0</guid>
+<pubDate>Tue, 01 Dec 2026 18:01:28 GMT</pubDate>
+<description>این مقاله روشی برای نقشه‌برداری شبکه‌های مجاورت پروتئین‌ها در سطح تک‌مولکول در سلول‌ها ارائه می‌دهد و سازمان‌یابی سیگنالینگ سلولی را آشکار می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 protein proximity networks · single-molecule imaging · T cell signaling · proximity labeling · cell signaling</description>
+<category>protein proximity networks</category>
+<category>single-molecule imaging</category>
+<category>T cell signaling</category>
+<category>proximity labeling</category>
+<category>cell signaling</category>
+</item>
+<item>
+<title>Two-step pure-phase perovskite crystallization guided by hard-soft-acid-base theory for efficient HTL-free carbon-based perovskite solar cells</title>
+<link>https://doi.org/10.1016/j.joule.2026.102751</link>
+<guid isPermaLink="false">10.1016/j.joule.2026.102751</guid>
+<pubDate>Tue, 01 Dec 2026 18:01:24 GMT</pubDate>
+<description>با هدایت تبلور دومرحله‌ای فاز خالص پروسکایت بر پایه نظریه اسید-باز سخت-نرم، سلول‌های خورشیدی پروسکایتی کربنی بدون HTL با بازده بالا ساخته شد.&lt;br&gt;Joule | 🔬 Research Article&lt;br&gt;🏷 carbon-based perovskite solar cells · HTL-free · hard-soft acid-base theory · two-step crystallization · pure-phase perovskite</description>
+<category>carbon-based perovskite solar cells</category>
+<category>HTL-free</category>
+<category>hard-soft acid-base theory</category>
+<category>two-step crystallization</category>
+<category>pure-phase perovskite</category>
+</item>
 <item>
 <title>Semiconductor-induced gap states for hole doping in two-dimensional p-type semiconductors</title>
 <link>https://doi.org/10.1038/s41928-026-01739-5</link>
@@ -1122,90 +1206,6 @@
 <category>SREBP2</category>
 <category>endothelial dysfunction</category>
 <category>simvastatin</category>
-</item>
-<item>
-<title>A Stage‐Independent Profibrotic Switch CRIP2 Attenuates Transitional Alveolar Epithelial Remodeling in Pulmonary Fibrosis</title>
-<link>https://doi.org/10.1002/advs.78738</link>
-<guid isPermaLink="false">10.1002/advs.78738</guid>
-<pubDate>Tue, 01 Dec 2026 14:03:22 GMT</pubDate>
-<description>تحلیل‌های مولتی‌اومیکس CRIP2 را به‌عنوان سوئیچ فیبروژنیک مستقل از مرحله در بازمدل‌سازی اپیتلیال آلوئولی فیبروز ریوی معرفی می‌کند که برنامه‌های TGFβ را فعال می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 pulmonary fibrosis · CRIP2 · alveolar epithelial remodeling · spatial transcriptomics · TGFβ</description>
-<category>pulmonary fibrosis</category>
-<category>CRIP2</category>
-<category>alveolar epithelial remodeling</category>
-<category>spatial transcriptomics</category>
-<category>TGFβ</category>
-</item>
-<item>
-<title>Microglial CD74 Modulates Ferroptosis‐Associated Vulnerability in Alzheimer&#x27;s Disease Models</title>
-<link>https://doi.org/10.1002/advs.79026</link>
-<guid isPermaLink="false">10.1002/advs.79026</guid>
-<pubDate>Tue, 01 Dec 2026 14:03:19 GMT</pubDate>
-<description>محور JUNB-CD74 در میکروگلیا آسیب‌پذیری به فروپتوز را در مدل‌های آلزایمر تنظیم می‌کند و ورزش هوازی با کاهش CD74 این تغییرات و آسیب‌شناسی عصبی را تخفیف می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Alzheimer&amp;#x27;s disease · microglia · CD74 · ferroptosis · neuroinflammation</description>
-<category>Alzheimer&#x27;s disease</category>
-<category>microglia</category>
-<category>CD74</category>
-<category>ferroptosis</category>
-<category>neuroinflammation</category>
-</item>
-<item>
-<title>CHCHD3 Promotes Triple‐Negative Breast Cancer Progression and Cisplatin Resistance Via USP30‐Mediated TK1 Stabilization and Mitophagy</title>
-<link>https://doi.org/10.1002/advs.78977</link>
-<guid isPermaLink="false">10.1002/advs.78977</guid>
-<pubDate>Tue, 01 Dec 2026 14:03:16 GMT</pubDate>
-<description>پروتئین CHCHD3 با تثبیت TK1 از طریق USP30 و القای میتوفاژی، پیشرفت سرطان پستان سه‌گانه‌منفی و مقاومت به سیس‌پلاتین را تقویت می‌کند و مهار USP30 حساسیت دارویی را افزایش می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 triple-negative breast cancer · CHCHD3 · USP30 · TK1 · mitophagy</description>
-<category>triple-negative breast cancer</category>
-<category>CHCHD3</category>
-<category>USP30</category>
-<category>TK1</category>
-<category>mitophagy</category>
-</item>
-<item>
-<title>Electrically Tunable Spin Elastomer and Spin‐Torque Amplification Effect</title>
-<link>https://doi.org/10.1002/advs.79041</link>
-<guid isPermaLink="false">10.1002/advs.79041</guid>
-<pubDate>Tue, 01 Dec 2026 14:03:12 GMT</pubDate>
-<description>الاستومر اسپینی مبتنی بر دیواره دامنه تحت جریان اسپین-قطبیده دچار تغییرشکل کشسان شده و اثر تقویت گشتاور اسپینی، چگالی جریان سوئیچینگ مغناطش را حدود ۴۲ برابر کاهش می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 spin elastomer · domain wall · spin-transfer torque · magnetization switching · spintronics</description>
-<category>spin elastomer</category>
-<category>domain wall</category>
-<category>spin-transfer torque</category>
-<category>magnetization switching</category>
-<category>spintronics</category>
-</item>
-<item>
-<title>T‐Cell Membrane‐Coated Biomimetic Nanoparticles Enable Systemic In Situ Generation of Brain‐Penetrating CAR‐T Cells for Glioblastoma Immunotherapy</title>
-<link>https://doi.org/10.1002/advs.79051</link>
-<guid isPermaLink="false">10.1002/advs.79051</guid>
-<pubDate>Tue, 01 Dec 2026 14:03:09 GMT</pubDate>
-<description>نانوذرات سیلیکای مزوپور پوشش‌داده‌شده با غشای سلول T و حامل پلاسمید CAR، در بدن CAR-T های نافذ به سد خونی-مغزی تولید کرده و بقای موش‌های گلیوبلاستوما را طولانی می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 glioblastoma · CAR-T cells · biomimetic nanoparticles · T-cell membrane · blood-brain barrier</description>
-<category>glioblastoma</category>
-<category>CAR-T cells</category>
-<category>biomimetic nanoparticles</category>
-<category>T-cell membrane</category>
-<category>blood-brain barrier</category>
-</item>
-<item>
-<title>In Situ Reprogramming of Peritoneal Macrophages Reshapes the Tumor Immune Ecosystem against Disseminated Ovarian Cancer</title>
-<link>https://doi.org/10.1002/advs.79027</link>
-<guid isPermaLink="false">10.1002/advs.79027</guid>
-<pubDate>Tue, 01 Dec 2026 14:03:06 GMT</pubDate>
-<description>نانوذرات لیپیدی حاوی mRNA گیرنده CAR و IL-12 ماکروفاژهای صفاقی را بازبرنامه‌ریزی کرده و با فاگوسیتوز سلول‌های تومور، پیشرفت سرطان تخمدان منتشرشده را در موش کاهش می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 ovarian cancer · CAR macrophages · mRNA lipid nanoparticles · IL-12 · peritoneal metastasis</description>
-<category>ovarian cancer</category>
-<category>CAR macrophages</category>
-<category>mRNA lipid nanoparticles</category>
-<category>IL-12</category>
-<category>peritoneal metastasis</category>
-</item>
-<item>
-<title>Bond Energetics as a Physical Coordinate for Molecular Discovery and Design</title>
-<link>https://doi.org/10.1002/advs.79096</link>
-<guid isPermaLink="false">10.1002/advs.79096</guid>
-<pubDate>Tue, 01 Dec 2026 14:03:03 GMT</pubDate>
-<description>شبکه عصبی هم‌وردای سه‌بعدی BDENET انرژی پیوند را پیش‌بینی کرده و با BDGen برای بهینه‌سازی چندهدفه مولکولی و شناسایی پیوندهای ضعیف به‌کار می‌رود.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 bond dissociation energy · equivariant neural network · molecular optimization · BDENET · site of metabolism</description>
-<category>bond dissociation energy</category>
-<category>equivariant neural network</category>
-<category>molecular optimization</category>
-<category>BDENET</category>
-<category>site of metabolism</category>
 </item>
 </channel>
 </rss>
