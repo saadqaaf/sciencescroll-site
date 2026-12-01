@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 00:03:27 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:02:00 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Reversible Copper/Cobalt Bimetallic Redox-Mediated Oxygen Reactions for Enhanced Environmental Stability in Zinc–Air Hybrid Batteries</title>
+<link>https://doi.org/10.1016/j.apcatb.2026.127856</link>
+<guid isPermaLink="false">10.1016/j.apcatb.2026.127856</guid>
+<pubDate>Tue, 01 Dec 2026 01:01:51 GMT</pubDate>
+<description>واسطه‌های ردوکس دو فلزی مس/کبالت برای واکنش‌های اکسیژن در باتری‌های هیبریدی روی-هوا، پایداری زیست‌محیطی را بهبود می‌بخشند.&lt;br&gt;Applied Catalysis B: Environment and Energy | 🔬 Research Article&lt;br&gt;🏷 zinc-air battery · bimetallic redox mediator · oxygen electrocatalysis · environmental stability · Cu-Co</description>
+<category>zinc-air battery</category>
+<category>bimetallic redox mediator</category>
+<category>oxygen electrocatalysis</category>
+<category>environmental stability</category>
+<category>Cu-Co</category>
+</item>
 <item>
 <title>Structural and Interfacial Degradation, Resource Regeneration, and Closed‐Loop Recycling Pathways of NCM Lithium‐Ion Batteries: A Lifecycle Review</title>
 <link>https://doi.org/10.1002/exp2.70252</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combi
 <category>home energy management</category>
 <category>photovoltaics</category>
 <category>operation optimization</category>
-</item>
-<item>
-<title>Preserving chloroaluminate solvation structures while constructing stable solid electrolyte interphase layers: methyl carbamate additive for highly reversible aluminum metal batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126016</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126016</guid>
-<pubDate>Sat, 28 Nov 2026 07:02:32 GMT</pubDate>
-<description>افزودنی متیل کاربامات با حفظ ساختار حلال‌پوشی کلروآلومینات، لایه SEI پایدار برای باتری آلومینیم با برگشت‌پذیری بالا ایجاد می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 aluminum metal battery · solid electrolyte interphase · methyl carbamate additive · chloroaluminate solvation · reversibility</description>
-<category>aluminum metal battery</category>
-<category>solid electrolyte interphase</category>
-<category>methyl carbamate additive</category>
-<category>chloroaluminate solvation</category>
-<category>reversibility</category>
 </item>
 </channel>
 </rss>
