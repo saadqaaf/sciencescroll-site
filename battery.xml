@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 03:04:19 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 04:02:16 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Self‐Grown 3D Nanoarchitectures Derived from Nickel, Copper, and Titanium Substrates for Supercapacitors</title>
+<link>https://doi.org/10.1002/smll.76975</link>
+<guid isPermaLink="false">10.1002/smll.76975</guid>
+<pubDate>Tue, 01 Dec 2026 04:02:04 GMT</pubDate>
+<description>این مرور پیشرفت نانوساختارهای خودرشد بر پایه بسترهای سه‌بعدی نیکل، مس و تیتانیوم را برای الکترودهای ابرخازن با ظرفیت بالا و پایداری خوب بررسی می‌کند.&lt;br&gt;Small | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review uniquely consolidates self-grown nanostructures on 3D Ni, Cu, and Ti substrates for supercapacitors, emphasizing their high surface area, low cost, and stability. It systematically summarizes preparation strategies and electrochemical performance, offering critical insights into emerging trends and prospects for next-generation energy storage, thereby guiding future research on substrate-derived binder-free electrodes.&lt;br&gt;🏷 supercapacitors · self-grown nanostructures · nickel copper titanium · 3D substrates · energy storage</description>
+<category>supercapacitors</category>
+<category>self-grown nanostructures</category>
+<category>nickel copper titanium</category>
+<category>3D substrates</category>
+<category>energy storage</category>
+</item>
+<item>
+<title>Compositionally Graded Electrolyte Interface Controllable Formation to Realize Initially Anode‐Free Sodium Metal Batteries</title>
+<link>https://doi.org/10.1002/smll.77006</link>
+<guid isPermaLink="false">10.1002/smll.77006</guid>
+<pubDate>Tue, 01 Dec 2026 04:01:45 GMT</pubDate>
+<description>این مقاله با برنامه‌ریزی پالس ولتاژی، تشکیل SEI با شیب ترکیبی را کنترل کرده و پایداری باتری سدیم بدون آند اولیه را بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using stepwise-voltage pulse programming during the first charge to exploit the overlapping reduction potentials of FEC, VC, and carbonate solvents, creating a compositionally graded SEI (NaF-rich inner, organic-rich outer). This enables 97.87% capacity retention after 80 cycles in initially anode-free sodium batteries, establishing programmable first-charge protocol engineering as a significant strategy for stabilizing SEI formation and limiting Na inventory loss.&lt;br&gt;🏷 anode-free sodium battery · solid electrolyte interphase · pulse programming · compositionally graded SEI · sodium metal</description>
+<category>anode-free sodium battery</category>
+<category>solid electrolyte interphase</category>
+<category>pulse programming</category>
+<category>compositionally graded SEI</category>
+<category>sodium metal</category>
+</item>
+<item>
+<title>All-cement-binder-based structural supercapacitor device: Conductive network design and interface strengthening</title>
+<link>https://doi.org/10.1016/j.jmst.2026.11.040</link>
+<guid isPermaLink="false">10.1016/j.jmst.2026.11.040</guid>
+<pubDate>Tue, 01 Dec 2026 04:01:27 GMT</pubDate>
+<description>این مقاله یک ابرخازن ساختاری تمام‌سیمانی با طراحی شبکه رسانا و تقویت فصل مشترک ارائه می‌دهد.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 structural supercapacitor · cement binder · conductive network · interface strengthening · energy storage</description>
+<category>structural supercapacitor</category>
+<category>cement binder</category>
+<category>conductive network</category>
+<category>interface strengthening</category>
+<category>energy storage</category>
+</item>
 <item>
 <title>Heterogeneous model-driven structural design and bi-objective optimization of sodium-ion battery gradient electrodes</title>
 <link>https://doi.org/10.1016/j.jechem.2026.11.034</link>
@@ -1173,42 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combi
 <category>chloride contamination</category>
 <category>battery thermal management</category>
 <category>confinement effect</category>
-</item>
-<item>
-<title>Interfacial-coupled trilayer polymer electrolyte facilitating through-plane Li+ transport for high-loading solid-state lithium metal batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126041</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126041</guid>
-<pubDate>Sat, 28 Nov 2026 07:03:28 GMT</pubDate>
-<description>یک الکترولیت پلیمری سه‌لایه با اتصال بین‌سطحی برای تسهیل انتقال Li+ در جهت عمود طراحی شده تا باتری لیتیوم فلزی حالت جامد با بارگذاری بالا را ممکن کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 solid-state electrolyte · trilayer polymer · Li+ transport · lithium metal battery · high-loading cathode</description>
-<category>solid-state electrolyte</category>
-<category>trilayer polymer</category>
-<category>Li+ transport</category>
-<category>lithium metal battery</category>
-<category>high-loading cathode</category>
-</item>
-<item>
-<title>Comprehensive review on self-discharge in lithium-ion batteries and beyond</title>
-<link>https://doi.org/10.1016/j.est.2026.125909</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125909</guid>
-<pubDate>Sat, 28 Nov 2026 07:03:24 GMT</pubDate>
-<description>مروری جامع بر خودتخلیه در باتری‌های لیتیوم-یون و سیستم‌های فراتر از آن ارائه می‌شود.&lt;br&gt;Journal of Energy Storage | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 self-discharge · lithium-ion battery · energy storage · charge retention · beyond Li-ion</description>
-<category>self-discharge</category>
-<category>lithium-ion battery</category>
-<category>energy storage</category>
-<category>charge retention</category>
-<category>beyond Li-ion</category>
-</item>
-<item>
-<title>Challenges and modification strategies of zinc anodes in aqueous zinc-ion batteries: a mini review</title>
-<link>https://doi.org/10.1016/j.est.2026.125990</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125990</guid>
-<pubDate>Sat, 28 Nov 2026 07:03:20 GMT</pubDate>
-<description>چالش‌ها و راهبردهای اصلاح آندهای روی در باتری‌های آبی روی-یون در یک مرور کوتاه بررسی می‌شود.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 zinc anode · aqueous zinc-ion battery · modification strategy · anode protection · mini review</description>
-<category>zinc anode</category>
-<category>aqueous zinc-ion battery</category>
-<category>modification strategy</category>
-<category>anode protection</category>
-<category>mini review</category>
 </item>
 </channel>
 </rss>
