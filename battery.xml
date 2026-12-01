@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 08:02:45 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 09:02:50 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Zinc‐MOF Catalyst with Cooperative Sites for Zinc‐Nitrate Battery Accompanied with Oxime Synthesis</title>
+<link>https://doi.org/10.1002/adma.75887</link>
+<guid isPermaLink="false">10.1002/adma.75887</guid>
+<pubDate>Tue, 01 Dec 2026 09:02:48 GMT</pubDate>
+<description>یک کاتالیزور MOF با مکان‌های Zn همکار برای باتری روی–نیترات ساخته شد که با بازده فارادای ۹۱٫۲٪ سیکلوهگزانون اکسیم تولید کرده و توان ۵٫۴ میلی‌وات بر سانتی‌متر مربع را حفظ می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a Zn-MOF with cooperative Zn_O and Zn_DT sites enabling nitrate reduction coupled with cyclohexanone to produce exclusive cyclohexanone oxime (91.2% FE), unlike ammonia-generating systems. Its significance is demonstrating a Zn-nitrate battery that simultaneously supplies power (5.4 mW cm⁻²) and synthesizes value-added oxime (87.2% FE), offering a strategy for chemical coproduction.&lt;br&gt;🏷 zinc-nitrate battery · MOF catalyst · oxime synthesis · nitrate reduction · cooperative Zn sites</description>
+<category>zinc-nitrate battery</category>
+<category>MOF catalyst</category>
+<category>oxime synthesis</category>
+<category>nitrate reduction</category>
+<category>cooperative Zn sites</category>
+</item>
+<item>
+<title>Atomic‐Scale Spin Alignment Steers Selective Oxygen Redox Chemistry in Lithium–Oxygen Batteries</title>
+<link>https://doi.org/10.1002/adma.75950</link>
+<guid isPermaLink="false">10.1002/adma.75950</guid>
+<pubDate>Tue, 01 Dec 2026 09:02:26 GMT</pubDate>
+<description>آلیاژ تک‌اتمی Gd1Pd/rGO با قطبش اسپینی سطحی مسیر واکنش اکسیژن را در باتری Li–O2 تنظیم کرد و اورپتانسیل 0.40 V و دوام 1248 ساعت به دست آمد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using subsurface high-spin Gd single atoms as spin modulation centers that polarize Pd 4d states via f–d exchange coupling, steering oxygen redox toward spin-compatible superoxide and suppressing singlet oxygen formation. This atomic-scale spin engineering enables Li–O₂ batteries with 0.40 V overpotential, 33,411 mAh g⁻¹ capacity, and 1248 h stability, establishing spin structure design as a powerful strategy for electrocatalysis.&lt;br&gt;🏷 Li-O2 battery · spin polarization · single-atom alloy · Gd-Pd · oxygen redox</description>
+<category>Li-O2 battery</category>
+<category>spin polarization</category>
+<category>single-atom alloy</category>
+<category>Gd-Pd</category>
+<category>oxygen redox</category>
+</item>
+<item>
+<title>High-temperature energy storage in polymer composites enabled by threaded covalent organic frameworks</title>
+<link>https://doi.org/10.1039/d6ee07585a</link>
+<guid isPermaLink="false">10.1039/d6ee07585a</guid>
+<pubDate>Tue, 01 Dec 2026 09:01:58 GMT</pubDate>
+<description>کامپوزیت‌های پلیمری با چارچوب‌های کووالانسی رزوه‌شده برای ذخیره‌سازی انرژی در دمای بالا و بهبود رسانش گرمایی و ظرفیت ذخیره انرژی طراحی شدند.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using threaded covalent organic frameworks to enhance thermal conductivity in high-temperature polymer dielectrics, addressing Joule heat accumulation that limits energy storage. This enables superior energy storage capacity in heat-resistant polymer composites, significant for next-generation power electronics and pulsed power equipment requiring reliable high-temperature operation.&lt;br&gt;🏷 polymer dielectric · covalent organic framework · high-temperature energy storage · thermal conductivity · capacitive energy storage</description>
+<category>polymer dielectric</category>
+<category>covalent organic framework</category>
+<category>high-temperature energy storage</category>
+<category>thermal conductivity</category>
+<category>capacitive energy storage</category>
+</item>
 <item>
 <title>Hydride-ion batteries integrate electricity and hydrogen storage</title>
 <link>https://doi.org/10.1016/j.joule.2026.102745</link>
@@ -1173,42 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combi
 <category>electron-donating effect</category>
 <category>solid electrolyte interphase</category>
 <category>Prussian blue cathode</category>
-</item>
-<item>
-<title>Suppressed polarization saturation and enhanced breakdown strength enabling ultrahigh energy storage in bismuth ferrite-based ceramics</title>
-<link>https://doi.org/10.1039/d6ta06456f</link>
-<guid isPermaLink="false">10.1039/d6ta06456f</guid>
-<pubDate>Sat, 28 Nov 2026 19:01:15 GMT</pubDate>
-<description>با سرکوب اشباع قطبش و افزایش استحکام شکست، سرامیک‌های بر پایه BiFeO3 برای ذخیره‌سازی انرژی فوق‌بالا در خازن‌های دی‌الکتریک مهندسی شدند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in suppressing polarization saturation while enhancing breakdown strength in bismuth ferrite-based ceramics, overcoming the trade-off that limits energy density and efficiency. This enables ultrahigh recoverable energy density and efficiency simultaneously, advancing high-performance dielectric capacitors for pulsed power systems.&lt;br&gt;🏷 bismuth ferrite · dielectric capacitor · energy storage · breakdown strength · polarization saturation</description>
-<category>bismuth ferrite</category>
-<category>dielectric capacitor</category>
-<category>energy storage</category>
-<category>breakdown strength</category>
-<category>polarization saturation</category>
-</item>
-<item>
-<title>Atomic‐Scale Insights Into Electrolyte Modulation of Pseudocapacitive Behavior in Ag 29 Nanoclusters</title>
-<link>https://doi.org/10.1002/smll.76880</link>
-<guid isPermaLink="false">10.1002/smll.76880</guid>
-<pubDate>Sat, 28 Nov 2026 16:03:15 GMT</pubDate>
-<description>رفتار شبه‌خازنی نانوخوشه‌های Ag29 در الکترولیت آبی بررسی و با DFT نشان داده شد که جایگاه‌های پوسته Ag برای جذب OH مطلوب‌ترین‌اند.&lt;br&gt;Small | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This study provides atomic-scale insight into electrolyte modulation of pseudocapacitive behavior in atomically precise Ag29(BDT)12 nanoclusters, a material class rarely explored for supercapacitors. DFT reveals Ag shell sites as optimal OH adsorption centers, linking structure to charge storage. The work establishes ligand-protected nanoclusters as promising tunable electrodes for next-generation flexible energy storage devices.&lt;br&gt;🏷 Ag29 nanoclusters · pseudocapacitance · supercapacitor · electrolyte modulation · DFT</description>
-<category>Ag29 nanoclusters</category>
-<category>pseudocapacitance</category>
-<category>supercapacitor</category>
-<category>electrolyte modulation</category>
-<category>DFT</category>
-</item>
-<item>
-<title>Tellurium‐Induced Amorphization of NiMoO 4 for High‐Energy Supercapattery‐Type Asymmetric Supercapacitors</title>
-<link>https://doi.org/10.1002/smll.76895</link>
-<guid isPermaLink="false">10.1002/smll.76895</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:40 GMT</pubDate>
-<description>آمورف‌سازی NiMoO4 آبدار با تلوریم، نانوساختار غنی از جای خالی اکسیژن ایجاد کرده و ابرخازن نامتقارن با انرژی 93.5 Wh/kg و پایداری بالا حاصل می‌شود.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Tellurium incorporation controllably amorphizes hydrated NiMoO₄ nanorods into oxygen-vacancy-rich nanoflowers, yielding 4245.5 F g⁻¹ and 93.3% rate retention. The resulting asymmetric supercapacitor delivers 2.0 V, 93.5 Wh kg⁻¹, low self-discharge, and 84.4% retention over 10,000 cycles. This establishes controlled amorphization and defect engineering as a viable route to high-energy hydrated metal oxide electrodes.&lt;br&gt;🏷 NiMoO4 · tellurium amorphization · supercapattery · oxygen vacancies · asymmetric supercapacitor</description>
-<category>NiMoO4</category>
-<category>tellurium amorphization</category>
-<category>supercapattery</category>
-<category>oxygen vacancies</category>
-<category>asymmetric supercapacitor</category>
 </item>
 </channel>
 </rss>
