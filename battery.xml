@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 15:04:16 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 16:01:24 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dynamically Enhanced Electron/Ion Kinetics in a Polyanion Cathode through Deep-Level Engineering and Oxygen Polarization</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c04650</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c04650</guid>
+<pubDate>Tue, 01 Dec 2026 16:01:11 GMT</pubDate>
+<description>با مهندسی عمیق دینامیکی و قطبش اکسیژن در کاتد پلی‌آنیونی NFPP-Nb، سینتیک الکترون/یون تقویت شده و ذخیره‌سازی سدیم در نرخ 50C و دمای −20 درجه سانتی‌گراد بهبود یافته است.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in reframing intra-band-gap deep levels—conventionally avoided as carrier traps—into dynamic charge transport hubs via precise Nb5+ substitution in NFPP. This &amp;quot;dynamic springboard&amp;quot; mechanism, combined with oxygen polarization-assisted Na+ migration, dual-accelerates electron/ion kinetics, enabling exceptional rate performance (50 C) and robust low-temperature (−20 °C) sodium storage.&lt;br&gt;🏷 sodium-ion battery · polyanion cathode · deep-level engineering · oxygen polarization · Nb doping</description>
+<category>sodium-ion battery</category>
+<category>polyanion cathode</category>
+<category>deep-level engineering</category>
+<category>oxygen polarization</category>
+<category>Nb doping</category>
+</item>
 <item>
 <title>Effects of state of charge and ambient pressure on thermal runaway and gas conversion of LiFePO4 cells</title>
 <link>https://doi.org/10.1016/j.est.2026.126003</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>ZnF2 interphase</category>
 <category>Grotthuss transport</category>
 <category>zinc anode</category>
-</item>
-<item>
-<title>Cation‐Selective Na + /Mn 2+ Chemistry Enabling a 1.3 V Aqueous Mn Metal Battery With a Na 4 Fe 3 (PO 4 ) 2 (P 2 O 7 ) Cathode</title>
-<link>https://doi.org/10.1002/smll.76990</link>
-<guid isPermaLink="false">10.1002/smll.76990</guid>
-<pubDate>Mon, 30 Nov 2026 08:02:58 GMT</pubDate>
-<description>شیمی هیبریدی Na+/Mn2+ با کاتد Na4Fe3(PO4)2(P2O7) باتری آبی منگنز ۱.۳ ولتی با ظرفیت 112.8 mAh/g و پایداری چرخه‌ای ارائه کرد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a Na⁺/Mn²⁺ hybrid charge-storage chemistry coupling Na⁺ intercalation with Mn²⁺ redox, using a Na₄Fe₃(PO₄)₂(P₂O₇) cathode and Mn metal anode. It enables a 1.3 V aqueous Mn metal battery with high capacity (112.8 mAh/g), stable cycling, and strong rate capability, offering a new strategy to control Mn redox kinetics and stability in aqueous systems.&lt;br&gt;🏷 aqueous manganese battery · Na+/Mn2+ chemistry · Na4Fe3(PO4)2(P2O7) · cation intercalation · hybrid charge storage</description>
-<category>aqueous manganese battery</category>
-<category>Na+/Mn2+ chemistry</category>
-<category>Na4Fe3(PO4)2(P2O7)</category>
-<category>cation intercalation</category>
-<category>hybrid charge storage</category>
 </item>
 </channel>
 </rss>
