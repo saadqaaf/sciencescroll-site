@@ -5,8 +5,57 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 02:02:02 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 03:04:19 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Heterogeneous model-driven structural design and bi-objective optimization of sodium-ion battery gradient electrodes</title>
+<link>https://doi.org/10.1016/j.jechem.2026.11.034</link>
+<guid isPermaLink="false">10.1016/j.jechem.2026.11.034</guid>
+<pubDate>Tue, 01 Dec 2026 03:04:14 GMT</pubDate>
+<description>این پژوهش با مدل‌سازی ناهمگن و بهینه‌سازی دوهدفه، طراحی ساختاری الکترودهای گرادیانی باتری یون-سدیم را بهبود می‌بخشد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 sodium-ion battery · gradient electrode · bi-objective optimization · heterogeneous model · structural design</description>
+<category>sodium-ion battery</category>
+<category>gradient electrode</category>
+<category>bi-objective optimization</category>
+<category>heterogeneous model</category>
+<category>structural design</category>
+</item>
+<item>
+<title>A Continuum of O–O Redox States in Pressure-Stabilized Sodium Polyoxides</title>
+<link>https://doi.org/10.1021/jacs.6c19469</link>
+<guid isPermaLink="false">10.1021/jacs.6c19469</guid>
+<pubDate>Tue, 01 Dec 2026 03:04:06 GMT</pubDate>
+<description>این مطالعه با سنتز فشار بالا و DFT، پلی‌اکسیدهای سدیم با حالت‌های ردوکس O-O غیرصحیح و ترکیب‌های اکسیژن‌غنی را شناسایی می‌کند که برای ذخیره‌سازی انرژی مرتبط‌اند.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in synthesizing oxygen-rich Na–O compounds with O₂ dimers spanning noninteger redox states (−0.37 to −2), including a structure coexisting with three distinct dimer charges and the first alkali metal compound combining ozonide and superoxide. Significance: these crystalline references map O–O distance to reduction state, informing oxygen-redox intermediates for electrochemical energy storage.&lt;br&gt;🏷 sodium polyoxides · oxygen redox · high pressure · diamond anvil cell · DFT</description>
+<category>sodium polyoxides</category>
+<category>oxygen redox</category>
+<category>high pressure</category>
+<category>diamond anvil cell</category>
+<category>DFT</category>
+</item>
+<item>
+<title>Thermal Degradation Kinetics of Li‐Ion Battery Electrolytes</title>
+<link>https://doi.org/10.1002/anie.4112374</link>
+<guid isPermaLink="false">10.1002/anie.4112374</guid>
+<pubDate>Tue, 01 Dec 2026 03:02:36 GMT</pubDate>
+<description>مدل‌سازی سینتیکی همراه با طیف‌سنجی جرمی، سازوکار دو مرحله‌ای تخریب حرارتی الکترولیت‌های کربناته LiPF6 را نشان می‌دهد و پنجره خطر غیریکنوا در حلال‌های مخلوط را آشکار می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in coupling online mass spectrometry with a thermochemical-kinetic model to resolve species-specific gas evolution, revealing a two-stage degradation mechanism with autocatalytic organophosphate regeneration and solvent-controlled ionic dissociation. Significance: it explains non-monotonic pressure hazards in mixed-solvent electrolytes, showing thermal safety cannot be inferred from single-solvent systems—improving battery safety prediction.&lt;br&gt;🏷 Li-ion battery · electrolyte degradation · thermal safety · gas evolution · kinetic modeling</description>
+<category>Li-ion battery</category>
+<category>electrolyte degradation</category>
+<category>thermal safety</category>
+<category>gas evolution</category>
+<category>kinetic modeling</category>
+</item>
+<item>
+<title>Molecular‐Scale Visualization of Configuration‐Engineered Interfacial Chemistry for Practical Zinc–Iodine Batteries</title>
+<link>https://doi.org/10.1002/anie.9484987</link>
+<guid isPermaLink="false">10.1002/anie.9484987</guid>
+<pubDate>Tue, 01 Dec 2026 03:02:06 GMT</pubDate>
+<description>با افزودنی PPS و AFM درجا، شیمی سطحی در مقیاس مولکولی برای باتری آبی Zn-I2 مهندسی شده و پایداری چرخه‌ای به‌شدت بهبود می‌یابد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 This work pioneers multimodal in situ AFM (four complementary modes) to visualize molecular-scale additive-mediated interfacial chemistry in zinc–iodine batteries. It reveals PPS&amp;#x27;s horizontal adsorption forming a compact inner Helmholtz plane that expels water and captures I₃⁻, suppressing shuttle effects. The resulting full cell achieves 5.24 mAh cm⁻² over 3700 cycles with ultralow 0.0027% decay per cycle, establishing a paradigm for deciphering interfacial processes.&lt;br&gt;🏷 zinc-iodine battery · electrolyte additive · in situ AFM · interfacial chemistry · shuttle effect</description>
+<category>zinc-iodine battery</category>
+<category>electrolyte additive</category>
+<category>in situ AFM</category>
+<category>interfacial chemistry</category>
+<category>shuttle effect</category>
+</item>
 <item>
 <title>Suppressing Maricite-Type NaFePO4 Impurities in Na4Fe3(PO4)2(P2O7) Through Cationic-Mediated Competitive Reaction for Sodium-Ion Batteries</title>
 <link>https://doi.org/10.1021/acsenergylett.6c02781</link>
@@ -1160,54 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combi
 <category>modification strategy</category>
 <category>anode protection</category>
 <category>mini review</category>
-</item>
-<item>
-<title>A double-layer modular equalizer using inductors for series-connected battery packs</title>
-<link>https://doi.org/10.1016/j.est.2026.125884</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125884</guid>
-<pubDate>Sat, 28 Nov 2026 07:03:16 GMT</pubDate>
-<description>یک اکولایزر ماژولار دولایه مبتنی بر سلف برای بسته‌های باتری متصل به سری طراحی و ارزیابی می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 battery equalizer · inductor · series-connected pack · modular topology · cell balancing</description>
-<category>battery equalizer</category>
-<category>inductor</category>
-<category>series-connected pack</category>
-<category>modular topology</category>
-<category>cell balancing</category>
-</item>
-<item>
-<title>Electrospun MXene/KNN/PVA composite nanofiber separator for fast-charging and durable lithium metal batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126019</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126019</guid>
-<pubDate>Sat, 28 Nov 2026 07:03:11 GMT</pubDate>
-<description>جداکننده نانوالیاف کامپوزیتی الکتروریسی‌شده MXene/KNN/PVA برای باتری‌های لیتیوم-فلزی سریع‌شارژ و بادوام ساخته شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MXene · KNN · nanofiber separator · lithium metal battery · fast charging</description>
-<category>MXene</category>
-<category>KNN</category>
-<category>nanofiber separator</category>
-<category>lithium metal battery</category>
-<category>fast charging</category>
-</item>
-<item>
-<title>Physics-based multistage fast-charging optimization of lithium-ion batteries under thermal constraints</title>
-<link>https://doi.org/10.1016/j.est.2026.125891</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125891</guid>
-<pubDate>Sat, 28 Nov 2026 07:03:07 GMT</pubDate>
-<description>بهینه‌سازی چندمرحله‌ای مبتنی بر فیزیک برای شارژ سریع باتری‌های لیتیوم-یون تحت محدودیت‌های حرارتی ارائه شده است.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 fast charging · lithium-ion battery · thermal constraints · optimization · physics-based model</description>
-<category>fast charging</category>
-<category>lithium-ion battery</category>
-<category>thermal constraints</category>
-<category>optimization</category>
-<category>physics-based model</category>
-</item>
-<item>
-<title>Recent advances in MXene-based materials for rechargeable metal-ion batteries and supercapacitors: Development, properties, and energy storage applications</title>
-<link>https://doi.org/10.1016/j.est.2026.125707</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125707</guid>
-<pubDate>Sat, 28 Nov 2026 07:03:02 GMT</pubDate>
-<description>پیشرفت‌های اخیر مواد مبتنی بر MXene برای باتری‌های فلز-یون قابل شارژ و ابرخازن‌ها از نظر توسعه، خواص و کاربردهای ذخیره انرژی مرور می‌شود.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 MXene · metal-ion battery · supercapacitor · energy storage · composite materials</description>
-<category>MXene</category>
-<category>metal-ion battery</category>
-<category>supercapacitor</category>
-<category>energy storage</category>
-<category>composite materials</category>
 </item>
 </channel>
 </rss>
