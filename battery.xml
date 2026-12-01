@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 09:02:50 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 10:02:53 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Sintered Copper Particles as a Porous Current Collector to Achieve Extreme Fast‐Charging in Lithium‐Ion Batteries</title>
+<link>https://doi.org/10.1002/aenm.71580</link>
+<guid isPermaLink="false">10.1002/aenm.71580</guid>
+<pubDate>Tue, 01 Dec 2026 10:02:32 GMT</pubDate>
+<description>کلکتور جریان مسی متخلخل از ذرات زینترشده، طول نفوذ Li+ را کاهش داده و شارژ فوق‌سریع را در سلول‌های کیسه‌ای لیتیوم-یونی تا 64.3% SOC در 10C بهبود می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a low-cost, scalable sintering process producing porous copper current collectors, including hollow particles with intraparticle pores, that halve Li+ diffusion length without sacrificing energy density. Significance: pouch cells achieve up to 84.8% SOC at 4C and 62.1% at 10C versus 59.5% and 35.2% for standard cells, advancing extreme fast-charging for electric vehicles.&lt;br&gt;🏷 fast charging · porous current collector · sintered copper · lithium-ion battery · pouch cell</description>
+<category>fast charging</category>
+<category>porous current collector</category>
+<category>sintered copper</category>
+<category>lithium-ion battery</category>
+<category>pouch cell</category>
+</item>
+<item>
+<title>Engineering Cathode and Anode Interfaces for High‐Energy‐Density All‐Solid‐State Lithium‐Oxygen Batteries</title>
+<link>https://doi.org/10.1002/aenm.71902</link>
+<guid isPermaLink="false">10.1002/aenm.71902</guid>
+<pubDate>Tue, 01 Dec 2026 10:02:23 GMT</pubDate>
+<description>این مرور چالش‌ها و راهبردهای مهندسی فصل مشترک کاتد و آند را برای باتری‌های تمام‌جامد لیتیوم-اکسیژن با چگالی انرژی بالا بررسی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This review uniquely consolidates interface engineering strategies for both cathodes and anodes in solid-state lithium-oxygen batteries, addressing the critical bottleneck of poor electrode-electrolyte contact. Its significance lies in systematically linking catalyst design, polymer electrolytes, integrated architectures, and alloy anodes to interfacial stability, offering actionable perspectives for realizing high-energy-density SSLOBs.&lt;br&gt;🏷 solid-state Li-O2 battery · solid electrolyte · interface engineering · cathode catalyst · alloy anode</description>
+<category>solid-state Li-O2 battery</category>
+<category>solid electrolyte</category>
+<category>interface engineering</category>
+<category>cathode catalyst</category>
+<category>alloy anode</category>
+</item>
 <item>
 <title>Zinc‐MOF Catalyst with Cooperative Sites for Zinc‐Nitrate Battery Accompanied with Oxime Synthesis</title>
 <link>https://doi.org/10.1002/adma.75887</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combi
 <category>lithium battery</category>
 <category>Li+ transport</category>
 <category>low-temperature performance</category>
-</item>
-<item>
-<title>Interfacial Electronic Coupling in Covalently Grafted MnTAPc@CNT Heterostructures for Polysulfide Catalysis in Lithium–Sulfur Batteries</title>
-<link>https://doi.org/10.1002/adfm.79823</link>
-<guid isPermaLink="false">10.1002/adfm.79823</guid>
-<pubDate>Sun, 29 Nov 2026 00:02:44 GMT</pubDate>
-<description>این مقاله با پیوند کووالانسی MnTAPc به نانولوله‌های کربنی، جفت‌شدگی الکترونیکی میان‌سطحی را برای جذب پلی‌سولفید و تسریع تبدیل سولفور ایجاد می‌کند و باتری Li-S با ظرفیت ۱۴۵۷ میلی‌آمپرساعت بر گرم می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Covalent grafting of MnTAPc onto carbon nanotubes via amide linkages creates interfacial electronic coupling that tunes Mn–N4 centers, strengthening polysulfide adsorption and catalysis. This shifts S4²⁻-to-Li2S2 conversion from +0.04 to −0.81 eV and lowers the Li2S2-to-Li2S barrier, enabling 1457.2 mA h g⁻¹ initial capacity, 71.8% retention, and 5.44 mA h cm⁻² areal capacity at 6.2 mg cm⁻² loading—advancing durable, high-loading Li–S batteries.&lt;br&gt;🏷 lithium-sulfur battery · MnTAPc@CNT · polysulfide catalysis · covalent grafting · separator interlayer</description>
-<category>lithium-sulfur battery</category>
-<category>MnTAPc@CNT</category>
-<category>polysulfide catalysis</category>
-<category>covalent grafting</category>
-<category>separator interlayer</category>
-</item>
-<item>
-<title>Deciphering the Electron‐Donating Effect in Cosolvent Chemistry to Engineer Weak Interactions for High‐Performance Aqueous Potassium‐Ion Batteries</title>
-<link>https://doi.org/10.1002/adma.75850</link>
-<guid isPermaLink="false">10.1002/adma.75850</guid>
-<pubDate>Sat, 28 Nov 2026 21:01:12 GMT</pubDate>
-<description>با اصل الکترون‌دهندگی کوسالونت‌ها، الکترولیت آبی غیرقابل اشتعال برای باتری پتاسیم‌یون طراحی شد که چگالی انرژی ۱۲۴ Wh/kg و پایداری ۶۵۰۰۰ چرخه را ممکن کرد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an electron-donating ability-guided cosolvent screening principle that tailors electrostatic interactions, enabling an inorganic-rich SEI, suppressed cathode dissolution, and inhibited water decomposition. Significance: a non-flammable, low-concentration electrolyte with a 3.9 V window enables the first Mn-rich Prussian blue/KTi₂(PO₄)₃ full cell, delivering 124 Wh kg⁻¹, 65,000 cycles, and −40 to +60 °C operation.&lt;br&gt;🏷 aqueous potassium-ion battery · cosolvent electrolyte · electron-donating effect · solid electrolyte interphase · Prussian blue cathode</description>
-<category>aqueous potassium-ion battery</category>
-<category>cosolvent electrolyte</category>
-<category>electron-donating effect</category>
-<category>solid electrolyte interphase</category>
-<category>Prussian blue cathode</category>
 </item>
 </channel>
 </rss>
