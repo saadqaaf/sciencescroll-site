@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 16:01:24 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 17:02:56 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Selective Pore Reconstruction for Upcycling Spent Graphite towards High Performance</title>
+<link>https://doi.org/10.1039/d6ta09015j</link>
+<guid isPermaLink="false">10.1039/d6ta09015j</guid>
+<pubDate>Tue, 01 Dec 2026 17:02:06 GMT</pubDate>
+<description>بازسازی گزینشی حفرات گرافیت مستعمل، آن را بدون عملیات حرارتی شدید به ماده آندی با عملکرد بالا تبدیل می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in selective pore reconstruction to upcycle spent graphite without the traditional 2800 °C ultra-high thermal treatment. This lowers energy and cost while restoring structure, enabling high-performance recycled graphite. It offers economic and environmental value by converting battery waste into valuable anode material, advancing sustainable, low-cost recycling for lithium-ion batteries.&lt;br&gt;🏷 spent graphite · recycling · pore reconstruction · anode · upcycling</description>
+<category>spent graphite</category>
+<category>recycling</category>
+<category>pore reconstruction</category>
+<category>anode</category>
+<category>upcycling</category>
+</item>
+<item>
+<title>Defect-Rich Lewis Acid Sites and Heterojunction Coupled Interface Engineering for Efficient NH4+/H+ Co-Intercalation</title>
+<link>https://doi.org/10.1039/d6ta08599g</link>
+<guid isPermaLink="false">10.1039/d6ta08599g</guid>
+<pubDate>Tue, 01 Dec 2026 17:01:38 GMT</pubDate>
+<description>مهندسی هم‌زمان جایگاه‌های اسید لوئیس و فصل مشترک ناهم‌ساختار، درهم‌آمیزی هم‌زمان NH4+/H+ را در ذخیره‌سازی انرژی آبی آمونیوم کارآمد می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combining defect-rich Lewis acid sites with heterojunction interface engineering to enable efficient NH4+/H+ co-intercalation in aqueous ammonium-ion storage. This dual strategy addresses sluggish kinetics and structural instability, enhancing capacity and cycling performance. It offers a low-cost, safe route for grid-scale energy storage, advancing hydrogen-bond-intercalation electrochemistry.&lt;br&gt;🏷 ammonium-ion storage · Lewis acid sites · heterojunction interface · co-intercalation · aqueous battery</description>
+<category>ammonium-ion storage</category>
+<category>Lewis acid sites</category>
+<category>heterojunction interface</category>
+<category>co-intercalation</category>
+<category>aqueous battery</category>
+</item>
 <item>
 <title>Dynamically Enhanced Electron/Ion Kinetics in a Polyanion Cathode through Deep-Level Engineering and Oxygen Polarization</title>
 <link>https://doi.org/10.1021/acs.nanolett.6c04650</link>
@@ -1183,30 +1207,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>plasma treatment</category>
 <category>surface chemistry</category>
 <category>electrochemical impedance</category>
-</item>
-<item>
-<title>Real‐Time Electrochemical Monitoring of Solid Electrolyte Interphase via Lithium Ethoxide Intermediates</title>
-<link>https://doi.org/10.1002/smll.76984</link>
-<guid isPermaLink="false">10.1002/smll.76984</guid>
-<pubDate>Mon, 30 Nov 2026 08:03:26 GMT</pubDate>
-<description>حسگر الکتروشیمیایی کاشتنی، لیتیوم اتوکساید را به‌صورت operando رصد کرده و دینامیک تشکیل SEI و اثر افزودنی‌های الکترولیت را آشکار می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a cell-implantable electrochemical sensor (ELES) enabling real-time, operando monitoring of lithium ethoxide, a transient soluble intermediate of SEI formation. This reveals voltage-dependent LiOEt dynamics during SEI nucleation and maturation, and distinguishes additive suppression pathways. It establishes alkoxide sensing as a new in situ probe for interfacial studies and electrolyte design.&lt;br&gt;🏷 solid electrolyte interphase · lithium ethoxide · operando sensing · electrolyte additives · lithium-ion battery</description>
-<category>solid electrolyte interphase</category>
-<category>lithium ethoxide</category>
-<category>operando sensing</category>
-<category>electrolyte additives</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>Suppressing Grotthuss Proton Transport through Hydrogen‐Bond Network Reconstruction and a ZnF 2 ‐Contained Interphase for Stable Aqueous Zinc Anodes</title>
-<link>https://doi.org/10.1002/smll.76943</link>
-<guid isPermaLink="false">10.1002/smll.76943</guid>
-<pubDate>Mon, 30 Nov 2026 08:03:12 GMT</pubDate>
-<description>بازسازی شبکه پیوند هیدروژنی با NMTFA و تشکیل لایه ZnF2 درجا، انتقال پروتون Grotthuss و واکنش‌های جانبی آند روی آبی را سرکوب می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using NMTFA&amp;#x27;s dual-site hydrogen bonding to reconstruct the water network, suppressing Grotthuss proton transport and HER, while its low LUMO enables in situ ZnF₂ SEI formation. This dual-function regulation significantly enhances Zn anode stability (4400 h) and full-cell cycling (6000 cycles, 91.5% retention), offering a promising strategy for practical AZIBs.&lt;br&gt;🏷 aqueous zinc battery · hydrogen-bond network · ZnF2 interphase · Grotthuss transport · zinc anode</description>
-<category>aqueous zinc battery</category>
-<category>hydrogen-bond network</category>
-<category>ZnF2 interphase</category>
-<category>Grotthuss transport</category>
-<category>zinc anode</category>
 </item>
 </channel>
 </rss>
