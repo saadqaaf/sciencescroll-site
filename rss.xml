@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 21:01:33 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 22:02:39 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Gas Diffusion Electrode Microstructure-Flow-Field Coupling Governs Selectivity and Performance in Zero-Gap CO2 Electrolyzers</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02394</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02394</guid>
+<pubDate>Tue, 01 Dec 2026 22:02:37 GMT</pubDate>
+<description>این مقاله نشان می‌دهد برهم‌کنش ریزساختار GDE و هندسه میدان جریان از طریق انتقال چندفازی، گزینش‌پذیری اتیلن و پایداری الکترولایزر CO2 با شکاف صفر را کنترل می‌کند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 CO2 electrolyzer · gas diffusion electrode · flow field · ethylene selectivity · liquid management</description>
+<category>CO2 electrolyzer</category>
+<category>gas diffusion electrode</category>
+<category>flow field</category>
+<category>ethylene selectivity</category>
+<category>liquid management</category>
+</item>
+<item>
+<title>Reconsidering Photoelectrode Design: A Contact-First Workflow</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03314</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03314</guid>
+<pubDate>Tue, 01 Dec 2026 22:02:33 GMT</pubDate>
+<description>این مقاله با نگاه مبتنی بر سطوح شبه‌فرمی در حالت عملکرد و تماس‌های گزینشی حامل، طراحی فوتوالکترود را بازنگری کرده و جریان کاری تماس‌محور ارائه می‌دهد.&lt;br&gt;ACS Energy Letters | 💭 Perspective | 🔓 Open Access&lt;br&gt;🏷 photoelectrochemistry · quasi-Fermi levels · carrier-selective contacts · photoelectrode design · cocatalysts</description>
+<category>photoelectrochemistry</category>
+<category>quasi-Fermi levels</category>
+<category>carrier-selective contacts</category>
+<category>photoelectrode design</category>
+<category>cocatalysts</category>
+</item>
 <item>
 <title>How causal perspectives can inform neuroscience data analysis</title>
 <link>https://doi.org/10.1038/s41593-026-02495-7</link>
@@ -1182,30 +1206,6 @@
 <category>high-temperature energy storage</category>
 <category>breakdown strength</category>
 <category>capacitive energy storage</category>
-</item>
-<item>
-<title>Encapsulating Phosphoric Acid in Covalent Organic Framework Channels for Ultra‐Stable and Highly Efficient Proton Transport</title>
-<link>https://doi.org/10.1002/smll.76873</link>
-<guid isPermaLink="false">10.1002/smll.76873</guid>
-<pubDate>Tue, 01 Dec 2026 14:04:25 GMT</pubDate>
-<description>محصورسازی H3PO4 در کانالهای COF با پوشش PANa از نشت جلوگیری کرده و رسانایی پروتونی بالای 0.5 S cm−1 در دمای 80 درجه و رطوبت 95% فراهم میکند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 covalent organic framework · proton conductivity · phosphoric acid encapsulation · sodium polyacrylate · proton transport</description>
-<category>covalent organic framework</category>
-<category>proton conductivity</category>
-<category>phosphoric acid encapsulation</category>
-<category>sodium polyacrylate</category>
-<category>proton transport</category>
-</item>
-<item>
-<title>A Versatile Bio‐Based Nanoplatform for pH‐Responsive Management of Fungal Pathogens and Pest in Sustainable Agriculture</title>
-<link>https://doi.org/10.1002/smll.76664</link>
-<guid isPermaLink="false">10.1002/smll.76664</guid>
-<pubDate>Tue, 01 Dec 2026 14:04:22 GMT</pubDate>
-<description>نانوحامل زیستپایه پروتوکاتکوالدهید با رهایش پاسخده به pH و چسبندگی برگی بالا، رساندن آفتکشهای آبدوست و آبگریز را برای کشاورزی پایدار بهبود میدهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 protocatechualdehyde nanocarrier · pH-responsive release · foliar adhesion · agrochemical delivery · sustainable agriculture</description>
-<category>protocatechualdehyde nanocarrier</category>
-<category>pH-responsive release</category>
-<category>foliar adhesion</category>
-<category>agrochemical delivery</category>
-<category>sustainable agriculture</category>
 </item>
 </channel>
 </rss>
