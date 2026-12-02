@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 06:01:01 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 07:01:46 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Decoupling Surface Coverage and Electrode Connectivity in Near-Pure Silicon Anodes</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105702</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105702</guid>
+<pubDate>Wed, 02 Dec 2026 07:01:44 GMT</pubDate>
+<description>این مقاله پوشش سطحی و اتصال الکترودی را در آندهای سیلیکونی تقریباً خالص از هم جدا می‌کند تا عوامل محدودکننده عملکرد باتری Li-ion را شناسایی کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 silicon anode · surface coverage · electrode connectivity · Li-ion battery · near-pure Si</description>
+<category>silicon anode</category>
+<category>surface coverage</category>
+<category>electrode connectivity</category>
+<category>Li-ion battery</category>
+<category>near-pure Si</category>
+</item>
+<item>
+<title>Alkyl carbonate solvents reactivity with lattice oxygen released from Ni-rich layered cathodes: unraveling gassing mechanisms thanks to gas quantification</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105694</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105694</guid>
+<pubDate>Wed, 02 Dec 2026 07:01:39 GMT</pubDate>
+<description>واکنش‌پذیری حلال‌های آلکیل کربنات با اکسیژن شبکه‌ای کاتدهای لایه‌ای غنی از Ni و مکانیسم تولید گاز با کمّی‌سازی گاز بررسی می‌شود.&lt;br&gt;Energy Storage Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Ni-rich cathode · alkyl carbonate · lattice oxygen · gassing mechanism · Li-ion battery</description>
+<category>Ni-rich cathode</category>
+<category>alkyl carbonate</category>
+<category>lattice oxygen</category>
+<category>gassing mechanism</category>
+<category>Li-ion battery</category>
+</item>
 <item>
 <title>Nickel-Assisted Subcritical Hydrothermal Regeneration of Spent Graphite Anodes for Sustainable Lithium-Ion Battery Recycling</title>
 <link>https://doi.org/10.1016/j.carbon.2026.122329</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>MoE-CNN</category>
 <category>battery estimation</category>
 <category>real-world data</category>
-</item>
-<item>
-<title>Performance comparison of R134a and R290 for direct cooling phase change thermal management of battery packs</title>
-<link>https://doi.org/10.1016/j.est.2026.125702</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125702</guid>
-<pubDate>Mon, 30 Nov 2026 19:04:04 GMT</pubDate>
-<description>عملکرد مبردهای R134a و R290 در مدیریت حرارتی مستقیم بسته‌های باتری با مواد تغییر فاز مقایسه می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 battery thermal management · phase change material · R134a · R290 · direct cooling</description>
-<category>battery thermal management</category>
-<category>phase change material</category>
-<category>R134a</category>
-<category>R290</category>
-<category>direct cooling</category>
-</item>
-<item>
-<title>Model-based decomposition of impedance sub-spectra in Li||LiFePO4 cells using an equipotential-modified pseudo-two-dimensional framework</title>
-<link>https://doi.org/10.1016/j.est.2026.126050</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126050</guid>
-<pubDate>Mon, 30 Nov 2026 19:03:56 GMT</pubDate>
-<description>این کار زیرطیف‌های امپدانس سلول‌های Li||LiFePO4 را با مدل شبه‌دوبعدی اصلاح‌شده با پتانسیل هم‌ارز تجزیه و تحلیل می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 impedance spectroscopy · pseudo-two-dimensional model · LiFePO4 · spectrum decomposition · lithium battery</description>
-<category>impedance spectroscopy</category>
-<category>pseudo-two-dimensional model</category>
-<category>LiFePO4</category>
-<category>spectrum decomposition</category>
-<category>lithium battery</category>
 </item>
 </channel>
 </rss>
