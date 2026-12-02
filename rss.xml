@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 00:02:52 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 01:01:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>High entropy lattice architectures for enhanced mechanical behavior</title>
+<link>https://doi.org/10.1016/j.addma.2026.105464</link>
+<guid isPermaLink="false">10.1016/j.addma.2026.105464</guid>
+<pubDate>Wed, 02 Dec 2026 01:01:09 GMT</pubDate>
+<description>این مقاله معماری‌های شبکه‌ای با آنتروپی بالا را بررسی می‌کند و نشان می‌دهد که این ساختارها رفتار مکانیکی بهبودیافته‌ای ارائه می‌دهند.&lt;br&gt;Additive Manufacturing | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 high entropy alloys · lattice architecture · mechanical behavior · lattice distortion · strength-ductility</description>
+<category>high entropy alloys</category>
+<category>lattice architecture</category>
+<category>mechanical behavior</category>
+<category>lattice distortion</category>
+<category>strength-ductility</category>
+</item>
 <item>
 <title>Mapping thermally induced phonon dynamics in twisted bilayer graphene superlattices</title>
 <link>https://doi.org/10.1016/j.carbon.2026.122344</link>
@@ -1201,18 +1213,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 ferroc
 <category>chromium oxide</category>
 <category>hydrogen evolution</category>
 <category>plasma treatment</category>
-</item>
-<item>
-<title>Synergistic electron polarization and H 2 O reconfiguration on chiral surfaces for enhanced CO 2 photoreduction</title>
-<link>https://doi.org/10.1039/d6ta08021a</link>
-<guid isPermaLink="false">10.1039/d6ta08021a</guid>
-<pubDate>Tue, 01 Dec 2026 17:01:54 GMT</pubDate>
-<description>قطبش الکترونی و بازآرایی H2O روی سطوح کایرال با اثر CISS، بازده فوتوکاهش CO2 را افزایش می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;🏷 chiral surface · CO2 photoreduction · CISS effect · water conformation · electron polarization</description>
-<category>chiral surface</category>
-<category>CO2 photoreduction</category>
-<category>CISS effect</category>
-<category>water conformation</category>
-<category>electron polarization</category>
 </item>
 </channel>
 </rss>
