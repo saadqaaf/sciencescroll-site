@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 11:03:01 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 12:01:23 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Mn-Doping-Induced Rotational Symmetry Transformation in Co3O4 for Efficient Sulfur Conversion in Lithium-Sulfur Batteries</title>
+<link>https://doi.org/10.1016/j.compositesb.2026.114438</link>
+<guid isPermaLink="false">10.1016/j.compositesb.2026.114438</guid>
+<pubDate>Wed, 02 Dec 2026 12:01:21 GMT</pubDate>
+<description>دوپینگ Mn در Co3O4 با تغییر تقارن چرخشی، تبدیل گوگرد را در باتری لیتیوم-گوگرد بهبود می‌دهد.&lt;br&gt;Composites Part B: Engineering | 🔬 Research Article&lt;br&gt;🏷 lithium-sulfur battery · Co3O4 · Mn doping · sulfur conversion · spin symmetry</description>
+<category>lithium-sulfur battery</category>
+<category>Co3O4</category>
+<category>Mn doping</category>
+<category>sulfur conversion</category>
+<category>spin symmetry</category>
+</item>
 <item>
 <title>Degradation-aware techno-economic assessment of grid-connected photovoltaic–battery energy storage systems under tropical climate conditions</title>
 <link>https://doi.org/10.1016/j.est.2026.126079</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-
 <category>electrode materials</category>
 <category>supercapacitors</category>
 <category>batteries</category>
-</item>
-<item>
-<title>Self‐Grown 3D Nanoarchitectures Derived from Nickel, Copper, and Titanium Substrates for Supercapacitors</title>
-<link>https://doi.org/10.1002/smll.76975</link>
-<guid isPermaLink="false">10.1002/smll.76975</guid>
-<pubDate>Tue, 01 Dec 2026 04:02:04 GMT</pubDate>
-<description>این مرور پیشرفت نانوساختارهای خودرشد بر پایه بسترهای سه‌بعدی نیکل، مس و تیتانیوم را برای الکترودهای ابرخازن با ظرفیت بالا و پایداری خوب بررسی می‌کند.&lt;br&gt;Small | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review uniquely consolidates self-grown nanostructures on 3D Ni, Cu, and Ti substrates for supercapacitors, emphasizing their high surface area, low cost, and stability. It systematically summarizes preparation strategies and electrochemical performance, offering critical insights into emerging trends and prospects for next-generation energy storage, thereby guiding future research on substrate-derived binder-free electrodes.&lt;br&gt;🏷 supercapacitors · self-grown nanostructures · nickel copper titanium · 3D substrates · energy storage</description>
-<category>supercapacitors</category>
-<category>self-grown nanostructures</category>
-<category>nickel copper titanium</category>
-<category>3D substrates</category>
-<category>energy storage</category>
 </item>
 </channel>
 </rss>
