@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 14:02:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 15:02:44 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Boundary‐Guided Interlayer‐Transgressive Electrodeposition for Stabilizing Interphases in All‐Solid‐State Lithium Batteries</title>
+<link>https://doi.org/10.1002/adma.75885</link>
+<guid isPermaLink="false">10.1002/adma.75885</guid>
+<pubDate>Wed, 02 Dec 2026 15:02:26 GMT</pubDate>
+<description>الگوی رسوب‌گذاری الکتروشیمیایی بین‌لایه‌ای هدایت‌شده با مرز برای پایدارسازی سطح مشترک الکترولیت جامد و لیتیوم در باتری‌های تمام‌جامد، عمر چرخه‌ای چشمگیری فراهم می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a boundary-guided interlayer-transgressive electrodeposition (ITE) pattern that controls Li deposition across alloy interlayers via stacking pressure, temperature, and current density, enabling quantitative ITE boundary mapping. Using Li22Sn5, it achieves &amp;gt;4000 h cycling and 71% capacity retention after 1000 cycles, validated across Li-In and Li-Si systems—offering a robust roadmap for practical all-solid-state lithium batteries.&lt;br&gt;🏷 all-solid-state battery · lithium metal anode · alloy interlayer · electrodeposition · interface stability</description>
+<category>all-solid-state battery</category>
+<category>lithium metal anode</category>
+<category>alloy interlayer</category>
+<category>electrodeposition</category>
+<category>interface stability</category>
+</item>
+<item>
+<title>Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries</title>
+<link>https://doi.org/10.1002/adma.75930</link>
+<guid isPermaLink="false">10.1002/adma.75930</guid>
+<pubDate>Wed, 02 Dec 2026 15:02:10 GMT</pubDate>
+<description>این مقاله با راهبرد محدودسازی فضایی الکترونی در لایه کربنی میانی، انتقال یون/الکترون را جدا کرده و باتری لیتیوم-فلز تمام‌جامد سولفیدی را در فشار پایین با پایداری ۸۰۰ چرخه ممکن می‌سازد.&lt;br&gt;Advanced Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in an electronic spatial confinement strategy using reconstructed carbon conjugation networks and electron-withdrawing groups to decouple ion/electron transport at lithium–sulfide electrolyte interfaces. This enables stable Li deposition, stress accommodation, and low-pressure operation (~1.5 MPa), achieving 2500 h cycling and 800 cycles with ~100% retention—establishing a general design principle for practical low-pressure solid-state batteries.&lt;br&gt;🏷 lithium metal anode · sulfide solid electrolyte · low-pressure operation · electronic spatial confinement · solid-state battery</description>
+<category>lithium metal anode</category>
+<category>sulfide solid electrolyte</category>
+<category>low-pressure operation</category>
+<category>electronic spatial confinement</category>
+<category>solid-state battery</category>
+</item>
+<item>
+<title>Engineering Flexible Manufacturing for Scaling Sulfide All‐Solid‐State Batteries</title>
+<link>https://doi.org/10.1002/adma.75961</link>
+<guid isPermaLink="false">10.1002/adma.75961</guid>
+<pubDate>Wed, 02 Dec 2026 15:01:55 GMT</pubDate>
+<description>این مرور، روش‌های ساخت غشاهای الکترولیت نازک و الکترودهای ضخیم و فرآیند لمینیشن را برای تولید صنعتی باتری‌های تمام‌جامد سولفیدی بررسی و چالش‌های مقیاس‌پذیری را تحلیل می‌کند.&lt;br&gt;Advanced Materials | ⭐ Review&lt;br&gt;💡 This review bridges laboratory research and industrial practice for sulfide all-solid-state batteries by systematically evaluating scalable manufacturing methods. Its novelty lies in clarifying slurry versus solvent-free routes for flexible electrolytes and thick electrodes, and highlighting the underexplored lamination step. It provides a holistic engineering framework linking material design, process verification, and equipment integration to identify bottlenecks and guide commercialization.&lt;br&gt;🏷 sulfide solid electrolyte · all-solid-state battery · flexible manufacturing · lamination process · scalable equipment</description>
+<category>sulfide solid electrolyte</category>
+<category>all-solid-state battery</category>
+<category>flexible manufacturing</category>
+<category>lamination process</category>
+<category>scalable equipment</category>
+</item>
 <item>
 <title>ZIF-8-based membranes with near-bulk ion diffusion enabling high-power-density zinc-based flow batteries</title>
 <link>https://doi.org/10.1016/j.esci.2026.100686</link>
@@ -1172,42 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-
 <category>MWCNT</category>
 <category>symmetric supercapacitor</category>
 <category>hybrid electrode</category>
-</item>
-<item>
-<title>Verifiable cold charging in graphite-based lithium-ion batteries: Kinetic matching, lithium plating, and protocol-normalized evidence</title>
-<link>https://doi.org/10.1016/j.est.2026.126038</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126038</guid>
-<pubDate>Tue, 01 Dec 2026 05:01:58 GMT</pubDate>
-<description>این مقاله شارژ سرد قابل‌راستی‌آزمایی در باتری‌های لیتیوم-یونی گرافیتی را با بررسی تطابق سینتیکی، آبکاری لیتیوم و شواهد نرمال‌شده پروتکلی تحلیل می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 graphite anode · lithium plating · cold charging · kinetic matching · fast charging</description>
-<category>graphite anode</category>
-<category>lithium plating</category>
-<category>cold charging</category>
-<category>kinetic matching</category>
-<category>fast charging</category>
-</item>
-<item>
-<title>Diffusion-reaction fractal kinetics and multi-field regulation mechanism of lithium dendrite morphology evolution in solid-state lithium batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.125912</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125912</guid>
-<pubDate>Tue, 01 Dec 2026 05:01:54 GMT</pubDate>
-<description>این مقاله با مدل‌سازی سینتیک واکنش-نفوذ فرکتالی و تنظیم چندمیدانی، سازوکار تحول مورفولوژی دندریت لیتیوم در باتری‌های لیتیوم حالت جامد را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 solid-state lithium battery · lithium dendrite · fractal kinetics · multi-field regulation · morphology evolution</description>
-<category>solid-state lithium battery</category>
-<category>lithium dendrite</category>
-<category>fractal kinetics</category>
-<category>multi-field regulation</category>
-<category>morphology evolution</category>
-</item>
-<item>
-<title>Design and multi-objective optimization of fin-enhanced phase change material thermal storage for high-performance solar energy systems</title>
-<link>https://doi.org/10.1016/j.est.2026.126068</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126068</guid>
-<pubDate>Tue, 01 Dec 2026 05:01:51 GMT</pubDate>
-<description>این مقاله طراحی و بهینه‌سازی چندهدفه ذخیره‌سازی حرارتی مواد تغییر فازدهنده تقویت‌شده با پره را برای سیستم‌های خورشیدی با کارایی بالا ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 phase change material · thermal energy storage · fins · multi-objective optimization · solar energy</description>
-<category>phase change material</category>
-<category>thermal energy storage</category>
-<category>fins</category>
-<category>multi-objective optimization</category>
-<category>solar energy</category>
 </item>
 </channel>
 </rss>
