@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 13:02:05 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 14:02:00 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>ZIF-8-based membranes with near-bulk ion diffusion enabling high-power-density zinc-based flow batteries</title>
+<link>https://doi.org/10.1016/j.esci.2026.100686</link>
+<guid isPermaLink="false">10.1016/j.esci.2026.100686</guid>
+<pubDate>Wed, 02 Dec 2026 14:01:39 GMT</pubDate>
+<description>غشاهای مبتنی بر ZIF-8 با نفوذ یونی نزدیک به توده، باتری‌های جریان روی را قادر به دستیابی به چگالی توان بالا می‌کنند.&lt;br&gt;eScience | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 ZIF-8 membrane · zinc flow battery · ion diffusion · power density · metal-organic framework</description>
+<category>ZIF-8 membrane</category>
+<category>zinc flow battery</category>
+<category>ion diffusion</category>
+<category>power density</category>
+<category>metal-organic framework</category>
+</item>
 <item>
 <title>Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage</title>
 <link>https://doi.org/10.1038/s41560-026-02165-9</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-
 <category>fins</category>
 <category>multi-objective optimization</category>
 <category>solar energy</category>
-</item>
-<item>
-<title>Ca2+-induced reduced graphene oxide/Ti3C2Tx MXene fibers for fiber-shaped asymmetric supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126005</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126005</guid>
-<pubDate>Tue, 01 Dec 2026 05:01:47 GMT</pubDate>
-<description>این پژوهش الیاف کامپوزیتی rGO/Ti3C2Tx MXene القاشده با Ca2+ را برای ابرخازن‌های نامتقارن الیافی می‌سازد و عملکرد ذخیره‌سازی انرژی را بهبود می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MXene · reduced graphene oxide · fiber supercapacitor · asymmetric supercapacitor · calcium ions</description>
-<category>MXene</category>
-<category>reduced graphene oxide</category>
-<category>fiber supercapacitor</category>
-<category>asymmetric supercapacitor</category>
-<category>calcium ions</category>
 </item>
 </channel>
 </rss>
