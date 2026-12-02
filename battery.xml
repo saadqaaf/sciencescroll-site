@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 12:01:23 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 13:02:05 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage</title>
+<link>https://doi.org/10.1038/s41560-026-02165-9</link>
+<guid isPermaLink="false">10.1038/s41560-026-02165-9</guid>
+<pubDate>Wed, 02 Dec 2026 13:01:53 GMT</pubDate>
+<description>مهندسی بافت دی‌الکتریک‌های لایه‌ای از طریق چیدمان‌های مختلط، ذخیره‌سازی انرژی خازنی با بازده بالا را ممکن می‌سازد.&lt;br&gt;Nature Energy | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using layer-stacked dielectrics with crystallographic texturing and mixed-stacking strain engineering to decouple polarization from breakdown strength—impossible in simple perovskites. This yields 181.3 J cm⁻³ recoverable energy density, &amp;gt;90% efficiency, and a figure of merit of 2060, establishing a structural-flexibility route beyond conventional perovskite frameworks for high-performance capacitive energy storage.&lt;br&gt;🏷 layered dielectrics · capacitive energy storage · texture engineering · mixed stackings · energy density</description>
+<category>layered dielectrics</category>
+<category>capacitive energy storage</category>
+<category>texture engineering</category>
+<category>mixed stackings</category>
+<category>energy density</category>
+</item>
 <item>
 <title>Mn-Doping-Induced Rotational Symmetry Transformation in Co3O4 for Efficient Sulfur Conversion in Lithium-Sulfur Batteries</title>
 <link>https://doi.org/10.1016/j.compositesb.2026.114438</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-
 <category>fiber supercapacitor</category>
 <category>asymmetric supercapacitor</category>
 <category>calcium ions</category>
-</item>
-<item>
-<title>Navigating the landscape of bimetallic sulfides for advanced energy storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126093</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126093</guid>
-<pubDate>Tue, 01 Dec 2026 05:01:43 GMT</pubDate>
-<description>این مرور چشم‌انداز سولفیدهای دوم فلزی را برای ذخیره‌سازی انرژی پیشرفته، شامل باتری‌ها و ابرخازن‌ها، بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 bimetallic sulfides · energy storage · electrode materials · supercapacitors · batteries</description>
-<category>bimetallic sulfides</category>
-<category>energy storage</category>
-<category>electrode materials</category>
-<category>supercapacitors</category>
-<category>batteries</category>
 </item>
 </channel>
 </rss>
