@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 04:01:30 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 05:01:08 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Strong Enhancement of Topological Antiferromagnetism by Hole Doping in the Kagome Metal Mn 3 Sn Thin Films</title>
+<link>https://doi.org/10.1002/adma.73947</link>
+<guid isPermaLink="false">10.1002/adma.73947</guid>
+<pubDate>Wed, 02 Dec 2026 05:01:06 GMT</pubDate>
+<description>جانشینی Cr در لایه‌های نازک Mn3Sn فاز مارپیچی را سرکوب و دمای نیل را افزایش می‌دهد و با تنظیم سطح فرمی، پاسخ‌های عرضی ناهنجار Hall و Nernst را به‌شدت تقویت می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 kagome metal · Mn3Sn thin films · antiferromagnetism · anomalous Hall effect · hole doping</description>
+<category>kagome metal</category>
+<category>Mn3Sn thin films</category>
+<category>antiferromagnetism</category>
+<category>anomalous Hall effect</category>
+<category>hole doping</category>
+</item>
 <item>
 <title>On the origin of Brownian spin-locking</title>
 <link>https://doi.org/10.1038/s41563-026-02804-2</link>
@@ -1201,18 +1213,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 ferroc
 <category>polyiodide shuttling</category>
 <category>redox kinetics</category>
 <category>adsorption-catalysis</category>
-</item>
-<item>
-<title>Physics-based, data-driven cell-scale membrane simulations with HMFF</title>
-<link>https://doi.org/10.1038/s41592-026-03248-x</link>
-<guid isPermaLink="false">10.1038/s41592-026-03248-x</guid>
-<pubDate>Tue, 01 Dec 2026 18:01:44 GMT</pubDate>
-<description>روش HMFF داده‌های چگالی تجربی را در شبیه‌سازی فیزیکی غشا ادغام می‌کند و با نرم‌افزار Mosaic شبیه‌سازی غشای سلولی در مقیاس سلول را ممکن می‌سازد.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 membrane simulations · Helfrich Monte Carlo · flexible fitting · cell-scale modeling · Mosaic software</description>
-<category>membrane simulations</category>
-<category>Helfrich Monte Carlo</category>
-<category>flexible fitting</category>
-<category>cell-scale modeling</category>
-<category>Mosaic software</category>
 </item>
 </channel>
 </rss>
