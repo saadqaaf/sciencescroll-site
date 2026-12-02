@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 15:02:44 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 16:02:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Thermodynamic and Microstructural Signatures of Battery Degradation Under Electric Flight Missions</title>
+<link>https://doi.org/10.1002/aenm.71920</link>
+<guid isPermaLink="false">10.1002/aenm.71920</guid>
+<pubDate>Wed, 02 Dec 2026 16:01:51 GMT</pubDate>
+<description>چرخه‌های eVTOL در سلول‌های NCA||graphite-SiOx سریع‌ترین افت ظرفیت را ایجاد کرده و با افت آنتروپی ولتاژ بالا و بازآرایی منافذ الکترود همراه است.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupling operando fiber-optic thermometry and reaction-entropy profiling with 3D microstructural characterization to link mission-specific reaction thermodynamics to electrode reconstruction. Significance: eVTOL cycling causes the fastest service-time-normalized capacity fade and strongest late-stage entropy attenuation, tied to anisotropic NCA lattice evolution and pore-network reorganization—informing waveform-aware battery qualification and materials design for electric flight.&lt;br&gt;🏷 electric flight · battery degradation · NCA cathode · entropy profiling · X-ray tomography</description>
+<category>electric flight</category>
+<category>battery degradation</category>
+<category>NCA cathode</category>
+<category>entropy profiling</category>
+<category>X-ray tomography</category>
+</item>
+<item>
+<title>Unlocking Bond‐Order Stabilization for High‐Performance Wide‐Voltage NASICON Cathodes</title>
+<link>https://doi.org/10.1002/aenm.71904</link>
+<guid isPermaLink="false">10.1002/aenm.71904</guid>
+<pubDate>Wed, 02 Dec 2026 16:01:46 GMT</pubDate>
+<description>جانشینی Ti در کاتد NASICON Na3V2(PO4)3 با تثبیت مرتبه پیوند، اعوجاج اکتاهدرال را سرکوب کرده و ظرفیت 159 mAh g−1 و پایداری 81.2% پس از 4000 چرخه را فراهم می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a bond-order stabilization strategy: substituting Ti⁴⁺ for V³⁺ in NASICON Na₃V₂(PO₄)₃ reduces π* antibonding occupancy, cutting Ti─O bond-order variation to 6% and suppressing [VO₆] distortion. This yields a sequential solid-solution/biphasic mechanism with only 3.6% volume change, exceptional rate capability, and 81.2% retention over 4000 cycles—establishing a molecular-orbital design principle for wide-voltage NASICON cathodes.&lt;br&gt;🏷 NASICON cathode · sodium-ion battery · bond-order stabilization · Ti substitution · wide voltage</description>
+<category>NASICON cathode</category>
+<category>sodium-ion battery</category>
+<category>bond-order stabilization</category>
+<category>Ti substitution</category>
+<category>wide voltage</category>
+</item>
+<item>
+<title>Framework‐Dependent Borohydride Accommodation and Competing Cation–Anion Sublattice Effects Upon Al Substitution in Argyrodites</title>
+<link>https://doi.org/10.1002/aenm.71914</link>
+<guid isPermaLink="false">10.1002/aenm.71914</guid>
+<pubDate>Wed, 02 Dec 2026 16:01:40 GMT</pubDate>
+<description>جانشینی Al در آرژیرودیت‌های بوروهیدریدی، جای‌گیری BH4− و دینامیک Li را تغییر می‌دهد و مناظر انرژی و سدهای مهاجرت یون لیتیوم را ناهمگن می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in showing that Al substitution in borohydride argyrodites triggers framework-dependent BH₄⁻ accommodation and 4a/4d redistribution, with cation–anion sublattice effects competing. Significance: this interplay yields nonmonotonic lattice changes and a spatially extended but kinetically fragmented Li transport network, guiding rational compositional design of superionic solid electrolytes.&lt;br&gt;🏷 argyrodite · borohydride · solid electrolyte · Li-ion conductor · Al substitution</description>
+<category>argyrodite</category>
+<category>borohydride</category>
+<category>solid electrolyte</category>
+<category>Li-ion conductor</category>
+<category>Al substitution</category>
+</item>
 <item>
 <title>Boundary‐Guided Interlayer‐Transgressive Electrodeposition for Stabilizing Interphases in All‐Solid‐State Lithium Batteries</title>
 <link>https://doi.org/10.1002/adma.75885</link>
@@ -1172,42 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-
 <category>Li-S battery</category>
 <category>redox mediation</category>
 <category>shuttle effect</category>
-</item>
-<item>
-<title>Cascaded dual-interface junctions in MnO 2 @Co 3 S 4 -Ni 3 S 2 for efficient and durable photo-assisted zinc-air batteries</title>
-<link>https://doi.org/10.1039/d6ta08693d</link>
-<guid isPermaLink="false">10.1039/d6ta08693d</guid>
-<pubDate>Tue, 01 Dec 2026 07:01:48 GMT</pubDate>
-<description>پیوندهای دوگانه در MnO2@Co3S4-Ni3S2 برای باتری روی-هوا با کمک نور، بازده بالا و دوام طولانی در برابر فوتوخوردگی ایجاد شد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in cascaded dual-interface MnO₂@Co₃S₄-Ni₃S₂ junctions that overcome the photoactivity–durability trade-off by suppressing photocorrosion of narrow-bandgap semiconductors in alkaline media. This enables efficient, durable photo-assisted zinc-air batteries, offering a design strategy for stable photoelectrodes in energy conversion and storage.&lt;br&gt;🏷 zinc-air battery · photo-assisted · MnO2@Co3S4-Ni3S2 · dual-interface junction · photocorrosion</description>
-<category>zinc-air battery</category>
-<category>photo-assisted</category>
-<category>MnO2@Co3S4-Ni3S2</category>
-<category>dual-interface junction</category>
-<category>photocorrosion</category>
-</item>
-<item>
-<title>Thickness-controlled in-situ growth of a redox-active conjugated microporous polymer on multiwalled carbon nanotubes for high-energy aqueous supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.125997</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125997</guid>
-<pubDate>Tue, 01 Dec 2026 05:02:08 GMT</pubDate>
-<description>این مقاله رشد درجای پلیمر میکروحفره مزدوج فعال ردوکس با ضخامت کنترل‌شده روی MWCNT را برای ابرخازن آبی پرانرژی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 conjugated microporous polymer · aqueous supercapacitor · MWCNT · in-situ growth · redox-active</description>
-<category>conjugated microporous polymer</category>
-<category>aqueous supercapacitor</category>
-<category>MWCNT</category>
-<category>in-situ growth</category>
-<category>redox-active</category>
-</item>
-<item>
-<title>NiO/Ni-MOF/MWCNT/polypyrrole hybrid composite material for symmetric supercapacitor</title>
-<link>https://doi.org/10.1016/j.est.2026.126024</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126024</guid>
-<pubDate>Tue, 01 Dec 2026 05:02:02 GMT</pubDate>
-<description>این مقاله کامپوزیت هیبریدی NiO/Ni-MOF/MWCNT/polypyrrole را ساخته و عملکرد آن را به‌عنوان ماده الکترودی ابرخازن متقارن ارزیابی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 NiO/Ni-MOF · polypyrrole composite · MWCNT · symmetric supercapacitor · hybrid electrode</description>
-<category>NiO/Ni-MOF</category>
-<category>polypyrrole composite</category>
-<category>MWCNT</category>
-<category>symmetric supercapacitor</category>
-<category>hybrid electrode</category>
 </item>
 </channel>
 </rss>
