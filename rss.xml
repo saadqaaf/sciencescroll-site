@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 19:03:33 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 20:01:23 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Data-driven thermal and mechanical modeling of defective covalent organic frameworks</title>
+<link>https://doi.org/10.1038/s41524-026-02395-1</link>
+<guid isPermaLink="false">10.1038/s41524-026-02395-1</guid>
+<pubDate>Wed, 02 Dec 2026 20:01:20 GMT</pubDate>
+<description>مدل‌های QCOF به‌عنوان پتانسیل بین‌اتمی یادگیری ماشین برای COFهای معیوب توسعه یافت و رسانایی گرمایی CTF-1 را نسبت به COF-LZU1 حساس‌تر به نقص ساختاری نشان داد.&lt;br&gt;npj Computational Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 covalent organic framework · machine learning interatomic potential · thermal conductivity · defects · molecular dynamics</description>
+<category>covalent organic framework</category>
+<category>machine learning interatomic potential</category>
+<category>thermal conductivity</category>
+<category>defects</category>
+<category>molecular dynamics</category>
+</item>
+<item>
+<title>Functional Cell‐Type Identification in Neuronal Networks Using High‐Density Microelectrode Arrays</title>
+<link>https://doi.org/10.1002/advs.78280</link>
+<guid isPermaLink="false">10.1002/advs.78280</guid>
+<pubDate>Wed, 02 Dec 2026 20:01:16 GMT</pubDate>
+<description>با آرایه‌های میکروالکترود پرچگالی و طبقه‌بندی مبتنی بر شکل موج و دینامیک تخلیه، شناسایی بدون برچسب نورون‌های تحریکی و مهاری در شبکه‌های عصبی انجام شد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 microelectrode array · neuronal cell type · electrophysiology · machine learning classifier · hiPSC neurons</description>
+<category>microelectrode array</category>
+<category>neuronal cell type</category>
+<category>electrophysiology</category>
+<category>machine learning classifier</category>
+<category>hiPSC neurons</category>
+</item>
+<item>
+<title>Self‐Adhesive Electrode Arrays Fabricated via Electric‐Field‐Assisted Growth for Human–Machine Interfaces</title>
+<link>https://doi.org/10.1002/advs.78690</link>
+<guid isPermaLink="false">10.1002/advs.78690</guid>
+<pubDate>Wed, 02 Dec 2026 20:01:13 GMT</pubDate>
+<description>آرایه الکترود چسبنده با شبکه رسانای ناهمسانگرد برای رابط انسان-ماشین ساخته شد که با سیگنال EMG دقت تشخیص ژست ۹۷.۸۷٪ و کنترل زمان‌واقعی پروتز دست را ممکن کرد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 self-adhesive electrode · electromyography · human-machine interface · anisotropic conductive network · gesture recognition</description>
+<category>self-adhesive electrode</category>
+<category>electromyography</category>
+<category>human-machine interface</category>
+<category>anisotropic conductive network</category>
+<category>gesture recognition</category>
+</item>
 <item>
 <title>Large photo-induced valley Hall conductivity in twisted double bilayer graphene</title>
 <link>https://doi.org/10.1038/s41467-026-79352-5</link>
@@ -1170,42 +1206,6 @@
 <category>extracellular vesicles</category>
 <category>digital holography</category>
 <category>label-free biosensing</category>
-</item>
-<item>
-<title>City-level CO2 emission inventories in China over 1997–2023</title>
-<link>https://doi.org/10.1038/s41893-026-02000-9</link>
-<guid isPermaLink="false">10.1038/s41893-026-02000-9</guid>
-<pubDate>Wed, 02 Dec 2026 15:01:44 GMT</pubDate>
-<description>این مقاله با روشی ترکیبی مبتنی بر IPCC و یادگیری ماشین، موجودی دقیق انتشار CO2 را برای ۳۲۵ شهر چین طی ۱۹۹۷ تا ۲۰۲۳ در سطح ۴۷ بخش و ۲۶ حامل انرژی ارائه می‌دهد.&lt;br&gt;Nature Sustainability | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 CO2 emission inventory · city-level China · machine learning · hybrid accounting · decarbonization policy</description>
-<category>CO2 emission inventory</category>
-<category>city-level China</category>
-<category>machine learning</category>
-<category>hybrid accounting</category>
-<category>decarbonization policy</category>
-</item>
-<item>
-<title>A self-supervised foundation model for robust and generalizable representation learning in STED microscopy</title>
-<link>https://doi.org/10.1038/s41592-026-03358-6</link>
-<guid isPermaLink="false">10.1038/s41592-026-03358-6</guid>
-<pubDate>Wed, 02 Dec 2026 14:01:58 GMT</pubDate>
-<description>یک مدل بنیادی خودنظارتی برای یادگیری بازنمایی مقاوم و قابل تعمیم در میکروسکوپی STED معرفی می‌شود.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 self-supervised learning · foundation model · STED microscopy · representation learning · image denoising</description>
-<category>self-supervised learning</category>
-<category>foundation model</category>
-<category>STED microscopy</category>
-<category>representation learning</category>
-<category>image denoising</category>
-</item>
-<item>
-<title>A foundation model with applications in super-resolution STED microscopy</title>
-<link>https://doi.org/10.1038/s41592-026-03357-7</link>
-<guid isPermaLink="false">10.1038/s41592-026-03357-7</guid>
-<pubDate>Wed, 02 Dec 2026 14:01:55 GMT</pubDate>
-<description>یک مدل بنیادی برای کاربردهای میکروسکوپی STED با وضوح فوق‌بالا ارائه می‌شود که کیفیت تصویربرداری را بهبود می‌دهد.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 foundation model · STED microscopy · super-resolution imaging · deep learning · image restoration</description>
-<category>foundation model</category>
-<category>STED microscopy</category>
-<category>super-resolution imaging</category>
-<category>deep learning</category>
-<category>image restoration</category>
 </item>
 </channel>
 </rss>
