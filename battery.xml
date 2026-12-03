@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 09:02:20 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 10:01:59 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Vertical Zwitterionic Hydrogel Modulates Hydrogen Bond Network to Alleviate Concentration Polarization for High-Rate Zn–I2 Batteries</title>
+<link>https://doi.org/10.1007/s40820-026-02261-1</link>
+<guid isPermaLink="false">10.1007/s40820-026-02261-1</guid>
+<pubDate>Thu, 03 Dec 2026 10:01:57 GMT</pubDate>
+<description>هیدروژل زوئیتریونی عمودی بر پایه CMC و L-Serine با تسهیل انتقال یون و کاهش قطبش غلظتی، پایداری چرخه‌ای بالای باتری آبی Zn-I2 را در نرخ بالا بهبود می‌دهد.&lt;br&gt;Nano-Micro Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a vertically oriented zwitterionic hydrogel (carboxymethylcellulose/L-serine) that disrupts hydrogen bonds and enables fast ion transport, suppressing concentration polarization and promoting uniform Zn desolvation/deposition. Significance: 39.8 mS cm⁻¹ conductivity, 700 h stable Zn plating at 80% DOD, and 85.1% retention over 4000 cycles at 4 A g⁻¹, advancing high-rate aqueous Zn–I₂ batteries.&lt;br&gt;🏷 Zn-I2 battery · zwitterionic hydrogel · concentration polarization · hydrogen bond network · zinc anode</description>
+<category>Zn-I2 battery</category>
+<category>zwitterionic hydrogel</category>
+<category>concentration polarization</category>
+<category>hydrogen bond network</category>
+<category>zinc anode</category>
+</item>
 <item>
 <title>Dual additive synergistic electrolyte achieves ultra-low self-discharge and interface stability in high-temperature lithium/fluorinated carbon batteries</title>
 <link>https://doi.org/10.1039/d6ta08745k</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-
 <category>electrode architecture</category>
 <category>electrolyte effect</category>
 <category>fabrication strategy</category>
-</item>
-<item>
-<title>Design of bipolar plates embedded with micro-magnets to assist in improving performance of vanadium redox flow batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126078</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126078</guid>
-<pubDate>Tue, 01 Dec 2026 15:02:57 GMT</pubDate>
-<description>صفحات دوقطبی دارای میکروآهنربا برای بهبود عملکرد باتری جریان اکسایش-کاهش وانادیوم طراحی و ارزیابی شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 vanadium redox flow battery · bipolar plate · micro-magnets · flow field design · cell performance</description>
-<category>vanadium redox flow battery</category>
-<category>bipolar plate</category>
-<category>micro-magnets</category>
-<category>flow field design</category>
-<category>cell performance</category>
 </item>
 </channel>
 </rss>
