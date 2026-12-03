@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 11:02:18 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 12:01:53 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Structural engineering of monolayer to multilayer MXenes for electrochemical energy and electronics toward real-world applications</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218843</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218843</guid>
+<pubDate>Thu, 03 Dec 2026 12:01:47 GMT</pubDate>
+<description>این مرور به مهندسی ساختار MXene از تک‌لایه تا چندلایه برای کاربردهای الکتروشیمیایی انرژی و الکترونیک می‌پردازد.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 MXene · multilayer MXene · electrochemical energy storage · electronics · structural engineering</description>
+<category>MXene</category>
+<category>multilayer MXene</category>
+<category>electrochemical energy storage</category>
+<category>electronics</category>
+<category>structural engineering</category>
+</item>
 <item>
 <title>Heterointerfacial Lewis Acid–Base Site Pairs Mediate Cascaded Conversion for High‐Performance Vanadium Redox Flow Batteries</title>
 <link>https://doi.org/10.1002/adma.75972</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-
 <category>energy storage</category>
 <category>electrode material</category>
 <category>in-situ growth</category>
-</item>
-<item>
-<title>Frequency-secured multi-timescale energy management for hydrogen-electricity integrated Antarctic microgrids with hybrid energy storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126051</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126051</guid>
-<pubDate>Tue, 01 Dec 2026 15:03:22 GMT</pubDate>
-<description>مدیریت انرژی چندمقیاسی با تضمین فرکانس برای ریزشبکه‌های قطبی هیدروژن-برق با ذخیره‌سازی هیبریدی طراحی شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Antarctic microgrid · hydrogen storage · hybrid energy storage · frequency security · energy management</description>
-<category>Antarctic microgrid</category>
-<category>hydrogen storage</category>
-<category>hybrid energy storage</category>
-<category>frequency security</category>
-<category>energy management</category>
 </item>
 </channel>
 </rss>
