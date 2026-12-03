@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 10:01:59 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 11:02:18 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Heterointerfacial Lewis Acid–Base Site Pairs Mediate Cascaded Conversion for High‐Performance Vanadium Redox Flow Batteries</title>
+<link>https://doi.org/10.1002/adma.75972</link>
+<guid isPermaLink="false">10.1002/adma.75972</guid>
+<pubDate>Thu, 03 Dec 2026 11:02:10 GMT</pubDate>
+<description>جفت‌های جایگاه اسید-باز لوئیس در هتروساختار Bi-MnO مسیر واکنش آبشاری را برای زوج V3+/V2+ تسهیل کرده و چگالی توان و پایداری باتری جریان ردوکس وانادیوم را افزایش می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in Bi-MnO heterostructures with tuned Lewis acid–base site pairs enabling a cascaded pathway for vanadium redox: Mnδ+ sites adsorb and dehydrate intermediates while Biδ− sites promote charge transfer. This synergistic activation–transport design yields ultrahigh power density (1429.78 mW cm−2) and 6000-cycle stability, offering a new Lewis acid–base strategy for commercializing vanadium redox flow batteries.&lt;br&gt;🏷 vanadium redox flow battery · Lewis acid-base pairs · Bi-MnO heterostructure · cascaded conversion · negative electrode kinetics</description>
+<category>vanadium redox flow battery</category>
+<category>Lewis acid-base pairs</category>
+<category>Bi-MnO heterostructure</category>
+<category>cascaded conversion</category>
+<category>negative electrode kinetics</category>
+</item>
+<item>
+<title>In Situ Formed Catalytic Sites Enable the Self‐Renewing and Durable Sulfur Redox Interface</title>
+<link>https://doi.org/10.1002/adma.75967</link>
+<guid isPermaLink="false">10.1002/adma.75967</guid>
+<pubDate>Thu, 03 Dec 2026 11:01:49 GMT</pubDate>
+<description>افزودنی SnSO4 با Li2S واکنش داده و کاتالیزور SnS را درجا تشکیل می‌دهد و با نوسازی خودبه‌خودی سطح، پایداری چرخه و ظرفیت باتری Li-S را بهبود می‌بخشد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a SnSO₄ additive that reacts with Li₂S to form SnS catalyst in situ, creating a self-renewing catalytic interface that resists Li₂S passivation. This, combined with promoted 3D Li₂S deposition, enables 0.044% per-cycle decay over 800 cycles and 643 mAh g⁻¹ at 7.4 mg cm⁻², offering a design strategy for durable, passivation-resistant Li-S batteries.&lt;br&gt;🏷 lithium-sulfur battery · SnSO4 additive · in situ catalyst · Li2S passivation · self-renewing interface</description>
+<category>lithium-sulfur battery</category>
+<category>SnSO4 additive</category>
+<category>in situ catalyst</category>
+<category>Li2S passivation</category>
+<category>self-renewing interface</category>
+</item>
+<item>
+<title>Oxygen-tunnel vertical channels enable programmed dense zinc deposition for stable aqueous batteries</title>
+<link>https://doi.org/10.1039/d6ee07330a</link>
+<guid isPermaLink="false">10.1039/d6ee07330a</guid>
+<pubDate>Thu, 03 Dec 2026 11:01:38 GMT</pubDate>
+<description>کانال‌های عمودی تونل اکسیژن برای رسوب‌دهی متراکم و برنامه‌ریزی‌شده روی در باتری‌های آبی روی، بازدهی استفاده از مواد و برگشت‌پذیری آبکاری/جدایش روی را بهبود می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in oxygen-tunnel vertical channels that program dense zinc deposition, suppressing dendrites and side reactions. This enables highly reversible plating/stripping, boosting material-utilization efficiency and cycling stability. The approach offers a scalable design strategy for stable, sustainable aqueous zinc-ion batteries.&lt;br&gt;🏷 aqueous zinc battery · zinc deposition · oxygen tunnel · vertical channels · dendrite suppression</description>
+<category>aqueous zinc battery</category>
+<category>zinc deposition</category>
+<category>oxygen tunnel</category>
+<category>vertical channels</category>
+<category>dendrite suppression</category>
+</item>
 <item>
 <title>Vertical Zwitterionic Hydrogel Modulates Hydrogen Bond Network to Alleviate Concentration Polarization for High-Rate Zn–I2 Batteries</title>
 <link>https://doi.org/10.1007/s40820-026-02261-1</link>
@@ -1172,42 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-
 <category>hybrid energy storage</category>
 <category>frequency security</category>
 <category>energy management</category>
-</item>
-<item>
-<title>Regulating ion-dipole interactions enables moderate solvation structure for high-voltage lithium metal batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126026</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126026</guid>
-<pubDate>Tue, 01 Dec 2026 15:03:14 GMT</pubDate>
-<description>تنظیم برهم‌کنش یون-دوقطبی ساختار حل‌شوندگی متعادل را برای باتری‌های لیتیوم-فلزی ولتاژ بالا ممکن می‌سازد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium metal battery · solvation structure · ion-dipole interaction · high voltage · electrolyte design</description>
-<category>lithium metal battery</category>
-<category>solvation structure</category>
-<category>ion-dipole interaction</category>
-<category>high voltage</category>
-<category>electrolyte design</category>
-</item>
-<item>
-<title>High-speed permanent magnet machines in flywheel energy storage systems: Design challenges and surrogate model-based optimization</title>
-<link>https://doi.org/10.1016/j.est.2026.125431</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125431</guid>
-<pubDate>Tue, 01 Dec 2026 15:03:06 GMT</pubDate>
-<description>چالش‌های طراحی ماشین‌های مغناطیس دائم پرسرعت در ذخیره‌سازی انرژی چرخ‌طیار و بهینه‌سازی مبتنی بر مدل جانشین بررسی شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 flywheel energy storage · permanent magnet machine · surrogate model · design optimization · high-speed rotor</description>
-<category>flywheel energy storage</category>
-<category>permanent magnet machine</category>
-<category>surrogate model</category>
-<category>design optimization</category>
-<category>high-speed rotor</category>
-</item>
-<item>
-<title>Engineering MXene-carbon-based supercapacitors: Electrode fabrication strategies, architectures, and electrolyte effects</title>
-<link>https://doi.org/10.1016/j.est.2026.125625</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125625</guid>
-<pubDate>Tue, 01 Dec 2026 15:03:02 GMT</pubDate>
-<description>این مرور راهبردهای ساخت الکترود، معماری‌ها و اثر الکترولیت را در ابرخازن‌های مبتنی بر MXene و کربن بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 MXene · supercapacitor · electrode architecture · electrolyte effect · fabrication strategy</description>
-<category>MXene</category>
-<category>supercapacitor</category>
-<category>electrode architecture</category>
-<category>electrolyte effect</category>
-<category>fabrication strategy</category>
 </item>
 </channel>
 </rss>
