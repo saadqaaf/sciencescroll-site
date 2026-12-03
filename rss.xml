@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:01:15 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 01:01:37 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Beyond single metrics: Toward multidimensional mobility in wearable robotics</title>
+<link>https://doi.org/10.1126/scirobotics.aeh6743</link>
+<guid isPermaLink="false">10.1126/scirobotics.aeh6743</guid>
+<pubDate>Thu, 03 Dec 2026 01:01:27 GMT</pubDate>
+<description>این مقاله پیشنهاد می‌کند بهینه‌سازی human-in-the-loop در رباتیک پوشیدنی از معیار تک‌بعدی هزینه متابولیک فراتر رفته و ابعاد پایداری، چابکی، سازگاری و تجربه کاربر را در نظر بگیرد.&lt;br&gt;Science Robotics | 💭 Perspective&lt;br&gt;🏷 wearable robotics · human-in-the-loop optimization · multiobjective optimization · mobility · exoskeleton</description>
+<category>wearable robotics</category>
+<category>human-in-the-loop optimization</category>
+<category>multiobjective optimization</category>
+<category>mobility</category>
+<category>exoskeleton</category>
+</item>
+<item>
+<title>Toward psychologically grounded validation of social robotics</title>
+<link>https://doi.org/10.1126/scirobotics.aeg9199</link>
+<guid isPermaLink="false">10.1126/scirobotics.aeg9199</guid>
+<pubDate>Thu, 03 Dec 2026 01:01:24 GMT</pubDate>
+<description>این مقاله چارچوب Minimum Viable Validation را معرفی می‌کند تا ادعاهای مربوط به ادراک و پاسخ اجتماعی انسان در رباتیک اجتماعی با شواهد روان‌شناختی معتبر ارزیابی شوند.&lt;br&gt;Science Robotics | 💭 Perspective&lt;br&gt;🏷 social robotics · human-centered validation · psychological evidence · Minimum Viable Validation · social perception</description>
+<category>social robotics</category>
+<category>human-centered validation</category>
+<category>psychological evidence</category>
+<category>Minimum Viable Validation</category>
+<category>social perception</category>
+</item>
+<item>
+<title>Evolving grand challenges of robotics</title>
+<link>https://doi.org/10.1126/scirobotics.aej7050</link>
+<guid isPermaLink="false">10.1126/scirobotics.aej7050</guid>
+<pubDate>Thu, 03 Dec 2026 01:01:20 GMT</pubDate>
+<description>این مقاله به مناسبت ده‌سالگی Science Robotics ده چالش بزرگ و روندهای نوظهور رباتیک را برای دهه‌های آینده بازتعریف و بررسی می‌کند.&lt;br&gt;Science Robotics | 💭 Perspective&lt;br&gt;🏷 robotics challenges · embodied intelligence · swarm robotics · human-robot symbiosis · robot ethics</description>
+<category>robotics challenges</category>
+<category>embodied intelligence</category>
+<category>swarm robotics</category>
+<category>human-robot symbiosis</category>
+<category>robot ethics</category>
+</item>
+<item>
+<title>Textiles: From Twisted Yarn to Topology and Mechanics</title>
+<link>https://doi.org/10.1146/annurev-conmatphys-031124-102849</link>
+<guid isPermaLink="false">10.1146/annurev-conmatphys-031124-102849</guid>
+<pubDate>Thu, 03 Dec 2026 01:01:17 GMT</pubDate>
+<description>این مرور به تقارن، توپولوژی و مکانیک پارچه‌های بافته و کشباف می‌پردازد و نشان می‌دهد این مواد متامتریال مکانیکی، گوشه‌ای کم‌کاویده از ماده چگال هستند.&lt;br&gt;Annual Review of Condensed Matter Physics | ⭐ Review&lt;br&gt;🏷 textile mechanics · twisted yarn · woven fabric · topology · mechanical metamaterial</description>
+<category>textile mechanics</category>
+<category>twisted yarn</category>
+<category>woven fabric</category>
+<category>topology</category>
+<category>mechanical metamaterial</category>
+</item>
+<item>
+<title>Catholyte H2 Crossover as a Predictor for Degradation in CO2 Electrolyzers</title>
+<link>https://doi.org/10.1039/d6ee06559g</link>
+<guid isPermaLink="false">10.1039/d6ee06559g</guid>
+<pubDate>Thu, 03 Dec 2026 01:01:14 GMT</pubDate>
+<description>این مقاله نشان می‌دهد که عبور H2 از کاتولیت می‌تواند به‌عنوان شاخصی برای پیش‌بینی تخریب و افت کارایی الکترولایزرهای CO2 دما-پایین به کار رود.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 CO2 electrolyzer · catholyte crossover · GDE degradation · durability · salt distribution</description>
+<category>CO2 electrolyzer</category>
+<category>catholyte crossover</category>
+<category>GDE degradation</category>
+<category>durability</category>
+<category>salt distribution</category>
+</item>
 <item>
 <title>‘We are very scared right now’ — super El Niño linked to mass animal die-offs</title>
 <link>https://doi.org/10.1038/d41586-026-03917-z</link>
@@ -1146,66 +1206,6 @@
 <category>entropy engineering</category>
 <category>radio frequency</category>
 <category>plasma frequency</category>
-</item>
-<item>
-<title>Steric Spacing Triggers a Brittle‐to‐Ductile Transition in a Polymer Binder for Highly Reversible Silicon/Carbon Anode</title>
-<link>https://doi.org/10.1002/adfm.80024</link>
-<guid isPermaLink="false">10.1002/adfm.80024</guid>
-<pubDate>Wed, 02 Dec 2026 18:04:04 GMT</pubDate>
-<description>بایندر کوپلیمری P(VC-AA) با فاصله‌گذاری استریکی از حالت ترد به شکل‌پذیر تبدیل شده و آند Si/C را با بازده اولیه ۹۱٫۴۵٪ و حفظ ظرفیت ۸۴٫۲٪ پس از ۵۰۰ چرخه ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using rigid vinylene carbonate units to create steric spacing in a P(VC-AA) copolymer binder, boosting free volume and lowering glass transition temperature. This yields a ductile-yet-strong binder (455% elongation) that also forms a flexible polycarbonate-rich SEI. Significance: Si/C anodes achieve 91.45% ICE, 84.2% retention over 500 cycles, and 347.8 Wh/kg pouch cells, enabling durable silicon-based batteries.&lt;br&gt;🏷 silicon anode · polymer binder · solid electrolyte interphase · ductile binder · pouch cell</description>
-<category>silicon anode</category>
-<category>polymer binder</category>
-<category>solid electrolyte interphase</category>
-<category>ductile binder</category>
-<category>pouch cell</category>
-</item>
-<item>
-<title>D‐Band Center‐Regulated Alloy/Single‐Atom Nanozyme‐Integrated Drug‐ Derived Hydrogels for Combating Multidrug‐Resistant Bacterial Corneal Ulcers</title>
-<link>https://doi.org/10.1002/adfm.79991</link>
-<guid isPermaLink="false">10.1002/adfm.79991</guid>
-<pubDate>Wed, 02 Dec 2026 18:03:58 GMT</pubDate>
-<description>هیدروژل نانوزیم AuPd-Fe با تنظیم مرکز نوار d فعالیت کاتالیزوری را افزایش داده و بیش از ۹۹٪ باکتری MDR-PA و MRSA را از بین می‌برد و بهبود قرنیه بیش از ۹۴٪ را نشان می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 single-atom nanozyme · AuPd alloy · antibacterial hydrogel · corneal ulcer · d-band center</description>
-<category>single-atom nanozyme</category>
-<category>AuPd alloy</category>
-<category>antibacterial hydrogel</category>
-<category>corneal ulcer</category>
-<category>d-band center</category>
-</item>
-<item>
-<title>Self‐Aligned Twin MoS 2 Memtransistor Crossbar Arrays for Hardware‐Efficient Neural Network Adaptation</title>
-<link>https://doi.org/10.1002/adfm.79969</link>
-<guid isPermaLink="false">10.1002/adfm.79969</guid>
-<pubDate>Wed, 02 Dec 2026 18:03:54 GMT</pubDate>
-<description>آرایه کراس‌بار از جفت ممریستور MoS2 خودهم‌تراز برای آموزش روی‌تراشه ساخته شد که افت دقت را با ۴۰ برابر به‌روزرسانی پارامتر کمتر نسبت به روش‌های دیجیتال جبران می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 MoS2 memtransistor · crossbar array · neuromorphic computing · on-chip training · twin transistors</description>
-<category>MoS2 memtransistor</category>
-<category>crossbar array</category>
-<category>neuromorphic computing</category>
-<category>on-chip training</category>
-<category>twin transistors</category>
-</item>
-<item>
-<title>Selective Amplification of Anisotropic Photoresponse and Optoelectronic Synaptic Plasticity in a‐TiO 2 /ReS 2 Heterostructures</title>
-<link>https://doi.org/10.1002/adfm.80041</link>
-<guid isPermaLink="false">10.1002/adfm.80041</guid>
-<pubDate>Wed, 02 Dec 2026 18:03:50 GMT</pubDate>
-<description>لایه a-TiO2 روی ReS2 ناهمسانگردی فتورسپانس و انعطاف‌پذیری سیناپسی را تقویت می‌کند و نسبت ناهمسانگردی جریان نوری را از ۱٫۱ به ۱٫۷ می‌رساند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 ReS2 · amorphous TiO2 · anisotropic photoresponse · synaptic plasticity · heterostructure</description>
-<category>ReS2</category>
-<category>amorphous TiO2</category>
-<category>anisotropic photoresponse</category>
-<category>synaptic plasticity</category>
-<category>heterostructure</category>
-</item>
-<item>
-<title>Anion‐Philic, Solvent‐Phobic Conducting Polymer Interlayer Directing Anion‐Derived Solid Electrolyte Interphase Evolution for High‐Areal‐Capacity Silicon Anodes</title>
-<link>https://doi.org/10.1002/adfm.80090</link>
-<guid isPermaLink="false">10.1002/adfm.80090</guid>
-<pubDate>Wed, 02 Dec 2026 18:03:47 GMT</pubDate>
-<description>لایه پلیمر رسانای دوپ‌شده با HTFSI روی آند Si تشکیل SEI غنی از LiF را هدایت کرده و ظرفیت سطحی ۱۱٫۱۵ mAh cm−2 با حفظ ۹۶٫۵٪ ظرفیت پس از ۳۵۰ چرخه را ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an anion-philic, solvent-phobic HTFSI-doped polyaniline interlayer that preferentially interacts with electrolyte anions while suppressing solvent decomposition, directing compact LiF-rich SEI formation. This integrates regulated electrolyte reactivity with efficient charge transport, enabling ultrahigh areal capacity (11.15 mAh cm⁻²), fast rate performance, and stable cycling of high-areal-capacity silicon anodes, advancing practical high-energy batteries.&lt;br&gt;🏷 silicon anode · conducting polymer interlayer · solid electrolyte interphase · PANI · areal capacity</description>
-<category>silicon anode</category>
-<category>conducting polymer interlayer</category>
-<category>solid electrolyte interphase</category>
-<category>PANI</category>
-<category>areal capacity</category>
 </item>
 </channel>
 </rss>
