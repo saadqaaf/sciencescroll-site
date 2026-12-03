@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 04:01:23 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 05:01:08 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>From material reactions to fire hazards: multilevel and multi-boundary thermal runaway pathways of NFPP/HC sodium-ion batteries</title>
+<link>https://doi.org/10.1016/j.etran.2026.100661</link>
+<guid isPermaLink="false">10.1016/j.etran.2026.100661</guid>
+<pubDate>Thu, 03 Dec 2026 05:01:06 GMT</pubDate>
+<description>این مقاله مسیرهای چندسطحی و چندمرزی فرار حرارتی باتری یون‌سدیم NFPP/HC را از واکنش‌های مواد تا خطر آتش‌سوزی بررسی می‌کند.&lt;br&gt;eTransportation | 🔬 Research Article&lt;br&gt;🏷 sodium-ion battery · thermal runaway · NFPP cathode · hard carbon anode · fire hazard</description>
+<category>sodium-ion battery</category>
+<category>thermal runaway</category>
+<category>NFPP cathode</category>
+<category>hard carbon anode</category>
+<category>fire hazard</category>
+</item>
 <item>
 <title>Hidden phase boundary reveals multicomponent superconductivity in UTe2</title>
 <link>https://doi.org/10.1038/s41567-026-03517-8</link>
@@ -1194,18 +1206,6 @@
 <category>soft actuation</category>
 <category>embedded sensing</category>
 <category>closed-loop control</category>
-</item>
-<item>
-<title>Erythrocytes as programmable cellular materials</title>
-<link>https://doi.org/10.1016/j.matt.2026.103099</link>
-<guid isPermaLink="false">10.1016/j.matt.2026.103099</guid>
-<pubDate>Wed, 02 Dec 2026 19:01:51 GMT</pubDate>
-<description>مقاله گلبول‌های قرمز را به‌عنوان مواد سلولی قابل برنامه‌ریزی معرفی می‌کند و امکان مهندسی آن‌ها برای کاربردهای زیست‌پزشکی را بررسی می‌نماید.&lt;br&gt;Matter | 🔬 Research Article&lt;br&gt;🏷 erythrocytes · cellular materials · programmable cells · red blood cells · bioengineering</description>
-<category>erythrocytes</category>
-<category>cellular materials</category>
-<category>programmable cells</category>
-<category>red blood cells</category>
-<category>bioengineering</category>
 </item>
 </channel>
 </rss>
