@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 07:01:33 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 08:01:37 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Synergistic Grain Boundary/Interphase Engineering for High-Mass-Loading and Dendrite-Resistant All-Solid-State Lithium-Metal Batteries</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c05012</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c05012</guid>
+<pubDate>Thu, 03 Dec 2026 08:01:27 GMT</pubDate>
+<description>مهندسی هم‌زمان مرز دانه و فاز میانی در Li6PS5Cl رسانایی یونی 12.3 mS cm–1 و مقاومت در برابر نفوذ لیتیوم را فراهم کرده و باتری تمام‌جامد Li-metal با بارگذاری بالا را ممکن می‌سازد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in synergistic grain boundary/interphase engineering that creates Li3SmCl6-rich conductive bridges in Li6PS5Cl, boosting ionic conductivity to 12.3 mS cm–1 while suppressing dendrites. Significance: 6000 h symmetric cycling, 1000-cycle full cells at 1 C, and 10.1 mAh cm–2 at 52 mg cm–2 loading, advancing practical high-mass-loading all-solid-state lithium-metal batteries.&lt;br&gt;🏷 solid-state battery · Li6PS5Cl electrolyte · grain boundary engineering · lithium dendrite · high mass loading</description>
+<category>solid-state battery</category>
+<category>Li6PS5Cl electrolyte</category>
+<category>grain boundary engineering</category>
+<category>lithium dendrite</category>
+<category>high mass loading</category>
+</item>
 <item>
 <title>Lattice‐Oxygen‐Regulated Dual‐Conductive Coating Layer for 4.5 V Ni‐Rich Cathodes toward Sulfide‐Based All‐Solid‐State Batteries</title>
 <link>https://doi.org/10.1002/smll.76983</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-
 <category>battery technology</category>
 <category>energy storage</category>
 <category>global society</category>
-</item>
-<item>
-<title>Surface engineering of Na4MnV(PO4)3 cathode material via TiO2 coating for enhanced kinetics and stability in sodium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126025</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126025</guid>
-<pubDate>Tue, 01 Dec 2026 15:02:28 GMT</pubDate>
-<description>پوشش TiO2 روی کاتد Na4MnV(PO4)3 سینتیک و پایداری آن را در باتری‌های سدیم-یون از طریق مهندسی سطح بهبود می‌بخشد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Na4MnV(PO4)3 · TiO2 coating · sodium-ion battery · cathode material · surface engineering</description>
-<category>Na4MnV(PO4)3</category>
-<category>TiO2 coating</category>
-<category>sodium-ion battery</category>
-<category>cathode material</category>
-<category>surface engineering</category>
 </item>
 </channel>
 </rss>
