@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 15:06:34 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 16:03:19 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Chemical Softness‐Directed Interfacial Orbital Coupling Enables Rapid Zn 2+ Desolvation for High‐Rate Zinc Metal Anodes</title>
+<link>https://doi.org/10.1002/advs.79079</link>
+<guid isPermaLink="false">10.1002/advs.79079</guid>
+<pubDate>Thu, 03 Dec 2026 16:02:31 GMT</pubDate>
+<description>هم‌جوشی مداری هدایت‌شده با نرمی شیمیایی در SEI غنی از Te، دسولواتاسیون Zn2+ را تسریع کرده و آند روی با نرخ بالا را پایدار می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Machine-learning identifies chemical softness (HSAB) as the key descriptor governing Zn²⁺ desolvation at SEIs. Soft anions enable interfacial orbital coupling that accelerates water detachment. Te-rich SEIs minimize desolvation energy, enabling 2200 h cycling at 50 mA cm⁻² and stable Zn//V₂O₅ pouch cells, establishing a rational design principle for high-rate zinc anodes.&lt;br&gt;🏷 zinc metal anode · desolvation · solid-electrolyte interphase · HSAB · orbital coupling</description>
+<category>zinc metal anode</category>
+<category>desolvation</category>
+<category>solid-electrolyte interphase</category>
+<category>HSAB</category>
+<category>orbital coupling</category>
+</item>
+<item>
+<title>Chemomechanically Coupled MOF Interphase for Stabilizing Zn Anodes in Aqueous Zinc Ion Batteries</title>
+<link>https://doi.org/10.1002/advs.79103</link>
+<guid isPermaLink="false">10.1002/advs.79103</guid>
+<pubDate>Thu, 03 Dec 2026 16:01:43 GMT</pubDate>
+<description>این کار یک لایه میانی MOF آمورف با گروه‌های سولفامیک اسید برای آند Zn می‌سازد که تنش مکانیکی را تحمل کرده و پایداری و بازدهی باتری آبی Zn-ion را بهبود می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a chemomechanically coupled amorphous MOF interphase: a disordered framework absorbs mechanical strain while grafted sulfamic acid groups maintain Zn2+ coordination, overcoming the rigidity–coordination trade-off of crystalline MOFs. This enables conformal contact, lower desolvation barriers, and stable cycling (3600 h Zn||Zn; 89.05% retention after 1000 cycles), offering a design strategy for practical aqueous zinc-ion batteries.&lt;br&gt;🏷 aqueous zinc-ion battery · MOF interphase · Zn anode · desolvation · amorphous framework</description>
+<category>aqueous zinc-ion battery</category>
+<category>MOF interphase</category>
+<category>Zn anode</category>
+<category>desolvation</category>
+<category>amorphous framework</category>
+</item>
 <item>
 <title>Electron cloud redistribution activates fluorinated diluents for interfacial LiF formation in lithium metal batteries</title>
 <link>https://doi.org/10.1038/s41467-026-79966-9</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in dual-
 <category>electronic-ionic coupling</category>
 <category>electrochemical energy storage</category>
 <category>ultrahigh-rate</category>
-</item>
-<item>
-<title>From thermodynamics-kinetics decoupling to digital-driven optimization of superior electrodes in lithium-ion batteries</title>
-<link>https://doi.org/10.1093/nsr/nwag747</link>
-<guid isPermaLink="false">10.1093/nsr/nwag747</guid>
-<pubDate>Tue, 01 Dec 2026 23:01:41 GMT</pubDate>
-<description>این مقاله با جداسازی ترمودینامیک و سینتیک و بهینه‌سازی دیجیتال، ناهمگنی واکنش الکترودهای Li-ion را کاهش داده و عملکرد Si-CVD را بهبود می‌بخشد.&lt;br&gt;National Science Review | 🔬 Research Article&lt;br&gt;💡 The novelty lies in revealing a thermodynamic negative-feedback mechanism that mitigates kinetic heterogeneity via overpotential redistribution, and quantifying thermodynamics- versus kinetics-governed regimes. Significance: a digital-driven multi-objective optimization framework offers universal electrode-design guidance, validated by CVD-Si reducing heterogeneity 39% and pouch cells showing 71.7% higher rate capability and 43.4% better stability.&lt;br&gt;🏷 lithium-ion battery · CVD silicon anode · thermodynamics-kinetics decoupling · reaction heterogeneity · digital optimization</description>
-<category>lithium-ion battery</category>
-<category>CVD silicon anode</category>
-<category>thermodynamics-kinetics decoupling</category>
-<category>reaction heterogeneity</category>
-<category>digital optimization</category>
-</item>
-<item>
-<title>Hydrogen-bonding Network-Guided Homogeneous Polymer-Ionic Solvate Electrolyte Enables Fast Charging Solid-State Lithium Metal Batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105701</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105701</guid>
-<pubDate>Tue, 01 Dec 2026 21:01:19 GMT</pubDate>
-<description>این مقاله الکترولیت جامد پلیمری-یونی همگن مبتنی بر شبکه‌ی پیوند هیدروژنی را برای باتری‌های لیتیوم-فلز حالت جامد با شارژ سریع ارائه می‌دهد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 solid-state electrolyte · polymer-ionic solvate · lithium metal battery · fast charging · hydrogen-bonding network</description>
-<category>solid-state electrolyte</category>
-<category>polymer-ionic solvate</category>
-<category>lithium metal battery</category>
-<category>fast charging</category>
-<category>hydrogen-bonding network</category>
 </item>
 </channel>
 </rss>
