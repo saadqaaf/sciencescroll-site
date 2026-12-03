@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 18:01:56 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 19:02:12 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory</title>
+<link>https://doi.org/10.1038/s41560-026-02168-6</link>
+<guid isPermaLink="false">10.1038/s41560-026-02168-6</guid>
+<pubDate>Thu, 03 Dec 2026 19:02:00 GMT</pubDate>
+<description>این مقاله با نظریه چیدمان ذرات، محدودیت‌های عملکردی الکترودهای کامپوزیتی در باتری‌های تمام‌جامد را تشخیص داده و راهکارهایی برای غلبه بر آن‌ها ارائه می‌کند.&lt;br&gt;Nature Energy | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using particle-packing theory with digital-twin analysis and discrete element simulations to diagnose packing frustration and ionic percolation limits above 90 wt% active material, then designing a trimodal packing architecture. Significance: at 92 wt%, the cathode achieves 10.3 mAh cm−2 areal capacity, reduced polarization, and 80.5% retention after 2,000 cycles, offering a scalable route to high-energy all-solid-state batteries.&lt;br&gt;🏷 all-solid-state battery · composite electrode · particle-packing theory · ionic percolation · electrode microstructure</description>
+<category>all-solid-state battery</category>
+<category>composite electrode</category>
+<category>particle-packing theory</category>
+<category>ionic percolation</category>
+<category>electrode microstructure</category>
+</item>
+<item>
+<title>Polymorphic Evolution of LiTa 2 PO 8 : Effects on Densification and Ionic Conductivity</title>
+<link>https://doi.org/10.1039/d6ta06977k</link>
+<guid isPermaLink="false">10.1039/d6ta06977k</guid>
+<pubDate>Thu, 03 Dec 2026 19:01:36 GMT</pubDate>
+<description>این پژوهش چندشکلی LiTa2PO8 را بررسی کرده و فاز دمای پایین β-LiTa2PO8 را شناسایی می‌کند و اثر آن بر چگالش و رسانایی یونی الکترولیت اکسیدی لیتیمی را روشن می‌سازد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in identifying and structurally elucidating a previously unknown low-temperature β-LiTa₂PO₈ polymorph. Its significance is establishing how this polymorphism affects densification and ionic conductivity, clarifying ceramic processing–property relationships for this promising lithium-ion electrolyte and enabling better optimization of LiTa₂PO₈ solid electrolytes.&lt;br&gt;🏷 LiTa2PO8 electrolyte · polymorphism · ionic conductivity · densification · lithium-ion conductor</description>
+<category>LiTa2PO8 electrolyte</category>
+<category>polymorphism</category>
+<category>ionic conductivity</category>
+<category>densification</category>
+<category>lithium-ion conductor</category>
+</item>
+<item>
+<title>A synergistic solvation strategy for enabling durable aqueous aluminum metal batteries</title>
+<link>https://doi.org/10.1039/d6ta07863j</link>
+<guid isPermaLink="false">10.1039/d6ta07863j</guid>
+<pubDate>Thu, 03 Dec 2026 19:01:22 GMT</pubDate>
+<description>با تنظیم هم‌افزای ACN/BMIMBr، ساختار متراکم [Al(H2O)6]3+ بازسازی شده و با کاهش فعالیت آب و سرکوب H2، باتری آبی آلومینیمی بادوام‌تری فراهم می‌شود.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a synergistic ACN/BMIMBr solvation strategy that reconstructs compact [Al(H2O)6]3+ into loose coordination configurations. This multiscale regulation reduces water activity, suppresses hydrogen evolution, and enables fast Al3+ kinetics, significantly advancing durability and performance of aqueous aluminum metal batteries.&lt;br&gt;🏷 aqueous aluminum battery · solvation structure · ACN/BMIMBr electrolyte · hydrogen evolution suppression · Al3+ kinetics</description>
+<category>aqueous aluminum battery</category>
+<category>solvation structure</category>
+<category>ACN/BMIMBr electrolyte</category>
+<category>hydrogen evolution suppression</category>
+<category>Al3+ kinetics</category>
+</item>
 <item>
 <title>Synergistic modulation of crystallinity and Li+ coordination in poly(ethylene oxide) solid electrolytes using hydrogenated nitrile butadiene rubber and Li6.4La3Zr1.4Ta0.6O12 for durable lithium metal batteries</title>
 <link>https://doi.org/10.1016/j.est.2026.126159</link>
@@ -1171,42 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a lag
 <category>lattice oxygen</category>
 <category>gassing mechanism</category>
 <category>Li-ion battery</category>
-</item>
-<item>
-<title>Nickel-Assisted Subcritical Hydrothermal Regeneration of Spent Graphite Anodes for Sustainable Lithium-Ion Battery Recycling</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122329</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122329</guid>
-<pubDate>Wed, 02 Dec 2026 00:02:47 GMT</pubDate>
-<description>بازتولید هیدروترمال زیربحرانی به کمک نیکل، آندهای گرافیتی مستعمل را برای بازیافت پایدار باتری لیتیوم-یون احیا می‌کند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 spent graphite anode · battery recycling · hydrothermal regeneration · nickel-assisted · lithium-ion battery</description>
-<category>spent graphite anode</category>
-<category>battery recycling</category>
-<category>hydrothermal regeneration</category>
-<category>nickel-assisted</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>Temperature-Dependent Lithium-Ion Transport in Silicon–Graphite Composite Anodes</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122377</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122377</guid>
-<pubDate>Wed, 02 Dec 2026 00:02:38 GMT</pubDate>
-<description>انتقال یون لیتیوم در آندهای کامپوزیتی سیلیکون-گرافیت وابسته به دما بررسی می‌شود.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 silicon-graphite anode · lithium-ion transport · temperature dependence · composite anode · lithium-ion battery</description>
-<category>silicon-graphite anode</category>
-<category>lithium-ion transport</category>
-<category>temperature dependence</category>
-<category>composite anode</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>SILICON DEPOSITION IN THE PORES OF A MICROPOROUS CARBON ENABLES STABLE HIGH-PERFORMANCE SILICON/CARBON ANODES</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122288</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122288</guid>
-<pubDate>Wed, 02 Dec 2026 00:02:32 GMT</pubDate>
-<description>رسوب سیلیکون در حفرات کربن میکروپروس منجر به آندهای Si/C پایدار با عملکرد بالا برای باتری لیتیوم-یون می‌شود.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 silicon-carbon anode · microporous carbon · silicon deposition · lithium-ion battery · cycling stability</description>
-<category>silicon-carbon anode</category>
-<category>microporous carbon</category>
-<category>silicon deposition</category>
-<category>lithium-ion battery</category>
-<category>cycling stability</category>
 </item>
 </channel>
 </rss>
