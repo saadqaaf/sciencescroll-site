@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 03:02:06 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 04:01:23 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Hidden phase boundary reveals multicomponent superconductivity in UTe2</title>
+<link>https://doi.org/10.1038/s41567-026-03517-8</link>
+<guid isPermaLink="false">10.1038/s41567-026-03517-8</guid>
+<pubDate>Thu, 03 Dec 2026 04:01:21 GMT</pubDate>
+<description>این مقاله با آشکارسازی یک مرز فازی پنهان نشان می‌دهد که ابررسانایی UTe2 چندجزئی است و چند فاز ابررسانایی در آن همزیستی دارند.&lt;br&gt;Nature Physics | 🔬 Research Article&lt;br&gt;🏷 UTe2 · multicomponent superconductivity · phase boundary · unconventional superconductor · hidden phase</description>
+<category>UTe2</category>
+<category>multicomponent superconductivity</category>
+<category>phase boundary</category>
+<category>unconventional superconductor</category>
+<category>hidden phase</category>
+</item>
+<item>
+<title>Anomalous diffusion and localization in a disorder-free atomic mixture</title>
+<link>https://doi.org/10.1038/s41567-026-03539-2</link>
+<guid isPermaLink="false">10.1038/s41567-026-03539-2</guid>
+<pubDate>Thu, 03 Dec 2026 04:01:18 GMT</pubDate>
+<description>در مخلوط سرد اتمی بدون بی‌نظمی، مشاهده شد که با افزایش برهم‌کنش و کاهش دما، انتشار نور از حالت عادی به زیرانتشار تغییر کرده و بخشی از گاز موضعی می‌شود.&lt;br&gt;Nature Physics | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 ultracold Fermi mixture · anomalous diffusion · localization · quantum interference · mass-imbalanced gases</description>
+<category>ultracold Fermi mixture</category>
+<category>anomalous diffusion</category>
+<category>localization</category>
+<category>quantum interference</category>
+<category>mass-imbalanced gases</category>
+</item>
 <item>
 <title>Silicon-Based Anodes for All-Solid-State Batteries: From Particle-Size Effects to Multiscale Size Matching</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105695</link>
@@ -1182,30 +1206,6 @@
 <category>programmable cells</category>
 <category>red blood cells</category>
 <category>bioengineering</category>
-</item>
-<item>
-<title>Beyond Coulombic efficiency: Reading the fate of lithium metal batteries in the interphase</title>
-<link>https://doi.org/10.1016/j.matt.2026.103098</link>
-<guid isPermaLink="false">10.1016/j.matt.2026.103098</guid>
-<pubDate>Wed, 02 Dec 2026 19:01:47 GMT</pubDate>
-<description>این مقاله فراتر از بازده کولمبی به بررسی سرنوشت باتری‌های لیتیوم فلزی در فصل مشترک الکترولیت-الکترود می‌پردازد و سازوکارهای تخریب را تحلیل می‌کند.&lt;br&gt;Matter | 💭 Perspective&lt;br&gt;🏷 lithium metal battery · solid electrolyte interphase · Coulombic efficiency · Li deposition · battery degradation</description>
-<category>lithium metal battery</category>
-<category>solid electrolyte interphase</category>
-<category>Coulombic efficiency</category>
-<category>Li deposition</category>
-<category>battery degradation</category>
-</item>
-<item>
-<title>35 challenges in materials science being tackled by PIs under 35(ish) in 2026</title>
-<link>https://doi.org/10.1016/j.matt.2026.103128</link>
-<guid isPermaLink="false">10.1016/j.matt.2026.103128</guid>
-<pubDate>Wed, 02 Dec 2026 19:01:42 GMT</pubDate>
-<description>این مقاله ۳۵ چالش کلیدی علم مواد را که پژوهشگران جوان در سال ۲۰۲۶ با آن روبه‌رو هستند مرور می‌کند و جهت‌گیری‌های آینده این حوزه را ترسیم می‌نماید.&lt;br&gt;Matter | 💭 Perspective&lt;br&gt;🏷 materials science challenges · early-career researchers · research directions · materials discovery · future outlook</description>
-<category>materials science challenges</category>
-<category>early-career researchers</category>
-<category>research directions</category>
-<category>materials discovery</category>
-<category>future outlook</category>
 </item>
 </channel>
 </rss>
