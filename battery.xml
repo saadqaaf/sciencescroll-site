@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 12:04:23 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 13:02:03 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Enhancing sodium storage property of nickel hydroxide via partial substitution of nickel with aluminum</title>
+<link>https://doi.org/10.1016/j.est.2026.126225</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126225</guid>
+<pubDate>Fri, 04 Dec 2026 13:02:00 GMT</pubDate>
+<description>جایگزینی جزئی نیکل با آلومینیم در هیدروکسید نیکل، خواص ذخیرهسازی سدیم آن را بهعنوان ماده الکترودی بهبود میبخشد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 nickel hydroxide · aluminum substitution · sodium storage · anode material · partial doping</description>
+<category>nickel hydroxide</category>
+<category>aluminum substitution</category>
+<category>sodium storage</category>
+<category>anode material</category>
+<category>partial doping</category>
+</item>
+<item>
+<title>Ultra-early thermal runaway warning method for 314 ah lithium iron phosphate (LFP) batteries based on fiber Bragg grating strain sensing</title>
+<link>https://doi.org/10.1016/j.est.2026.125773</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125773</guid>
+<pubDate>Fri, 04 Dec 2026 13:01:56 GMT</pubDate>
+<description>روشی برای هشدار فوقزودهنگام فرار حرارتی باتریهای LFP 314 Ah بر پایه حسگری کرنش با توری براگ فیبری معرفی شده است.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 thermal runaway warning · LFP battery · fiber Bragg grating · strain sensing · ultra-early detection</description>
+<category>thermal runaway warning</category>
+<category>LFP battery</category>
+<category>fiber Bragg grating</category>
+<category>strain sensing</category>
+<category>ultra-early detection</category>
+</item>
+<item>
+<title>Multi-stage fusion method for lithium-ion battery state-of-health estimation based on degradation-prior regularized mask-aware neural network</title>
+<link>https://doi.org/10.1016/j.est.2026.126070</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126070</guid>
+<pubDate>Fri, 04 Dec 2026 13:01:52 GMT</pubDate>
+<description>یک روش همجوشی چندمرحلهای با شبکه عصبی آگاه از ماسک و تنظیمشده با پیشین تخریب، برای تخمین وضعیت سلامت باتری لیتیوم-یون ارائه شده است.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · state of health · multi-stage fusion · mask-aware neural network · degradation prior</description>
+<category>lithium-ion battery</category>
+<category>state of health</category>
+<category>multi-stage fusion</category>
+<category>mask-aware neural network</category>
+<category>degradation prior</category>
+</item>
+<item>
+<title>Inverse topology design of a Carnot battery for offshore liquefied natural gas production using deep reinforcement learning</title>
+<link>https://doi.org/10.1016/j.est.2026.125950</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125950</guid>
+<pubDate>Fri, 04 Dec 2026 13:01:44 GMT</pubDate>
+<description>این مقاله با یادگیری تقویتی عمیق، طراحی معکوس توپولوژی باتری کارنو را برای تولید گاز طبیعی مایع در سکوهای فراساحل ارائه میدهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Carnot battery · liquefied natural gas · deep reinforcement learning · inverse topology design · offshore production</description>
+<category>Carnot battery</category>
+<category>liquefied natural gas</category>
+<category>deep reinforcement learning</category>
+<category>inverse topology design</category>
+<category>offshore production</category>
+</item>
 <item>
 <title>Resolving the Tensile Strain Issue in Morphology‐Engineered PtCu Catalysts via Cobalt Alloying for Durable Oxygen Reduction</title>
 <link>https://doi.org/10.1002/smll.77033</link>
@@ -1160,54 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>Jahn-Teller effect</category>
 <category>Gd doping</category>
 <category>interlayer restraint</category>
-</item>
-<item>
-<title>Epitaxial Solidification of Ultrathin Molten Lithium on MXenes With Compressive Stress Regulating Crystallographic Orientation and SEI for Lithium Metal Batteries</title>
-<link>https://doi.org/10.1002/adfm.80035</link>
-<guid isPermaLink="false">10.1002/adfm.80035</guid>
-<pubDate>Wed, 02 Dec 2026 18:03:02 GMT</pubDate>
-<description>انجماد اپیتاکسی لیتیوم مذاب فوق‌نازک روی MXene با تنش فشاری، جهت‌گیری (110) و SEI غنی از LiF را کنترل کرده و آند لیتیومی با چرخه‌پذیری و انرژی بالا فراهم می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using MXene-induced compressive stress during epitaxial solidification of ultrathin molten Li to achieve a record (110) texture coefficient (2.69) and LiF-rich SEI via lattice matching. This enables stable cycling over 450 h at 68.2% depth-of-discharge and 434 Wh/kg pouch cells, advancing scalable high-energy Li-metal batteries.&lt;br&gt;🏷 lithium metal anode · MXene · epitaxial solidification · compressive stress · LiF-rich SEI</description>
-<category>lithium metal anode</category>
-<category>MXene</category>
-<category>epitaxial solidification</category>
-<category>compressive stress</category>
-<category>LiF-rich SEI</category>
-</item>
-<item>
-<title>Lithiation‐Passive Interfacial FeP Nanodomains Enable Stable High‐Rate Lithium Storage in Black Phosphorus Anodes</title>
-<link>https://doi.org/10.1002/adfm.80057</link>
-<guid isPermaLink="false">10.1002/adfm.80057</guid>
-<pubDate>Wed, 02 Dec 2026 18:02:28 GMT</pubDate>
-<description>این مقاله با ایجاد نانودومین‌های FeP روی black phosphorus، مهاجرت پلی‌فسفیدها و تخریب SEI را مهار کرده و ذخیره‌سازی لیتیوم پایدار با نرخ بالا را ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using BP&amp;#x27;s reactivity to form ultrasmall FeP nanodomains directly on BP via Fe-assisted ball milling, creating coupled FeP/BP and P–C interfaces. These lithiation-passive domains lower Li⁺ migration barriers, stabilize the SEI, and suppress polyphosphide shuttling. This enables stable high-rate lithium storage (1659 mAh g⁻¹ after 700 cycles at 1 A g⁻¹), establishing surface-driven phosphide formation as a strategy for robust phosphorus anodes.&lt;br&gt;🏷 black phosphorus anode · FeP nanodomains · lithium storage · SEI stabilization · polyphosphide shuttling</description>
-<category>black phosphorus anode</category>
-<category>FeP nanodomains</category>
-<category>lithium storage</category>
-<category>SEI stabilization</category>
-<category>polyphosphide shuttling</category>
-</item>
-<item>
-<title>Laser‐Textured Periodic Microchannels Coupled with CuIn Alloy Synergistically Enable Dendrite‐Free Deposition for Long‐Life Zinc Metal Batteries</title>
-<link>https://doi.org/10.1002/adfm.79915</link>
-<guid isPermaLink="false">10.1002/adfm.79915</guid>
-<pubDate>Wed, 02 Dec 2026 18:02:13 GMT</pubDate>
-<description>این مقاله با ترکیب میکروکانال‌های لیزری و لایه آلیاژی CuIn روی آند Zn، رشد دندریتی و واکنش‌های جانبی را سرکوب کرده و عمر چرخه‌ای بیش از 3000 ساعت را در zinc metal batteries نشان می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combining laser-textured periodic microchannels with a galvanic-replaced CuIn alloy interphase on Zn, creating dual physical and electronic-chemical regulation of deposition. This synergistically suppresses dendrites and side reactions, enabling over 3000 h cycling and 6500-cycle full-cell stability, offering a feasible design concept for long-life aqueous zinc metal batteries.&lt;br&gt;🏷 zinc metal battery · laser texturing · CuIn alloy · dendrite-free · anode interphase</description>
-<category>zinc metal battery</category>
-<category>laser texturing</category>
-<category>CuIn alloy</category>
-<category>dendrite-free</category>
-<category>anode interphase</category>
-</item>
-<item>
-<title>Thermodynamic and Microstructural Signatures of Battery Degradation Under Electric Flight Missions</title>
-<link>https://doi.org/10.1002/aenm.71920</link>
-<guid isPermaLink="false">10.1002/aenm.71920</guid>
-<pubDate>Wed, 02 Dec 2026 16:01:51 GMT</pubDate>
-<description>چرخه‌های eVTOL در سلول‌های NCA||graphite-SiOx سریع‌ترین افت ظرفیت را ایجاد کرده و با افت آنتروپی ولتاژ بالا و بازآرایی منافذ الکترود همراه است.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupling operando fiber-optic thermometry and reaction-entropy profiling with 3D microstructural characterization to link mission-specific reaction thermodynamics to electrode reconstruction. Significance: eVTOL cycling causes the fastest service-time-normalized capacity fade and strongest late-stage entropy attenuation, tied to anisotropic NCA lattice evolution and pore-network reorganization—informing waveform-aware battery qualification and materials design for electric flight.&lt;br&gt;🏷 electric flight · battery degradation · NCA cathode · entropy profiling · X-ray tomography</description>
-<category>electric flight</category>
-<category>battery degradation</category>
-<category>NCA cathode</category>
-<category>entropy profiling</category>
-<category>X-ray tomography</category>
 </item>
 </channel>
 </rss>
