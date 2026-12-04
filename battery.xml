@@ -5,8 +5,33 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 00:01:34 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 01:03:51 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Reversible Lattice Oxygen Redox below 4.0 V in Earth-Abundant Sodium Cathodes</title>
+<link>https://doi.org/10.1021/jacs.6c18210</link>
+<guid isPermaLink="false">10.1021/jacs.6c18210</guid>
+<pubDate>Fri, 04 Dec 2026 01:03:19 GMT</pubDate>
+<description>با مهندسی جای‌خالی و اثر Jahn–Teller، اکسایش برگشت‌پذیر اکسیژن شبکه زیر 4.0 V در کاتد سدیمی Na0.9Mg0.3Fe0.3Mn0.4O2 فعال می‌شود و ظرفیت برگشت‌پذیر 167.8 mAh g–1 در بازه 2.0–4.0 V به دست می‌آید.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupling vacancy engineering with the Jahn–Teller effect to lower lattice oxygen redox below 4.0 V in an earth-abundant Na cathode. This enables reversible anionic redox within 2.0–4.0 V, suppressing structural degradation and electrolyte decomposition while delivering 167.8 mAh g–1, advancing low-cost, high-capacity sodium batteries.&lt;br&gt;🏷 sodium cathode · lattice oxygen redox · vacancy engineering · Jahn-Teller effect · layered oxide</description>
+<category>sodium cathode</category>
+<category>lattice oxygen redox</category>
+<category>vacancy engineering</category>
+<category>Jahn-Teller effect</category>
+<category>layered oxide</category>
+</item>
+<item>
+<title>Beyond Initial Lithium-Loss Compensation: Spatial Configuration Design of Sacrificial Cathode Additives for SiO/Graphite-Based Lithium-Ion Batteries</title>
+<link>https://doi.org/10.1016/j.etran.2026.100663</link>
+<guid isPermaLink="false">10.1016/j.etran.2026.100663</guid>
+<pubDate>Fri, 04 Dec 2026 01:02:03 GMT</pubDate>
+<description>طراحی آرایش فضایی افزودنی‌های کاتدی فداشونده برای جبران تلفات اولیه لیتیوم در باتری‌های یون‌لیتیومی مبتنی بر SiO/گرافیت را بررسی می‌کند.&lt;br&gt;eTransportation | 🔬 Research Article&lt;br&gt;🏷 sacrificial cathode additive · lithium-ion battery · SiO/graphite anode · initial lithium loss · spatial configuration</description>
+<category>sacrificial cathode additive</category>
+<category>lithium-ion battery</category>
+<category>SiO/graphite anode</category>
+<category>initial lithium loss</category>
+<category>spatial configuration</category>
+</item>
 <item>
 <title>Local phosphorus coordination evolution for dynamic LiNiO2 interface reconstruction</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105708</link>
@@ -1183,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a lag
 <category>relithiation</category>
 <category>spent lithium-ion battery</category>
 <category>restoration pathways</category>
-</item>
-<item>
-<title>Directionally Constructed V2O4·2H2O via Strengthening d-p Orbital Hybridization Enables High-Performance Aqueous Zinc-Ion Batteries at 2.1V</title>
-<link>https://doi.org/10.1016/j.nanoen.2026.112678</link>
-<guid isPermaLink="false">10.1016/j.nanoen.2026.112678</guid>
-<pubDate>Wed, 02 Dec 2026 09:02:08 GMT</pubDate>
-<description>ساخت جهت‌دار V2O4·2H2O با تقویت هیبریداسیون اوربیتال d-p، کاتدی برای باتری آبی روی-یون با عملکرد بالا در ولتاژ 2.1 ولت ارائه می‌دهد.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 aqueous zinc-ion battery · V2O4·2H2O · d-p orbital hybridization · cathode · high voltage</description>
-<category>aqueous zinc-ion battery</category>
-<category>V2O4·2H2O</category>
-<category>d-p orbital hybridization</category>
-<category>cathode</category>
-<category>high voltage</category>
-</item>
-<item>
-<title>Decoupling Surface Coverage and Electrode Connectivity in Near-Pure Silicon Anodes</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105702</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105702</guid>
-<pubDate>Wed, 02 Dec 2026 07:01:44 GMT</pubDate>
-<description>این مقاله پوشش سطحی و اتصال الکترودی را در آندهای سیلیکونی تقریباً خالص از هم جدا می‌کند تا عوامل محدودکننده عملکرد باتری Li-ion را شناسایی کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 silicon anode · surface coverage · electrode connectivity · Li-ion battery · near-pure Si</description>
-<category>silicon anode</category>
-<category>surface coverage</category>
-<category>electrode connectivity</category>
-<category>Li-ion battery</category>
-<category>near-pure Si</category>
 </item>
 </channel>
 </rss>
