@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 01:03:51 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 02:03:51 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Robust Mn(Ⅲ)/Fe(Ⅲ)–O bonds enabled by ion-valence engineering suppress intrinsic anti-site defects toward high-performance NASICON cathodes</title>
+<link>https://doi.org/10.1016/j.jmst.2026.11.059</link>
+<guid isPermaLink="false">10.1016/j.jmst.2026.11.059</guid>
+<pubDate>Fri, 04 Dec 2026 02:01:46 GMT</pubDate>
+<description>مهندسی ظرفیت یونی با تقویت پیوندهای Mn(III)/Fe(III)-O نقص‌های ذاتی جایگاه آنتی‌سایت را در کاتدهای NASICON سرکوب می‌کند و عملکرد باتری سدیم‌یونی را بهبود می‌بخشد.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 NASICON cathode · ion-valence engineering · anti-site defects · Mn-O bonds · sodium-ion battery</description>
+<category>NASICON cathode</category>
+<category>ion-valence engineering</category>
+<category>anti-site defects</category>
+<category>Mn-O bonds</category>
+<category>sodium-ion battery</category>
+</item>
 <item>
 <title>Reversible Lattice Oxygen Redox below 4.0 V in Earth-Abundant Sodium Cathodes</title>
 <link>https://doi.org/10.1021/jacs.6c18210</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a lag
 <category>conversion reaction</category>
 <category>LiFe2F6</category>
 <category>cycling stability</category>
-</item>
-<item>
-<title>Beyond Relithiation: Coupled Restoration Pathways Govern Stage-Dependent Regeneration of Spent NMC Cathodes</title>
-<link>https://doi.org/10.1016/j.nanoen.2026.112671</link>
-<guid isPermaLink="false">10.1016/j.nanoen.2026.112671</guid>
-<pubDate>Wed, 02 Dec 2026 09:02:23 GMT</pubDate>
-<description>بازسازی کاتدهای مستعمل NMC فراتر از لیتیوم‌دارسازی، مسیرهای ترمیم جفت‌شده و وابسته به مرحله را شناسایی می‌کند.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 NMC cathode · cathode regeneration · relithiation · spent lithium-ion battery · restoration pathways</description>
-<category>NMC cathode</category>
-<category>cathode regeneration</category>
-<category>relithiation</category>
-<category>spent lithium-ion battery</category>
-<category>restoration pathways</category>
 </item>
 </channel>
 </rss>
