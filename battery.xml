@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 06:01:54 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 07:01:43 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Implantable Power Technologies for Bioelectronic Medicine</title>
+<link>https://doi.org/10.1002/adma.75852</link>
+<guid isPermaLink="false">10.1002/adma.75852</guid>
+<pubDate>Fri, 04 Dec 2026 07:01:38 GMT</pubDate>
+<description>این مرور فناوری‌های توان کاشتنی برای پزشکی بیوالکترونیک را از دیدگاه تأمین انرژی، طراحی مواد و عملکرد زیست‌پزشکی بررسی می‌کند.&lt;br&gt;Advanced Materials | ⭐ Review&lt;br&gt;💡 This review uniquely integrates energy supply, materials design, and biomedical function for implantable power technologies, spanning electrochemical storage, in vivo harvesting, and wireless transfer. Its significance lies in linking device performance—pulse capability, charging burden, dose, and tissue-interface dynamics—to therapeutic requirements, outlining design principles for reliable, biocompatible power in bioelectronic medicine.&lt;br&gt;🏷 implantable power · bioelectronic medicine · wireless power transfer · energy harvesting · biocompatibility</description>
+<category>implantable power</category>
+<category>bioelectronic medicine</category>
+<category>wireless power transfer</category>
+<category>energy harvesting</category>
+<category>biocompatibility</category>
+</item>
 <item>
 <title>Stacking faults formed by intercalating Co into CoO lattice enable ultra-stable multivalent metal-CO2 batteries</title>
 <link>https://doi.org/10.1016/j.joule.2026.102748</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>modal parameter identification</category>
 <category>degradation characteristics</category>
 <category>aging estimation</category>
-</item>
-<item>
-<title>Crystal-oriented WS2 nanosheets anchored on biomass carbon nanospikes with engineered interfaces for sodium storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126097</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126097</guid>
-<pubDate>Wed, 02 Dec 2026 11:02:44 GMT</pubDate>
-<description>نانوصفحات جهت‌دار WS2 روی نانوسوزن‌های کربن زیست‌توده با مهندسی سطح برای ذخیره‌سازی سدیم به کار رفت.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 WS2 nanosheets · sodium storage · biomass carbon · interface engineering · anode material</description>
-<category>WS2 nanosheets</category>
-<category>sodium storage</category>
-<category>biomass carbon</category>
-<category>interface engineering</category>
-<category>anode material</category>
 </item>
 </channel>
 </rss>
