@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 18:02:11 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 19:01:47 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>High-Entropy Doping Regulates Stacking Chemistry and Suppresses Slab Gliding in O3-Dominated P2/O3 Sodium Layered Oxide Cathodes</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105710</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105710</guid>
+<pubDate>Fri, 04 Dec 2026 19:01:36 GMT</pubDate>
+<description>دوپینگ آنتروپی بالا شیمی چیدمان لایه‌ها را در کاتدهای لایه‌ای سدیمی P2/O3 تنظیم کرده و لغزش اسلب را سرکوب می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 sodium layered oxide · high-entropy doping · P2/O3 cathode · slab gliding · stacking chemistry</description>
+<category>sodium layered oxide</category>
+<category>high-entropy doping</category>
+<category>P2/O3 cathode</category>
+<category>slab gliding</category>
+<category>stacking chemistry</category>
+</item>
 <item>
 <title>Revealing the Potential of 2D MBenes for Zinc-Based Batteries: Perspective of Electrode Materials</title>
 <link>https://doi.org/10.1016/j.enchem.2026.100218</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>bifunctional catalyst</category>
 <category>ORR/OER</category>
 <category>A-site substitution</category>
-</item>
-<item>
-<title>Imidazole-Crosslinked HOFs: Network Engineering Boosted Ultra-Fast Kinetics for Zn-Organic Batteries</title>
-<link>https://doi.org/10.34133/energymatadv.0577</link>
-<guid isPermaLink="false">10.34133/energymatadv.0577</guid>
-<pubDate>Wed, 02 Dec 2026 19:02:33 GMT</pubDate>
-<description>این مقاله با مهندسی شبکه HOFهای اتصال‌یافته با ایمیدازول، سینتیک فوق‌سریع و عملکرد پایدار را در باتری‌های آلی روی محقق می‌کند.&lt;br&gt;Energy Material Advances | 🔬 Research Article&lt;br&gt;🏷 HOF · Zn-organic battery · imidazole crosslinking · network engineering · fast kinetics</description>
-<category>HOF</category>
-<category>Zn-organic battery</category>
-<category>imidazole crosslinking</category>
-<category>network engineering</category>
-<category>fast kinetics</category>
 </item>
 </channel>
 </rss>
