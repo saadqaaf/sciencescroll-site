@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 07:01:43 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 08:02:05 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Coordination chemistry at the electrode-electrolyte interface of multivalent batteries (Mg, Ca, Zn, Al)</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218833</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218833</guid>
+<pubDate>Fri, 04 Dec 2026 08:02:03 GMT</pubDate>
+<description>این مقاله شیمی هم‌آرایی در فصل‌مشترک الکترود-الکترولیت باتری‌های چندظرفیتی Mg، Ca، Zn و Al را بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 multivalent batteries · electrode-electrolyte interface · coordination chemistry · Mg Ca Zn Al · interfacial chemistry</description>
+<category>multivalent batteries</category>
+<category>electrode-electrolyte interface</category>
+<category>coordination chemistry</category>
+<category>Mg Ca Zn Al</category>
+<category>interfacial chemistry</category>
+</item>
+<item>
+<title>From Nature to Nanoengineering: Biomimetic Design Principles for Advanced Energy Conversion and Storage</title>
+<link>https://doi.org/10.1016/j.enchem.2026.100219</link>
+<guid isPermaLink="false">10.1016/j.enchem.2026.100219</guid>
+<pubDate>Fri, 04 Dec 2026 08:01:32 GMT</pubDate>
+<description>این مقاله اصول طراحی زیست‌الهام‌گرفته از طبیعت را برای مهندسی نانوساختارها در تبدیل و ذخیره‌سازی انرژی بررسی می‌کند.&lt;br&gt;EnergyChem | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 biomimetic design · energy conversion · energy storage · nanoengineering · bioinspired materials</description>
+<category>biomimetic design</category>
+<category>energy conversion</category>
+<category>energy storage</category>
+<category>nanoengineering</category>
+<category>bioinspired materials</category>
+</item>
 <item>
 <title>Implantable Power Technologies for Bioelectronic Medicine</title>
 <link>https://doi.org/10.1002/adma.75852</link>
@@ -1183,30 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>degradation modeling</category>
 <category>grid-connected storage</category>
 <category>tropical climate</category>
-</item>
-<item>
-<title>Effect of negative-to-positive electrode capacity ratio on aging behavior of cylindrical lithium-ion cells</title>
-<link>https://doi.org/10.1016/j.est.2026.126011</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126011</guid>
-<pubDate>Wed, 02 Dec 2026 11:02:52 GMT</pubDate>
-<description>اثر نسبت ظرفیت الکترود منفی به مثبت بر رفتار پیرشدگی سلول‌های استوانه‌ای لیتیوم-یون بررسی شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion cell · capacity ratio · aging behavior · cylindrical cell · electrode balancing</description>
-<category>lithium-ion cell</category>
-<category>capacity ratio</category>
-<category>aging behavior</category>
-<category>cylindrical cell</category>
-<category>electrode balancing</category>
-</item>
-<item>
-<title>System intrinsic degradation characteristics-driven modal parameter identification and state-of-health estimation for lithium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.125926</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125926</guid>
-<pubDate>Wed, 02 Dec 2026 11:02:48 GMT</pubDate>
-<description>روشی مبتنی بر ویژگی‌های تخریب درونی سیستم برای شناسایی پارامترهای مودی و تخمین سلامت باتری‌های لیتیوم-یون ارائه شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · state of health · modal parameter identification · degradation characteristics · aging estimation</description>
-<category>lithium-ion battery</category>
-<category>state of health</category>
-<category>modal parameter identification</category>
-<category>degradation characteristics</category>
-<category>aging estimation</category>
 </item>
 </channel>
 </rss>
