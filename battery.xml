@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 05:04:42 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 06:01:54 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Stacking faults formed by intercalating Co into CoO lattice enable ultra-stable multivalent metal-CO2 batteries</title>
+<link>https://doi.org/10.1016/j.joule.2026.102748</link>
+<guid isPermaLink="false">10.1016/j.joule.2026.102748</guid>
+<pubDate>Fri, 04 Dec 2026 06:01:52 GMT</pubDate>
+<description>این مقاله با وارد کردن Co به شبکه CoO و ایجاد عیوب چیدمان، کاتدی برای باتری‌های فلز-CO2 چندظرفیتی می‌سازد که پایداری چرخه‌ای فوق‌العاده بالایی دارد.&lt;br&gt;Joule | 🔬 Research Article&lt;br&gt;🏷 metal-CO2 battery · Co-doped CoO · stacking faults · intercalation · cycling stability</description>
+<category>metal-CO2 battery</category>
+<category>Co-doped CoO</category>
+<category>stacking faults</category>
+<category>intercalation</category>
+<category>cycling stability</category>
+</item>
 <item>
 <title>A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries</title>
 <link>https://doi.org/10.1126/science.aei8355</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>biomass carbon</category>
 <category>interface engineering</category>
 <category>anode material</category>
-</item>
-<item>
-<title>Sulfur cathodes for aqueous zinc-sulfur batteries: From challenges to design strategies</title>
-<link>https://doi.org/10.1016/j.est.2026.126028</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126028</guid>
-<pubDate>Wed, 02 Dec 2026 11:02:37 GMT</pubDate>
-<description>این مقاله چالش‌ها و راهبردهای طراحی کاتدهای گوگرد را برای باتری‌های آبی روی-گوگرد مرور می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 zinc-sulfur battery · sulfur cathode · aqueous electrolyte · design strategies · cathode challenges</description>
-<category>zinc-sulfur battery</category>
-<category>sulfur cathode</category>
-<category>aqueous electrolyte</category>
-<category>design strategies</category>
-<category>cathode challenges</category>
 </item>
 </channel>
 </rss>
