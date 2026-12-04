@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 21:01:46 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 22:01:43 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Capacity Degradation Mechanisms and Modification Strategies of Cathode Materials for Thermal Batteries</title>
+<link>https://doi.org/10.1002/smm2.70120</link>
+<guid isPermaLink="false">10.1002/smm2.70120</guid>
+<pubDate>Fri, 04 Dec 2026 22:01:35 GMT</pubDate>
+<description>این مرور مکانیسم‌های افت ظرفیت و راهبردهای اصلاح مواد کاتدی باتری‌های حرارتی را برای بهبود چگالی انرژی و عملکرد الکتروشیمیایی نظام‌مند می‌کند.&lt;br&gt;SmartMat | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review uniquely links capacity degradation mechanisms to modification strategies across three mainstream thermal battery cathode systems. It systematically categorizes structure/dimension, surface composite, elemental doping, and thin-film strategies, analyzing their applicability and enhancement principles. This provides theoretical support and research reference for designing high-performance thermal battery materials for strategic applications.&lt;br&gt;🏷 thermal batteries · cathode materials · capacity degradation · doping modification · thin-film electrodes</description>
+<category>thermal batteries</category>
+<category>cathode materials</category>
+<category>capacity degradation</category>
+<category>doping modification</category>
+<category>thin-film electrodes</category>
+</item>
 <item>
 <title>Defect-regulated surface engineering enables high-value direct regeneration of spent Ni-rich NCM cathodes</title>
 <link>https://doi.org/10.1016/j.jechem.2026.11.043</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>NFPP cathode</category>
 <category>hard carbon anode</category>
 <category>fire hazard</category>
-</item>
-<item>
-<title>Silicon-Based Anodes for All-Solid-State Batteries: From Particle-Size Effects to Multiscale Size Matching</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105695</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105695</guid>
-<pubDate>Thu, 03 Dec 2026 03:02:04 GMT</pubDate>
-<description>این مرور اثر اندازه ذرات و تطبیق چندمقیاسی اندازه را در آندهای سیلیکونی برای باتری‌های تمام‌جامد بررسی می‌کند.&lt;br&gt;Energy Storage Materials | ⭐ Review&lt;br&gt;🏷 silicon anode · all-solid-state battery · particle size · size matching · solid electrolyte</description>
-<category>silicon anode</category>
-<category>all-solid-state battery</category>
-<category>particle size</category>
-<category>size matching</category>
-<category>solid electrolyte</category>
 </item>
 </channel>
 </rss>
