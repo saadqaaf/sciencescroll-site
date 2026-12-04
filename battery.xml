@@ -5,8 +5,45 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 10:01:16 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 11:03:45 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Overcoming Barriers for Ilmenite Reduction to TiFe through Defect Engineering</title>
+<link>https://doi.org/10.1021/jacs.6c12607</link>
+<guid isPermaLink="false">10.1021/jacs.6c12607</guid>
+<pubDate>Fri, 04 Dec 2026 11:03:40 GMT</pubDate>
+<description>با محاسبات اصول اولیه و مدل‌سازی CALPHAD، ناخالصی‌هایی مانند Mn و Co سد ترمودینامیکی احیای ایلمنیت به TiFe را کاهش داده و ذخیره‌سازی هیدروژن را بهبود می‌دهند.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This work pioneers defect-engineered ilmenite reduction to TiFe, revealing that natural impurities (Mn, Cr, V, Co) lower thermodynamic barriers and improve hydrogen storage, while H- or F-based agents enhance oxygen removal. It shifts impurity presence from problem to advantage, guiding mineral source selection for sustainable TiFe synthesis.&lt;br&gt;🏷 ilmenite reduction · TiFe · hydrogen storage · defect engineering · CALPHAD</description>
+<category>ilmenite reduction</category>
+<category>TiFe</category>
+<category>hydrogen storage</category>
+<category>defect engineering</category>
+<category>CALPHAD</category>
+</item>
+<item>
+<title>Mapping and profiling road-level energy-consumption heterogeneity using large-scale real-world BEV data</title>
+<link>https://doi.org/10.1016/j.etran.2026.100665</link>
+<guid isPermaLink="false">10.1016/j.etran.2026.100665</guid>
+<pubDate>Fri, 04 Dec 2026 11:03:06 GMT</pubDate>
+<description>این مقاله با داده‌های واقعی گسترده خودروهای برقی، ناهمگنی مصرف انرژی در سطح جاده را نقشه‌برداری و تحلیل می‌کند.&lt;br&gt;eTransportation | 🔬 Research Article&lt;br&gt;🏷 electric vehicles · energy consumption · road-level mapping · real-world data · heterogeneity</description>
+<category>electric vehicles</category>
+<category>energy consumption</category>
+<category>road-level mapping</category>
+<category>real-world data</category>
+<category>heterogeneity</category>
+</item>
+<item>
+<title>Dual Disruption of Cation Coordination Enables Ultralow‐Temperature Batteries</title>
+<link>https://doi.org/10.1002/anie.7002335</link>
+<guid isPermaLink="false">10.1002/anie.7002335</guid>
+<pubDate>Fri, 04 Dec 2026 11:02:19 GMT</pubDate>
+<description>الکترولیت حل‌شده با عامل تورم‌زا ساختار حل‌شونده را ضعیف می‌کند و باتری سدیم‌یونی را قادر به ظرفیت 210 mAh g−1 در دمای −70°C می‌سازد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a swelling agent with moderate ESP and Keesom interaction that dual-disrupts Na⁺–solvent and Na⁺–anion interactions, creating a loose, temperature-insensitive solvation structure without harmful aggregates. This enables record 210 mAh g⁻¹ at −70°C, reversible Ah-level pouch cells at −60°C, and 7000-cycle stability, advancing solvation-regulation design for ultralow-temperature, fast-charging batteries.&lt;br&gt;🏷 sodium-ion battery · ultralow-temperature electrolyte · solvation structure · desolvation kinetics · hard carbon</description>
+<category>sodium-ion battery</category>
+<category>ultralow-temperature electrolyte</category>
+<category>solvation structure</category>
+<category>desolvation kinetics</category>
+<category>hard carbon</category>
+</item>
 <item>
 <title>Coordination chemistry at the electrode-electrolyte interface of multivalent batteries (Mg, Ca, Zn, Al)</title>
 <link>https://doi.org/10.1016/j.ccr.2026.218833</link>
@@ -1171,42 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>ion diffusion</category>
 <category>power density</category>
 <category>metal-organic framework</category>
-</item>
-<item>
-<title>Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage</title>
-<link>https://doi.org/10.1038/s41560-026-02165-9</link>
-<guid isPermaLink="false">10.1038/s41560-026-02165-9</guid>
-<pubDate>Wed, 02 Dec 2026 13:01:53 GMT</pubDate>
-<description>مهندسی بافت دی‌الکتریک‌های لایه‌ای از طریق چیدمان‌های مختلط، ذخیره‌سازی انرژی خازنی با بازده بالا را ممکن می‌سازد.&lt;br&gt;Nature Energy | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using layer-stacked dielectrics with crystallographic texturing and mixed-stacking strain engineering to decouple polarization from breakdown strength—impossible in simple perovskites. This yields 181.3 J cm⁻³ recoverable energy density, &amp;gt;90% efficiency, and a figure of merit of 2060, establishing a structural-flexibility route beyond conventional perovskite frameworks for high-performance capacitive energy storage.&lt;br&gt;🏷 layered dielectrics · capacitive energy storage · texture engineering · mixed stackings · energy density</description>
-<category>layered dielectrics</category>
-<category>capacitive energy storage</category>
-<category>texture engineering</category>
-<category>mixed stackings</category>
-<category>energy density</category>
-</item>
-<item>
-<title>Mn-Doping-Induced Rotational Symmetry Transformation in Co3O4 for Efficient Sulfur Conversion in Lithium-Sulfur Batteries</title>
-<link>https://doi.org/10.1016/j.compositesb.2026.114438</link>
-<guid isPermaLink="false">10.1016/j.compositesb.2026.114438</guid>
-<pubDate>Wed, 02 Dec 2026 12:01:21 GMT</pubDate>
-<description>دوپینگ Mn در Co3O4 با تغییر تقارن چرخشی، تبدیل گوگرد را در باتری لیتیوم-گوگرد بهبود می‌دهد.&lt;br&gt;Composites Part B: Engineering | 🔬 Research Article&lt;br&gt;🏷 lithium-sulfur battery · Co3O4 · Mn doping · sulfur conversion · spin symmetry</description>
-<category>lithium-sulfur battery</category>
-<category>Co3O4</category>
-<category>Mn doping</category>
-<category>sulfur conversion</category>
-<category>spin symmetry</category>
-</item>
-<item>
-<title>Degradation-aware techno-economic assessment of grid-connected photovoltaic–battery energy storage systems under tropical climate conditions</title>
-<link>https://doi.org/10.1016/j.est.2026.126079</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126079</guid>
-<pubDate>Wed, 02 Dec 2026 11:02:59 GMT</pubDate>
-<description>این مقاله ارزیابی فنی-اقتصادی سیستم‌های فتوولتائیک-باتری متصل به شبکه را با در نظر گرفتن تخریب باتری در شرایط اقلیم گرمسیری انجام می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 PV-battery system · techno-economic assessment · degradation modeling · grid-connected storage · tropical climate</description>
-<category>PV-battery system</category>
-<category>techno-economic assessment</category>
-<category>degradation modeling</category>
-<category>grid-connected storage</category>
-<category>tropical climate</category>
 </item>
 </channel>
 </rss>
