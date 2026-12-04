@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 16:05:18 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 17:01:41 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Benchmarking anode-free sodium metal batteries: sodium-inventory accounting and minimum reporting standards</title>
+<link>https://doi.org/10.1039/d6ee05975a</link>
+<guid isPermaLink="false">10.1039/d6ee05975a</guid>
+<pubDate>Fri, 04 Dec 2026 17:01:31 GMT</pubDate>
+<description>این مقاله با حسابداری موجودی سدیم، شیمی الکترولیت، طراحی الکترود و پروتکل‌های چرخه‌زنی را به هم مرتبط کرده و استانداردهای گزارش‌دهی برای باتری‌های سدیم فلزی بدون آند تعیین می‌کند.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This work introduces sodium-inventory accounting as a unifying framework linking electrolyte chemistry, electrode design, and cycling protocols for anode-free sodium metal batteries. Its novelty lies in establishing consistent benchmarks and minimum reporting standards, enabling fair cross-study comparison. Significance: standardized metrics will accelerate rational electrolyte/electrode development and reliable performance evaluation in this emerging battery field.&lt;br&gt;🏷 anode-free sodium battery · sodium inventory · benchmarking · reporting standards · electrolyte chemistry</description>
+<category>anode-free sodium battery</category>
+<category>sodium inventory</category>
+<category>benchmarking</category>
+<category>reporting standards</category>
+<category>electrolyte chemistry</category>
+</item>
 <item>
 <title>Phenazine-2,3,7,8-tetraamine-derived organic materials for battery applications with Zn metal anode</title>
 <link>https://doi.org/10.1039/d6ta06413b</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>solid electrolyte interphase</category>
 <category>ductile binder</category>
 <category>pouch cell</category>
-</item>
-<item>
-<title>Anion‐Philic, Solvent‐Phobic Conducting Polymer Interlayer Directing Anion‐Derived Solid Electrolyte Interphase Evolution for High‐Areal‐Capacity Silicon Anodes</title>
-<link>https://doi.org/10.1002/adfm.80090</link>
-<guid isPermaLink="false">10.1002/adfm.80090</guid>
-<pubDate>Wed, 02 Dec 2026 18:03:47 GMT</pubDate>
-<description>لایه پلیمر رسانای دوپ‌شده با HTFSI روی آند Si تشکیل SEI غنی از LiF را هدایت کرده و ظرفیت سطحی ۱۱٫۱۵ mAh cm−2 با حفظ ۹۶٫۵٪ ظرفیت پس از ۳۵۰ چرخه را ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an anion-philic, solvent-phobic HTFSI-doped polyaniline interlayer that preferentially interacts with electrolyte anions while suppressing solvent decomposition, directing compact LiF-rich SEI formation. This integrates regulated electrolyte reactivity with efficient charge transport, enabling ultrahigh areal capacity (11.15 mAh cm⁻²), fast rate performance, and stable cycling of high-areal-capacity silicon anodes, advancing practical high-energy batteries.&lt;br&gt;🏷 silicon anode · conducting polymer interlayer · solid electrolyte interphase · PANI · areal capacity</description>
-<category>silicon anode</category>
-<category>conducting polymer interlayer</category>
-<category>solid electrolyte interphase</category>
-<category>PANI</category>
-<category>areal capacity</category>
 </item>
 </channel>
 </rss>
