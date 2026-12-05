@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 01:01:29 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 02:02:53 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dual-precursor engineering enables ultrastable high-loading LiFe0.4Mn0.6PO4 cathodes through chemo-mechanical regulation</title>
+<link>https://doi.org/10.1016/j.joule.2026.102754</link>
+<guid isPermaLink="false">10.1016/j.joule.2026.102754</guid>
+<pubDate>Sat, 05 Dec 2026 02:01:42 GMT</pubDate>
+<description>مهندسی پیش‌ماده دوگانه با تنظیم شیمیومکانیکی، کاتدهای پرظرفیت LiFe0.4Mn0.6PO4 با پایداری فوق‌العاده فراهم می‌کند.&lt;br&gt;Joule | 🔬 Research Article&lt;br&gt;🏷 LiFe0.4Mn0.6PO4 cathode · dual-precursor engineering · chemo-mechanical regulation · high-loading electrode · lithium-ion battery</description>
+<category>LiFe0.4Mn0.6PO4 cathode</category>
+<category>dual-precursor engineering</category>
+<category>chemo-mechanical regulation</category>
+<category>high-loading electrode</category>
+<category>lithium-ion battery</category>
+</item>
 <item>
 <title>Investigating the influence of metal centres on MIL-101-derived carbon matrices for silicon anodes</title>
 <link>https://doi.org/10.1039/d6ta06194j</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>binder-free</category>
 <category>long cycling</category>
 <category>carbon decomposition</category>
-</item>
-<item>
-<title>Repurposing NASICON-Type Li3V2(PO4)3 as a Functional Inorganic Filler for High-Performance Hybrid Electrolytes</title>
-<link>https://doi.org/10.1039/d6ta07670j</link>
-<guid isPermaLink="false">10.1039/d6ta07670j</guid>
-<pubDate>Thu, 03 Dec 2026 09:01:53 GMT</pubDate>
-<description>Li3V2(PO4)3 نوع NASICON به عنوان پرکننده معدنی در الکترولیت هیبریدی، رسانایی یونی بالا و پایداری فصل مشترک را برای باتری لیتیوم-فلز فراهم می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in repurposing commercial NASICON-type Li₃V₂(PO₄)₃ as an inorganic filler for hybrid electrolytes, rather than as an electrode material. Its significance is enabling composite electrolytes with high ionic conductivity, negligible electronic conductivity, and stable electrode/electrolyte interfaces, advancing high-performance lithium metal batteries.&lt;br&gt;🏷 composite electrolyte · Li3V2(PO4)3 filler · NASICON · lithium metal battery · ionic conductivity</description>
-<category>composite electrolyte</category>
-<category>Li3V2(PO4)3 filler</category>
-<category>NASICON</category>
-<category>lithium metal battery</category>
-<category>ionic conductivity</category>
 </item>
 </channel>
 </rss>
