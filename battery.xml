@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 17:02:49 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 18:01:41 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Catalytic Graphitization of Bituminous Coal under Fast-Heating Conditions for the Production of Anode Graphite</title>
+<link>https://doi.org/10.1016/j.carbon.2026.122406</link>
+<guid isPermaLink="false">10.1016/j.carbon.2026.122406</guid>
+<pubDate>Sat, 05 Dec 2026 18:01:37 GMT</pubDate>
+<description>گرافیت‌سازی کاتالیستی زغال سنگ قیری تحت گرمایش سریع برای تولید گرافیت آندی باتری لیتیوم-یون بررسی می‌شود.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 graphite anode · bituminous coal · catalytic graphitization · fast heating · lithium-ion battery</description>
+<category>graphite anode</category>
+<category>bituminous coal</category>
+<category>catalytic graphitization</category>
+<category>fast heating</category>
+<category>lithium-ion battery</category>
+</item>
 <item>
 <title>Constructing long-lifespan PEO-based all-solid-state lithium-sulfurized poly(acrylonitrile) batteries through molecular coordination regulation</title>
 <link>https://doi.org/10.1016/j.jechem.2026.11.045</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>Zn anode</category>
 <category>desolvation</category>
 <category>amorphous framework</category>
-</item>
-<item>
-<title>Electron cloud redistribution activates fluorinated diluents for interfacial LiF formation in lithium metal batteries</title>
-<link>https://doi.org/10.1038/s41467-026-79966-9</link>
-<guid isPermaLink="false">10.1038/s41467-026-79966-9</guid>
-<pubDate>Thu, 03 Dec 2026 15:06:32 GMT</pubDate>
-<description>بازتوزیع ابر الکترونی، رقیق‌کننده‌های فلوئوردار را برای تشکیل LiF در سطح مشترک باتری فلز لیتیوم فعال می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in revealing that normally inert fluorinated diluents can be activated via solvent-induced electron-cloud redistribution, polarizing C–F bonds to release F− and form LiF-rich interphases. This redefines diluents as activatable precursors, overturns conventional electrolyte design rules, and provides a predictive molecular descriptor for selecting solvent–diluent pairs, enabling stable lithium-metal batteries.&lt;br&gt;🏷 lithium metal battery · fluorinated diluent · LiF interphase · electron cloud redistribution · electrolyte design</description>
-<category>lithium metal battery</category>
-<category>fluorinated diluent</category>
-<category>LiF interphase</category>
-<category>electron cloud redistribution</category>
-<category>electrolyte design</category>
 </item>
 </channel>
 </rss>
