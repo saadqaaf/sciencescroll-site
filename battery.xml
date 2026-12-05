@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 00:01:35 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 01:01:29 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Investigating the influence of metal centres on MIL-101-derived carbon matrices for silicon anodes</title>
+<link>https://doi.org/10.1039/d6ta06194j</link>
+<guid isPermaLink="false">10.1039/d6ta06194j</guid>
+<pubDate>Sat, 05 Dec 2026 01:01:14 GMT</pubDate>
+<description>این پژوهش نشان می‌دهد مرکز فلزی MIL-101 ساختار و تخلخل ماتریس کربنی را تعیین می‌کند و مشتق Cr در آندهای Si مقاومت انتقال بار و پایداری چرخه را بهبود می‌بخشد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in systematically varying the metal centre (Cr vs. Fe) of MIL-101 to tune phase evolution and porosity of derived carbon matrices for Si anodes. Significance: Cr-derived carbon lowers charge-transfer resistance and enhances cycling stability, demonstrating metal-centre chemistry as a design lever for optimizing carbon additives in silicon-based lithium-ion batteries.&lt;br&gt;🏷 silicon anode · MIL-101 · carbon matrix · metal centres · cycling stability</description>
+<category>silicon anode</category>
+<category>MIL-101</category>
+<category>carbon matrix</category>
+<category>metal centres</category>
+<category>cycling stability</category>
+</item>
+<item>
+<title>Solution-Processed, Highly Ionically Conductive Li-Carborane Solid Electrolyte</title>
+<link>https://doi.org/10.1039/d6ta05697k</link>
+<guid isPermaLink="false">10.1039/d6ta05697k</guid>
+<pubDate>Sat, 05 Dec 2026 01:01:08 GMT</pubDate>
+<description>این مقاله یک الکترولیت جامد Li-carborane قابل‌فرآوری با محلول و با رسانایی یونی بالا برای باتری‌های لیتیومی با انرژی بالاتر معرفی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a solution-processed Li-carborane solid electrolyte achieving high ionic conductivity, overcoming the processing limitations of conventional SSEs. Its significance is enabling scalable, low-cost fabrication of stable, highly conductive solid-state electrolytes for next-generation high-energy lithium-ion batteries, advancing safety and performance beyond liquid-electrolyte systems.&lt;br&gt;🏷 solid electrolyte · Li-carborane · solution processing · ionic conductivity · lithium battery</description>
+<category>solid electrolyte</category>
+<category>Li-carborane</category>
+<category>solution processing</category>
+<category>ionic conductivity</category>
+<category>lithium battery</category>
+</item>
 <item>
 <title>Synthesis-induced structural regulation of graphite for anion intercalation</title>
 <link>https://doi.org/10.1016/j.est.2026.126150</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>NASICON</category>
 <category>lithium metal battery</category>
 <category>ionic conductivity</category>
-</item>
-<item>
-<title>Cu-Mediated Lattice Engineering of Alluaudite-Type Sodium Iron Sulfate Cathode For Fast-Charging and Durable Sodium-Ion Batteries</title>
-<link>https://doi.org/10.1039/d6ta06315b</link>
-<guid isPermaLink="false">10.1039/d6ta06315b</guid>
-<pubDate>Thu, 03 Dec 2026 09:01:43 GMT</pubDate>
-<description>با مهندسی شبکه به کمک Cu در کاتد سولفات آهن-سدیم نوع alluaudite، رسانایی الکترونی و پایداری برای باتری سدیم-یون سریع‌شارژ بهبود می‌یابد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 Cu doping engineers the alluaudite lattice of Na2+2xFe2-x(SO4)3, addressing its poor electronic conductivity. This enables fast-charging and durable sodium-ion battery cathodes, offering a low-cost, high-voltage alternative for grid storage.&lt;br&gt;🏷 sodium-ion battery · alluaudite sulfate cathode · Cu doping · lattice engineering · fast charging</description>
-<category>sodium-ion battery</category>
-<category>alluaudite sulfate cathode</category>
-<category>Cu doping</category>
-<category>lattice engineering</category>
-<category>fast charging</category>
-</item>
-<item>
-<title>Synergistic Grain Boundary/Interphase Engineering for High-Mass-Loading and Dendrite-Resistant All-Solid-State Lithium-Metal Batteries</title>
-<link>https://doi.org/10.1021/acs.nanolett.6c05012</link>
-<guid isPermaLink="false">10.1021/acs.nanolett.6c05012</guid>
-<pubDate>Thu, 03 Dec 2026 08:01:27 GMT</pubDate>
-<description>مهندسی هم‌زمان مرز دانه و فاز میانی در Li6PS5Cl رسانایی یونی 12.3 mS cm–1 و مقاومت در برابر نفوذ لیتیوم را فراهم کرده و باتری تمام‌جامد Li-metal با بارگذاری بالا را ممکن می‌سازد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in synergistic grain boundary/interphase engineering that creates Li3SmCl6-rich conductive bridges in Li6PS5Cl, boosting ionic conductivity to 12.3 mS cm–1 while suppressing dendrites. Significance: 6000 h symmetric cycling, 1000-cycle full cells at 1 C, and 10.1 mAh cm–2 at 52 mg cm–2 loading, advancing practical high-mass-loading all-solid-state lithium-metal batteries.&lt;br&gt;🏷 solid-state battery · Li6PS5Cl electrolyte · grain boundary engineering · lithium dendrite · high mass loading</description>
-<category>solid-state battery</category>
-<category>Li6PS5Cl electrolyte</category>
-<category>grain boundary engineering</category>
-<category>lithium dendrite</category>
-<category>high mass loading</category>
 </item>
 </channel>
 </rss>
