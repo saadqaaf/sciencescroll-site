@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 08:04:19 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 09:01:37 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Thermodynamic analysis of a thermal battery system applied for retrofitting in-service thermal power plants: Comparison of different heat pump heat sources</title>
+<link>https://doi.org/10.1016/j.est.2026.126126</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126126</guid>
+<pubDate>Sat, 05 Dec 2026 09:01:35 GMT</pubDate>
+<description>این مقاله سیستم باتری حرارتی با منابع مختلف گرمای پمپ حرارتی را برای بازسازی نیروگاه‌های حرارتی موجود از نظر ترمودینامیکی تحلیل می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 thermal battery · heat pump · thermal power plant · retrofitting · thermodynamic analysis</description>
+<category>thermal battery</category>
+<category>heat pump</category>
+<category>thermal power plant</category>
+<category>retrofitting</category>
+<category>thermodynamic analysis</category>
+</item>
+<item>
+<title>Stress-dissipating and conductive carbon nanosheets for stable silicon-based anodes in lithium-ion batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.126129</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126129</guid>
+<pubDate>Sat, 05 Dec 2026 09:01:31 GMT</pubDate>
+<description>نانوصفحات کربنی رسانا و تنش‌زدا برای پایدارسازی آندهای سیلیکونی در باتری‌های لیتیوم-یون طراحی و ارزیابی می‌شوند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 silicon anode · carbon nanosheets · lithium-ion battery · stress dissipation · conductive coating</description>
+<category>silicon anode</category>
+<category>carbon nanosheets</category>
+<category>lithium-ion battery</category>
+<category>stress dissipation</category>
+<category>conductive coating</category>
+</item>
 <item>
 <title>Intrinsic lattice formation strain guides screening of sulfide solid electrolytes</title>
 <link>https://doi.org/10.1038/s41524-026-02404-3</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>polysulfide conversion</category>
 <category>spin selectivity</category>
 <category>separator coating</category>
-</item>
-<item>
-<title>Regulating the Inner Helmholtz Plane Towards Stable and Reversible Zn Anodes</title>
-<link>https://doi.org/10.1002/adfm.79414</link>
-<guid isPermaLink="false">10.1002/adfm.79414</guid>
-<pubDate>Thu, 03 Dec 2026 14:01:44 GMT</pubDate>
-<description>افزودن مقدار ناچیز piperonyl alcohol با تنظیم inner Helmholtz plane کم‌آب، واکنش‌های پارازیتی و رشد دندریت را در آند Zn سرکوب و پایداری چرخه‌ای را بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Trace piperonyl alcohol uniquely regulates the inner Helmholtz plane without altering solvation, interphase, or crystallographic orientation, decoupling IHP effects from interfering factors. This water-poor IHP suppresses 2D Zn²⁺ diffusion, parasitic reactions, and dendrites, enabling exceptional cycling stability. It clarifies IHP mechanisms and guides rational design of efficient alcohol additives for practical aqueous zinc-ion batteries.&lt;br&gt;🏷 zinc anode · inner Helmholtz plane · electrolyte additive · piperonyl alcohol · dendrite suppression</description>
-<category>zinc anode</category>
-<category>inner Helmholtz plane</category>
-<category>electrolyte additive</category>
-<category>piperonyl alcohol</category>
-<category>dendrite suppression</category>
-</item>
-<item>
-<title>Regulating Interfacial Charge Density Enables Robust Mechanochemical Stabilization for Ultrahigh-Ni-Rich Cathodes</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105705</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105705</guid>
-<pubDate>Thu, 03 Dec 2026 13:02:10 GMT</pubDate>
-<description>تنظیم چگالی بار سطحی، پایداری مکانیکی-شیمیایی کاتدهای فوق‌غنی از Ni را بهبود می‌بخشد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Ni-rich cathode · interfacial charge density · mechanochemical stabilization · surface regulation · Li-ion battery</description>
-<category>Ni-rich cathode</category>
-<category>interfacial charge density</category>
-<category>mechanochemical stabilization</category>
-<category>surface regulation</category>
-<category>Li-ion battery</category>
 </item>
 </channel>
 </rss>
