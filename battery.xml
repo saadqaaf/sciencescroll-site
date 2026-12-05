@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 07:05:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 08:04:19 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Intrinsic lattice formation strain guides screening of sulfide solid electrolytes</title>
+<link>https://doi.org/10.1038/s41524-026-02404-3</link>
+<guid isPermaLink="false">10.1038/s41524-026-02404-3</guid>
+<pubDate>Sat, 05 Dec 2026 08:04:13 GMT</pubDate>
+<description>کرنش ذاتی تشکیل شبکه به‌عنوان توصیفگر ساختاری برای غربالگری الکترولیت‌های جامد سولفیدی معرفی می‌شود و ترتیب رسانایی یونی ترکیبات LGPS و thio-LISICON را پیش‌بینی می‌کند.&lt;br&gt;npj Computational Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is using intrinsic lattice formation strain (ILFS)—a reduced structural coordinate from the volumetric deviation between refined and symmetry-limited virtual structures—to link composition, structure, thermodynamics, and conductivity. Its significance: built from 129 LGPS/thio-LISICON structures and 1120 conductivity records, it predicts excluded compositions, preserves conductivity rankings, and with one calibrated elastic parameter cuts log error from 2.04 to 0.23, enabling low-cost interpretable screening.&lt;br&gt;🏷 solid electrolyte · sulfide electrolyte · lattice strain · ion transport · materials screening</description>
+<category>solid electrolyte</category>
+<category>sulfide electrolyte</category>
+<category>lattice strain</category>
+<category>ion transport</category>
+<category>materials screening</category>
+</item>
+<item>
+<title>Aqueous anodic chemistry for alkaline vanadate redox flow batteries</title>
+<link>https://doi.org/10.1126/sciadv.aei4547</link>
+<guid isPermaLink="false">10.1126/sciadv.aei4547</guid>
+<pubDate>Sat, 05 Dec 2026 08:03:46 GMT</pubDate>
+<description>یک آند وانادات قلیایی با جفت ردوکس VO4^3−/V2O3 و ظرفیت حجمی ۳۴۰ آمپر‌ساعت بر لیتر و پتانسیل −۰.۹۵ ولت، امکان ساخت باتری‌های آبی پرانرژی جریان ردوکس را فراهم می‌کند.&lt;br&gt;Science Advances | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an alkaline VO₄³⁻/V₂O₃ anode using OH⁻-regulated polyvanadate dissociation, enabling a two-electron deposition-dissolution mechanism distinct from acidic or neutral vanadium chemistries. It achieves a low potential (−0.95 V), record volumetric capacity (340 Ah L⁻¹), and −20°C operation, enabling high-voltage Fe-V, all-vanadium, and Mn-V batteries—broadening aqueous vanadium redox chemistry for high-energy batteries.&lt;br&gt;🏷 redox flow battery · vanadate anode · aqueous battery · volumetric capacity · alkaline electrolyte</description>
+<category>redox flow battery</category>
+<category>vanadate anode</category>
+<category>aqueous battery</category>
+<category>volumetric capacity</category>
+<category>alkaline electrolyte</category>
+</item>
+<item>
+<title>Interfacial engineering boosts ionic conductivity of biphasic polyelectrolyte elastomer by 5 × 10 5 times</title>
+<link>https://doi.org/10.1126/sciadv.aei6092</link>
+<guid isPermaLink="false">10.1126/sciadv.aei6092</guid>
+<pubDate>Sat, 05 Dec 2026 08:02:28 GMT</pubDate>
+<description>با مهندسی بین‌سطحی در الاستومر پلی‌الکترولیت دوفازی، رسانایی یونی ۵×۱۰۵ برابر افزایش یافت و حسگر فشار یونترونی حساسیت ۲۰۰۰ برابری نشان داد.&lt;br&gt;Science Advances | 🔬 Research Article&lt;br&gt;💡 The novelty lies in interfacial engineering of a biphasic polyelectrolyte–polar dielectric elastomer, which shifts ion transport from hopping to long-range permeation via interfacial molecular rearrangement and ion-dipole interactions. This boosts ionic conductivity from ~10⁻¹⁰ to 5×10⁻⁵ S·cm⁻¹ (5×10⁵-fold) while remaining soft, stretchable, and tough, enabling iontronic pressure sensors with 2000× higher sensitivity.&lt;br&gt;🏷 polyelectrolyte elastomer · ionic conductivity · interfacial engineering · iontronic sensor · ion transport</description>
+<category>polyelectrolyte elastomer</category>
+<category>ionic conductivity</category>
+<category>interfacial engineering</category>
+<category>iontronic sensor</category>
+<category>ion transport</category>
+</item>
 <item>
 <title>Crystal and Electronic Structure Regulation of High-Voltage O3-Type Na Layered Oxide Cathodes by Trivalent-Cation Cooperative Substitution</title>
 <link>https://doi.org/10.1021/jacs.6c19245</link>
@@ -1174,42 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>mechanochemical stabilization</category>
 <category>surface regulation</category>
 <category>Li-ion battery</category>
-</item>
-<item>
-<title>Failure mechanisms of sodium layered oxides full cells at high voltage investigated by operando neutron diffraction</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105707</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105707</guid>
-<pubDate>Thu, 03 Dec 2026 13:02:04 GMT</pubDate>
-<description>با operando neutron diffraction، سازوکارهای تخریب سلول کامل اکسیدهای لایه‌ای سدیم در ولتاژ بالا بررسی شد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 sodium layered oxides · full cell · high voltage · operando neutron diffraction · failure mechanisms</description>
-<category>sodium layered oxides</category>
-<category>full cell</category>
-<category>high voltage</category>
-<category>operando neutron diffraction</category>
-<category>failure mechanisms</category>
-</item>
-<item>
-<title>Mixed Anion Local Structure Reconstruction Enables Fast Li+ Transport and Durable High Voltage All-Solid-State Batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105706</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105706</guid>
-<pubDate>Thu, 03 Dec 2026 13:01:58 GMT</pubDate>
-<description>بازسازی ساختار محلی آنیون مختلط، انتقال سریع Li+ و پایداری باتری تمام‌جامد ولتاژ بالا را ممکن ساخت.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 all-solid-state battery · mixed anion · local structure · Li+ transport · high voltage</description>
-<category>all-solid-state battery</category>
-<category>mixed anion</category>
-<category>local structure</category>
-<category>Li+ transport</category>
-<category>high voltage</category>
-</item>
-<item>
-<title>Operando XRD detection of transient LiTe3 intermediate phase in loading-dependent CMK-3/Te for Li–Te batteries</title>
-<link>https://doi.org/10.1007/s42114-026-02214-7</link>
-<guid isPermaLink="false">10.1007/s42114-026-02214-7</guid>
-<pubDate>Thu, 03 Dec 2026 13:01:45 GMT</pubDate>
-<description>با operando XRD، فاز میانی گذرای LiTe3 در کاتد CMK-3/Te باتری Li-Te شناسایی شد و وابستگی آن به مقدار بارگذاری Te بررسی گردید.&lt;br&gt;Advanced Composites and Hybrid Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Li-Te battery · CMK-3/Te cathode · operando XRD · LiTe3 intermediate · Te loading</description>
-<category>Li-Te battery</category>
-<category>CMK-3/Te cathode</category>
-<category>operando XRD</category>
-<category>LiTe3 intermediate</category>
-<category>Te loading</category>
 </item>
 </channel>
 </rss>
