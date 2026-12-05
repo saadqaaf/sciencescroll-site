@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 12:01:21 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 13:02:15 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Quantitative correlation of solvent molecular structure with solvating power for electrolyte design in lithium metal batteries</title>
+<link>https://doi.org/10.1039/d6ee06061g</link>
+<guid isPermaLink="false">10.1039/d6ee06061g</guid>
+<pubDate>Sat, 05 Dec 2026 13:01:37 GMT</pubDate>
+<description>این مقاله رابطه کمی بین ساختار مولکولی حلال‌ها و قدرت حل‌پوشانی آن‌ها را برای طراحی الکترولیت در باتری‌های لیتیوم فلزی بررسی می‌کند.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in quantitatively correlating solvent molecular structure with solvating power, enabling rational electrolyte design rather than trial-and-error. Its significance is providing a predictive framework to tailor solvents for high-energy-density, long-cycling lithium metal batteries, accelerating electrolyte development and advancing practical battery performance.&lt;br&gt;🏷 lithium metal battery · electrolyte design · solvent structure · solvating power · solvation</description>
+<category>lithium metal battery</category>
+<category>electrolyte design</category>
+<category>solvent structure</category>
+<category>solvating power</category>
+<category>solvation</category>
+</item>
 <item>
 <title>Thermodynamic analysis of a thermal battery system applied for retrofitting in-service thermal power plants: Comparison of different heat pump heat sources</title>
 <link>https://doi.org/10.1016/j.est.2026.126126</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>elastic strain energy</category>
 <category>antimony anode</category>
 <category>operando strain</category>
-</item>
-<item>
-<title>Intrinsically Chiral MoS 2 Nanosheets Promote Sulfur Conversion in Li‐S Batteries</title>
-<link>https://doi.org/10.1002/adfm.80023</link>
-<guid isPermaLink="false">10.1002/adfm.80023</guid>
-<pubDate>Thu, 03 Dec 2026 14:01:51 GMT</pubDate>
-<description>نانوصفحات MoS2 کایرال ذاتی به‌عنوان پوشش جداکننده، با اثر CISS و ساختار مارپیچی، تبدیل گوگرد را در باتری Li-S تسریع و ظرفیت و پایداری چرخه‌ای را بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Intrinsically chiral MoS₂ nanosheets with helical architectures are newly used as separator coatings in Li-S batteries. Their chirality enables chiral-induced spin selectivity and tunable chiroptical activity, synergistically boosting ion transport and sulfur redox kinetics. This yields high capacity (1143 mAh g⁻¹ at 1 C) and ultralow fading (0.08%/cycle over 800 cycles), demonstrating a novel design strategy for high-performance Li-S batteries.&lt;br&gt;🏷 Li-S battery · chiral MoS2 · polysulfide conversion · spin selectivity · separator coating</description>
-<category>Li-S battery</category>
-<category>chiral MoS2</category>
-<category>polysulfide conversion</category>
-<category>spin selectivity</category>
-<category>separator coating</category>
 </item>
 </channel>
 </rss>
