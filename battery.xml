@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 12:00:56 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 13:02:53 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Flexible and Differential Battery Swapping for Inland Battery Electric Ships: Station Siting, Initial Inventory Sizing and Benefit Assessment</title>
+<link>https://doi.org/10.1016/j.etran.2026.100660</link>
+<guid isPermaLink="false">10.1016/j.etran.2026.100660</guid>
+<pubDate>Sun, 06 Dec 2026 13:01:40 GMT</pubDate>
+<description>این مقاله روشی انعطاف‌پذیر و تفاضلی برای تعویض باتری شناورهای برقی داخلی ارائه می‌دهد و مکان‌یابی ایستگاه، تعیین موجودی اولیه و ارزیابی سود را بررسی می‌کند.&lt;br&gt;eTransportation | 🔬 Research Article&lt;br&gt;🏷 battery swapping · electric ships · station siting · inventory sizing · benefit assessment</description>
+<category>battery swapping</category>
+<category>electric ships</category>
+<category>station siting</category>
+<category>inventory sizing</category>
+<category>benefit assessment</category>
+</item>
 <item>
 <title>High-Throughput Defect Engineering of LiFe0.5Mn1.5O4 Spinel Cathodes: Linking Fe point defects to electrochemical performance</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105717</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>particle-packing theory</category>
 <category>ionic percolation</category>
 <category>electrode microstructure</category>
-</item>
-<item>
-<title>Polymorphic Evolution of LiTa 2 PO 8 : Effects on Densification and Ionic Conductivity</title>
-<link>https://doi.org/10.1039/d6ta06977k</link>
-<guid isPermaLink="false">10.1039/d6ta06977k</guid>
-<pubDate>Thu, 03 Dec 2026 19:01:36 GMT</pubDate>
-<description>این پژوهش چندشکلی LiTa2PO8 را بررسی کرده و فاز دمای پایین β-LiTa2PO8 را شناسایی می‌کند و اثر آن بر چگالش و رسانایی یونی الکترولیت اکسیدی لیتیمی را روشن می‌سازد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in identifying and structurally elucidating a previously unknown low-temperature β-LiTa₂PO₈ polymorph. Its significance is establishing how this polymorphism affects densification and ionic conductivity, clarifying ceramic processing–property relationships for this promising lithium-ion electrolyte and enabling better optimization of LiTa₂PO₈ solid electrolytes.&lt;br&gt;🏷 LiTa2PO8 electrolyte · polymorphism · ionic conductivity · densification · lithium-ion conductor</description>
-<category>LiTa2PO8 electrolyte</category>
-<category>polymorphism</category>
-<category>ionic conductivity</category>
-<category>densification</category>
-<category>lithium-ion conductor</category>
 </item>
 </channel>
 </rss>
