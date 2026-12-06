@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 07:01:25 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 08:01:43 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Selective Electrochemical Recovery of Critical Metals from Spent Lithium-Ion Batteries: Progress and Prospects</title>
+<link>https://doi.org/10.1007/s41918-026-00305-z</link>
+<guid isPermaLink="false">10.1007/s41918-026-00305-z</guid>
+<pubDate>Sun, 06 Dec 2026 08:01:41 GMT</pubDate>
+<description>این مرور، پیشرفت‌های بازیافت الکتروشیمیایی فلزات حیاتی مانند Li، Ni، Co و Mn از باتری‌های لیتیم-یونی مستعمل را با تمرکز بر مکانیزم‌ها، گزینش‌پذیری و مسیر صنعتی‌سازی ارزیابی می‌کند.&lt;br&gt;Electrochemical Energy Reviews | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review uniquely offers a mechanistic perspective on how electrochemical design principles govern recovery efficiency, selectivity, and scalability in battery recycling—moving beyond simple surveying. It critically evaluates leaching, separation, and integrated systems, identifies limitations, and charts a roadmap toward industrial implementation, positioning electrochemical recovery as a next-generation platform for the circular battery economy.&lt;br&gt;🏷 electrochemical recycling · spent lithium-ion batteries · critical metal recovery · electrodeposition · electrodialysis</description>
+<category>electrochemical recycling</category>
+<category>spent lithium-ion batteries</category>
+<category>critical metal recovery</category>
+<category>electrodeposition</category>
+<category>electrodialysis</category>
+</item>
 <item>
 <title>Topology optimization of liquid-cooled plates for lithium-ion batteries</title>
 <link>https://doi.org/10.1016/j.est.2026.126104</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>external short circuit</category>
 <category>complete discharge</category>
 <category>safety</category>
-</item>
-<item>
-<title>A virtual knowledge graph framework for semantic battery analytics and predictive maintenance</title>
-<link>https://doi.org/10.1016/j.est.2026.125602</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125602</guid>
-<pubDate>Thu, 03 Dec 2026 17:05:30 GMT</pubDate>
-<description>این مقاله یک چارچوب گراف دانش مجازی برای تحلیل معنایی داده‌های باتری و نگهداری پیش‌بینانه ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 knowledge graph · battery analytics · predictive maintenance · semantic modeling · data integration</description>
-<category>knowledge graph</category>
-<category>battery analytics</category>
-<category>predictive maintenance</category>
-<category>semantic modeling</category>
-<category>data integration</category>
 </item>
 </channel>
 </rss>
