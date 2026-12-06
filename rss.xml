@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 03:01:45 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 04:01:43 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A differentiable machine learning small-angle X-ray scattering analysis framework for structure elucidation of lipid nanoparticles</title>
+<link>https://doi.org/10.1038/s41524-026-02379-1</link>
+<guid isPermaLink="false">10.1038/s41524-026-02379-1</guid>
+<pubDate>Sun, 06 Dec 2026 04:01:41 GMT</pubDate>
+<description>این مقاله یک چارچوب متمایزپذیر و سریع یادگیری ماشین برای تحلیل SAXS نانوذرات لیپیدی ارائه می‌دهد که با جانشین عصبی، برازش دقیق و تحلیل حساسیت ساختاری را ممکن می‌سازد.&lt;br&gt;npj Computational Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 small-angle X-ray scattering · lipid nanoparticles · machine learning · neural surrogate · structure elucidation</description>
+<category>small-angle X-ray scattering</category>
+<category>lipid nanoparticles</category>
+<category>machine learning</category>
+<category>neural surrogate</category>
+<category>structure elucidation</category>
+</item>
+<item>
+<title>Dual-Atom Bridges in Van der Waals Gaps Enable Interlayer Charge Transport for Efficient Photothermal Catalytic CO2 Methanation with H2O</title>
+<link>https://doi.org/10.1021/acscatal.6c07541</link>
+<guid isPermaLink="false">10.1021/acscatal.6c07541</guid>
+<pubDate>Sun, 06 Dec 2026 04:01:38 GMT</pubDate>
+<description>ساختار پل دواتمی S−Cu−S و S−Ni−S در شکاف واندروالس ZnIn2S4 انتقال بار بین‌لایه‌ای را تسهیل کرده و متاناسیون نوری‌حرارتی CO2 با H2O را به CH4 بهبود می‌دهد.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;🏷 dual-atom bridge · van der Waals gap · photothermal catalysis · CO2 methanation · ZnIn2S4</description>
+<category>dual-atom bridge</category>
+<category>van der Waals gap</category>
+<category>photothermal catalysis</category>
+<category>CO2 methanation</category>
+<category>ZnIn2S4</category>
+</item>
+<item>
+<title>Aromatics Synthesis from Methanol and Syngas: A Review of Mechanisms, Product Regulation, and Coking Deactivation via Atmosphere Control and Tandem Catalysis</title>
+<link>https://doi.org/10.1021/acscatal.6c06967</link>
+<guid isPermaLink="false">10.1021/acscatal.6c06967</guid>
+<pubDate>Sun, 06 Dec 2026 04:01:34 GMT</pubDate>
+<description>این مرور، مکانیزم‌ها و تنظیم محصول در تبدیل متانول و گاز سنتز به آروماتیک‌ها را بررسی و کنترل اتمسفر و کاتالیزوری تاندم را برای مدیریت هیدروژن و کاهش کک برجسته می‌کند.&lt;br&gt;ACS Catalysis | ⭐ Review&lt;br&gt;🏷 methanol to aromatics · syngas · zeolite · coke deactivation · tandem catalysis</description>
+<category>methanol to aromatics</category>
+<category>syngas</category>
+<category>zeolite</category>
+<category>coke deactivation</category>
+<category>tandem catalysis</category>
+</item>
+<item>
+<title>On the Mechanism of Catalytic Chain Transfer Photopolymerization (CCTP2): the Good, the Bad, and the Ugly</title>
+<link>https://doi.org/10.1021/acscatal.6c08369</link>
+<guid isPermaLink="false">10.1021/acscatal.6c08369</guid>
+<pubDate>Sun, 06 Dec 2026 04:01:31 GMT</pubDate>
+<description>این مقاله مدل مکانیزمی جامعی برای پلیمریزاسیون نوری انتقال زنجیره کاتالیزوری (CCTP2) با کاتالیزور کبالت ارائه می‌دهد تا عملکرد غیرخطی و تبدیل محدود مونومر را توضیح دهد.&lt;br&gt;ACS Catalysis | 🔬 Research Article&lt;br&gt;🏷 catalytic chain transfer · photopolymerization · cobalt catalyst · methacrylate · reaction mechanism</description>
+<category>catalytic chain transfer</category>
+<category>photopolymerization</category>
+<category>cobalt catalyst</category>
+<category>methacrylate</category>
+<category>reaction mechanism</category>
+</item>
 <item>
 <title>Voltage-regulated interfacial proton transfer orchestrates tandem nitrate reduction</title>
 <link>https://doi.org/10.1038/s41467-026-79618-y</link>
@@ -1160,54 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 selenu
 <category>siRNA delivery</category>
 <category>polypeptide nanoparticle</category>
 <category>LDL targeting</category>
-</item>
-<item>
-<title>Oxygen Vacancy‐Induced Hetero‐Interfacial Active Site Competition for Tunable Oxygen Evolution Pathways</title>
-<link>https://doi.org/10.1002/adma.75974</link>
-<guid isPermaLink="false">10.1002/adma.75974</guid>
-<pubDate>Sat, 05 Dec 2026 13:01:47 GMT</pubDate>
-<description>vacancy در هتروجانکشن Cr2O3@CeO2 با جابه‌جایی سایت‌های فعال، مسیر OPM را فعال کرده و کاتالیزور پایدار و کارآمدی برای الکترولیز آب فراهم می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;🏷 oxygen vacancy · oxide path mechanism · Cr2O3@CeO2 · heterointerface · water electrolysis</description>
-<category>oxygen vacancy</category>
-<category>oxide path mechanism</category>
-<category>Cr2O3@CeO2</category>
-<category>heterointerface</category>
-<category>water electrolysis</category>
-</item>
-<item>
-<title>Interfacial Microenvironment Engineering via Atomically Coupled HEA@TiN for Efficient and Long‐Lived PEM Water Electrolysis</title>
-<link>https://doi.org/10.1002/adma.75990</link>
-<guid isPermaLink="false">10.1002/adma.75990</guid>
-<pubDate>Sat, 05 Dec 2026 13:01:44 GMT</pubDate>
-<description>کاتالیزور HEA@TiN با کوپل اتمی و مهندسی فصل مشترک، فعالیت و دوام بالایی در OER اسیدی و الکترولیز PEM آب نشان می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;🏷 high-entropy alloy · TiN support · acidic OER · PEM electrolysis · interfacial engineering</description>
-<category>high-entropy alloy</category>
-<category>TiN support</category>
-<category>acidic OER</category>
-<category>PEM electrolysis</category>
-<category>interfacial engineering</category>
-</item>
-<item>
-<title>Gd‐Regulated Water Activation and Lattice Oxygen Stabilization in Ru‐Doped Co 3 O 4 for Durable Acidic Oxygen Evolution Reaction</title>
-<link>https://doi.org/10.1002/adma.75996</link>
-<guid isPermaLink="false">10.1002/adma.75996</guid>
-<pubDate>Sat, 05 Dec 2026 13:01:40 GMT</pubDate>
-<description>دوپینگ Gd در Ru-doped Co3O4 با فعال‌سازی آب و پایدارسازی اکسیژن شبکه، کاتالیزور OER اسیدی کارآمد و بادوامی برای الکترولیز PEM ارائه می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;🏷 acidic OER · Ru-doped Co3O4 · Gd doping · lattice oxygen · PEM electrolysis</description>
-<category>acidic OER</category>
-<category>Ru-doped Co3O4</category>
-<category>Gd doping</category>
-<category>lattice oxygen</category>
-<category>PEM electrolysis</category>
-</item>
-<item>
-<title>Quantitative correlation of solvent molecular structure with solvating power for electrolyte design in lithium metal batteries</title>
-<link>https://doi.org/10.1039/d6ee06061g</link>
-<guid isPermaLink="false">10.1039/d6ee06061g</guid>
-<pubDate>Sat, 05 Dec 2026 13:01:37 GMT</pubDate>
-<description>این مقاله رابطه کمی بین ساختار مولکولی حلال‌ها و قدرت حل‌پوشانی آن‌ها را برای طراحی الکترولیت در باتری‌های لیتیوم فلزی بررسی می‌کند.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in quantitatively correlating solvent molecular structure with solvating power, enabling rational electrolyte design rather than trial-and-error. Its significance is providing a predictive framework to tailor solvents for high-energy-density, long-cycling lithium metal batteries, accelerating electrolyte development and advancing practical battery performance.&lt;br&gt;🏷 lithium metal battery · electrolyte design · solvent structure · solvating power · solvation</description>
-<category>lithium metal battery</category>
-<category>electrolyte design</category>
-<category>solvent structure</category>
-<category>solvating power</category>
-<category>solvation</category>
 </item>
 </channel>
 </rss>
