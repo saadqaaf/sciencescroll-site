@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 02:01:11 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 03:01:45 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Anion-regulated frameworks enable entropy engineering in sodium halide solid electrolytes</title>
+<link>https://doi.org/10.1038/s41467-026-80213-4</link>
+<guid isPermaLink="false">10.1038/s41467-026-80213-4</guid>
+<pubDate>Sun, 06 Dec 2026 03:01:36 GMT</pubDate>
+<description>چارچوب‌های تنظیم‌شده با آنیون امکان مهندسی آنتروپی را در الکترولیت‌های جامد هالید سدیم فراهم می‌کنند و رسانایی یونی و پایداری را بهبود می‌بخشند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using anion disorder—rather than the usual cation disorder—to engineer entropy in sodium halide solid electrolytes via an amorphous multi-anion framework. This raises configurational entropy and tunes coordination, improving ionic conductivity, stability, and interfacial compatibility. It establishes anion disorder as a new design parameter for high-entropy solid electrolytes, enabling stable solid-state sodium batteries.&lt;br&gt;🏷 sodium halide electrolyte · solid electrolyte · entropy engineering · anion framework · ionic conductivity</description>
+<category>sodium halide electrolyte</category>
+<category>solid electrolyte</category>
+<category>entropy engineering</category>
+<category>anion framework</category>
+<category>ionic conductivity</category>
+</item>
 <item>
 <title>Inactive-Element Chemistry and Spatially Selective Regulation in Sodium-Ion Layered Oxide Cathodes</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105716</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupl
 <category>soft open points</category>
 <category>capacitors</category>
 <category>electricity purchasing cost</category>
-</item>
-<item>
-<title>Performance and optimization of calcium looping thermochemical energy storage under dynamic solar conditions</title>
-<link>https://doi.org/10.1016/j.est.2026.126045</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126045</guid>
-<pubDate>Thu, 03 Dec 2026 17:04:34 GMT</pubDate>
-<description>این مقاله عملکرد و بهینه‌سازی ذخیره‌سازی انرژی ترموشیمیایی چرخه کلسیم را تحت شرایط دینامیک خورشیدی بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 calcium looping · thermochemical energy storage · solar conditions · dynamic operation · optimization</description>
-<category>calcium looping</category>
-<category>thermochemical energy storage</category>
-<category>solar conditions</category>
-<category>dynamic operation</category>
-<category>optimization</category>
 </item>
 </channel>
 </rss>
