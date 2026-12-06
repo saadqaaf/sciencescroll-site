@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 15:02:14 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 16:01:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Singularity-controlled scalar fields for topology-toolpath co-optimization of continuous fiber-reinforced composites</title>
+<link>https://doi.org/10.1016/j.compositesb.2026.114436</link>
+<guid isPermaLink="false">10.1016/j.compositesb.2026.114436</guid>
+<pubDate>Sun, 06 Dec 2026 16:01:09 GMT</pubDate>
+<description>این مقاله با استفاده از میدان‌های اسکالر و کنترل سینگولاریتی، بهینه‌سازی هم‌زمان توپولوژی و مسیر ابزار را برای کامپوزیت‌های تقویت‌شده با الیاف پیوسته ارائه می‌دهد.&lt;br&gt;Composites Part B: Engineering | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 continuous fiber composites · topology optimization · toolpath optimization · scalar field · singularity control</description>
+<category>continuous fiber composites</category>
+<category>topology optimization</category>
+<category>toolpath optimization</category>
+<category>scalar field</category>
+<category>singularity control</category>
+</item>
 <item>
 <title>A broader and reproducible search framework for the LMFP patent landscape</title>
 <link>https://doi.org/10.1016/j.est.2026.126055</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 selenu
 <category>asymmetric conjugation</category>
 <category>charge separation</category>
 <category>resorcinol</category>
-</item>
-<item>
-<title>Dimensional Compression and Expansion of Droplet Motion Through an Active Deformable Interface</title>
-<link>https://doi.org/10.1002/adfm.80118</link>
-<guid isPermaLink="false">10.1002/adfm.80118</guid>
-<pubDate>Sat, 05 Dec 2026 16:03:15 GMT</pubDate>
-<description>رابط تغییرشکل‌پذیر فعال از الاستومر مگنتورئولوژیکال فوق‌آبگریز با تغییر فرکانس تحریک، حرکت قطره را از غلتش دوبعدی به نوسان یک‌بعدی و پرش مداری سه‌بعدی تبدیل می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 droplet manipulation · magnetorheological elastomer · deformable interface · orbital jumping · dimensional transition</description>
-<category>droplet manipulation</category>
-<category>magnetorheological elastomer</category>
-<category>deformable interface</category>
-<category>orbital jumping</category>
-<category>dimensional transition</category>
 </item>
 </channel>
 </rss>
