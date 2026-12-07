@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 11:02:51 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 12:01:32 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>In Situ Growth of Copper-Based Bimetallic Catalysts for Highly Efficient Urea Electrosynthesis at Ultralow Potentials</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c04760</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c04760</guid>
+<pubDate>Mon, 07 Dec 2026 12:01:30 GMT</pubDate>
+<description>کاتالیزورهای دومتالی CuX@rGO به روش رشد درجای الکتروشیمیایی ساخته شدند و CuAg@rGO الکتروسنتز اوره را در پتانسیل فوق‌پایین 0.06- ولت با بازده فارادایی 34.9 درصد ممکن کرد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;🏷 urea electrosynthesis · bimetallic catalysts · CuAg@rGO · in situ growth · nitrate reduction</description>
+<category>urea electrosynthesis</category>
+<category>bimetallic catalysts</category>
+<category>CuAg@rGO</category>
+<category>in situ growth</category>
+<category>nitrate reduction</category>
+</item>
 <item>
 <title>Crystal plane regulation and interfacial water environment reconstruction using a trace additive for high-performance Zn anodes</title>
 <link>https://doi.org/10.1016/j.est.2026.126006</link>
@@ -1199,18 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in refra
 <category>triplet-phonon decoupling</category>
 <category>laser</category>
 <category>photophysics</category>
-</item>
-<item>
-<title>Emergent weight morphologies in deep neural networks</title>
-<link>https://doi.org/10.1038/s41467-026-79714-z</link>
-<guid isPermaLink="false">10.1038/s41467-026-79714-z</guid>
-<pubDate>Sun, 06 Dec 2026 23:01:32 GMT</pubDate>
-<description>نظریه‌ای از اصول اولیه نشان می‌دهد که آموزش شبکه‌های عصبی عمیق ساختارهای کانالی دوره‌ای و مورفولوژی‌های وزنی خودبه‌خودی ایجاد می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 deep neural networks · emergent behavior · weight morphologies · channel structures · training dynamics</description>
-<category>deep neural networks</category>
-<category>emergent behavior</category>
-<category>weight morphologies</category>
-<category>channel structures</category>
-<category>training dynamics</category>
 </item>
 </channel>
 </rss>
