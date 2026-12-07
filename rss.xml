@@ -5,8 +5,164 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 13:04:03 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 14:04:30 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Optimizing biophysical large-scale brain circuit models with deep neural networks</title>
+<link>https://doi.org/10.1038/s41592-026-03292-7</link>
+<guid isPermaLink="false">10.1038/s41592-026-03292-7</guid>
+<pubDate>Mon, 07 Dec 2026 14:04:26 GMT</pubDate>
+<description>روش DELSSOME با پیش‌بینی مستقیم واقع‌گرایی دینامیک مغزی به‌جای انتگرال‌گیری عددی، تخمین پارامترهای مدل‌های مدار مغزی را ۵۰ تا ۱۰۰ برابر سریع‌تر کرده و نسبت E/I را در سطح فردی برآورد می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 biophysical modeling · deep neural networks · mean-field model · E/I ratio · parameter estimation</description>
+<category>biophysical modeling</category>
+<category>deep neural networks</category>
+<category>mean-field model</category>
+<category>E/I ratio</category>
+<category>parameter estimation</category>
+</item>
+<item>
+<title>ToolUniverse: an open platform for democratizing AI scientists</title>
+<link>https://doi.org/10.1038/s41592-026-03412-3</link>
+<guid isPermaLink="false">10.1038/s41592-026-03412-3</guid>
+<pubDate>Mon, 07 Dec 2026 14:04:22 GMT</pubDate>
+<description>این مقاله پلتفرم باز ToolUniverse را معرفی می‌کند که با دموکراتیک‌کردن دانشمندان هوش مصنوعی، دسترسی گسترده‌تر به ابزارهای پژوهش خودکار را ممکن می‌سازد.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 AI scientists · open platform · ToolUniverse · research automation · democratization</description>
+<category>AI scientists</category>
+<category>open platform</category>
+<category>ToolUniverse</category>
+<category>research automation</category>
+<category>democratization</category>
+</item>
+<item>
+<title>Miniature macroscope for causal unbiased screening of cortex-wide activity during freely moving behavior</title>
+<link>https://doi.org/10.1038/s41592-026-03337-x</link>
+<guid isPermaLink="false">10.1038/s41592-026-03337-x</guid>
+<pubDate>Mon, 07 Dec 2026 14:04:18 GMT</pubDate>
+<description>پژوهشگران یک ماکروسکوپ کوچک‌شده (miniOEG) ساختند که امکان ثبت و کنترل اپتوژنتیکی هم‌زمان فعالیت کل قشر مغز موش‌های آزادانه در حال حرکت را فراهم می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 miniature macroscope · cortex-wide imaging · optogenetic control · freely moving mice · neural dynamics</description>
+<category>miniature macroscope</category>
+<category>cortex-wide imaging</category>
+<category>optogenetic control</category>
+<category>freely moving mice</category>
+<category>neural dynamics</category>
+</item>
+<item>
+<title>AI agents for biology</title>
+<link>https://doi.org/10.1038/s41592-026-03418-x</link>
+<guid isPermaLink="false">10.1038/s41592-026-03418-x</guid>
+<pubDate>Mon, 07 Dec 2026 14:04:15 GMT</pubDate>
+<description>این مقاله مروری به بررسی کاربرد عامل‌های هوش مصنوعی در زیست‌شناسی، از تحلیل داده تا طراحی و اجرای خودکار آزمایش‌ها می‌پردازد.&lt;br&gt;Nature Methods | ⭐ Review&lt;br&gt;🏷 AI agents · large language models · autonomous experimentation · biology · machine learning</description>
+<category>AI agents</category>
+<category>large language models</category>
+<category>autonomous experimentation</category>
+<category>biology</category>
+<category>machine learning</category>
+</item>
+<item>
+<title>Nucleic acid sequence design and protein–DNA specificity prediction with NA-MPNN</title>
+<link>https://doi.org/10.1038/s41592-026-03313-5</link>
+<guid isPermaLink="false">10.1038/s41592-026-03313-5</guid>
+<pubDate>Mon, 07 Dec 2026 14:03:55 GMT</pubDate>
+<description>مدل NA-MPNN با بازنمایی مشترک پروتئین و اسید نوکلئیک، طراحی توالی RNA و پیش‌بینی اختصاصیت اتصال پروتئین-DNA را بهبود می‌دهد.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 NA-MPNN · inverse folding · DNA specificity prediction · nucleic acid design · message-passing network</description>
+<category>NA-MPNN</category>
+<category>inverse folding</category>
+<category>DNA specificity prediction</category>
+<category>nucleic acid design</category>
+<category>message-passing network</category>
+</item>
+<item>
+<title>De novo design of RNA and nucleoprotein complexes</title>
+<link>https://doi.org/10.1038/s41592-026-03340-2</link>
+<guid isPermaLink="false">10.1038/s41592-026-03340-2</guid>
+<pubDate>Mon, 07 Dec 2026 14:03:52 GMT</pubDate>
+<description>چارچوب مولد RFDpoly ساختارهای RNA تاشوی جدید و مجموعه‌های پروتئین-اسید نوکلئیک را به‌صورت de novo طراحی و تجربی اعتبارسنجی می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 RNA design · protein-nucleic acid assembly · RFDpoly · diffusion model · de novo design</description>
+<category>RNA design</category>
+<category>protein-nucleic acid assembly</category>
+<category>RFDpoly</category>
+<category>diffusion model</category>
+<category>de novo design</category>
+</item>
+<item>
+<title>Deep learning charts the excitation–inhibition balance of the brain throughout the lifespan</title>
+<link>https://doi.org/10.1038/s41592-026-03294-5</link>
+<guid isPermaLink="false">10.1038/s41592-026-03294-5</guid>
+<pubDate>Mon, 07 Dec 2026 14:03:43 GMT</pubDate>
+<description>یادگیری عمیق تعادل تحریک-مهار در مغز را در طول عمر ترسیم می‌کند و الگوهای تغییر آن با افزایش سن را آشکار می‌سازد.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 excitation-inhibition balance · deep learning · brain lifespan · neuroimaging · brain aging</description>
+<category>excitation-inhibition balance</category>
+<category>deep learning</category>
+<category>brain lifespan</category>
+<category>neuroimaging</category>
+<category>brain aging</category>
+</item>
+<item>
+<title>Directed evolution of an m6A eraser for site-selective epitranscriptome editing</title>
+<link>https://doi.org/10.1038/s41592-026-03365-7</link>
+<guid isPermaLink="false">10.1038/s41592-026-03365-7</guid>
+<pubDate>Mon, 07 Dec 2026 14:03:40 GMT</pubDate>
+<description>با تکامل هدایت‌شده، یک پاک‌کننده m6A مهندسی می‌شود که ویرایش اپی‌ترنسکریپتومی را به‌صورت مکان‌گزین ممکن می‌سازد.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 m6A eraser · directed evolution · epitranscriptome editing · site-selective editing · RNA modification</description>
+<category>m6A eraser</category>
+<category>directed evolution</category>
+<category>epitranscriptome editing</category>
+<category>site-selective editing</category>
+<category>RNA modification</category>
+</item>
+<item>
+<title>Distinct chromatin checkpoints regulate peripheral T cell clonal selection as revealed by single-cell TAI-seq</title>
+<link>https://doi.org/10.1038/s41592-026-03386-2</link>
+<guid isPermaLink="false">10.1038/s41592-026-03386-2</guid>
+<pubDate>Mon, 07 Dec 2026 14:03:34 GMT</pubDate>
+<description>با روش تک‌سلولی TAI-seq نشان داده می‌شود که نقاط کنترل کروماتینی متمایز، انتخاب کلونی سلول‌های T محیطی را تنظیم می‌کنند.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 chromatin checkpoints · T cell selection · single-cell TAI-seq · peripheral T cells · clonal selection</description>
+<category>chromatin checkpoints</category>
+<category>T cell selection</category>
+<category>single-cell TAI-seq</category>
+<category>peripheral T cells</category>
+<category>clonal selection</category>
+</item>
+<item>
+<title>Dynamic saturable absorber for low-pump-power, high-pulse-power mid-infrared Q-switched fibre lasers</title>
+<link>https://doi.org/10.1038/s41566-026-02052-5</link>
+<guid isPermaLink="false">10.1038/s41566-026-02052-5</guid>
+<pubDate>Mon, 07 Dec 2026 14:03:30 GMT</pubDate>
+<description>یک جاذب اشباع‌پذیر دینامیکی برای لیزرهای فیبری Q-switched در ناحیه مادون قرمز میانی با توان پمپ پایین و توان پالس بالا ارائه می‌شود.&lt;br&gt;Nature Photonics | 🔬 Research Article&lt;br&gt;🏷 saturable absorber · Q-switched fibre laser · mid-infrared laser · pulse power · low pump power</description>
+<category>saturable absorber</category>
+<category>Q-switched fibre laser</category>
+<category>mid-infrared laser</category>
+<category>pulse power</category>
+<category>low pump power</category>
+</item>
+<item>
+<title>Self-assembled nanoparticles inside mitochondria induce pyroptosis, stimulating antitumour immunity</title>
+<link>https://doi.org/10.1038/s41565-026-02305-y</link>
+<guid isPermaLink="false">10.1038/s41565-026-02305-y</guid>
+<pubDate>Mon, 07 Dec 2026 14:03:26 GMT</pubDate>
+<description>نانوذرات خودآرا در میتوکندری باعث پیروپتوز می‌شوند و ایمنی ضدتوموری را در مدل‌های سرطانی تحریک می‌کنند.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article&lt;br&gt;🏷 self-assembled nanoparticles · mitochondria · pyroptosis · antitumour immunity · cancer immunotherapy</description>
+<category>self-assembled nanoparticles</category>
+<category>mitochondria</category>
+<category>pyroptosis</category>
+<category>antitumour immunity</category>
+<category>cancer immunotherapy</category>
+</item>
+<item>
+<title>Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes</title>
+<link>https://doi.org/10.1038/s41563-026-02818-w</link>
+<guid isPermaLink="false">10.1038/s41563-026-02818-w</guid>
+<pubDate>Mon, 07 Dec 2026 14:03:23 GMT</pubDate>
+<description>کاشت یون Cu در Li2CO3 و Li2SO4 ردوکس آنیونی برگشت‌پذیر را فعال می‌کند و این مواد را به کاتدهای کارآمد باتری لیتیومی تبدیل می‌سازد.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using mechanochemical Cu-ion implantation to activate reversible oxyanion redox in inert Li2CO3 and Li2SO4, with mobile Cu+ mediating redox and stabilizing oxidized species. This enables inexpensive, abundant lithium salts as high-energy cathodes (754 Wh kg−1; 72% retention after 400 cycles), establishing mobile-cation mediation as a general strategy to expand cathode materials beyond costly Ni/Co layered oxides.&lt;br&gt;🏷 Li2CO3 cathode · Li2SO4 cathode · anionic redox · Cu-ion implantation · lithium battery</description>
+<category>Li2CO3 cathode</category>
+<category>Li2SO4 cathode</category>
+<category>anionic redox</category>
+<category>Cu-ion implantation</category>
+<category>lithium battery</category>
+</item>
+<item>
+<title>A sliding ferroelectric resonant tunnel junction</title>
+<link>https://doi.org/10.1038/s41563-026-02826-w</link>
+<guid isPermaLink="false">10.1038/s41563-026-02826-w</guid>
+<pubDate>Mon, 07 Dec 2026 14:03:01 GMT</pubDate>
+<description>این مقاله یک اتصال تونل رزونانسی فروالکتریک لغزشی را معرفی می‌کند که امکان کنترل قطبش و جریان تونل‌زنی را فراهم می‌آورد.&lt;br&gt;Nature Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 sliding ferroelectric · resonant tunnel junction · polarization · tunneling · ferroelectric device</description>
+<category>sliding ferroelectric</category>
+<category>resonant tunnel junction</category>
+<category>polarization</category>
+<category>tunneling</category>
+<category>ferroelectric device</category>
+</item>
 <item>
 <title>Cancer vaccines: how to achieve access for all</title>
 <link>https://doi.org/10.1038/d41586-026-03966-4</link>
@@ -1055,162 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in refra
 <category>cancer therapy</category>
 <category>mRNA drugs</category>
 <category>targeted delivery</category>
-</item>
-<item>
-<title>Nickel-catalyzed enantioselective C(sp3)-C(sp3) cross-coupling of styrenyl aziridines with unactivated olefins</title>
-<link>https://doi.org/10.1038/s41467-026-79897-5</link>
-<guid isPermaLink="false">10.1038/s41467-026-79897-5</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:58 GMT</pubDate>
-<description>یک واکنش جفتشدن متقاطع انانتیوگزین کاتالیزشده با نیکل بین آزیریدینهای استایرنیل و الفینهای فعالنشده برای ساخت پیوند C(sp3)-C(sp3) توسعه یافت.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 nickel catalysis · enantioselective coupling · aziridines · unactivated olefins · C(sp3)-C(sp3)</description>
-<category>nickel catalysis</category>
-<category>enantioselective coupling</category>
-<category>aziridines</category>
-<category>unactivated olefins</category>
-<category>C(sp3)-C(sp3)</category>
-</item>
-<item>
-<title>In Situ nanoscale visualization of polarization-driven exsolution in solid oxide cells</title>
-<link>https://doi.org/10.1038/s41467-026-80167-7</link>
-<guid isPermaLink="false">10.1038/s41467-026-80167-7</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:54 GMT</pubDate>
-<description>این مقاله با تصویربرداری درجای نانومقیاس، فرایند exsolution القاشده توسط قطبش را در سلولهای اکسید جامد تجسم میکند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 exsolution · solid oxide cells · polarization · in situ imaging · nanoparticles</description>
-<category>exsolution</category>
-<category>solid oxide cells</category>
-<category>polarization</category>
-<category>in situ imaging</category>
-<category>nanoparticles</category>
-</item>
-<item>
-<title>Long range Fermi polaron blockade in monolayer MoSe2</title>
-<link>https://doi.org/10.1038/s41467-026-79578-3</link>
-<guid isPermaLink="false">10.1038/s41467-026-79578-3</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:51 GMT</pubDate>
-<description>با تصویربرداری نوری فوقسریع، بلوکهشدن نوری فوقالعاده گسترده پلارونهای اکسایتون-فرمی در تک لایه MoSe2 مشاهده شد که ناشی از برهمکنشهای الکترونی است.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Fermi polaron · MoSe2 monolayer · optical blockade · exciton nonlinearity · ultrafast microscopy</description>
-<category>Fermi polaron</category>
-<category>MoSe2 monolayer</category>
-<category>optical blockade</category>
-<category>exciton nonlinearity</category>
-<category>ultrafast microscopy</category>
-</item>
-<item>
-<title>Concerted Li–K ternary intercalation in graphite beyond binary limits</title>
-<link>https://doi.org/10.1038/s41467-026-79785-y</link>
-<guid isPermaLink="false">10.1038/s41467-026-79785-y</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:46 GMT</pubDate>
-<description>این پژوهش درهم‌لایه‌شدن سه‌تایی هماهنگ Li-K در گرافیت را فراتر از محدودیت‌های دوتایی نشان می‌دهد و راهی برای ذخیره‌سازی پیشرفته فلزات قلیایی فراهم می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in electrochemically synthesizing ternary Li–K–graphite intercalation compounds via sequential potassiation then lithiation, producing cooperative staging and LiC6/KC8 nanodomains with misfit-driven nanopores. This enables reversible ion storage beyond the LiC6 limit, exceeding 410 mAh g−1—surpassing binary Li–graphite compounds and expanding intercalation chemistry beyond binary constraints.&lt;br&gt;🏷 graphite intercalation · Li-K co-intercalation · ternary intercalation · anode · alkali metal storage</description>
-<category>graphite intercalation</category>
-<category>Li-K co-intercalation</category>
-<category>ternary intercalation</category>
-<category>anode</category>
-<category>alkali metal storage</category>
-</item>
-<item>
-<title>Holocene persistence and variability of bentho-pelagic decoupling in diatom and foraminiferal communities from the Antarctic Peninsula</title>
-<link>https://doi.org/10.1038/s41467-026-80463-2</link>
-<guid isPermaLink="false">10.1038/s41467-026-80463-2</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:38 GMT</pubDate>
-<description>این مقاله با بررسی جوامع دیاتومه و فرامینیفر در شبه‌جزیره جنوبگان، تداوم و تغییرپذیری جدایی بنتیک-پلاژیک را در طول هولوسن نشان می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 diatoms · foraminifera · bentho-pelagic coupling · Holocene · Antarctic Peninsula</description>
-<category>diatoms</category>
-<category>foraminifera</category>
-<category>bentho-pelagic coupling</category>
-<category>Holocene</category>
-<category>Antarctic Peninsula</category>
-</item>
-<item>
-<title>Biological landscape of acute illness in children in sub-Saharan Africa and South Asia</title>
-<link>https://doi.org/10.1038/s41467-026-80118-2</link>
-<guid isPermaLink="false">10.1038/s41467-026-80118-2</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:35 GMT</pubDate>
-<description>پروفایل‌سازی چنداومیکس در کودکان بستری و سالم آفریقا و آسیای جنوبی پاسخ‌های زیستی مشترک و ویژه سندرم و تأثیر سوءتغذیه را نشان می‌دهد و شبکه‌های مولکولی بازآرایی‌شده در بیماری حاد را آشکار می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 acute childhood illness · multi-omics · malnutrition · systems biology · sub-Saharan Africa</description>
-<category>acute childhood illness</category>
-<category>multi-omics</category>
-<category>malnutrition</category>
-<category>systems biology</category>
-<category>sub-Saharan Africa</category>
-</item>
-<item>
-<title>Global diversity and biogeography of eukaryotic populations in activated sludge from wastewater treatment plants</title>
-<link>https://doi.org/10.1038/s41467-026-80290-5</link>
-<guid isPermaLink="false">10.1038/s41467-026-80290-5</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:31 GMT</pubDate>
-<description>این مطالعه تنوع جهانی و زیست‌جغرافیای جمعیت‌های یوکاریوتی را در لجن فعال تصفیه‌خانه‌های فاضلاب بررسی می‌کند و الگوهای پراکندگی و عوامل محیطی مؤثر بر آن‌ها را روشن می‌سازد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 activated sludge · eukaryotic diversity · biogeography · wastewater treatment · microbial ecology</description>
-<category>activated sludge</category>
-<category>eukaryotic diversity</category>
-<category>biogeography</category>
-<category>wastewater treatment</category>
-<category>microbial ecology</category>
-</item>
-<item>
-<title>Polymorphic topological retrocycloaddition enables controllable solid-state self-healing</title>
-<link>https://doi.org/10.1038/s41467-026-80339-5</link>
-<guid isPermaLink="false">10.1038/s41467-026-80339-5</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:28 GMT</pubDate>
-<description>این مقاله نشان می‌دهد که رتروسیکلوافزایش توپولوژیک چندشکلی امکان خودترمیمی کنترل‌پذیر در حالت جامد را از طریق واکنش‌های برگشت‌پذیر فراهم می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 retrocycloaddition · solid-state self-healing · polymorphism · topochemical reaction · dynamic covalent bonds</description>
-<category>retrocycloaddition</category>
-<category>solid-state self-healing</category>
-<category>polymorphism</category>
-<category>topochemical reaction</category>
-<category>dynamic covalent bonds</category>
-</item>
-<item>
-<title>Switching Water Diffusion via Polarization-Induced Global Hydrogen-Bond Network Reconstruction in Electrified MXene Nanochannels</title>
-<link>https://doi.org/10.1021/acsnano.6c07990</link>
-<guid isPermaLink="false">10.1021/acsnano.6c07990</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:25 GMT</pubDate>
-<description>شبیه‌سازی‌های دینامیک مولکولی نشان می‌دهند که قطبش سطحی در نانوکانال‌های MXene شبکه پیوند هیدروژنی آب را بازسازی کرده و بار منفی انتشار آب را تقویت و بار مثبت آن را سرکوب می‌کند.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;🏷 MXene nanochannels · water diffusion · hydrogen-bond network · surface charge · molecular dynamics</description>
-<category>MXene nanochannels</category>
-<category>water diffusion</category>
-<category>hydrogen-bond network</category>
-<category>surface charge</category>
-<category>molecular dynamics</category>
-</item>
-<item>
-<title>Pretargeting Bioorthogonal Strategy for Dual‐Modal Magnetic Resonance and Fluorescence Imaging of Labile Ferrous Iron Pool In Vivo</title>
-<link>https://doi.org/10.1002/anie.1581013</link>
-<guid isPermaLink="false">10.1002/anie.1581013</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:22 GMT</pubDate>
-<description>این پژوهش یک استراتژی پیش‌هدف‌گیری بیوارتوگونال ویژه Fe2+ برای تصویربرداری دووجهی MR/فلورسانس ارائه می‌دهد که با لنگرانداختن و فعال‌سازی، آهن آزاد کبد را در مدل آسیب کبدی تشخیص می‌دهد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;🏷 bioorthogonal pretargeting · ferrous iron imaging · dual-modal MRI · fluorescence imaging · tetrazine ligation</description>
-<category>bioorthogonal pretargeting</category>
-<category>ferrous iron imaging</category>
-<category>dual-modal MRI</category>
-<category>fluorescence imaging</category>
-<category>tetrazine ligation</category>
-</item>
-<item>
-<title>Cu Segregation in ZrO 2 With Engineered Metal‐Oxygen Vacancy Ensembles for Efficient CO 2 Hydrogenation</title>
-<link>https://doi.org/10.1002/anie.5202027</link>
-<guid isPermaLink="false">10.1002/anie.5202027</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:18 GMT</pubDate>
-<description>این مقاله با استراتژی جانشینی کمک‌شده با کادمیوم، کلاسترهای Cu جداشده در ZrO2 با مجموعه‌های منظم جای خالی فلز-اکسیژن می‌سازد که هیدروژناسیون CO2 به متانول را با کارایی بالا ممکن می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;🏷 CO2 hydrogenation · Cu-ZrO2 catalyst · oxygen vacancies · methanol synthesis · metal-support interface</description>
-<category>CO2 hydrogenation</category>
-<category>Cu-ZrO2 catalyst</category>
-<category>oxygen vacancies</category>
-<category>methanol synthesis</category>
-<category>metal-support interface</category>
-</item>
-<item>
-<title>Energy Transfer (EnT) Catalyzed [4+2] Cycloaddition of Non‐Symmetrical Dienes: From Mechanistic Anomaly to Fully Functional Reaction Pathway</title>
-<link>https://doi.org/10.1002/anie.7117096</link>
-<guid isPermaLink="false">10.1002/anie.7117096</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:15 GMT</pubDate>
-<description>این مطالعه نشان می‌دهد که تغییر استخلاف دی‌ان‌ها در کاتالیز انتقال انرژی، واکنش‌پذیری [2+2] را به سیکلوافزایش انتخابی [4+2] هدایت می‌کند و نقش دینامیک کنفورماسیونی حالت برانگیخته را روشن می‌سازد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 energy transfer catalysis · cycloaddition · triplet biradical · diastereoselectivity · conformational dynamics</description>
-<category>energy transfer catalysis</category>
-<category>cycloaddition</category>
-<category>triplet biradical</category>
-<category>diastereoselectivity</category>
-<category>conformational dynamics</category>
-</item>
-<item>
-<title>Realizing Efficient and Reversible Dual-Cation Redox in Na4Mn1.5Fe1.5(PO4)2P2O7 via Defect-Mediated Crystal Field Energy Allocation</title>
-<link>https://doi.org/10.1016/j.nanoen.2026.112689</link>
-<guid isPermaLink="false">10.1016/j.nanoen.2026.112689</guid>
-<pubDate>Mon, 07 Dec 2026 09:02:11 GMT</pubDate>
-<description>این مقاله با مهندسی نقص و تخصیص انرژی میدان بلوری، رفتار ردوکس دوکاتیونی کارآمد و برگشت‌پذیر را در کاتد Na4Mn1.5Fe1.5(PO4)2P2O7 برای باتری‌های سدیم‌یون محقق می‌کند.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 sodium-ion battery · polyanion cathode · dual-cation redox · crystal field · defect engineering</description>
-<category>sodium-ion battery</category>
-<category>polyanion cathode</category>
-<category>dual-cation redox</category>
-<category>crystal field</category>
-<category>defect engineering</category>
 </item>
 </channel>
 </rss>

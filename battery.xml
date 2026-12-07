@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 13:04:03 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 14:04:30 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes</title>
+<link>https://doi.org/10.1038/s41563-026-02818-w</link>
+<guid isPermaLink="false">10.1038/s41563-026-02818-w</guid>
+<pubDate>Mon, 07 Dec 2026 14:03:23 GMT</pubDate>
+<description>کاشت یون Cu در Li2CO3 و Li2SO4 ردوکس آنیونی برگشت‌پذیر را فعال می‌کند و این مواد را به کاتدهای کارآمد باتری لیتیومی تبدیل می‌سازد.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using mechanochemical Cu-ion implantation to activate reversible oxyanion redox in inert Li2CO3 and Li2SO4, with mobile Cu+ mediating redox and stabilizing oxidized species. This enables inexpensive, abundant lithium salts as high-energy cathodes (754 Wh kg−1; 72% retention after 400 cycles), establishing mobile-cation mediation as a general strategy to expand cathode materials beyond costly Ni/Co layered oxides.&lt;br&gt;🏷 Li2CO3 cathode · Li2SO4 cathode · anionic redox · Cu-ion implantation · lithium battery</description>
+<category>Li2CO3 cathode</category>
+<category>Li2SO4 cathode</category>
+<category>anionic redox</category>
+<category>Cu-ion implantation</category>
+<category>lithium battery</category>
+</item>
 <item>
 <title>Nanoconfined covalent fusion of carbon quantum dots into 3D ordered tubular frameworks for high-performance AC line-filtering supercapacitors</title>
 <link>https://doi.org/10.1039/d6ta06911h</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This w
 <category>energy storage</category>
 <category>nanoengineering</category>
 <category>bioinspired materials</category>
-</item>
-<item>
-<title>Implantable Power Technologies for Bioelectronic Medicine</title>
-<link>https://doi.org/10.1002/adma.75852</link>
-<guid isPermaLink="false">10.1002/adma.75852</guid>
-<pubDate>Fri, 04 Dec 2026 07:01:38 GMT</pubDate>
-<description>این مرور فناوری‌های توان کاشتنی برای پزشکی بیوالکترونیک را از دیدگاه تأمین انرژی، طراحی مواد و عملکرد زیست‌پزشکی بررسی می‌کند.&lt;br&gt;Advanced Materials | ⭐ Review&lt;br&gt;💡 This review uniquely integrates energy supply, materials design, and biomedical function for implantable power technologies, spanning electrochemical storage, in vivo harvesting, and wireless transfer. Its significance lies in linking device performance—pulse capability, charging burden, dose, and tissue-interface dynamics—to therapeutic requirements, outlining design principles for reliable, biocompatible power in bioelectronic medicine.&lt;br&gt;🏷 implantable power · bioelectronic medicine · wireless power transfer · energy harvesting · biocompatibility</description>
-<category>implantable power</category>
-<category>bioelectronic medicine</category>
-<category>wireless power transfer</category>
-<category>energy harvesting</category>
-<category>biocompatibility</category>
 </item>
 </channel>
 </rss>
