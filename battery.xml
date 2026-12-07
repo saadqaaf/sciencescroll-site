@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 12:01:32 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 13:04:03 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nanoconfined covalent fusion of carbon quantum dots into 3D ordered tubular frameworks for high-performance AC line-filtering supercapacitors</title>
+<link>https://doi.org/10.1039/d6ta06911h</link>
+<guid isPermaLink="false">10.1039/d6ta06911h</guid>
+<pubDate>Mon, 07 Dec 2026 13:03:31 GMT</pubDate>
+<description>همجوشی کووالانسی محدودشده نانومقیاس، نقاط کوانتومی کربنی صفر‌بعدی را به الکترودهای کربنی سه‌بعدی لوله‌ای تبدیل می‌کند که ظرفیت سطحی بالا در ۱۲۰ هرتز برای فیلتر خط AC ارائه می‌دهند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in nanoconfined covalent fusion converting 0D carbon quantum dots into 3D vertically oriented, porous, interconnected tubular carbon frameworks. This yields high areal capacitance at 120 Hz, enabling miniaturized AC line-filtering supercapacitors—significant for compact high-frequency filtering in electronics.&lt;br&gt;🏷 supercapacitor · carbon quantum dots · AC line filtering · tubular framework · areal capacitance</description>
+<category>supercapacitor</category>
+<category>carbon quantum dots</category>
+<category>AC line filtering</category>
+<category>tubular framework</category>
+<category>areal capacitance</category>
+</item>
+<item>
+<title>A wettability-regulated bacterial cellulose/waterborne polyurethane separator for aqueous zinc ion batteries</title>
+<link>https://doi.org/10.1039/d6ta08404d</link>
+<guid isPermaLink="false">10.1039/d6ta08404d</guid>
+<pubDate>Mon, 07 Dec 2026 13:03:21 GMT</pubDate>
+<description>یک جداکننده کامپوزیتی BC/WPU با ترشوندگی تنظیم‌شده طراحی شده که با انتقال سریع Zn2+ و دفع آب، واکنش‌های جانبی و دندریت‌ها را مهار کرده و باتری آبی Zn-ion پایدار ارائه می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combining hydrophilic bacterial cellulose for fast Zn2+ transport with hydrophobic waterborne polyurethane to repel water, creating a wettability-regulated separator. This dual-function design suppresses side reactions and dendrite growth, enabling stable aqueous zinc-ion batteries—offering a simple, scalable strategy to improve separator performance and battery longevity.&lt;br&gt;🏷 zinc-ion battery · bacterial cellulose · waterborne polyurethane · separator · wettability</description>
+<category>zinc-ion battery</category>
+<category>bacterial cellulose</category>
+<category>waterborne polyurethane</category>
+<category>separator</category>
+<category>wettability</category>
+</item>
 <item>
 <title>Crystal plane regulation and interfacial water environment reconstruction using a trace additive for high-performance Zn anodes</title>
 <link>https://doi.org/10.1016/j.est.2026.126006</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This w
 <category>wireless power transfer</category>
 <category>energy harvesting</category>
 <category>biocompatibility</category>
-</item>
-<item>
-<title>Stacking faults formed by intercalating Co into CoO lattice enable ultra-stable multivalent metal-CO2 batteries</title>
-<link>https://doi.org/10.1016/j.joule.2026.102748</link>
-<guid isPermaLink="false">10.1016/j.joule.2026.102748</guid>
-<pubDate>Fri, 04 Dec 2026 06:01:52 GMT</pubDate>
-<description>این مقاله با وارد کردن Co به شبکه CoO و ایجاد عیوب چیدمان، کاتدی برای باتری‌های فلز-CO2 چندظرفیتی می‌سازد که پایداری چرخه‌ای فوق‌العاده بالایی دارد.&lt;br&gt;Joule | 🔬 Research Article&lt;br&gt;🏷 metal-CO2 battery · Co-doped CoO · stacking faults · intercalation · cycling stability</description>
-<category>metal-CO2 battery</category>
-<category>Co-doped CoO</category>
-<category>stacking faults</category>
-<category>intercalation</category>
-<category>cycling stability</category>
-</item>
-<item>
-<title>A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries</title>
-<link>https://doi.org/10.1126/science.aei8355</link>
-<guid isPermaLink="false">10.1126/science.aei8355</guid>
-<pubDate>Fri, 04 Dec 2026 05:03:05 GMT</pubDate>
-<description>این پژوهش یک الکترولیت MOF بلوری لیتیومی با بی‌نظمی موضعی مهندسی‌شده معرفی می‌کند که پنجره الکتروشیمیایی 0 تا 5.1 ولت و پایداری بیش از 3000 ساعت را در باتری تمام‌جامد Li||LiCoO2 فراهم می‌کند.&lt;br&gt;Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a crystalline lithium-bond-mediated MOF electrolyte engineered beyond the superconcentrated regime, using ab initio-guided local disorder to unlock fast ion conduction in a layered framework. Its significance: a 0–5.1 V window, &amp;gt;3000 h stable Li plating/stripping, melt-infiltration for intimate electrode contact, and Li||LiCoO2 cells retaining ~80% capacity after 5900 cycles at 4.6 V.&lt;br&gt;🏷 solid-state battery · MOF electrolyte · lithium-ion conduction · local disorder · LiCoO2 cathode</description>
-<category>solid-state battery</category>
-<category>MOF electrolyte</category>
-<category>lithium-ion conduction</category>
-<category>local disorder</category>
-<category>LiCoO2 cathode</category>
 </item>
 </channel>
 </rss>
