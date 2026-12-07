@@ -5,8 +5,45 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 08:02:07 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 09:03:39 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Electrochemo-Mechanical Coupling for Reversible Lithiation in Carbon-Confined Nanosilicon</title>
+<link>https://doi.org/10.1021/jacs.6c19998</link>
+<guid isPermaLink="false">10.1021/jacs.6c19998</guid>
+<pubDate>Mon, 07 Dec 2026 09:03:22 GMT</pubDate>
+<description>با NMR عملیاتی نشان داده شد که قالب کربنی از طریق جفتشدگی الکتروشیمیایی-مکانیکی، ترمودینامیک و سینتیک آلیاژسازی نانوسیلیکون را کنترل و لیتیماسیون برگشتپذیر را ممکن میکند.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in reframing carbon in Si/C anodes as an active electrochemo-mechanical regulator, not an inert buffer. Operando NMR reveals confinement splits lithiation into interfacial and bulk processes, with compressive stress lowering alloying potential and thermodynamically suppressing the poorly reversible Li15+δSi4 phase. Significance: reversible lithiation depends on tuning coupling within a stress window, guiding framework rigidity, pore size, and cutoff design.&lt;br&gt;🏷 Si/C anode · lithiation · electrochemo-mechanical coupling · operando NMR · lithium-ion battery</description>
+<category>Si/C anode</category>
+<category>lithiation</category>
+<category>electrochemo-mechanical coupling</category>
+<category>operando NMR</category>
+<category>lithium-ion battery</category>
+</item>
+<item>
+<title>Concerted Li–K ternary intercalation in graphite beyond binary limits</title>
+<link>https://doi.org/10.1038/s41467-026-79785-y</link>
+<guid isPermaLink="false">10.1038/s41467-026-79785-y</guid>
+<pubDate>Mon, 07 Dec 2026 09:02:46 GMT</pubDate>
+<description>این پژوهش درهم‌لایه‌شدن سه‌تایی هماهنگ Li-K در گرافیت را فراتر از محدودیت‌های دوتایی نشان می‌دهد و راهی برای ذخیره‌سازی پیشرفته فلزات قلیایی فراهم می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in electrochemically synthesizing ternary Li–K–graphite intercalation compounds via sequential potassiation then lithiation, producing cooperative staging and LiC6/KC8 nanodomains with misfit-driven nanopores. This enables reversible ion storage beyond the LiC6 limit, exceeding 410 mAh g−1—surpassing binary Li–graphite compounds and expanding intercalation chemistry beyond binary constraints.&lt;br&gt;🏷 graphite intercalation · Li-K co-intercalation · ternary intercalation · anode · alkali metal storage</description>
+<category>graphite intercalation</category>
+<category>Li-K co-intercalation</category>
+<category>ternary intercalation</category>
+<category>anode</category>
+<category>alkali metal storage</category>
+</item>
+<item>
+<title>Realizing Efficient and Reversible Dual-Cation Redox in Na4Mn1.5Fe1.5(PO4)2P2O7 via Defect-Mediated Crystal Field Energy Allocation</title>
+<link>https://doi.org/10.1016/j.nanoen.2026.112689</link>
+<guid isPermaLink="false">10.1016/j.nanoen.2026.112689</guid>
+<pubDate>Mon, 07 Dec 2026 09:02:11 GMT</pubDate>
+<description>این مقاله با مهندسی نقص و تخصیص انرژی میدان بلوری، رفتار ردوکس دوکاتیونی کارآمد و برگشت‌پذیر را در کاتد Na4Mn1.5Fe1.5(PO4)2P2O7 برای باتری‌های سدیم‌یون محقق می‌کند.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 sodium-ion battery · polyanion cathode · dual-cation redox · crystal field · defect engineering</description>
+<category>sodium-ion battery</category>
+<category>polyanion cathode</category>
+<category>dual-cation redox</category>
+<category>crystal field</category>
+<category>defect engineering</category>
+</item>
 <item>
 <title>Space-Charge-Mediated Pre-lithiated n -Type Organic Material Achieving a 3.35 V Voltage Plateau in Organic Solid Batteries</title>
 <link>https://doi.org/10.1021/acsenergylett.6c03171</link>
@@ -1173,42 +1210,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This w
 <category>Bayesian regression</category>
 <category>image analysis</category>
 <category>electrode microstructure</category>
-</item>
-<item>
-<title>Poly(vinylidene fluoride) molecular weight regulation of three-dimensional-printed high-solid-content gel polymer electrolytes: Performance and interfacial stability</title>
-<link>https://doi.org/10.1016/j.est.2026.126220</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126220</guid>
-<pubDate>Fri, 04 Dec 2026 03:02:58 GMT</pubDate>
-<description>با تنظیم وزن مولکولی PVDF در الکترولیت ژل‌پلیمری چاپ سه‌بعدی با محتوای جامد بالا، پایداری سطح مشترک و عملکرد بهبود می‌یابد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 gel polymer electrolyte · PVDF molecular weight · 3D printing · high solid content · interfacial stability</description>
-<category>gel polymer electrolyte</category>
-<category>PVDF molecular weight</category>
-<category>3D printing</category>
-<category>high solid content</category>
-<category>interfacial stability</category>
-</item>
-<item>
-<title>Adaptive multiscale state-of-health estimation of lithium-ion batteries with capacity regeneration using health-indicator-assisted residual-increment estimation</title>
-<link>https://doi.org/10.1016/j.est.2026.125892</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125892</guid>
-<pubDate>Fri, 04 Dec 2026 03:02:54 GMT</pubDate>
-<description>روشی تطبیقی چندمقیاسی برای تخمین وضعیت سلامت باتری لیتیوم-یونی با بازتولید ظرفیت و کمک شاخص سلامت ارائه می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state-of-health estimation · lithium-ion battery · capacity regeneration · residual-increment · health indicator</description>
-<category>state-of-health estimation</category>
-<category>lithium-ion battery</category>
-<category>capacity regeneration</category>
-<category>residual-increment</category>
-<category>health indicator</category>
-</item>
-<item>
-<title>Octahedral Mn3+ substitution in spinel Co3O4: Tailoring asymmetric orbital hybridization for balanced lithium polysulfide redox kinetics</title>
-<link>https://doi.org/10.1016/j.est.2026.126103</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126103</guid>
-<pubDate>Fri, 04 Dec 2026 03:02:46 GMT</pubDate>
-<description>جانشینی Mn3+ هشت‌وجهی در Co3O4 اسپینلی هیبریداسیون اوربیتالی را تنظیم کرده و سینتیک ردوکس پلی‌سولفید لیتیوم را متعادل می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 spinel Co3O4 · Mn3+ substitution · lithium polysulfide · redox kinetics · orbital hybridization</description>
-<category>spinel Co3O4</category>
-<category>Mn3+ substitution</category>
-<category>lithium polysulfide</category>
-<category>redox kinetics</category>
-<category>orbital hybridization</category>
 </item>
 </channel>
 </rss>
