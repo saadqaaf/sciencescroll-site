@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 14:04:30 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 15:02:51 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Centrosymmetric Cosolvent‐Tandem Electrolytes for Wide Temperature and High‐Voltage Sodium–Metal Batteries</title>
+<link>https://doi.org/10.1002/adma.76002</link>
+<guid isPermaLink="false">10.1002/adma.76002</guid>
+<pubDate>Mon, 07 Dec 2026 15:02:46 GMT</pubDate>
+<description>الکترولیت هم‌حلال کربوکسیلات با شبکه حل‌پوشی به‌هم‌پیوسته، باتری سدیم-فلزی را در بازه ۴۰- تا ۶۰ درجه سلسیوس و ولتاژ بالا پایدار می‌کند و انرژی ویژه ۲۶۰.۱ وات‌ساعت بر کیلوگرم را ممکن می‌سازد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a centrosymmetric carboxylate cosolvent-tandem electrolyte that bridges Na+ solvation sheaths via twin acetate groups, forming an interconnected network that confines free solvent and enables anion-rich clusters. This yields stable F−/RCOO−-rich interphases, 25% lower ion transport activation energy, and wide-temperature (−40–60°C), high-voltage (4.5 V) sodium-metal batteries with 260.1 Wh kg−1 pouch cells.&lt;br&gt;🏷 sodium metal battery · cosolvent electrolyte · solvation network · wide temperature · high voltage</description>
+<category>sodium metal battery</category>
+<category>cosolvent electrolyte</category>
+<category>solvation network</category>
+<category>wide temperature</category>
+<category>high voltage</category>
+</item>
+<item>
+<title>Dual Ion‐Dipole Bridging Gel Polymer Electrolyte for Wide‑Temperature Lithium Metal Batteries</title>
+<link>https://doi.org/10.1002/adma.75982</link>
+<guid isPermaLink="false">10.1002/adma.75982</guid>
+<pubDate>Mon, 07 Dec 2026 15:02:27 GMT</pubDate>
+<description>الکترولیت ژل پلیمری با پل‌زنی دوگانه یون-دوقطبی طراحی شد که با تنظیم پوسته حل‌پوشی، باتری لیتیوم-فلزی را در بازه دمایی ۴۰- تا ۶۰ درجه سلسیوس پایدار می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dual-terminal ion–dipole anchoring strategy using TFEP as a bifunctional bridging solvent: its P=O group displaces solvents from Li+ solvation while ─CF3 tails drag anions closer, lowering desolvation barriers and building F/B/P-enriched interphases. This enables wide-temperature (─40 to 60°C) lithium metal batteries, including a 292 Wh kg−1 pouch cell, advancing practical WTGPE design.&lt;br&gt;🏷 gel polymer electrolyte · lithium metal battery · ion-dipole interaction · wide temperature · solvation structure</description>
+<category>gel polymer electrolyte</category>
+<category>lithium metal battery</category>
+<category>ion-dipole interaction</category>
+<category>wide temperature</category>
+<category>solvation structure</category>
+</item>
+<item>
+<title>Tailoring Acrylate Gel Polymer Electrolytes for Synergistic Dual‐Interphase Stabilization in 4.7 V Sodium Metal Batteries</title>
+<link>https://doi.org/10.1002/adma.75923</link>
+<guid isPermaLink="false">10.1002/adma.75923</guid>
+<pubDate>Mon, 07 Dec 2026 15:02:15 GMT</pubDate>
+<description>طراحی الکترولیت ژل پلیمری آکریلاتی با شبکه TMPTA ساختار حل‌شوندگی غنی از آنیون و بین‌فازهای پایدار دوگانه ایجاد کرده و باتری سدیم ۴٫۷ ولت با انرژی ۳۴۴٫۵ Wh kg−1 را ممکن می‌سازد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in systematically screening seven acrylate monomers to identify TMPTA as optimal, whose cross-linked network anchors solvent, forms anion-rich solvation, and self-sacrifices to build inorganic-rich dual interphases. Significance: enables 4.7 V sodium metal batteries, extends symmetric-cell life from 200 to 1400 h, and delivers 344.5 Wh kg⁻¹ pouch cells with 80.3% retention over 700 cycles, establishing molecular design principles for GPEs.&lt;br&gt;🏷 sodium metal battery · gel polymer electrolyte · acrylate monomer · interphase · high voltage</description>
+<category>sodium metal battery</category>
+<category>gel polymer electrolyte</category>
+<category>acrylate monomer</category>
+<category>interphase</category>
+<category>high voltage</category>
+</item>
 <item>
 <title>Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes</title>
 <link>https://doi.org/10.1038/s41563-026-02818-w</link>
@@ -1174,42 +1210,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This w
 <category>road-level mapping</category>
 <category>real-world data</category>
 <category>heterogeneity</category>
-</item>
-<item>
-<title>Dual Disruption of Cation Coordination Enables Ultralow‐Temperature Batteries</title>
-<link>https://doi.org/10.1002/anie.7002335</link>
-<guid isPermaLink="false">10.1002/anie.7002335</guid>
-<pubDate>Fri, 04 Dec 2026 11:02:19 GMT</pubDate>
-<description>الکترولیت حل‌شده با عامل تورم‌زا ساختار حل‌شونده را ضعیف می‌کند و باتری سدیم‌یونی را قادر به ظرفیت 210 mAh g−1 در دمای −70°C می‌سازد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a swelling agent with moderate ESP and Keesom interaction that dual-disrupts Na⁺–solvent and Na⁺–anion interactions, creating a loose, temperature-insensitive solvation structure without harmful aggregates. This enables record 210 mAh g⁻¹ at −70°C, reversible Ah-level pouch cells at −60°C, and 7000-cycle stability, advancing solvation-regulation design for ultralow-temperature, fast-charging batteries.&lt;br&gt;🏷 sodium-ion battery · ultralow-temperature electrolyte · solvation structure · desolvation kinetics · hard carbon</description>
-<category>sodium-ion battery</category>
-<category>ultralow-temperature electrolyte</category>
-<category>solvation structure</category>
-<category>desolvation kinetics</category>
-<category>hard carbon</category>
-</item>
-<item>
-<title>Coordination chemistry at the electrode-electrolyte interface of multivalent batteries (Mg, Ca, Zn, Al)</title>
-<link>https://doi.org/10.1016/j.ccr.2026.218833</link>
-<guid isPermaLink="false">10.1016/j.ccr.2026.218833</guid>
-<pubDate>Fri, 04 Dec 2026 08:02:03 GMT</pubDate>
-<description>این مقاله شیمی هم‌آرایی در فصل‌مشترک الکترود-الکترولیت باتری‌های چندظرفیتی Mg، Ca، Zn و Al را بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 multivalent batteries · electrode-electrolyte interface · coordination chemistry · Mg Ca Zn Al · interfacial chemistry</description>
-<category>multivalent batteries</category>
-<category>electrode-electrolyte interface</category>
-<category>coordination chemistry</category>
-<category>Mg Ca Zn Al</category>
-<category>interfacial chemistry</category>
-</item>
-<item>
-<title>From Nature to Nanoengineering: Biomimetic Design Principles for Advanced Energy Conversion and Storage</title>
-<link>https://doi.org/10.1016/j.enchem.2026.100219</link>
-<guid isPermaLink="false">10.1016/j.enchem.2026.100219</guid>
-<pubDate>Fri, 04 Dec 2026 08:01:32 GMT</pubDate>
-<description>این مقاله اصول طراحی زیست‌الهام‌گرفته از طبیعت را برای مهندسی نانوساختارها در تبدیل و ذخیره‌سازی انرژی بررسی می‌کند.&lt;br&gt;EnergyChem | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 biomimetic design · energy conversion · energy storage · nanoengineering · bioinspired materials</description>
-<category>biomimetic design</category>
-<category>energy conversion</category>
-<category>energy storage</category>
-<category>nanoengineering</category>
-<category>bioinspired materials</category>
 </item>
 </channel>
 </rss>
