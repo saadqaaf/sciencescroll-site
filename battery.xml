@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 15:02:51 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 16:02:03 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dopant Displacement Boosts Ionic Conductivity Across a Solid Electrolyte Interface</title>
+<link>https://doi.org/10.1002/aenm.71901</link>
+<guid isPermaLink="false">10.1002/aenm.71901</guid>
+<pubDate>Mon, 07 Dec 2026 16:01:56 GMT</pubDate>
+<description>جابه‌جایی دوپانت Ca2+ نسبت به Y3+ در مرز دانه YSZ، غلظت تهی‌جای اکسیژن را افزایش داده و رسانش یونی بین‌دانه‌ای را بدون تغییر چشمگیر انرژی فعال‌سازی مهاجرت بهبود می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in revealing a dopant displacement mechanism where Ca²⁺ preferentially segregates over Y³⁺ at grain boundaries, increasing oxygen vacancy concentration and cross-boundary ionic conductivity without altering activation energy. This atomistic correlation of defect chemistry with function offers a new strategy for enhancing solid electrolyte transport.&lt;br&gt;🏷 grain boundary · dopant segregation · oxygen vacancy · ionic conductivity · solid electrolyte</description>
+<category>grain boundary</category>
+<category>dopant segregation</category>
+<category>oxygen vacancy</category>
+<category>ionic conductivity</category>
+<category>solid electrolyte</category>
+</item>
+<item>
+<title>Two‐Mode Rotational Dynamics of BH 4 − Enable Adaptive Li + Transport in Argyrodite Solid Electrolytes</title>
+<link>https://doi.org/10.1002/aenm.71934</link>
+<guid isPermaLink="false">10.1002/aenm.71934</guid>
+<pubDate>Mon, 07 Dec 2026 16:01:43 GMT</pubDate>
+<description>شبیه‌سازی AIMD نشان می‌دهد چرخش دوحالته BH4− در آرژیرودیت‌های جایگزین‌شده، پس از جهش Li+ رخ داده و با کاهش گلوگاه‌های ساکن، رسانش یون لیتیوم را بهبود می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 This study resolves the mechanistic role of BH₄⁻ rotational dynamics in argyrodite solid electrolytes, showing two distinct modes: small-angle libration aiding intra-cage mobility and large-angle reorientation following Li⁺ hopping, disfavoring a paddle-wheel mechanism. Freezing BH₄⁻ reduces Li⁺ diffusivity. Combined with improved cage uniformity and connectivity, these findings provide design principles for superionic electrolytes.&lt;br&gt;🏷 argyrodite electrolyte · BH4- rotation · Li+ transport · AIMD · solid electrolyte</description>
+<category>argyrodite electrolyte</category>
+<category>BH4- rotation</category>
+<category>Li+ transport</category>
+<category>AIMD</category>
+<category>solid electrolyte</category>
+</item>
+<item>
+<title>Surface Hydroxylation Pre‐Activates Manganese Oxide Cathodes for Durable High‐Loading Aqueous Zinc‐Ion Batteries</title>
+<link>https://doi.org/10.1002/aenm.71927</link>
+<guid isPermaLink="false">10.1002/aenm.71927</guid>
+<pubDate>Mon, 07 Dec 2026 16:01:35 GMT</pubDate>
+<description>هیدروکسیل‌دار کردن سطح Mn2O3 با اچ‌کردن، سینتیک ذخیره Zn2+/H+ را تسریع کرده و ظرفیت 225.2 mAh g−1 با بارگذاری 15 mg cm−2 و پایداری ۱۰۰۰۰ چرخه را ممکن می‌سازد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 Surface hydroxylation via etching pre-activates manganese oxide cathodes, eliminating sluggish initial activation. It tunes surface energy, enhances wettability, and induces charge redistribution, accelerating Zn²⁺/H⁺ storage kinetics. Mn₂O₃─OH delivers 225.2 mAh g⁻¹ at 15 mg cm⁻² loading and retains 96.9% capacity after 10,000 cycles. This versatile strategy enables durable, high-loading aqueous zinc-ion batteries.&lt;br&gt;🏷 aqueous zinc-ion battery · manganese oxide · surface hydroxylation · cathode activation · high mass loading</description>
+<category>aqueous zinc-ion battery</category>
+<category>manganese oxide</category>
+<category>surface hydroxylation</category>
+<category>cathode activation</category>
+<category>high mass loading</category>
+</item>
+<item>
+<title>Degradation‐Diverse Training Enables Full Discharge‐Curve Reconstruction From Early Electrochemical Fingerprints</title>
+<link>https://doi.org/10.1002/aenm.71929</link>
+<guid isPermaLink="false">10.1002/aenm.71929</guid>
+<pubDate>Mon, 07 Dec 2026 16:01:26 GMT</pubDate>
+<description>مدلی آموزش‌دیده با داده‌های تخریب متنوع، منحنی کامل دشارژ باتری‌های 18650 تجاری را تنها از ۱۰٪ اولیه پاسخ ولتاژ بالا با خطای حدود ۱.۵٪ بازسازی می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in reconstructing the full discharge curve from only the first 10% of discharge using early high-voltage electrochemical fingerprints, enabled by training on degradation-diverse data rather than a single trajectory. This allows accurate prediction (~1.5% MAPE) for cells with unseen, irregular usage histories, demonstrating that early response encodes accumulated degradation and removing the need for prior usage knowledge.&lt;br&gt;🏷 lithium-ion battery · degradation prediction · discharge curve · early fingerprint · machine learning</description>
+<category>lithium-ion battery</category>
+<category>degradation prediction</category>
+<category>discharge curve</category>
+<category>early fingerprint</category>
+<category>machine learning</category>
+</item>
+<item>
+<title>Atomic‐Level Regulating Zinc Ion Migration Kinetics by Single‐Atoms Enhanced Gel Electrolyte for Efficient Zinc Anodes</title>
+<link>https://doi.org/10.1002/aenm.71944</link>
+<guid isPermaLink="false">10.1002/aenm.71944</guid>
+<pubDate>Mon, 07 Dec 2026 16:01:19 GMT</pubDate>
+<description>با افزودن تک‌اتم‌های Cu به الکترولیت ژلی PAM، سد انرژی مهاجرت Zn2+ کاهش یافته و رسوب یکنواخت و پایداری طولانی آند روی در باتری آبی Zn-ion بهبود می‌یابد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using copper single-atom-loaded carbon fibers as a functional filler in a PAM gel electrolyte to regulate Zn²⁺ migration kinetics. This lowers the migration energy barrier, raises the transference number to 0.9, and homogenizes the interfacial electric field. Significance: it enables highly reversible, dendrite-free Zn anodes with exceptional stability under high-current and deep-discharge conditions, offering a rational design principle for energy-dense aqueous ZIBs.&lt;br&gt;🏷 zinc-ion battery · single-atom Cu · gel electrolyte · Zn dendrites · ion migration</description>
+<category>zinc-ion battery</category>
+<category>single-atom Cu</category>
+<category>gel electrolyte</category>
+<category>Zn dendrites</category>
+<category>ion migration</category>
+</item>
 <item>
 <title>Centrosymmetric Cosolvent‐Tandem Electrolytes for Wide Temperature and High‐Voltage Sodium–Metal Batteries</title>
 <link>https://doi.org/10.1002/adma.76002</link>
@@ -1149,67 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in low-t
 <category>beta-cyclodextrin</category>
 <category>hydrogen bonding</category>
 <category>OH- conductivity</category>
-</item>
-<item>
-<title>Synergistic Dual‐Phase Li‐Ga/LiI Interphase Decouples Ionic and Electronic Transport in Sulfide‐Based All‐Solid‐State Lithium Batteries</title>
-<link>https://doi.org/10.1002/smll.76829</link>
-<guid isPermaLink="false">10.1002/smll.76829</guid>
-<pubDate>Fri, 04 Dec 2026 12:03:42 GMT</pubDate>
-<description>یک لایه میان‌سطح Li-Ga/LiI دوگانه در باتری لیتیوم تمام‌جامد سولفیدی، انتقال یون و الکترون را جدا کرده و از دندریت جلوگیری می‌کند و چگالی جریان بحرانی ۷.۵ mA cm−2 را ممکن می‌سازد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a GaI₃-modified strategy creating a dual-phase Li-Ga/LiI interphase that decouples ionic and electronic transport at the Li/Li₅.₅PS₄.₅Cl₁.₅ interface. This SEI enables fast Li⁺ conduction, electron insulation, uniform Li plating, and dendrite suppression, achieving 7.5 mA cm⁻² critical current density and 60 mAh g⁻¹ at 10 C—advancing high-power, long-life sulfide-based all-solid-state batteries.&lt;br&gt;🏷 all-solid-state battery · sulfide electrolyte · Li-Ga/LiI interphase · dendrite suppression · ionic transport</description>
-<category>all-solid-state battery</category>
-<category>sulfide electrolyte</category>
-<category>Li-Ga/LiI interphase</category>
-<category>dendrite suppression</category>
-<category>ionic transport</category>
-</item>
-<item>
-<title>Adsorption Energy Regulation Improving Tin Anode Nucleation Kinetics toward Durable Sn–I Flow Battery</title>
-<link>https://doi.org/10.1002/smll.77028</link>
-<guid isPermaLink="false">10.1002/smll.77028</guid>
-<pubDate>Fri, 04 Dec 2026 12:03:37 GMT</pubDate>
-<description>تنظیم انرژی جذب با کربن پارچه‌ای اکسیژن‌دار و گونه‌های سولفامات، هسته‌زنی Sn را یکنواخت کرده و باتری جریان Sn–I را بیش از ۵۶۰ ساعت پایدار می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in regulating adsorption energy of Sn(OH)₆²⁻ via oxygen-functionalized carbon felt coupled with sulfamate species, weakening interfacial affinity (−0.82 to −0.66 eV) to suppress localized nucleation. This yields finer, connected Sn deposits, enabling a durable Sn–I flow battery stable over 560 h. It establishes adsorption-energy regulation of anionic metal complexes as a general strategy for controlling metal nucleation in flow batteries.&lt;br&gt;🏷 tin-iodine flow battery · adsorption energy · nucleation kinetics · carbon felt · flow battery</description>
-<category>tin-iodine flow battery</category>
-<category>adsorption energy</category>
-<category>nucleation kinetics</category>
-<category>carbon felt</category>
-<category>flow battery</category>
-</item>
-<item>
-<title>In Situ Construction of Multifunctional Sodiophilic Interface From Perovskite Bi 3 TiNbO 9 for Highly Stable Sodium Metal Batteries</title>
-<link>https://doi.org/10.1002/smll.77038</link>
-<guid isPermaLink="false">10.1002/smll.77038</guid>
-<pubDate>Fri, 04 Dec 2026 12:02:42 GMT</pubDate>
-<description>پوشش پروسکایتی Bi3TiNbO9 روی فویل Cu در محل به رابط سودیوفیلیک چندجزئی بازسازی می‌شود و پایداری آند سدیم و بازده کولمبی 99.88% را بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using perovskite Bi3TiNbO9 as a dynamic host that undergoes in situ electrochemical reconstruction, spontaneously forming a multifunctional sodiophilic interface with Bi-based nucleation centers and a Ti/Nb-based multiphase matrix. This multiplex regulation simultaneously addresses thermodynamics, kinetics, and mechanics, enabling 99.88% Coulombic efficiency over 800 cycles and &amp;gt;2140 h symmetric cell life—offering new insights for durable sodium metal batteries.&lt;br&gt;🏷 sodium metal battery · perovskite Bi3TiNbO9 · sodiophilic interface · dendrite suppression · in situ reconstruction</description>
-<category>sodium metal battery</category>
-<category>perovskite Bi3TiNbO9</category>
-<category>sodiophilic interface</category>
-<category>dendrite suppression</category>
-<category>in situ reconstruction</category>
-</item>
-<item>
-<title>Overcoming Barriers for Ilmenite Reduction to TiFe through Defect Engineering</title>
-<link>https://doi.org/10.1021/jacs.6c12607</link>
-<guid isPermaLink="false">10.1021/jacs.6c12607</guid>
-<pubDate>Fri, 04 Dec 2026 11:03:40 GMT</pubDate>
-<description>با محاسبات اصول اولیه و مدل‌سازی CALPHAD، ناخالصی‌هایی مانند Mn و Co سد ترمودینامیکی احیای ایلمنیت به TiFe را کاهش داده و ذخیره‌سازی هیدروژن را بهبود می‌دهند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This work pioneers defect-engineered ilmenite reduction to TiFe, revealing that natural impurities (Mn, Cr, V, Co) lower thermodynamic barriers and improve hydrogen storage, while H- or F-based agents enhance oxygen removal. It shifts impurity presence from problem to advantage, guiding mineral source selection for sustainable TiFe synthesis.&lt;br&gt;🏷 ilmenite reduction · TiFe · hydrogen storage · defect engineering · CALPHAD</description>
-<category>ilmenite reduction</category>
-<category>TiFe</category>
-<category>hydrogen storage</category>
-<category>defect engineering</category>
-<category>CALPHAD</category>
-</item>
-<item>
-<title>Mapping and profiling road-level energy-consumption heterogeneity using large-scale real-world BEV data</title>
-<link>https://doi.org/10.1016/j.etran.2026.100665</link>
-<guid isPermaLink="false">10.1016/j.etran.2026.100665</guid>
-<pubDate>Fri, 04 Dec 2026 11:03:06 GMT</pubDate>
-<description>این مقاله با داده‌های واقعی گسترده خودروهای برقی، ناهمگنی مصرف انرژی در سطح جاده را نقشه‌برداری و تحلیل می‌کند.&lt;br&gt;eTransportation | 🔬 Research Article&lt;br&gt;🏷 electric vehicles · energy consumption · road-level mapping · real-world data · heterogeneity</description>
-<category>electric vehicles</category>
-<category>energy consumption</category>
-<category>road-level mapping</category>
-<category>real-world data</category>
-<category>heterogeneity</category>
 </item>
 </channel>
 </rss>
