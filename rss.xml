@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 17:01:56 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 18:01:10 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>The precision floor of nanoparticle size prediction: How atomistic uncertainty limits rational synthesis</title>
+<link>https://doi.org/10.1016/j.cis.2026.104117</link>
+<guid isPermaLink="false">10.1016/j.cis.2026.104117</guid>
+<pubDate>Mon, 07 Dec 2026 18:01:07 GMT</pubDate>
+<description>این مقاله حد دقت پیش‌بینی اندازه نانوذرات را بررسی می‌کند و نشان می‌دهد عدم‌قطعیت اتمی، سنتز منطقی و کنترل‌شده اندازه را محدود می‌کند.&lt;br&gt;Advances in Colloid and Interface Science | ⭐ Review&lt;br&gt;🏷 nanoparticle synthesis · size prediction · atomistic uncertainty · rational synthesis · machine learning</description>
+<category>nanoparticle synthesis</category>
+<category>size prediction</category>
+<category>atomistic uncertainty</category>
+<category>rational synthesis</category>
+<category>machine learning</category>
+</item>
+<item>
+<title>Solvation-induced redox tautomerization of an iron(IV)–oxo complex</title>
+<link>https://doi.org/10.1016/j.chempr.2026.103365</link>
+<guid isPermaLink="false">10.1016/j.chempr.2026.103365</guid>
+<pubDate>Mon, 07 Dec 2026 18:01:04 GMT</pubDate>
+<description>این مقاله نشان می‌دهد که حل‌پوشی می‌تواند توتومریزاسیون ردوکس را در کمپلکس iron(IV)–oxo القا کند و پایداری و واکنش‌پذیری این گونه‌های پرظرفیت را تغییر دهد.&lt;br&gt;Chem | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 iron(IV)-oxo · redox tautomerization · solvation · high-valent iron · DFT</description>
+<category>iron(IV)-oxo</category>
+<category>redox tautomerization</category>
+<category>solvation</category>
+<category>high-valent iron</category>
+<category>DFT</category>
+</item>
 <item>
 <title>Molecular signature and functional properties of human pluripotent stem cell-derived brain pericytes</title>
 <link>https://doi.org/10.1038/s41593-026-02518-3</link>
@@ -1182,30 +1206,6 @@
 <category>organoid biobanks</category>
 <category>bioengineering</category>
 <category>precision medicine</category>
-</item>
-<item>
-<title>Aging‐Associated Lipid Accumulation Programs LDAM Immunosuppression Via BATF LLPS to Limit GBM Immunotherapy Response</title>
-<link>https://doi.org/10.1002/advs.79166</link>
-<guid isPermaLink="false">10.1002/advs.79166</guid>
-<pubDate>Mon, 07 Dec 2026 10:09:34 GMT</pubDate>
-<description>میکروگلیای تجمع‌دهنده لیپید در GBM سالمند با BATF و LLPS سرکوب ایمنی ایجاد می‌کند و knockdown BATF همراه با مهار PD-1 رشد تومور را کاهش می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 glioblastoma · microglia · BATF LLPS · lipid droplets · immunotherapy resistance</description>
-<category>glioblastoma</category>
-<category>microglia</category>
-<category>BATF LLPS</category>
-<category>lipid droplets</category>
-<category>immunotherapy resistance</category>
-</item>
-<item>
-<title>4D‐Printed Octopus‐Inspired Microneedle Patch With Spatially Programmed Shape‐Memory Responses for Robust Tissue Adhesion and Active Withdrawal</title>
-<link>https://doi.org/10.1002/advs.79158</link>
-<guid isPermaLink="false">10.1002/advs.79158</guid>
-<pubDate>Mon, 07 Dec 2026 10:09:17 GMT</pubDate>
-<description>پچ میکروسوزنی الهام‌گرفته از اختاپوس با پاسخ‌های حافظه‌شکل برنامه‌ریزی‌شده مکانی ساخته شد که چسبندگی بافتی قوی و برداشت فعال با آسیب کمتر را فراهم می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 microneedle patch · shape-memory polymer · 4D printing · tissue adhesion · drug delivery</description>
-<category>microneedle patch</category>
-<category>shape-memory polymer</category>
-<category>4D printing</category>
-<category>tissue adhesion</category>
-<category>drug delivery</category>
 </item>
 </channel>
 </rss>
