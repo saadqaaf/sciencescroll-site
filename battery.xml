@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 01:01:08 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 02:01:05 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tuning Cobalt Content for High-Stability Lithium-Rich Mn-Based Cathodes within a Cost-Competitive Window</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c05226</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c05226</guid>
+<pubDate>Mon, 07 Dec 2026 02:01:03 GMT</pubDate>
+<description>با ارزیابی هزینه بر کیلووات‌ساعت، پنجره اقتصادی کبالت برای کاتدهای غنی از لیتیوم منگنزی تعیین و کاتد با ۲ درصد مولی کبالت با پایداری بالا و افت ولتاژ بسیار کم معرفی شد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in quantifying a cost-competitive cobalt window (&amp;lt;7 mol%) via per-kWh analysis, then identifying 2 mol% Co as optimal. Significance: this delivers atomic-level insight into how moderate Co suppresses Li/Ni antisite and stabilizes Mn–O bonding while excess Co triggers aggregation and phase transformation, providing actionable design rules for low-cobalt, high-stability lithium-rich cathodes under industrial cost constraints.&lt;br&gt;🏷 lithium-rich cathode · cobalt doping · voltage fade · Mn-based oxide · cost analysis</description>
+<category>lithium-rich cathode</category>
+<category>cobalt doping</category>
+<category>voltage fade</category>
+<category>Mn-based oxide</category>
+<category>cost analysis</category>
+</item>
 <item>
 <title>A broader and reproducible search framework for the LMFP patent landscape</title>
 <link>https://doi.org/10.1016/j.est.2026.126055</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This w
 <category>directional deoxygenation</category>
 <category>hydrogen treatment</category>
 <category>anode</category>
-</item>
-<item>
-<title>Fluorine-free quasi-solid polymer electrolytes with interconnected sponge-like architectures for high-voltage lithium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126229</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126229</guid>
-<pubDate>Fri, 04 Dec 2026 03:02:36 GMT</pubDate>
-<description>الکترولیت‌های پلیمری شبه‌جامد بدون فلوئور با ساختار اسفنجی به‌هم‌پیوسته برای باتری‌های لیتیوم-یونی ولتاژ بالا توسعه می‌یابند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 quasi-solid electrolyte · fluorine-free polymer · lithium-ion battery · high voltage · sponge-like architecture</description>
-<category>quasi-solid electrolyte</category>
-<category>fluorine-free polymer</category>
-<category>lithium-ion battery</category>
-<category>high voltage</category>
-<category>sponge-like architecture</category>
 </item>
 </channel>
 </rss>
