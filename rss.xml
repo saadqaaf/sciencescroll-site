@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 03:01:19 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 04:01:29 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Data-Driven Bio-Inspired Charge Regulation of Catalyst/Ionomer Interfaces for Efficient Acidic Water Electrolysis</title>
+<link>https://doi.org/10.1007/s40820-026-02361-y</link>
+<guid isPermaLink="false">10.1007/s40820-026-02361-y</guid>
+<pubDate>Mon, 07 Dec 2026 04:01:27 GMT</pubDate>
+<description>با راهبرد زیست‌الهام‌گرفته و غربالگری یادگیری ماشین، اصلاحگر AMPT برهم‌کنش IrO2/ionomer را تنظیم کرده و آند پایدار با چگالی جریان 3.10 A cm−2 در 1.9 V ارائه می‌دهد.&lt;br&gt;Nano-Micro Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 PEM water electrolysis · IrO2 catalyst · ionomer interface · machine learning screening · charge regulation</description>
+<category>PEM water electrolysis</category>
+<category>IrO2 catalyst</category>
+<category>ionomer interface</category>
+<category>machine learning screening</category>
+<category>charge regulation</category>
+</item>
 <item>
 <title>Tuning Cobalt Content for High-Stability Lithium-Rich Mn-Based Cathodes within a Cost-Competitive Window</title>
 <link>https://doi.org/10.1021/acs.nanolett.6c05226</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 selenu
 <category>raw lacquer</category>
 <category>low-temperature</category>
 <category>interface engineering</category>
-</item>
-<item>
-<title>Iron oxidation state and asymmetric coordination control the activity-stability tradeoff in Fe-N-C oxygen reduction catalysts</title>
-<link>https://doi.org/10.1038/s41467-026-79907-6</link>
-<guid isPermaLink="false">10.1038/s41467-026-79907-6</guid>
-<pubDate>Sat, 05 Dec 2026 17:01:58 GMT</pubDate>
-<description>حالت اکسایش آهن و هماهنگی نامتقارن، توازن فعالیت و پایداری کاتالیزورهای Fe-N-C را در واکنش کاهش اکسیژن کنترل می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Fe-N-C catalyst · oxygen reduction reaction · iron oxidation state · asymmetric coordination · activity-stability tradeoff</description>
-<category>Fe-N-C catalyst</category>
-<category>oxygen reduction reaction</category>
-<category>iron oxidation state</category>
-<category>asymmetric coordination</category>
-<category>activity-stability tradeoff</category>
 </item>
 </channel>
 </rss>
