@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 07:01:44 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 08:02:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Space-Charge-Mediated Pre-lithiated n -Type Organic Material Achieving a 3.35 V Voltage Plateau in Organic Solid Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03171</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03171</guid>
+<pubDate>Mon, 07 Dec 2026 08:02:05 GMT</pubDate>
+<description>با طراحی مولکولی Li2-1,4-DHAQ به‌عنوان کاتد آلی n-type، پلاتوی تخلیه ۳.۴ ولت و پایداری هوایی همراه با هزینه کم و عملکردی مشابه LiFePO4 در باتری‌های حالت جامد آلی حاصل شد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a molecular design that places spatially adjacent carbonyl groups on a rigid benzene backbone near redox-active sites, raising the redox potential of n-type organic cathodes. Li2-1,4-DHAQ achieves a 3.4 V plateau, low cost, and air stability, with energy performance comparable to LiFePO4—signifying a breakthrough overcoming the low-voltage bottleneck of organic solid batteries.&lt;br&gt;🏷 n-type organic cathode · pre-lithiation · voltage plateau · space charge · organic solid battery</description>
+<category>n-type organic cathode</category>
+<category>pre-lithiation</category>
+<category>voltage plateau</category>
+<category>space charge</category>
+<category>organic solid battery</category>
+</item>
 <item>
 <title>Boron‑doped, nitrogen‑vacancy‑rich carbon for oxidant‑free water remediation: Pollutant‑driven electron transfer coupled with dissolved‑oxygen activation</title>
 <link>https://doi.org/10.1016/j.apcatb.2026.127898</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 selenu
 <category>axial locomotion</category>
 <category>convergent evolution</category>
 <category>fluke propulsion</category>
-</item>
-<item>
-<title>Stretchable free-form 3D electronics via on-demand direct conformal printing of liquid metal particles</title>
-<link>https://doi.org/10.1038/s41467-026-79808-8</link>
-<guid isPermaLink="false">10.1038/s41467-026-79808-8</guid>
-<pubDate>Sat, 05 Dec 2026 17:02:11 GMT</pubDate>
-<description>چاپ مستقیم و هم‌شکل ذرات فلز مایع روی سطوح، امکان ساخت الکترونیک سه‌بعدی کشسان با اشکال آزاد را فراهم می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 liquid metal particles · conformal printing · stretchable electronics · 3D electronics · direct printing</description>
-<category>liquid metal particles</category>
-<category>conformal printing</category>
-<category>stretchable electronics</category>
-<category>3D electronics</category>
-<category>direct printing</category>
 </item>
 </channel>
 </rss>

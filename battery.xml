@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 07:01:44 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 08:02:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Space-Charge-Mediated Pre-lithiated n -Type Organic Material Achieving a 3.35 V Voltage Plateau in Organic Solid Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03171</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03171</guid>
+<pubDate>Mon, 07 Dec 2026 08:02:05 GMT</pubDate>
+<description>با طراحی مولکولی Li2-1,4-DHAQ به‌عنوان کاتد آلی n-type، پلاتوی تخلیه ۳.۴ ولت و پایداری هوایی همراه با هزینه کم و عملکردی مشابه LiFePO4 در باتری‌های حالت جامد آلی حاصل شد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a molecular design that places spatially adjacent carbonyl groups on a rigid benzene backbone near redox-active sites, raising the redox potential of n-type organic cathodes. Li2-1,4-DHAQ achieves a 3.4 V plateau, low cost, and air stability, with energy performance comparable to LiFePO4—signifying a breakthrough overcoming the low-voltage bottleneck of organic solid batteries.&lt;br&gt;🏷 n-type organic cathode · pre-lithiation · voltage plateau · space charge · organic solid battery</description>
+<category>n-type organic cathode</category>
+<category>pre-lithiation</category>
+<category>voltage plateau</category>
+<category>space charge</category>
+<category>organic solid battery</category>
+</item>
 <item>
 <title>Tuning Cobalt Content for High-Stability Lithium-Rich Mn-Based Cathodes within a Cost-Competitive Window</title>
 <link>https://doi.org/10.1021/acs.nanolett.6c05226</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This w
 <category>lithium polysulfide</category>
 <category>redox kinetics</category>
 <category>orbital hybridization</category>
-</item>
-<item>
-<title>Hydrogen driven directional deoxygenation for microstructural regulation of bamboo-derived hard carbon toward enhanced sodium storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126211</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126211</guid>
-<pubDate>Fri, 04 Dec 2026 03:02:41 GMT</pubDate>
-<description>اکسیژن‌زدایی جهت‌دار با هیدروژن ساختار کربن سخت مشتق از بامبو را تنظیم کرده و ذخیره‌سازی سدیم را بهبود می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 bamboo hard carbon · sodium storage · directional deoxygenation · hydrogen treatment · anode</description>
-<category>bamboo hard carbon</category>
-<category>sodium storage</category>
-<category>directional deoxygenation</category>
-<category>hydrogen treatment</category>
-<category>anode</category>
 </item>
 </channel>
 </rss>
