@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 03:02:14 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:01:55 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Precursor Dimensionality Governs Ion Transport in Amorphous Sodium Oxychloride Electrolytes</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03198</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03198</guid>
+<pubDate>Tue, 08 Dec 2026 04:01:39 GMT</pubDate>
+<description>ابعاد پیش‌ماده نمک سدیم در الکترولیت‌های آمورف اکسی‌کلرید سدیم، محیط هم‌آرایی و تحرک Na+ را تعیین می‌کند و نمک‌های 0D رسانایی یونی بالاتری نسبت به 1D دارند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in identifying sodium-salt precursor dimensionality (0D vs 1D) as a key descriptor governing ion transport in amorphous oxychloride electrolytes. Significance: 0D salts yield higher conductivity than 1D chains, and disrupting 1D frameworks enhances Na+ mobility, establishing a new design paradigm for high-performance solid-state sodium electrolytes.&lt;br&gt;🏷 solid electrolyte · sodium-ion conductor · oxychloride glass · precursor dimensionality · ion transport</description>
+<category>solid electrolyte</category>
+<category>sodium-ion conductor</category>
+<category>oxychloride glass</category>
+<category>precursor dimensionality</category>
+<category>ion transport</category>
+</item>
+<item>
+<title>Constructing Atomic Short-Range-Ordered Intermetallic MoBi2 for Sodium-Ion Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02961</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02961</guid>
+<pubDate>Tue, 08 Dec 2026 04:01:34 GMT</pubDate>
+<description>ساخت بین‌فلزی MoBi2 با نظم کوتاه‌برداری، کانال‌های Na+ را گسترده و ساختار آند Bi را پایدار می‌کند و ظرفیت حجمی 969 mAh cm−3 و عمر 10000 چرخه را به دست می‌دهد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in constructing short-range-ordered intermetallic MoBi2 via a mechanochemical approach, which strengthens Mo–Bi and Bi–Bi bond interactions to suppress structural rearrangement and volume expansion. This enables fast Na+ transport, yielding high volumetric capacity (969 mAh cm−3), 84.3% retention after 10,000 cycles at 10 C, and 222 mAh g−1 at 78 C—significantly advancing long-life, high-rate Bi anodes.&lt;br&gt;🏷 sodium-ion battery · bismuth anode · intermetallic MoBi2 · short-range order · volume expansion</description>
+<category>sodium-ion battery</category>
+<category>bismuth anode</category>
+<category>intermetallic MoBi2</category>
+<category>short-range order</category>
+<category>volume expansion</category>
+</item>
 <item>
 <title>Hierarchical Screening of Multi-Element Doping for High-Voltage LiCoO2 Cathodes</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105719</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in low-t
 <category>sodium storage</category>
 <category>anode material</category>
 <category>partial doping</category>
-</item>
-<item>
-<title>Ultra-early thermal runaway warning method for 314 ah lithium iron phosphate (LFP) batteries based on fiber Bragg grating strain sensing</title>
-<link>https://doi.org/10.1016/j.est.2026.125773</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125773</guid>
-<pubDate>Fri, 04 Dec 2026 13:01:56 GMT</pubDate>
-<description>روشی برای هشدار فوقزودهنگام فرار حرارتی باتریهای LFP 314 Ah بر پایه حسگری کرنش با توری براگ فیبری معرفی شده است.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 thermal runaway warning · LFP battery · fiber Bragg grating · strain sensing · ultra-early detection</description>
-<category>thermal runaway warning</category>
-<category>LFP battery</category>
-<category>fiber Bragg grating</category>
-<category>strain sensing</category>
-<category>ultra-early detection</category>
-</item>
-<item>
-<title>Multi-stage fusion method for lithium-ion battery state-of-health estimation based on degradation-prior regularized mask-aware neural network</title>
-<link>https://doi.org/10.1016/j.est.2026.126070</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126070</guid>
-<pubDate>Fri, 04 Dec 2026 13:01:52 GMT</pubDate>
-<description>یک روش همجوشی چندمرحلهای با شبکه عصبی آگاه از ماسک و تنظیمشده با پیشین تخریب، برای تخمین وضعیت سلامت باتری لیتیوم-یون ارائه شده است.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · state of health · multi-stage fusion · mask-aware neural network · degradation prior</description>
-<category>lithium-ion battery</category>
-<category>state of health</category>
-<category>multi-stage fusion</category>
-<category>mask-aware neural network</category>
-<category>degradation prior</category>
 </item>
 </channel>
 </rss>
