@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 14:05:47 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 15:03:20 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Lithium-vacancy-assisted direct regeneration of spent NCM523 cathodes by hydrothermal activation and solid-state relithiation</title>
+<link>https://doi.org/10.1016/j.jechem.2026.11.052</link>
+<guid isPermaLink="false">10.1016/j.jechem.2026.11.052</guid>
+<pubDate>Tue, 08 Dec 2026 15:03:18 GMT</pubDate>
+<description>بازسازی مستقیم کاتدهای مستعمل NCM523 از طریق فعال‌سازی هیدروترمال و لیتیوم‌دارسازی حالت جامد با کمک جای خالی لیتیوم انجام شد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 NCM523 cathode · direct regeneration · hydrothermal activation · solid-state relithiation · lithium vacancy</description>
+<category>NCM523 cathode</category>
+<category>direct regeneration</category>
+<category>hydrothermal activation</category>
+<category>solid-state relithiation</category>
+<category>lithium vacancy</category>
+</item>
 <item>
 <title>Synergistic Ion Desolvation and Transport in Coordination Nanochannels Enabling Long-Life Lithium Metal Pouch Cells</title>
 <link>https://doi.org/10.1021/acsenergylett.6c01742</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in refra
 <category>amorphous electrolyte</category>
 <category>capacity contribution</category>
 <category>sodium-ion conduction</category>
-</item>
-<item>
-<title>Catalytic Graphitization of Bituminous Coal under Fast-Heating Conditions for the Production of Anode Graphite</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122406</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122406</guid>
-<pubDate>Sat, 05 Dec 2026 18:01:37 GMT</pubDate>
-<description>گرافیت‌سازی کاتالیستی زغال سنگ قیری تحت گرمایش سریع برای تولید گرافیت آندی باتری لیتیوم-یون بررسی می‌شود.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 graphite anode · bituminous coal · catalytic graphitization · fast heating · lithium-ion battery</description>
-<category>graphite anode</category>
-<category>bituminous coal</category>
-<category>catalytic graphitization</category>
-<category>fast heating</category>
-<category>lithium-ion battery</category>
 </item>
 </channel>
 </rss>
