@@ -5,8 +5,93 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 04:01:55 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 05:08:39 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Physics-guided feature engineering enabling parsimonious prediction of battery thermal runaway</title>
+<link>https://doi.org/10.1016/j.jechem.2026.11.047</link>
+<guid isPermaLink="false">10.1016/j.jechem.2026.11.047</guid>
+<pubDate>Tue, 08 Dec 2026 05:08:27 GMT</pubDate>
+<description>این مقاله با مهندسی ویژگی مبتنی بر فیزیک، مدلی کم‌پارامتر برای پیش‌بینی فرار حرارتی باتری ارائه می‌دهد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 thermal runaway · battery safety · feature engineering · physics-guided modeling · prediction</description>
+<category>thermal runaway</category>
+<category>battery safety</category>
+<category>feature engineering</category>
+<category>physics-guided modeling</category>
+<category>prediction</category>
+</item>
+<item>
+<title>Engineering the Coordination Capability and Molecular Orbital Energies of Cyclic Ether Electrolytes for High-Voltage Lithium-Metal Batteries</title>
+<link>https://doi.org/10.1021/jacs.6c14500</link>
+<guid isPermaLink="false">10.1021/jacs.6c14500</guid>
+<pubDate>Tue, 08 Dec 2026 05:07:39 GMT</pubDate>
+<description>طراحی حلال MODX با HOMO پایین و هم‌آرایی قوی، همراه با BTFE، پایداری الکترولیت را در باتری‌های لیتیوم-فلز ولتاژ بالا با کاتدهای NCM811 و LiCoO2 بهبود می‌دهد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in designing 2-methoxy-1,3-dioxane (MODX), a cyclic ether with low HOMO energy and strong coordination, overcoming the trade-off in traditional weakly solvating solvents. Combined with BTFE-induced anion-dilute interaction, it enables stable high-voltage NCM811 and LiCoO2 cycling under lean lithium. This offers new molecular design insights for energy-dense lithium-metal batteries.&lt;br&gt;🏷 lithium-metal battery · cyclic ether electrolyte · high-voltage cathode · HOMO energy · solvation structure</description>
+<category>lithium-metal battery</category>
+<category>cyclic ether electrolyte</category>
+<category>high-voltage cathode</category>
+<category>HOMO energy</category>
+<category>solvation structure</category>
+</item>
+<item>
+<title>A mesoscale phase in water-in-salt electrolytes</title>
+<link>https://doi.org/10.1038/s41467-026-79811-z</link>
+<guid isPermaLink="false">10.1038/s41467-026-79811-z</guid>
+<pubDate>Tue, 08 Dec 2026 05:04:42 GMT</pubDate>
+<description>وجود یک فاز مزومقیاس در الکترولیت‌های water-in-salt شناسایی و مشخصه‌یابی شده است.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is the discovery of ~100 nm spherical anion-rich aggregates in water-in-salt electrolytes—two orders of magnitude larger than known ion clusters—visualized directly and reproduced by Cahn–Hilliard modeling. Significance: this challenges prevailing solvation and ion-transport views, recasts concentrated electrolytes as nanostructured soft matter, and opens routes to control nanoscale self-assembly and transport in electrochemical systems.&lt;br&gt;🏷 water-in-salt electrolyte · mesoscale phase · electrolyte structure · ion clustering · liquid structure</description>
+<category>water-in-salt electrolyte</category>
+<category>mesoscale phase</category>
+<category>electrolyte structure</category>
+<category>ion clustering</category>
+<category>liquid structure</category>
+</item>
+<item>
+<title>Polarity Gradient High Entropy Electrolytes for Tandem Regulation of Bulk Solvation and Zinc Interfacial Chemistry</title>
+<link>https://doi.org/10.1002/anie.2034023</link>
+<guid isPermaLink="false">10.1002/anie.2034023</guid>
+<pubDate>Tue, 08 Dec 2026 05:04:16 GMT</pubDate>
+<description>الکترولیت پرآنتروپی با گرادیان قطبیت، حلال‌پوشی توده‌ای و شیمی سطحی روی را هم‌زمان تنظیم کرده و چرخه‌پذیری پایدار بالای ۳۲۰۰ ساعت در سلول Zn||Zn ایجاد می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a polarity-gradient high-entropy electrolyte guided by the Dimroth-Reichardt Et(30) parameter, using complementary co-solvents to tandemly regulate bulk solvation and Zn interfacial chemistry. This suppresses parasitic reactions and homogenizes Zn2+ flux, enabling over 3200 h cycling and 85% depth of discharge, with broad cathode compatibility—offering a practical design guideline for reversible Zn anodes.&lt;br&gt;🏷 high-entropy electrolyte · polarity gradient · zinc anode · solvation structure · aqueous battery</description>
+<category>high-entropy electrolyte</category>
+<category>polarity gradient</category>
+<category>zinc anode</category>
+<category>solvation structure</category>
+<category>aqueous battery</category>
+</item>
+<item>
+<title>Spatiotemporally Hierarchical Residual‐Stress Regulation via Coupled Diffusion‐Adsorption‐Substitution Kinetics for Highly Stable Zinc Anodes</title>
+<link>https://doi.org/10.1002/anie.7048885</link>
+<guid isPermaLink="false">10.1002/anie.7048885</guid>
+<pubDate>Tue, 08 Dec 2026 05:04:11 GMT</pubDate>
+<description>تنظیم هم‌زمان تنش و شیمی سطح با افزودنی‌های BD و SA در الکترولیت، پایداری آند روی را بهبود داده و چرخه‌پذیری ۱۰۰۰۰ ساعته در سلول Zn||Zn فراهم می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 This work introduces spatiotemporally programmed stress-chemistry co-regulation using coupled diffusion-adsorption-substitution kinetics, where BD and SA sequentially modulate Zn deposition to balance tensile and compressive stress. This suppresses parasitic reactions, homogenizes Zn²⁺ flux, and mitigates residual-stress accumulation, enabling 10000 h cycling and 91.3% capacity retention after 1000 cycles—advancing practical aqueous Zn batteries.&lt;br&gt;🏷 zinc anode · residual stress · electrolyte additive · zinc-ion battery · adsorption kinetics</description>
+<category>zinc anode</category>
+<category>residual stress</category>
+<category>electrolyte additive</category>
+<category>zinc-ion battery</category>
+<category>adsorption kinetics</category>
+</item>
+<item>
+<title>Knowledge‑Driven Design of Electron‑Donating COF Cathode Hosts for Ultra‐Long‐Life Zinc–Iodine Batteries</title>
+<link>https://doi.org/10.1002/anie-26-23293</link>
+<guid isPermaLink="false">10.1002/anie-26-23293</guid>
+<pubDate>Tue, 08 Dec 2026 05:03:47 GMT</pubDate>
+<description>با طراحی دانش‌محور COF حاوی گروه‌های الکترون‌دهنده ─NH2 به کمک LLM، کاتد Zn–I2 با ظرفیت 136 mAh g−1 و حفظ 82% پس از 50000 چرخه ساخته شد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 This work introduces an evidence-constrained RAG platform combining LLMs with chain-of-thought reasoning to convert scattered literature into design principles for COF iodine hosts, replacing empirical trial-and-error. Guided by these principles, electron-donating ─NH₂-functionalized TpBD(NH₂)₂ was identified, enabling strong polyiodide adsorption and fast iodine reduction kinetics, delivering 136 mAh g⁻¹ at 10 A g⁻¹ with 82% retention over 50,000 cycles—establishing a knowledge-driven design pathway for ultralong-life Zn–I₂ batteries.&lt;br&gt;🏷 zinc-iodine battery · covalent organic framework · cathode host · large language model · polyiodide adsorption</description>
+<category>zinc-iodine battery</category>
+<category>covalent organic framework</category>
+<category>cathode host</category>
+<category>large language model</category>
+<category>polyiodide adsorption</category>
+</item>
+<item>
+<title>Halogen‐Bonding‐Driven Molecular Packing Engineering Enabling Stable Six‐Electron Organic Cathodes for Aqueous Zinc‐Organic Batteries</title>
+<link>https://doi.org/10.1002/anie.8286696</link>
+<guid isPermaLink="false">10.1002/anie.8286696</guid>
+<pubDate>Tue, 08 Dec 2026 05:02:52 GMT</pubDate>
+<description>با مهندسی پیوند هالوژنی و افزودن کلر به کاتد آلی TCQPD، پایداری و ظرفیت ۳۵۰ mAh g−1 با انتقال ششالکترونی در باتری آبی Zn-organic حاصل شد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 Halogen-bonding engineering is introduced as a generalizable strategy to reinforce molecular packing in organic cathodes, using chlorinated TCQPD as proof-of-concept. This suppresses dissolution and resolves the stability-capacity trade-off, enabling six-electron H+/Zn2+ storage with 350 mAh g−1, no dissolution over 450 days, and 91% retention after 10,000 cycles—advancing stable, high-performance aqueous zinc-organic batteries.&lt;br&gt;🏷 zinc-organic battery · halogen bonding · organic cathode · six-electron transfer · molecular packing</description>
+<category>zinc-organic battery</category>
+<category>halogen bonding</category>
+<category>organic cathode</category>
+<category>six-electron transfer</category>
+<category>molecular packing</category>
+</item>
 <item>
 <title>Precursor Dimensionality Governs Ion Transport in Amorphous Sodium Oxychloride Electrolytes</title>
 <link>https://doi.org/10.1021/acsenergylett.6c03198</link>
@@ -1125,90 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in low-t
 <category>high-valence iodine</category>
 <category>chloride regulation</category>
 <category>trifluoromethyl</category>
-</item>
-<item>
-<title>Anode‐Free Solid‐State Lithium Battery: Interfacial Failure and Countermeasures</title>
-<link>https://doi.org/10.1002/aenm.71919</link>
-<guid isPermaLink="false">10.1002/aenm.71919</guid>
-<pubDate>Fri, 04 Dec 2026 18:01:43 GMT</pubDate>
-<description>این مرور مکانیسم‌های شکست بین‌سطحی و از دست رفتن برگشت‌پذیر لیتیوم در باتری‌های حالت جامد بدون آند را بررسی و سه راهبرد پایدارسازی بین‌سطحی را معرفی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This review uniquely elucidates solid-solid interfacial failure mechanisms in anode-free solid-state batteries through thermodynamic, kinetic, and mechanical coupling, explaining irreversible lithium loss. It highlights three stabilization strategies—electrolyte modification, current collector engineering, and artificial interlayers—and provides a systematic outlook bridging fundamental research to commercialization, offering theoretical and engineering insights to overcome bottlenecks hindering practical high-energy-density storage.&lt;br&gt;🏷 anode-free battery · solid-state electrolyte · lithium metal · interfacial failure · current collector</description>
-<category>anode-free battery</category>
-<category>solid-state electrolyte</category>
-<category>lithium metal</category>
-<category>interfacial failure</category>
-<category>current collector</category>
-</item>
-<item>
-<title>Unraveling the Performance Boundaries of TiNb 2 O 7 in Lithium Batteries for Drone Applications</title>
-<link>https://doi.org/10.1002/aenm.71900</link>
-<guid isPermaLink="false">10.1002/aenm.71900</guid>
-<pubDate>Fri, 04 Dec 2026 18:01:32 GMT</pubDate>
-<description>مقایسه TNO در باتری‌های لیتیوم-فلز و لیتیوم-یون تحت پروفایل پرواز پهپاد نشان داد که TNO||LFP با ۱۸۹۰۰ چرخه در شارژ سریع 6C متعادل‌ترین گزینه است.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 This study first maps TiNb2O7 performance under realistic drone mission profiles, revealing that counter-electrode stability dictates full-cell limits. It shows TNO||LFP lithium-ion batteries uniquely achieve 18,900 cycles at 6 C and 3,000 drone cycles, validated in pouch cells. This identifies the most balanced, reliable configuration for current unmanned aircraft systems and guides future UAS-tailored battery design.&lt;br&gt;🏷 TiNb2O7 · drone battery · fast charging · lithium-ion battery · cycle life</description>
-<category>TiNb2O7</category>
-<category>drone battery</category>
-<category>fast charging</category>
-<category>lithium-ion battery</category>
-<category>cycle life</category>
-</item>
-<item>
-<title>Strain Engineering in Lithium–Sulfur Batteries: Regulating Electronic Structure for High‐Activity Electrocatalysts</title>
-<link>https://doi.org/10.1002/aenm.71909</link>
-<guid isPermaLink="false">10.1002/aenm.71909</guid>
-<pubDate>Fri, 04 Dec 2026 18:01:26 GMT</pubDate>
-<description>این مرور نقش کرنش در تنظیم توصیفگرهای الکترونی الکتروکاتالیزورها را برای غلبه بر شاتلینگ پلی‌سولفید و کندی سینتیک ردوکس در باتری‌های Li-S تحلیل می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This review uniquely bridges macroscopic strain deformation and microscopic electronic modulation in Li–S electrocatalysts, systematically linking descriptors—d-band center, spin state, d–p coupling, Hubbard band, f-orbitals—to polysulfide adsorption and redox kinetics. It critically evaluates strain strategies, operando characterization, and first-principles calculations, providing a comprehensive framework and practical guidance for rational design of high-performance Li–S batteries.&lt;br&gt;🏷 lithium-sulfur battery · strain engineering · electrocatalyst · polysulfide shuttling · d-band center</description>
-<category>lithium-sulfur battery</category>
-<category>strain engineering</category>
-<category>electrocatalyst</category>
-<category>polysulfide shuttling</category>
-<category>d-band center</category>
-</item>
-<item>
-<title>Benchmarking anode-free sodium metal batteries: sodium-inventory accounting and minimum reporting standards</title>
-<link>https://doi.org/10.1039/d6ee05975a</link>
-<guid isPermaLink="false">10.1039/d6ee05975a</guid>
-<pubDate>Fri, 04 Dec 2026 17:01:31 GMT</pubDate>
-<description>این مقاله با حسابداری موجودی سدیم، شیمی الکترولیت، طراحی الکترود و پروتکل‌های چرخه‌زنی را به هم مرتبط کرده و استانداردهای گزارش‌دهی برای باتری‌های سدیم فلزی بدون آند تعیین می‌کند.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This work introduces sodium-inventory accounting as a unifying framework linking electrolyte chemistry, electrode design, and cycling protocols for anode-free sodium metal batteries. Its novelty lies in establishing consistent benchmarks and minimum reporting standards, enabling fair cross-study comparison. Significance: standardized metrics will accelerate rational electrolyte/electrode development and reliable performance evaluation in this emerging battery field.&lt;br&gt;🏷 anode-free sodium battery · sodium inventory · benchmarking · reporting standards · electrolyte chemistry</description>
-<category>anode-free sodium battery</category>
-<category>sodium inventory</category>
-<category>benchmarking</category>
-<category>reporting standards</category>
-<category>electrolyte chemistry</category>
-</item>
-<item>
-<title>Phenazine-2,3,7,8-tetraamine-derived organic materials for battery applications with Zn metal anode</title>
-<link>https://doi.org/10.1039/d6ta06413b</link>
-<guid isPermaLink="false">10.1039/d6ta06413b</guid>
-<pubDate>Fri, 04 Dec 2026 15:02:10 GMT</pubDate>
-<description>این مقاله مواد آلی مشتق از فناازین-۲،۳،۷،۸-تتراآمین را به‌عنوان کاتد باتری آبی روی با آند فلزی Zn بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in designing phenazine-2,3,7,8-tetraamine-derived organic cathode materials for aqueous Zn batteries, exploiting their tunable molecular structure and multiple redox-active amine sites. This offers a sustainable, low-cost, safe alternative to conventional cathodes, addressing dissolution and cycling-stability challenges while advancing practical organic electrode design for grid-scale energy storage.&lt;br&gt;🏷 aqueous zinc battery · organic cathode · phenazine derivative · Zn metal anode · energy storage</description>
-<category>aqueous zinc battery</category>
-<category>organic cathode</category>
-<category>phenazine derivative</category>
-<category>Zn metal anode</category>
-<category>energy storage</category>
-</item>
-<item>
-<title>Polyanionic cathodes enable fast-charging and long-life molten-salt aluminum dual-ion batteries</title>
-<link>https://doi.org/10.1039/d6ta08901a</link>
-<guid isPermaLink="false">10.1039/d6ta08901a</guid>
-<pubDate>Fri, 04 Dec 2026 15:01:53 GMT</pubDate>
-<description>این مقاله نشان می‌دهد که جداسازی واکنش‌ها با کاتد پلی‌آنیونی NFPP، باتری‌های دوقطبی آلومینیمی مذاب-نمک را برای شارژ سریع و عمر طولانی ممکن می‌سازد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in reaction decoupling within molten-salt aluminum dual-ion batteries: chloroaluminate species mediate reversible Al plating/stripping at the anode while Li+ is stored in the NFPP polyanionic cathode. This design enables fast charging and long cycle life, advancing durable, high-rate energy storage beyond conventional battery architectures.&lt;br&gt;🏷 aluminum dual-ion battery · polyanionic cathode · molten-salt electrolyte · fast charging · Li+ storage</description>
-<category>aluminum dual-ion battery</category>
-<category>polyanionic cathode</category>
-<category>molten-salt electrolyte</category>
-<category>fast charging</category>
-<category>Li+ storage</category>
-</item>
-<item>
-<title>Enhancing sodium storage property of nickel hydroxide via partial substitution of nickel with aluminum</title>
-<link>https://doi.org/10.1016/j.est.2026.126225</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126225</guid>
-<pubDate>Fri, 04 Dec 2026 13:02:00 GMT</pubDate>
-<description>جایگزینی جزئی نیکل با آلومینیم در هیدروکسید نیکل، خواص ذخیرهسازی سدیم آن را بهعنوان ماده الکترودی بهبود میبخشد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 nickel hydroxide · aluminum substitution · sodium storage · anode material · partial doping</description>
-<category>nickel hydroxide</category>
-<category>aluminum substitution</category>
-<category>sodium storage</category>
-<category>anode material</category>
-<category>partial doping</category>
 </item>
 </channel>
 </rss>
