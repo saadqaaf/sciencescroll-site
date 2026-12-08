@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 21:01:12 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 22:01:15 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Electrocatalytic nitrate reduction to ammonia: a critical perspective on catalyst design, operando characterization, and theory-guided development</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218890</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218890</guid>
+<pubDate>Tue, 08 Dec 2026 22:01:13 GMT</pubDate>
+<description>این مقاله دیدگاهی انتقادی درباره طراحی کاتالیزور، مشخصه‌یابی operando و توسعه نظرمحور برای احیای الکتروکاتالیستی نیترات به آمونیاک ارائه می‌دهد.&lt;br&gt;Coordination Chemistry Reviews | 💭 Perspective&lt;br&gt;🏷 nitrate reduction · ammonia synthesis · electrocatalysis · operando characterization · theory-guided design</description>
+<category>nitrate reduction</category>
+<category>ammonia synthesis</category>
+<category>electrocatalysis</category>
+<category>operando characterization</category>
+<category>theory-guided design</category>
+</item>
+<item>
+<title>Engineering transition-metal-based nanozymes for next-generation POCT: activity modulation, signal transduction, and device integration</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218885</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218885</guid>
+<pubDate>Tue, 08 Dec 2026 22:01:10 GMT</pubDate>
+<description>این مقاله مروری به مهندسی نانوزیم‌های مبتنی بر فلزات واسطه برای تشخیص در محل مراقبت (POCT) می‌پردازد و تنظیم فعالیت، تبدیل سیگنال و یکپارچه‌سازی دستگاه را بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 nanozymes · POCT · transition metals · signal transduction · device integration</description>
+<category>nanozymes</category>
+<category>POCT</category>
+<category>transition metals</category>
+<category>signal transduction</category>
+<category>device integration</category>
+</item>
 <item>
 <title>Hydrothermally Stable Hydrated Oxide Electrolytes for Low-Temperature Energy Conversion</title>
 <link>https://doi.org/10.1039/d6ee06167b</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 cobalt
 <category>multianion coordination</category>
 <category>entropy effect</category>
 <category>pouch cell</category>
-</item>
-<item>
-<title>The Impact of Ostwald Ripening on Resting Stability in Optical Devices Based on Reversible Metal Electrodeposition</title>
-<link>https://doi.org/10.1021/acsenergylett.6c03199</link>
-<guid isPermaLink="false">10.1021/acsenergylett.6c03199</guid>
-<pubDate>Tue, 08 Dec 2026 14:05:23 GMT</pubDate>
-<description>پیرشدن استوالد الکتروشیمیایی در دستگاه‌های الکترودپوشش فلزی برگشت‌پذیر باعث ناپایداری حالت استراحت می‌شود و با تنظیم ولتاژ رنگ‌آمیزی و مورفولوژی نانوذرات نقره، پایداری نوری ۲۴ ساعته حاصل می‌شود.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;🏷 reversible metal electrodeposition · Ostwald ripening · resting stability · silver nanoparticles · smart windows</description>
-<category>reversible metal electrodeposition</category>
-<category>Ostwald ripening</category>
-<category>resting stability</category>
-<category>silver nanoparticles</category>
-<category>smart windows</category>
-</item>
-<item>
-<title>Site‐Specific Engineering Metal Nodes and Porphyrin Centers in 2D MOFs Unifies Biolubrication and Sonodynamic Therapy</title>
-<link>https://doi.org/10.1002/adfm.80109</link>
-<guid isPermaLink="false">10.1002/adfm.80109</guid>
-<pubDate>Tue, 08 Dec 2026 14:05:20 GMT</pubDate>
-<description>مهندسی مکان‌ویژه گره‌های فلزی و مراکز پورفیرین در MOF دوبعدی M2-TCPP(M1)، روان‌کاری زیستی با ضریب اصطکاک ۰٫۰۱۸ و درمان سونودینامیک کارآمد را در یک ماده یکپارچه می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 2D MOF · biolubrication · sonodynamic therapy · porphyrin · site-specific engineering</description>
-<category>2D MOF</category>
-<category>biolubrication</category>
-<category>sonodynamic therapy</category>
-<category>porphyrin</category>
-<category>site-specific engineering</category>
 </item>
 </channel>
 </rss>
