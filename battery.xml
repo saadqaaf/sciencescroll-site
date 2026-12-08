@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 02:01:09 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 03:02:14 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Hierarchical Screening of Multi-Element Doping for High-Voltage LiCoO2 Cathodes</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105719</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105719</guid>
+<pubDate>Tue, 08 Dec 2026 03:02:10 GMT</pubDate>
+<description>این مقاله با غربالگری سلسله‌مراتبی دوپینگ چندعنصری، کاتدهای LiCoO2 ولتاژ بالا را بهینه می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 LiCoO2 cathode · multi-element doping · high-voltage · hierarchical screening · lithium-ion battery</description>
+<category>LiCoO2 cathode</category>
+<category>multi-element doping</category>
+<category>high-voltage</category>
+<category>hierarchical screening</category>
+<category>lithium-ion battery</category>
+</item>
+<item>
+<title>Internal-external stress decoupling reveals mechanical heterogeneity and early degradation in LiFePO4 pouch cells</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105720</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105720</guid>
+<pubDate>Tue, 08 Dec 2026 03:02:05 GMT</pubDate>
+<description>جداسازی تنش داخلی و خارجی، ناهمگنی مکانیکی و تخریب زودهنگام را در سلول‌های کیسه‌ای LiFePO4 آشکار می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 LiFePO4 pouch cells · stress decoupling · mechanical heterogeneity · early degradation · lithium-ion battery</description>
+<category>LiFePO4 pouch cells</category>
+<category>stress decoupling</category>
+<category>mechanical heterogeneity</category>
+<category>early degradation</category>
+<category>lithium-ion battery</category>
+</item>
 <item>
 <title>Reconciling ultrahigh areal capacitance and fast kinetics via 3D topological hydrogel and phase engineering in highly loaded supercapacitors</title>
 <link>https://doi.org/10.1039/d6ta09133d</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in low-t
 <category>multi-stage fusion</category>
 <category>mask-aware neural network</category>
 <category>degradation prior</category>
-</item>
-<item>
-<title>Inverse topology design of a Carnot battery for offshore liquefied natural gas production using deep reinforcement learning</title>
-<link>https://doi.org/10.1016/j.est.2026.125950</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125950</guid>
-<pubDate>Fri, 04 Dec 2026 13:01:44 GMT</pubDate>
-<description>این مقاله با یادگیری تقویتی عمیق، طراحی معکوس توپولوژی باتری کارنو را برای تولید گاز طبیعی مایع در سکوهای فراساحل ارائه میدهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Carnot battery · liquefied natural gas · deep reinforcement learning · inverse topology design · offshore production</description>
-<category>Carnot battery</category>
-<category>liquefied natural gas</category>
-<category>deep reinforcement learning</category>
-<category>inverse topology design</category>
-<category>offshore production</category>
-</item>
-<item>
-<title>Resolving the Tensile Strain Issue in Morphology‐Engineered PtCu Catalysts via Cobalt Alloying for Durable Oxygen Reduction</title>
-<link>https://doi.org/10.1002/smll.77033</link>
-<guid isPermaLink="false">10.1002/smll.77033</guid>
-<pubDate>Fri, 04 Dec 2026 12:04:07 GMT</pubDate>
-<description>آلیاژسازی کبالت در کاتالیست هشت‌وجهی PtCuCo کرنش کششی را جبران کرده و فعالیت و دوام واکنش کاهش اکسیژن و باتری روی-هوا را به‌طور هم‌زمان بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using cobalt alloying to counteract tensile strain from morphology modification in PtCu octahedra, creating a lattice-compressed PtCuCo0.2 catalyst. This resolves a previously overlooked degradation mechanism, synergistically boosting ORR activity and durability, with minimal E1/2 loss and 85.3% mass activity retention after 20k cycles, plus 850 h stable zinc-air battery operation.&lt;br&gt;🏷 PtCuCo catalyst · oxygen reduction reaction · lattice strain · cobalt alloying · zinc-air battery</description>
-<category>PtCuCo catalyst</category>
-<category>oxygen reduction reaction</category>
-<category>lattice strain</category>
-<category>cobalt alloying</category>
-<category>zinc-air battery</category>
 </item>
 </channel>
 </rss>
