@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 17:01:54 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 18:01:49 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Constructing Ordered Interfacial Electric-Field Networks for Quick-Charging Lithium Storage via Sequential Heterostructures</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c04840</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c04840</guid>
+<pubDate>Tue, 08 Dec 2026 18:01:25 GMT</pubDate>
+<description>ساختار ناهمگون متوالی C|Co|Co2P|C شبکه میدان الکتریکی بین‌سطحی منظمی ایجاد می‌کند که انتقال هم‌زمان Li+ و الکترون را تسریع کرده و قابلیت شارژ سریع باتری لیتیوم-یون را بهبود می‌دهد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in constructing a sequential C|Co|Co2P|C heterostructure that integrates isolated built-in electric fields into a continuous, functionally differentiated interfacial electric-field network. This enables coordinated Li+/electron transport, suppresses charge accumulation, and boosts quick-charging capacity ~2.5-fold at 5.0 A/g versus disordered or single-interface counterparts, establishing interfacial field sequencing as a general design principle for next-generation quick-charging energy storage.&lt;br&gt;🏷 quick-charging · lithium-ion battery · heterostructure · interfacial electric field · ion transport</description>
+<category>quick-charging</category>
+<category>lithium-ion battery</category>
+<category>heterostructure</category>
+<category>interfacial electric field</category>
+<category>ion transport</category>
+</item>
 <item>
 <title>Lithium-vacancy-assisted direct regeneration of spent NCM523 cathodes by hydrothermal activation and solid-state relithiation</title>
 <link>https://doi.org/10.1016/j.jechem.2026.11.052</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in refra
 <category>high-index facets</category>
 <category>lithium metal</category>
 <category>textured surface</category>
-</item>
-<item>
-<title>Capacity-Contributing Amorphous Oxychloride Electrolytes for All-Solid-State Sodium Batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105712</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105712</guid>
-<pubDate>Sun, 06 Dec 2026 01:01:23 GMT</pubDate>
-<description>الکترولیت‌های آمورف اکسی‌کلریدی با مشارکت ظرفیتی، برای باتری‌های سدیم تمام‌جامد طراحی و ارزیابی می‌شوند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 solid-state sodium battery · oxychloride electrolyte · amorphous electrolyte · capacity contribution · sodium-ion conduction</description>
-<category>solid-state sodium battery</category>
-<category>oxychloride electrolyte</category>
-<category>amorphous electrolyte</category>
-<category>capacity contribution</category>
-<category>sodium-ion conduction</category>
 </item>
 </channel>
 </rss>
