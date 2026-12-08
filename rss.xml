@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 09:02:56 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 10:02:21 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Benchmarking wafer-scale perovskite/silicon tandems</title>
+<link>https://doi.org/10.1016/j.joule.2026.102750</link>
+<guid isPermaLink="false">10.1016/j.joule.2026.102750</guid>
+<pubDate>Tue, 08 Dec 2026 10:02:19 GMT</pubDate>
+<description>این مقاله سلول‌های تاندم پروسکایت/سیلیکون در مقیاس ویفر را ارزیابی و مقایسه می‌کند تا معیارهایی برای عملکرد و قابلیت اطمینان آن‌ها ارائه دهد.&lt;br&gt;Joule | 🔬 Research Article&lt;br&gt;🏷 perovskite/silicon tandem · wafer-scale · photovoltaics · benchmarking · solar cell efficiency</description>
+<category>perovskite/silicon tandem</category>
+<category>wafer-scale</category>
+<category>photovoltaics</category>
+<category>benchmarking</category>
+<category>solar cell efficiency</category>
+</item>
 <item>
 <title>Fabrication of N/P Co-Doped Carbon Structures Driven by Self-Assembly of Cyclodextrins for Electrochemical Applications</title>
 <link>https://doi.org/10.1039/d6ta08048k</link>
@@ -1215,18 +1227,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 ketone
 <category>specificity</category>
 <category>gene regulation</category>
 <category>multilayered binding</category>
-</item>
-<item>
-<title>Machine learning-driven design of copper alloys for improving strength and conductivity</title>
-<link>https://doi.org/10.1038/s41467-026-80678-3</link>
-<guid isPermaLink="false">10.1038/s41467-026-80678-3</guid>
-<pubDate>Tue, 08 Dec 2026 05:06:09 GMT</pubDate>
-<description>این مقاله با طراحی مبتنی بر یادگیری ماشین، آلیاژهای مس با استحکام و رسانایی بهبودیافته ارائه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 copper alloys · machine learning · strength-conductivity tradeoff · alloy design · materials discovery</description>
-<category>copper alloys</category>
-<category>machine learning</category>
-<category>strength-conductivity tradeoff</category>
-<category>alloy design</category>
-<category>materials discovery</category>
 </item>
 </channel>
 </rss>
