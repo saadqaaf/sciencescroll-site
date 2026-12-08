@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 05:08:39 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 06:02:45 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Alkali-Enabled Passivation during Lignin Carbonization in Air for Hard-Carbon Sodium-Ion Anodes</title>
+<link>https://doi.org/10.1016/j.carbon.2026.122415</link>
+<guid isPermaLink="false">10.1016/j.carbon.2026.122415</guid>
+<pubDate>Tue, 08 Dec 2026 06:02:40 GMT</pubDate>
+<description>کربنی‌سازی lignin در هوا با کمک قلیا و ایجاد passivation، hard carbon مناسب برای آند باتری یون‌سدیم تولید می‌کند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 lignin carbonization · hard carbon · sodium-ion anode · alkali passivation · air atmosphere</description>
+<category>lignin carbonization</category>
+<category>hard carbon</category>
+<category>sodium-ion anode</category>
+<category>alkali passivation</category>
+<category>air atmosphere</category>
+</item>
+<item>
+<title>Physical-Field-Induced Turbostratic Layer Realignment and Pore Closure in Hard Carbon for Large-Capacity Reversible Sodium Storage</title>
+<link>https://doi.org/10.1016/j.carbon.2026.122408</link>
+<guid isPermaLink="false">10.1016/j.carbon.2026.122408</guid>
+<pubDate>Tue, 08 Dec 2026 06:02:32 GMT</pubDate>
+<description>اعمال میدان فیزیکی در hard carbon منجر به بازآرایی لایه‌های turbostratic و بسته شدن حفرات می‌شود و ظرفیت برگشت‌پذیر بالای ذخیره‌سازی سدیم را فراهم می‌کند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 hard carbon · sodium-ion battery · turbostratic layers · pore closure · physical field</description>
+<category>hard carbon</category>
+<category>sodium-ion battery</category>
+<category>turbostratic layers</category>
+<category>pore closure</category>
+<category>physical field</category>
+</item>
 <item>
 <title>Physics-guided feature engineering enabling parsimonious prediction of battery thermal runaway</title>
 <link>https://doi.org/10.1016/j.jechem.2026.11.047</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in low-t
 <category>P2/O3 cathode</category>
 <category>slab gliding</category>
 <category>stacking chemistry</category>
-</item>
-<item>
-<title>Revealing the Potential of 2D MBenes for Zinc-Based Batteries: Perspective of Electrode Materials</title>
-<link>https://doi.org/10.1016/j.enchem.2026.100218</link>
-<guid isPermaLink="false">10.1016/j.enchem.2026.100218</guid>
-<pubDate>Fri, 04 Dec 2026 18:02:00 GMT</pubDate>
-<description>این مرور پتانسیل MBeneهای دوبعدی را به‌عنوان مواد الکترود برای باتری‌های مبتنی بر روی از منظر ساختار، خواص و عملکرد بررسی می‌کند.&lt;br&gt;EnergyChem | ⭐ Review&lt;br&gt;🏷 MBenes · zinc-based battery · 2D materials · electrode materials · MXene</description>
-<category>MBenes</category>
-<category>zinc-based battery</category>
-<category>2D materials</category>
-<category>electrode materials</category>
-<category>MXene</category>
-</item>
-<item>
-<title>Trifluoromethyl‐Functionalized Perovskites Enable Reversible High‐Valence Iodine Redox by Interfacial Chloride Regulation</title>
-<link>https://doi.org/10.1002/aenm.71911</link>
-<guid isPermaLink="false">10.1002/aenm.71911</guid>
-<pubDate>Fri, 04 Dec 2026 18:01:49 GMT</pubDate>
-<description>پرووسکایت 2D حاوی گروه CF3 با غنی‌سازی کلرید در بین‌سطح، تبدیل برگشت‌پذیر I−/I0/I+ را در باتری آبی Zn-I ممکن کرد و ۸۹.۵٪ ظرفیت را پس از ۲۰۰۰۰ چرخه حفظ نمود.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using A-site cation engineering of a trifluoromethyl-functionalized 2D tin-iodide perovskite to regulate interfacial chloride, enabling reversible I⁻/I⁰/I⁺ redox in low-chloride aqueous electrolytes. This simultaneously enhances hydrophobicity, suppresses polyiodide shuttling and water side reactions, and stabilizes high-valence iodine, delivering 434.5 mAh g⁻¹ and 89.5% retention over 20,000 cycles—advancing high-energy aqueous zinc-iodine batteries.&lt;br&gt;🏷 zinc-iodine battery · perovskite cathode · high-valence iodine · chloride regulation · trifluoromethyl</description>
-<category>zinc-iodine battery</category>
-<category>perovskite cathode</category>
-<category>high-valence iodine</category>
-<category>chloride regulation</category>
-<category>trifluoromethyl</category>
 </item>
 </channel>
 </rss>
