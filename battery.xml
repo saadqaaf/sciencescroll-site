@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 08:02:06 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 09:02:56 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Impact of interfacial stability on the electrochemical performance of Ni-Rich all-solid-state lithium batteries employing Li5.5PS4.5Cl1.5 and Li3InCl6 catholytes</title>
+<link>https://doi.org/10.1039/d6ta06381k</link>
+<guid isPermaLink="false">10.1039/d6ta06381k</guid>
+<pubDate>Tue, 08 Dec 2026 09:02:38 GMT</pubDate>
+<description>پایداری فصل مشترک در باتری‌های تمام‌جامد لیتیومی Ni-rich با الکترولیت‌های Li5.5PS4.5Cl1.5 و Li3InCl6 بررسی و تأثیر آن بر عملکرد الکتروشیمیایی ارزیابی می‌شود.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in comparing Li5.5PS4.5Cl1.5 (sulfide) and Li3InCl6 (chloride) catholytes in Ni-rich all-solid-state Li batteries, linking interfacial stability to electrochemical performance. Significance: clarifies how catholyte–cathode interfacial reactivity governs capacity, rate capability, and cycling, guiding catholyte selection for high-energy-density sulfide/chloride-based ASSBs with Li-metal anodes.&lt;br&gt;🏷 all-solid-state battery · Ni-rich cathode · solid electrolyte · interfacial stability · Li3InCl6</description>
+<category>all-solid-state battery</category>
+<category>Ni-rich cathode</category>
+<category>solid electrolyte</category>
+<category>interfacial stability</category>
+<category>Li3InCl6</category>
+</item>
 <item>
 <title>From Single to Multisite Interfacial Synergy: Methyl-Induced Charge Redistribution of Pyridine- N -Oxide Additives for Durable Zinc Anodes</title>
 <link>https://doi.org/10.1021/acs.nanolett.6c04185</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in low-t
 <category>high-voltage lithium battery</category>
 <category>fluorinated polymer</category>
 <category>solvation structure</category>
-</item>
-<item>
-<title>Fundamental Process Insights, Optimization Strategies and Industrial Scale-Up Roadmaps of Solid-State Battery Manufacturing: A Review</title>
-<link>https://doi.org/10.1016/j.etran.2026.100659</link>
-<guid isPermaLink="false">10.1016/j.etran.2026.100659</guid>
-<pubDate>Sat, 05 Dec 2026 07:01:47 GMT</pubDate>
-<description>این مرور، بینش‌های فرآیندی، راهبردهای بهینه‌سازی و نقشه‌راه‌های مقیاس‌پذیری صنعتی ساخت باتری‌های حالت‌جامد را بررسی می‌کند.&lt;br&gt;eTransportation | ⭐ Review&lt;br&gt;🏷 solid-state battery · battery manufacturing · scale-up · process optimization · industrial roadmap</description>
-<category>solid-state battery</category>
-<category>battery manufacturing</category>
-<category>scale-up</category>
-<category>process optimization</category>
-<category>industrial roadmap</category>
 </item>
 </channel>
 </rss>
