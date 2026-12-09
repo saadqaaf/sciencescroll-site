@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 21:03:38 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 22:04:04 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nanometer‐Scale Regulation for Efficient Hydrogen Evolution‐ Suppressed Aluminum Metal Anodes</title>
+<link>https://doi.org/10.1002/smll.76862</link>
+<guid isPermaLink="false">10.1002/smll.76862</guid>
+<pubDate>Wed, 09 Dec 2026 22:03:59 GMT</pubDate>
+<description>این مرور مکانیزم‌های تخریب آند آلومینیم در باتری‌های آبی آلومینیم-یون و راهکارهای نانومقیاس برای مهار آزادسازی هیدروژن و بهبود پایداری را بررسی می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 This review uniquely consolidates nanoscale strategies—electrolyte modulation, electrode architecture, and interfacial engineering—to suppress hydrogen evolution, corrosion, and passivation in aluminum anodes for aqueous aluminum-ion batteries. Its significance lies in systematically linking degradation mechanisms to rational nanomaterial design, offering a forward-looking framework to guide high-performance anode development and accelerate practical AAIB commercialization.&lt;br&gt;🏷 aluminum-ion battery · aluminum anode · hydrogen evolution · interfacial engineering · nanoscale design</description>
+<category>aluminum-ion battery</category>
+<category>aluminum anode</category>
+<category>hydrogen evolution</category>
+<category>interfacial engineering</category>
+<category>nanoscale design</category>
+</item>
+<item>
+<title>Large‐Area Photo‐Rechargeable Zinc‐Ion Panel Cells Based on V 6 O 13 /NiO x Heterojunctions</title>
+<link>https://doi.org/10.1002/smll.76978</link>
+<guid isPermaLink="false">10.1002/smll.76978</guid>
+<pubDate>Wed, 09 Dec 2026 22:03:54 GMT</pubDate>
+<description>باتری روی-یونی نورقابل‌شارژ با فتوکاتد هتروجانکشن V6O13/NiOx و معماری پنل بزرگ، شارژ نوری و پایداری ۲۱۳۸ چرخه را نشان داد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a V6O13/NiOx heterojunction photocathode that enhances interfacial charge transfer and stability, combined with a transparent ITO-glass panel-cell architecture replacing metallic casings to enlarge light-active area (up to 5×5 cm² vs ~0.2 cm²). This boosts light input and photo-charging performance, enabling stable cycling (2138 cycles, 90% retention) and scalable, practical photo-rechargeable zinc-ion storage.&lt;br&gt;🏷 photo-rechargeable zinc-ion battery · V6O13/NiOx heterojunction · panel cell · photocathode · solar energy storage</description>
+<category>photo-rechargeable zinc-ion battery</category>
+<category>V6O13/NiOx heterojunction</category>
+<category>panel cell</category>
+<category>photocathode</category>
+<category>solar energy storage</category>
+</item>
+<item>
+<title>Hydrogen-bond configurational entropy modulation enables kinetic–thermodynamic synergy for low-temperature aqueous K-ion batteries</title>
+<link>https://doi.org/10.1126/sciadv.aej0320</link>
+<guid isPermaLink="false">10.1126/sciadv.aej0320</guid>
+<pubDate>Wed, 09 Dec 2026 22:03:07 GMT</pubDate>
+<description>تنظیم آنتروپی پیکربندی پیوند هیدروژنی در الکترولیت آبی، باتری یون پتاسیم را با عمر چرخه طولانی در دمای ۲۰- و ۴۰- درجه سانتی‌گراد ممکن می‌کند.&lt;br&gt;Science Advances | 🔬 Research Article&lt;br&gt;💡 The novelty lies in modulating hydrogen-bond configurational entropy to fragment water&amp;#x27;s continuous H-bond network into discrete microdomains, enabling kinetic suppression of hydrogen evolution and thermodynamic prevention of freezing. This kinetic–thermodynamic synergy yields exceptional low-temperature performance: 3000 cycles at −20°C, 1800 at −40°C, and stable pouch-cell operation at −40°C, offering a mechanism-driven paradigm for extreme low-temperature aqueous K-ion batteries.&lt;br&gt;🏷 aqueous K-ion battery · hydrogen-bond entropy · low temperature · hydrogen evolution · electrolyte design</description>
+<category>aqueous K-ion battery</category>
+<category>hydrogen-bond entropy</category>
+<category>low temperature</category>
+<category>hydrogen evolution</category>
+<category>electrolyte design</category>
+</item>
 <item>
 <title>Dual inhibition of radical generation enables durable diatomic catalysts for acidic oxygen reduction</title>
 <link>https://doi.org/10.1038/s41467-026-80100-y</link>
@@ -1172,42 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>N,S co-doping</category>
 <category>emulsion self-assembly</category>
 <category>anode</category>
-</item>
-<item>
-<title>Wide‐Temperature Sulfone‐Based Crystallinity Gap Electrolytes for High‐Voltage Lithium Metal Batteries</title>
-<link>https://doi.org/10.1002/aenm.71921</link>
-<guid isPermaLink="false">10.1002/aenm.71921</guid>
-<pubDate>Tue, 08 Dec 2026 12:02:41 GMT</pubDate>
-<description>الکترولیت سولفونی با شکاف بلورینگی، فاز مایع را از −80 تا +160 درجه سلسیوس پایدار نگه داشته و باتری لیتیوم-فلز ولتاژ بالا را در دمای گسترده فعال می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a sulfone-based crystallinity gap electrolyte that suppresses both solvent- and salt-driven crystallization, remaining liquid from −80 to +160°C. Its significance: high Li+ transference (0.77), LiF/S/N-rich interphases, nonflammability, and a 5.4 V window enable Li||NCM cells to operate from −40 to +80°C and at high voltage, establishing crystallinity gap design as a practical principle for all-climate, high-voltage batteries.&lt;br&gt;🏷 lithium metal battery · sulfone electrolyte · crystallinity gap · wide temperature · high voltage</description>
-<category>lithium metal battery</category>
-<category>sulfone electrolyte</category>
-<category>crystallinity gap</category>
-<category>wide temperature</category>
-<category>high voltage</category>
-</item>
-<item>
-<title>Bifunctional MXene/Co‐Oxalate Hybrid Electrocatalyst for Accelerated Polysulfide Conversion in Li–S Batteries</title>
-<link>https://doi.org/10.1002/aenm.71908</link>
-<guid isPermaLink="false">10.1002/aenm.71908</guid>
-<pubDate>Tue, 08 Dec 2026 12:02:34 GMT</pubDate>
-<description>کاتالیزور هیبریدی MXene/کبالت اگزالات با جذب قوی پلی‌سولفید و تسریع تبدیل ردوکس، ظرفیت و پایداری باتری لیتیوم-گوگرد را به‌طور چشمگیری بهبود می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a facile room-temperature in situ synthesis of cobalt oxalate nanosheets on Ti3C2Tx MXene, creating a bifunctional hybrid with strong LiPS adsorption, high conductivity, and abundant active sites. Its significance is enabling accelerated polysulfide conversion and suppressed shuttling, yielding high capacity (1150 mAh g−1), excellent rate capability, and long cycling stability, validated by DFT.&lt;br&gt;🏷 lithium-sulfur battery · MXene · cobalt oxalate · polysulfide conversion · electrocatalyst</description>
-<category>lithium-sulfur battery</category>
-<category>MXene</category>
-<category>cobalt oxalate</category>
-<category>polysulfide conversion</category>
-<category>electrocatalyst</category>
-</item>
-<item>
-<title>Interfacial Electronic Asymmetry in Cubic BaTiO 3 /MXene for Coupled Polysulfide Confinement and Conversion</title>
-<link>https://doi.org/10.1002/aenm.71932</link>
-<guid isPermaLink="false">10.1002/aenm.71932</guid>
-<pubDate>Tue, 08 Dec 2026 12:02:24 GMT</pubDate>
-<description>پوشش جداکننده BaTiO3/MXene با عدم تقارن الکترونی میان‌سطحی، هم مهار پلی‌سولفید و هم تبدیل Li2S2 به Li2S را تقویت کرده و عملکرد باتری لیتیوم-گوگرد را بهبود می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using non-ferroelectric cubic BaTiO₃/MXene interfacial electronic asymmetry—driven by work-function mismatch—rather than polarization switching to simultaneously confine polysulfides and accelerate conversion. Significance: it resolves the retention–conversion trade-off, lowering the Li₂S₂→Li₂S barrier from 1.63 to 0.84 eV and delivering 885.62 mAh g⁻¹ at 3.3 mg cm⁻² loading, offering a practical design lever for durable, high-rate Li–S batteries.&lt;br&gt;🏷 lithium-sulfur battery · BaTiO3/MXene · interfacial electronic asymmetry · polysulfide conversion · separator coating</description>
-<category>lithium-sulfur battery</category>
-<category>BaTiO3/MXene</category>
-<category>interfacial electronic asymmetry</category>
-<category>polysulfide conversion</category>
-<category>separator coating</category>
 </item>
 </channel>
 </rss>
