@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 06:01:44 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 07:02:25 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Supramolecular Ion-Mechanics Co-Adaptation Enables Self-Regulating Solid Polymer Electrolytes for Lithium Metal Batteries</title>
+<link>https://doi.org/10.1039/d6ee06295d</link>
+<guid isPermaLink="false">10.1039/d6ee06295d</guid>
+<pubDate>Wed, 09 Dec 2026 07:02:12 GMT</pubDate>
+<description>این مقاله الکترولیت پلیمری جامد خودتنظیم‌شونده بر پایه هم‌سازگاری فوق‌مولکولی یون-مکانیک را برای غلبه بر تخریب همزمان خواص مکانیکی و انتقال یونی در باتری‌های لیتیوم-فلز ارائه می‌کند.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in supramolecular ion-mechanics co-adaptation, enabling SPEs to self-regulate mechanical integrity and ionic transport simultaneously. This overcomes the coupled degradation limiting solid-state lithium-metal batteries, offering a new design principle for durable, high-performance electrolytes with significant potential for next-generation energy storage.&lt;br&gt;🏷 solid polymer electrolyte · lithium metal battery · ion transport · mechanical adaptation · supramolecular</description>
+<category>solid polymer electrolyte</category>
+<category>lithium metal battery</category>
+<category>ion transport</category>
+<category>mechanical adaptation</category>
+<category>supramolecular</category>
+</item>
 <item>
 <title>Physics-constrained reconstruction of lithium-ion battery temperature distribution under noisy sparse sensing</title>
 <link>https://doi.org/10.1016/j.est.2026.126221</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in desig
 <category>Li-Ag alloy</category>
 <category>polyimide skeleton</category>
 <category>polymer electrolyte</category>
-</item>
-<item>
-<title>Data‐Driven Design of MXenes for Energy Storage: From Structure Engineering to AI‐Guided Discovery</title>
-<link>https://doi.org/10.1002/advs.79101</link>
-<guid isPermaLink="false">10.1002/advs.79101</guid>
-<pubDate>Mon, 07 Dec 2026 10:03:21 GMT</pubDate>
-<description>این مرور، پیشرفت‌های اخیر در طراحی داده‌محور و مبتنی بر یادگیری ماشین برای MXeneها و مشتقات آن‌ها را در ذخیره‌سازی انرژی بررسی می‌کند.&lt;br&gt;Advanced Science | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review uniquely bridges MXene structure engineering with AI-guided discovery for energy storage, consolidating data-driven strategies for property prediction, composition screening, synthesis optimization, and device performance. Its significance lies in accelerating rational design of high-performance MXene materials, while outlining challenges and future directions for scalable, intelligent, sustainable electrochemical energy storage technologies.&lt;br&gt;🏷 MXene · machine learning · energy storage · structure engineering · materials discovery</description>
-<category>MXene</category>
-<category>machine learning</category>
-<category>energy storage</category>
-<category>structure engineering</category>
-<category>materials discovery</category>
 </item>
 </channel>
 </rss>
