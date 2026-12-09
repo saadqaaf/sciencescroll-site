@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 01:03:32 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 02:02:04 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Understanding Probe Accessibility to Open and Closed Pores in Hard Carbon</title>
+<link>https://doi.org/10.1016/j.carbon.2026.122414</link>
+<guid isPermaLink="false">10.1016/j.carbon.2026.122414</guid>
+<pubDate>Wed, 09 Dec 2026 02:01:59 GMT</pubDate>
+<description>دسترسی‌پذیری پروب به حفرات باز و بسته در کربن سخت بررسی شد که برای درک ذخیره‌سازی سدیم اهمیت دارد.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 hard carbon · closed pores · probe accessibility · sodium storage · porosity</description>
+<category>hard carbon</category>
+<category>closed pores</category>
+<category>probe accessibility</category>
+<category>sodium storage</category>
+<category>porosity</category>
+</item>
 <item>
 <title>Interfacial Hydroxyl Homeostasis via α-MoC-Directed Hydroxyl Trafficking for Ammonia Electrooxidation</title>
 <link>https://doi.org/10.1021/jacs.6c21118</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in refra
 <category>lithium-ion battery</category>
 <category>thermal management</category>
 <category>cooling channel</category>
-</item>
-<item>
-<title>Real-time energy management and robust DC-bus stabilization of an EV-integrated PV/PEMFC/battery hybrid microgrid using advanced control techniques under dynamic operating conditions</title>
-<link>https://doi.org/10.1016/j.est.2026.126090</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126090</guid>
-<pubDate>Sun, 06 Dec 2026 05:01:55 GMT</pubDate>
-<description>مدیریت انرژی زمان‌واقعی و پایدارسازی مقاوم شین DC در ریزشبکه هیبریدی PV/PEMFC/باتری متصل به خودروی برقی را با کنترل پیشرفته ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 hybrid microgrid · energy management · DC-bus stabilization · PV/PEMFC/battery · advanced control</description>
-<category>hybrid microgrid</category>
-<category>energy management</category>
-<category>DC-bus stabilization</category>
-<category>PV/PEMFC/battery</category>
-<category>advanced control</category>
 </item>
 </channel>
 </rss>
