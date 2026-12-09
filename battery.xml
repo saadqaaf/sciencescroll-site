@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 11:07:45 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 12:05:44 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Beyond High‐Voltage Adsorption: Nitrogen Sites Enable Low‐Potential Potassium Storage in Carbon Anodes</title>
+<link>https://doi.org/10.1002/smll.77059</link>
+<guid isPermaLink="false">10.1002/smll.77059</guid>
+<pubDate>Wed, 09 Dec 2026 12:04:52 GMT</pubDate>
+<description>پیرولیز محدودشده با پیوند C─S─C سایت‌های نیتروژنی غنی را در کربن حفظ کرده و ذخیره پتاسیم در پتانسیل پایین با ظرفیت 261.7 mAh g−1 را ممکن می‌سازد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a C─S─C bond-confined pyrolysis strategy that preserves 16.0 at% nitrogen at 1000 °C and reprograms nitrogen sites from high-potential adsorption to low-potential K+ storage. This yields 261.7 mAh g−1 below 1.0 V (55.7% of capacity), offering a design principle for high-energy potassium-ion batteries.&lt;br&gt;🏷 potassium-ion battery · carbon anode · nitrogen doping · confined pyrolysis · low-potential storage</description>
+<category>potassium-ion battery</category>
+<category>carbon anode</category>
+<category>nitrogen doping</category>
+<category>confined pyrolysis</category>
+<category>low-potential storage</category>
+</item>
+<item>
+<title>Van der Waals Engineering of Li 2 B 12 H 12 ‐Based Solid‐State Electrolytes Toward High Ionic Conductivity and High‐Voltage Tolerance</title>
+<link>https://doi.org/10.1002/smll.77127</link>
+<guid isPermaLink="false">10.1002/smll.77127</guid>
+<pubDate>Wed, 09 Dec 2026 12:04:42 GMT</pubDate>
+<description>افزودن ZrCl4 به الکترولیت جامد Li2B12H12 رسانایی یونی 2.06 mS cm−1 و پایداری در برابر کاتد ولتاژ بالا را فراهم کرده و باتری تمام‌جامد LiCoO2 را ممکن می‌سازد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using van der Waals ZrCl₄ with solid-state dissociation functionality to engineer Li₂B₁₂H₁₂-based composite electrolytes, achieving high ionic conductivity (2.06 mS cm⁻¹) and dual-electrode stability despite ZrCl₄&amp;#x27;s chemical incompatibility with Li metal. Significance: enables interlayer-free all-solid-state LiCoO₂ batteries with high Coulombic efficiency and stable cycling, advancing next-generation inorganic solid electrolytes.&lt;br&gt;🏷 solid electrolyte · Li2B12H12 · ZrCl4 · ionic conductivity · all-solid-state battery</description>
+<category>solid electrolyte</category>
+<category>Li2B12H12</category>
+<category>ZrCl4</category>
+<category>ionic conductivity</category>
+<category>all-solid-state battery</category>
+</item>
 <item>
 <title>Moderate hydrogen-bonding mediated solvation reorganization for stable Zn-ion batteries</title>
 <link>https://doi.org/10.1016/j.jechem.2026.11.050</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in desig
 <category>oxygen vacancy</category>
 <category>ionic conductivity</category>
 <category>solid electrolyte</category>
-</item>
-<item>
-<title>Two‐Mode Rotational Dynamics of BH 4 − Enable Adaptive Li + Transport in Argyrodite Solid Electrolytes</title>
-<link>https://doi.org/10.1002/aenm.71934</link>
-<guid isPermaLink="false">10.1002/aenm.71934</guid>
-<pubDate>Mon, 07 Dec 2026 16:01:43 GMT</pubDate>
-<description>شبیه‌سازی AIMD نشان می‌دهد چرخش دوحالته BH4− در آرژیرودیت‌های جایگزین‌شده، پس از جهش Li+ رخ داده و با کاهش گلوگاه‌های ساکن، رسانش یون لیتیوم را بهبود می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 This study resolves the mechanistic role of BH₄⁻ rotational dynamics in argyrodite solid electrolytes, showing two distinct modes: small-angle libration aiding intra-cage mobility and large-angle reorientation following Li⁺ hopping, disfavoring a paddle-wheel mechanism. Freezing BH₄⁻ reduces Li⁺ diffusivity. Combined with improved cage uniformity and connectivity, these findings provide design principles for superionic electrolytes.&lt;br&gt;🏷 argyrodite electrolyte · BH4- rotation · Li+ transport · AIMD · solid electrolyte</description>
-<category>argyrodite electrolyte</category>
-<category>BH4- rotation</category>
-<category>Li+ transport</category>
-<category>AIMD</category>
-<category>solid electrolyte</category>
-</item>
-<item>
-<title>Surface Hydroxylation Pre‐Activates Manganese Oxide Cathodes for Durable High‐Loading Aqueous Zinc‐Ion Batteries</title>
-<link>https://doi.org/10.1002/aenm.71927</link>
-<guid isPermaLink="false">10.1002/aenm.71927</guid>
-<pubDate>Mon, 07 Dec 2026 16:01:35 GMT</pubDate>
-<description>هیدروکسیل‌دار کردن سطح Mn2O3 با اچ‌کردن، سینتیک ذخیره Zn2+/H+ را تسریع کرده و ظرفیت 225.2 mAh g−1 با بارگذاری 15 mg cm−2 و پایداری ۱۰۰۰۰ چرخه را ممکن می‌سازد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 Surface hydroxylation via etching pre-activates manganese oxide cathodes, eliminating sluggish initial activation. It tunes surface energy, enhances wettability, and induces charge redistribution, accelerating Zn²⁺/H⁺ storage kinetics. Mn₂O₃─OH delivers 225.2 mAh g⁻¹ at 15 mg cm⁻² loading and retains 96.9% capacity after 10,000 cycles. This versatile strategy enables durable, high-loading aqueous zinc-ion batteries.&lt;br&gt;🏷 aqueous zinc-ion battery · manganese oxide · surface hydroxylation · cathode activation · high mass loading</description>
-<category>aqueous zinc-ion battery</category>
-<category>manganese oxide</category>
-<category>surface hydroxylation</category>
-<category>cathode activation</category>
-<category>high mass loading</category>
 </item>
 </channel>
 </rss>
