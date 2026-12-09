@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 08:02:29 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 09:02:47 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Redox-motif-driven design of organic anolytes for aqueous redox flow batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105718</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105718</guid>
+<pubDate>Wed, 09 Dec 2026 09:02:44 GMT</pubDate>
+<description>طراحی مبتنی بر موتیف ردوکس برای آنولیت‌های آلی باتری جریان ردوکس آبی ارائه شد تا عملکرد و پایداری بهبود یابد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 aqueous redox flow battery · organic anolyte · redox motif · molecular design · solubility</description>
+<category>aqueous redox flow battery</category>
+<category>organic anolyte</category>
+<category>redox motif</category>
+<category>molecular design</category>
+<category>solubility</category>
+</item>
+<item>
+<title>Direct Upcycling of Spent Ni-Rich Layered Cathodes into Crack-Free Structures via Homogenization Method</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105709</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105709</guid>
+<pubDate>Wed, 09 Dec 2026 09:02:41 GMT</pubDate>
+<description>کاتدهای لایه‌ای غنی از نیکل مستعمل با روش همگن‌سازی به ساختارهای بدون ترک و با ارزش بالا بازیافت مستقیم شدند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 spent cathodes · Ni-rich layered oxides · direct upcycling · homogenization method · crack-free structure</description>
+<category>spent cathodes</category>
+<category>Ni-rich layered oxides</category>
+<category>direct upcycling</category>
+<category>homogenization method</category>
+<category>crack-free structure</category>
+</item>
 <item>
 <title>Supramolecular Ion-Mechanics Co-Adaptation Enables Self-Regulating Solid Polymer Electrolytes for Lithium Metal Batteries</title>
 <link>https://doi.org/10.1039/d6ee06295d</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in desig
 <category>lithium metal anode</category>
 <category>dendrite suppression</category>
 <category>interfacial layer</category>
-</item>
-<item>
-<title>Zwitterionic Cellulose Hydrogel Electrolytes for Coupled Zn 2+ Transport and Solvation Regulation in Durable Flexible Zinc Batteries</title>
-<link>https://doi.org/10.1002/advs.79159</link>
-<guid isPermaLink="false">10.1002/advs.79159</guid>
-<pubDate>Mon, 07 Dec 2026 10:08:06 GMT</pubDate>
-<description>الکترولیت هیدروژل سلولزی زویتریونی با تنظیم هم‌زمان انتقال Zn2+ و سولواسیون، رشد دندریت را مهار کرده و باتری روی انعطاف‌پذیر با عمر طولانی فراهم می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a zwitterionic cellulose hydrogel electrolyte that couples Zn2+ transport with solvation regulation via oppositely charged functionalities and sulfonate–Zn2+ interactions. This synergy yields a high transference number (0.72), dendrite-free deposition, and 4350 h stable cycling, advancing safe, durable, flexible aqueous zinc batteries.&lt;br&gt;🏷 zinc-ion battery · hydrogel electrolyte · zwitterionic cellulose · Zn2+ transport · solvation regulation</description>
-<category>zinc-ion battery</category>
-<category>hydrogel electrolyte</category>
-<category>zwitterionic cellulose</category>
-<category>Zn2+ transport</category>
-<category>solvation regulation</category>
-</item>
-<item>
-<title>Self‐Evolved Li–Ag Alloy Interphase Engineering via Pre‐implanting Silver Ions on Polyimide Skeleton Enables Ultrastable Dendrite‐Free Quasi‐Solid‐State Lithium Metal Batteries</title>
-<link>https://doi.org/10.1002/advs.79036</link>
-<guid isPermaLink="false">10.1002/advs.79036</guid>
-<pubDate>Mon, 07 Dec 2026 10:03:42 GMT</pubDate>
-<description>پیش‌کاشت یون‌های Ag در اسکلت پلی‌آمید، آلیاژ Li-Ag درجا و الکترولیت پلیمری رسانای یون می‌سازد که باتری لیتیوم فلزی شبه‌جامد با چرخه‌پذیری پایدار ارائه می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in pre-implanting silver ions on a polyimide skeleton, which spontaneously reduce on the Li anode to form an in-situ Li–Ag alloy interphase. This lowers Li⁺ nucleation overpotential, limits SN–Li contact, and builds efficient ion pathways. Significance: the electrolyte achieves 0.16 mS cm⁻¹ at 30°C and over 1500 stable cycles, offering a facile, scalable route to dendrite-free quasi-solid-state lithium metal batteries.&lt;br&gt;🏷 quasi-solid-state battery · lithium metal anode · Li-Ag alloy · polyimide skeleton · polymer electrolyte</description>
-<category>quasi-solid-state battery</category>
-<category>lithium metal anode</category>
-<category>Li-Ag alloy</category>
-<category>polyimide skeleton</category>
-<category>polymer electrolyte</category>
 </item>
 </channel>
 </rss>
