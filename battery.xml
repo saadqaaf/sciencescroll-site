@@ -5,8 +5,21 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 00:01:23 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 01:03:32 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Interfacial Hydroxyl Homeostasis via α-MoC-Directed Hydroxyl Trafficking for Ammonia Electrooxidation</title>
+<link>https://doi.org/10.1021/jacs.6c21118</link>
+<guid isPermaLink="false">10.1021/jacs.6c21118</guid>
+<pubDate>Wed, 09 Dec 2026 01:03:21 GMT</pubDate>
+<description>α-MoC به‌عنوان کنترل‌کننده ترافیک هیدروکسیل در فصل مشترک Pt/MoC، اکسیداسیون آمونیاک را تقویت کرده و باتری Zn-NH3 با بازده فارادایی 95% ارائه می‌دهد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using α-MoC as a dynamic hydroxyl traffic controller at the Pt-MoC interface, balancing hydroxyl supply and consumption to enhance NHx dehydrogenation and suppress poisoning. This interfacial hydroxyl homeostasis concept yields 172.5 A g–1 AOR mass activity (3× Pt/C) and enables a Zn-NH3 battery with 95% Faradaic efficiency over 50 h, offering a new design principle for high-performance electrocatalysts.&lt;br&gt;🏷 ammonia oxidation · α-MoC · hydroxyl regulation · Pt catalyst · Zn-NH3 battery</description>
+<category>ammonia oxidation</category>
+<category>α-MoC</category>
+<category>hydroxyl regulation</category>
+<category>Pt catalyst</category>
+<category>Zn-NH3 battery</category>
+</item>
 <item>
 <title>A glocalized battery circular economy amidst the EU black mass export ban</title>
 <link>https://doi.org/10.1016/j.joule.2026.102783</link>
@@ -1196,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in refra
 <category>DC-bus stabilization</category>
 <category>PV/PEMFC/battery</category>
 <category>advanced control</category>
-</item>
-<item>
-<title>Facile hydrothermal synthesis of phosphorus-doped reduced graphene oxide for enhanced supercapacitor energy storage performance</title>
-<link>https://doi.org/10.1016/j.est.2026.126244</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126244</guid>
-<pubDate>Sun, 06 Dec 2026 05:01:48 GMT</pubDate>
-<description>سنتز هیدروترمال آسان گرافن اکسید کاهش‌یافته دوپ‌شده با فسفر را برای بهبود عملکرد ذخیره‌سازی انرژی ابرخازن ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 supercapacitor · reduced graphene oxide · phosphorus doping · hydrothermal synthesis · energy storage</description>
-<category>supercapacitor</category>
-<category>reduced graphene oxide</category>
-<category>phosphorus doping</category>
-<category>hydrothermal synthesis</category>
-<category>energy storage</category>
 </item>
 </channel>
 </rss>
