@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 15:03:22 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 16:02:26 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Halide–polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries</title>
+<link>https://doi.org/10.1038/s41565-026-02345-4</link>
+<guid isPermaLink="false">10.1038/s41565-026-02345-4</guid>
+<pubDate>Wed, 09 Dec 2026 16:02:04 GMT</pubDate>
+<description>این مقاله شبکه‌های چندوجهی هالید-پلی‌آنیون را در الکترولیت‌های جامد آمورف معدنی برای باتری‌های لیتیمی معرفی و بررسی می‌کند.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article&lt;br&gt;💡 The novelty lies in identifying halide–polyanion polyhedral networks (HAPPONs) as nanoscale structural correlations in inorganic amorphous solid electrolyte solutions, beyond local coordination. This links network structure to ionic conductivity, stability, and mechanics, extends across diverse halide/polyanion systems, and enables tailored electrolytes cycling at −50 °C and 5 MPa—advancing all-solid-state battery design.&lt;br&gt;🏷 solid electrolyte · halide-polyanion · amorphous electrolyte · lithium battery · ionic conductivity</description>
+<category>solid electrolyte</category>
+<category>halide-polyanion</category>
+<category>amorphous electrolyte</category>
+<category>lithium battery</category>
+<category>ionic conductivity</category>
+</item>
+<item>
+<title>Unexpected lithium-ion clusters</title>
+<link>https://doi.org/10.1038/s41563-026-02835-9</link>
+<guid isPermaLink="false">10.1038/s41563-026-02835-9</guid>
+<pubDate>Wed, 09 Dec 2026 16:01:39 GMT</pubDate>
+<description>این مقاله خوشه‌های غیرمنتظره لیتیم-یون را گزارش می‌کند که می‌تواند درک ساختار محلول و انتقال یون در باتری‌های لیتیمی را تغییر دهد.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;🏷 lithium-ion clusters · ion transport · electrolyte · lithium battery · solvation structure</description>
+<category>lithium-ion clusters</category>
+<category>ion transport</category>
+<category>electrolyte</category>
+<category>lithium battery</category>
+<category>solvation structure</category>
+</item>
 <item>
 <title>Stabilizing O3-type layered cathodes for sodium-ion batteries through combustion microenvironment regulation</title>
 <link>https://doi.org/10.1039/d6ta07200c</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>rate performance</category>
 <category>cycling stability</category>
 <category>polysulfide shuttle</category>
-</item>
-<item>
-<title>Electrochemically fabricated CoFe-LDH@NiFeS core–shell nanosheets on nickel foam for hybrid supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126069</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126069</guid>
-<pubDate>Tue, 08 Dec 2026 07:02:44 GMT</pubDate>
-<description>نانوصفحات هسته-پوسته CoFe-LDH@NiFeS به‌روش الکتروشیمیایی روی فوم نیکل برای ابرخازن هیبریدی با عملکرد بهبودیافته ساخته شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 CoFe-LDH · NiFeS nanosheets · hybrid supercapacitor · core-shell structure · nickel foam</description>
-<category>CoFe-LDH</category>
-<category>NiFeS nanosheets</category>
-<category>hybrid supercapacitor</category>
-<category>core-shell structure</category>
-<category>nickel foam</category>
-</item>
-<item>
-<title>Alkali-Enabled Passivation during Lignin Carbonization in Air for Hard-Carbon Sodium-Ion Anodes</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122415</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122415</guid>
-<pubDate>Tue, 08 Dec 2026 06:02:40 GMT</pubDate>
-<description>کربنی‌سازی lignin در هوا با کمک قلیا و ایجاد passivation، hard carbon مناسب برای آند باتری یون‌سدیم تولید می‌کند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 lignin carbonization · hard carbon · sodium-ion anode · alkali passivation · air atmosphere</description>
-<category>lignin carbonization</category>
-<category>hard carbon</category>
-<category>sodium-ion anode</category>
-<category>alkali passivation</category>
-<category>air atmosphere</category>
 </item>
 </channel>
 </rss>

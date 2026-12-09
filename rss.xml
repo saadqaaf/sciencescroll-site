@@ -5,8 +5,176 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 15:03:22 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 16:02:26 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Neural spectral prediction for structure annotation with tandem mass spectrometry</title>
+<link>https://doi.org/10.1038/s41592-026-03376-4</link>
+<guid isPermaLink="false">10.1038/s41592-026-03376-4</guid>
+<pubDate>Wed, 09 Dec 2026 16:02:24 GMT</pubDate>
+<description>مدل یادگیری عمیق ICEBERG با شبیه‌سازی طیف CID و مقایسه با طیف تجربی، دقت حاشیه‌نویسی ساختار ترکیبات را در متابولومیکس به‌طور چشمگیری بهبود می‌دهد.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 tandem mass spectrometry · structure annotation · deep learning · metabolomics · spectral prediction</description>
+<category>tandem mass spectrometry</category>
+<category>structure annotation</category>
+<category>deep learning</category>
+<category>metabolomics</category>
+<category>spectral prediction</category>
+</item>
+<item>
+<title>AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation</title>
+<link>https://doi.org/10.1038/s41592-026-03417-y</link>
+<guid isPermaLink="false">10.1038/s41592-026-03417-y</guid>
+<pubDate>Wed, 09 Dec 2026 16:02:21 GMT</pubDate>
+<description>این مقاله چارچوبی تعاملی برای ارزیابی و تنظیم دقیق مدل‌های بنیادی و یادگیری عمیق در بخش‌بندی تصاویر زیستی سه‌بعدی ارائه می‌دهد.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 foundation models · image segmentation · 3D bioimaging · model fine-tuning · benchmarking framework</description>
+<category>foundation models</category>
+<category>image segmentation</category>
+<category>3D bioimaging</category>
+<category>model fine-tuning</category>
+<category>benchmarking framework</category>
+</item>
+<item>
+<title>Embodied intelligence enables agentic automation in microscopy</title>
+<link>https://doi.org/10.1038/s41592-026-03312-6</link>
+<guid isPermaLink="false">10.1038/s41592-026-03312-6</guid>
+<pubDate>Wed, 09 Dec 2026 16:02:13 GMT</pubDate>
+<description>این مقاله نشان می‌دهد هوش تجسم‌یافته می‌تواند اتوماسیون عامل‌محور را در میکروسکوپ‌ها ممکن کند و کنترل آزمایش‌ها را بهبود دهد.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 embodied intelligence · agentic automation · microscopy · large language models · laboratory automation</description>
+<category>embodied intelligence</category>
+<category>agentic automation</category>
+<category>microscopy</category>
+<category>large language models</category>
+<category>laboratory automation</category>
+</item>
+<item>
+<title>An automated proximity proteomics platform for unbiased method benchmarking and cross-verification</title>
+<link>https://doi.org/10.1038/s41592-026-03383-5</link>
+<guid isPermaLink="false">10.1038/s41592-026-03383-5</guid>
+<pubDate>Wed, 09 Dec 2026 16:02:10 GMT</pubDate>
+<description>این مقاله یک پلتفرم خودکار پروتئومیکس مجاورتی برای ارزیابی بی‌طرفانه و اعتبارسنجی متقابل روش‌ها معرفی می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 proximity proteomics · method benchmarking · automated platform · cross-verification · protein interactions</description>
+<category>proximity proteomics</category>
+<category>method benchmarking</category>
+<category>automated platform</category>
+<category>cross-verification</category>
+<category>protein interactions</category>
+</item>
+<item>
+<title>Halide–polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries</title>
+<link>https://doi.org/10.1038/s41565-026-02345-4</link>
+<guid isPermaLink="false">10.1038/s41565-026-02345-4</guid>
+<pubDate>Wed, 09 Dec 2026 16:02:04 GMT</pubDate>
+<description>این مقاله شبکه‌های چندوجهی هالید-پلی‌آنیون را در الکترولیت‌های جامد آمورف معدنی برای باتری‌های لیتیمی معرفی و بررسی می‌کند.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article&lt;br&gt;💡 The novelty lies in identifying halide–polyanion polyhedral networks (HAPPONs) as nanoscale structural correlations in inorganic amorphous solid electrolyte solutions, beyond local coordination. This links network structure to ionic conductivity, stability, and mechanics, extends across diverse halide/polyanion systems, and enables tailored electrolytes cycling at −50 °C and 5 MPa—advancing all-solid-state battery design.&lt;br&gt;🏷 solid electrolyte · halide-polyanion · amorphous electrolyte · lithium battery · ionic conductivity</description>
+<category>solid electrolyte</category>
+<category>halide-polyanion</category>
+<category>amorphous electrolyte</category>
+<category>lithium battery</category>
+<category>ionic conductivity</category>
+</item>
+<item>
+<title>Magnetic-field modulation of spin and charge in lanthanide-doped BaTaO2N for thermally assisted photocatalytic seawater splitting</title>
+<link>https://doi.org/10.1038/s41565-026-02350-7</link>
+<guid isPermaLink="false">10.1038/s41565-026-02350-7</guid>
+<pubDate>Wed, 09 Dec 2026 16:01:57 GMT</pubDate>
+<description>این مقاله با میدان مغناطیسی و دوپینگ لانتانید در BaTaO2N، جداسازی آب دریا را تقویت کرده و بازده تبدیل انرژی 10.1% را گزارش می‌کند.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 photocatalytic water splitting · seawater splitting · magnetic field effect · lanthanide doping · BaTaO2N</description>
+<category>photocatalytic water splitting</category>
+<category>seawater splitting</category>
+<category>magnetic field effect</category>
+<category>lanthanide doping</category>
+<category>BaTaO2N</category>
+</item>
+<item>
+<title>Optically addressable molecular spin ensembles on two-dimensional hexagonal boron nitride</title>
+<link>https://doi.org/10.1038/s41565-026-02321-y</link>
+<guid isPermaLink="false">10.1038/s41565-026-02321-y</guid>
+<pubDate>Wed, 09 Dec 2026 16:01:53 GMT</pubDate>
+<description>این مقاله مولکول‌های پنتاسن را روی hBN تثبیت کرده و اسپین‌های مولکولی آدرس‌پذیر نوری با همدوسی طولانی و حسگری کوانتومی سطحی را نشان می‌دهد.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 pentacene · hexagonal boron nitride · molecular spins · quantum sensing · spin coherence</description>
+<category>pentacene</category>
+<category>hexagonal boron nitride</category>
+<category>molecular spins</category>
+<category>quantum sensing</category>
+<category>spin coherence</category>
+</item>
+<item>
+<title>A surface-scaffolded molecular qubit</title>
+<link>https://doi.org/10.1038/s41565-026-02324-9</link>
+<guid isPermaLink="false">10.1038/s41565-026-02324-9</guid>
+<pubDate>Wed, 09 Dec 2026 16:01:50 GMT</pubDate>
+<description>این مقاله یک کیوبیت مولکولی تثبیت‌شده بر سطح را معرفی می‌کند که همدوسی اسپین را در نزدیکی سطح حفظ می‌کند.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 molecular qubit · surface scaffold · spin coherence · quantum sensing · molecular spins</description>
+<category>molecular qubit</category>
+<category>surface scaffold</category>
+<category>spin coherence</category>
+<category>quantum sensing</category>
+<category>molecular spins</category>
+</item>
+<item>
+<title>Molecular spins come to the surface</title>
+<link>https://doi.org/10.1038/s41565-026-02344-5</link>
+<guid isPermaLink="false">10.1038/s41565-026-02344-5</guid>
+<pubDate>Wed, 09 Dec 2026 16:01:46 GMT</pubDate>
+<description>این مقاله دیدگاهی به ظهور اسپین‌های مولکولی در سطوح و کاربرد آن‌ها در حسگری کوانتومی و کیوبیت‌های مولکولی می‌پردازد.&lt;br&gt;Nature Nanotechnology | 💭 Perspective&lt;br&gt;🏷 molecular spins · surface spins · quantum sensing · spin coherence · molecular qubits</description>
+<category>molecular spins</category>
+<category>surface spins</category>
+<category>quantum sensing</category>
+<category>spin coherence</category>
+<category>molecular qubits</category>
+</item>
+<item>
+<title>Dense ion clouds in supramolecular biomaterials boost neuronal development and neurotransmission</title>
+<link>https://doi.org/10.1038/s41563-026-02812-2</link>
+<guid isPermaLink="false">10.1038/s41563-026-02812-2</guid>
+<pubDate>Wed, 09 Dec 2026 16:01:43 GMT</pubDate>
+<description>این مقاله نشان می‌دهد که ابرهای یونی متراکم در بیوموادهای سوپرمولکولی رشد نورونی و انتقال عصبی را تقویت می‌کنند.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;🏷 supramolecular biomaterials · ion clouds · neuronal development · neurotransmission · biomaterials</description>
+<category>supramolecular biomaterials</category>
+<category>ion clouds</category>
+<category>neuronal development</category>
+<category>neurotransmission</category>
+<category>biomaterials</category>
+</item>
+<item>
+<title>Unexpected lithium-ion clusters</title>
+<link>https://doi.org/10.1038/s41563-026-02835-9</link>
+<guid isPermaLink="false">10.1038/s41563-026-02835-9</guid>
+<pubDate>Wed, 09 Dec 2026 16:01:39 GMT</pubDate>
+<description>این مقاله خوشه‌های غیرمنتظره لیتیم-یون را گزارش می‌کند که می‌تواند درک ساختار محلول و انتقال یون در باتری‌های لیتیمی را تغییر دهد.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;🏷 lithium-ion clusters · ion transport · electrolyte · lithium battery · solvation structure</description>
+<category>lithium-ion clusters</category>
+<category>ion transport</category>
+<category>electrolyte</category>
+<category>lithium battery</category>
+<category>solvation structure</category>
+</item>
+<item>
+<title>Catalytic asymmetric 1, n -metalate shifts of boronate complexes</title>
+<link>https://doi.org/10.1039/d6cs00433d</link>
+<guid isPermaLink="false">10.1039/d6cs00433d</guid>
+<pubDate>Wed, 09 Dec 2026 16:01:34 GMT</pubDate>
+<description>این مرور بازآرایی‌های نامتقارن کاتالیزوری 1,n-متالات کمپلکس‌های بورونات را با تمرکز بر کاتالیز Pd، Ir و Ni و سنتز استریوزنزینی ارگانوبورون‌ها بررسی می‌کند.&lt;br&gt;Chemical Society Reviews | ⭐ Review&lt;br&gt;🏷 1,n-metalate shifts · boronate complexes · asymmetric catalysis · organoboron · stereoselective synthesis</description>
+<category>1,n-metalate shifts</category>
+<category>boronate complexes</category>
+<category>asymmetric catalysis</category>
+<category>organoboron</category>
+<category>stereoselective synthesis</category>
+</item>
+<item>
+<title>Carbenes and nitrenes in carbohydrate chemistry</title>
+<link>https://doi.org/10.1039/d6cs00466k</link>
+<guid isPermaLink="false">10.1039/d6cs00466k</guid>
+<pubDate>Wed, 09 Dec 2026 16:01:30 GMT</pubDate>
+<description>این مرور به کاربرد کاربن‌ها و نیترن‌ها در سنتز گلیکوزید، فعال‌سازی دهنده و کنترل استریوشیمیایی در شیمی کربوهیدرات می‌پردازد.&lt;br&gt;Chemical Society Reviews | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 carbenes · nitrenes · carbohydrate chemistry · glycosylation · stereocontrol</description>
+<category>carbenes</category>
+<category>nitrenes</category>
+<category>carbohydrate chemistry</category>
+<category>glycosylation</category>
+<category>stereocontrol</category>
+</item>
+<item>
+<title>Catalyst-controlled divergent site selectivity in aliphatic C–H functionalization</title>
+<link>https://doi.org/10.1039/d6cs01326k</link>
+<guid isPermaLink="false">10.1039/d6cs01326k</guid>
+<pubDate>Wed, 09 Dec 2026 16:01:27 GMT</pubDate>
+<description>این مقاله مروری به بررسی راهبردهای کاتالیزوری برای انتخاب‌گری موقعیتی واگرا در عامل‌دارسازی پیوندهای C(sp3)–H آلیفاتیک می‌پردازد.&lt;br&gt;Chemical Society Reviews | ⭐ Review&lt;br&gt;🏷 C-H functionalization · site selectivity · catalyst control · C(sp3)-H bonds · organic synthesis</description>
+<category>C-H functionalization</category>
+<category>site selectivity</category>
+<category>catalyst control</category>
+<category>C(sp3)-H bonds</category>
+<category>organic synthesis</category>
+</item>
 <item>
 <title>AI’s water use is colossal — scientists are now revealing just how big</title>
 <link>https://doi.org/10.1038/d41586-026-04017-8</link>
@@ -1038,180 +1206,6 @@
 <category>ruthenium</category>
 <category>interfacial water</category>
 <category>carboxylate</category>
-</item>
-<item>
-<title>Unraveling concentration-dependent solvation chemistry and interfacial evolution in carbonate electrolytes: Balancing kinetics and stability for high-voltage lithium metal batteries</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.057</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.057</guid>
-<pubDate>Wed, 09 Dec 2026 11:07:10 GMT</pubDate>
-<description>شیمی حلالپوشی وابسته به غلظت و تحول سطح مشترک در الکترولیتهای کربناته برای توازن سینتیک و پایداری باتری لیتیوم-فلز ولتاژ بالا بررسی میشود.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 carbonate electrolyte · solvation chemistry · lithium metal battery · high voltage · interfacial evolution</description>
-<category>carbonate electrolyte</category>
-<category>solvation chemistry</category>
-<category>lithium metal battery</category>
-<category>high voltage</category>
-<category>interfacial evolution</category>
-</item>
-<item>
-<title>Valence-mediated Ru–O covalency in ruthenium oxide boosts efficient acidic water oxidation</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.061</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.061</guid>
-<pubDate>Wed, 09 Dec 2026 11:07:06 GMT</pubDate>
-<description>همپوشانی Ru–O تنظیمشده با ظرفیت، اکسیداسیون آب اسیدی را در اکسید روتنیوم با کارایی بالا تقویت میکند.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 ruthenium oxide · Ru-O covalency · acidic OER · water oxidation · electrocatalysis</description>
-<category>ruthenium oxide</category>
-<category>Ru-O covalency</category>
-<category>acidic OER</category>
-<category>water oxidation</category>
-<category>electrocatalysis</category>
-</item>
-<item>
-<title>Mitigating chemomechanical failure in Bi anodes via Co3C structural confinement</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.056</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.056</guid>
-<pubDate>Wed, 09 Dec 2026 11:07:00 GMT</pubDate>
-<description>محدودسازی ساختاری آند بیسموت با Co3C از شکست شیمیمکانیکی جلوگیری کرده و پایداری آند را در باتری بهبود میدهد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 bismuth anode · Co3C confinement · chemomechanical failure · sodium-ion battery · anode structure</description>
-<category>bismuth anode</category>
-<category>Co3C confinement</category>
-<category>chemomechanical failure</category>
-<category>sodium-ion battery</category>
-<category>anode structure</category>
-</item>
-<item>
-<title>Proton-Coupled Electron Transfer to an Iron Porphyrin {FeNO}7 Species Allows Selective Reduction of NO to NH3</title>
-<link>https://doi.org/10.1021/jacs.6c16150</link>
-<guid isPermaLink="false">10.1021/jacs.6c16150</guid>
-<pubDate>Wed, 09 Dec 2026 11:06:54 GMT</pubDate>
-<description>پورفیرین آهن دارای گروههای تیول در کره دوم، کاهش انتخابی NO به NH4+ را با منبع پروتون آب و از طریق PCET گونه {FeNO}7 ممکن میسازد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 iron porphyrin · nitrosyl complex · proton-coupled electron transfer · NO reduction · ammonia synthesis</description>
-<category>iron porphyrin</category>
-<category>nitrosyl complex</category>
-<category>proton-coupled electron transfer</category>
-<category>NO reduction</category>
-<category>ammonia synthesis</category>
-</item>
-<item>
-<title>Decoupled Kinetics Enables Ion Differential Transport for Conductivity-Compensated Quasi Single-Ion Conduction in Solid-State Lithium Metal Batteries</title>
-<link>https://doi.org/10.1021/jacs.6c18808</link>
-<guid isPermaLink="false">10.1021/jacs.6c18808</guid>
-<pubDate>Wed, 09 Dec 2026 11:06:51 GMT</pubDate>
-<description>با وارد کردن کاویتهای سوپرمولکولی در الکترولیت پلیمری، انتقال تفکیکشده یونها همزمان عدد انتقال Li+ بالا و رسانایی مناسب را در باتری حالتجامد لیتیوم-فلز فراهم میکند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using supramolecular organic cages to decouple ion kinetics—restricting TFSI– migration via host–guest interactions while creating Li+ hopping sites. This compensates conductivity loss from anion confinement, achieving a high transference number (0.892) and conductivity (1.135 mS cm–1). Significance: enables 600-cycle, 4.5 V solid-state cells and a 431 Wh kg–1 pouch cell stable over 5 months, advancing high-energy solid-state batteries.&lt;br&gt;🏷 single-ion electrolyte · solid-state battery · supramolecular cage · Li transference number · lithium metal anode</description>
-<category>single-ion electrolyte</category>
-<category>solid-state battery</category>
-<category>supramolecular cage</category>
-<category>Li transference number</category>
-<category>lithium metal anode</category>
-</item>
-<item>
-<title>Agentic AI for Structural Elucidation and Discovery of Drug Metabolites from Mass Spectrometry Data</title>
-<link>https://doi.org/10.1021/jacs.6c12950</link>
-<guid isPermaLink="false">10.1021/jacs.6c12950</guid>
-<pubDate>Wed, 09 Dec 2026 11:06:45 GMT</pubDate>
-<description>این مقاله یک سیستم هوش مصنوعی عامله مبتنی بر LLM را برای تفسیر داده‌های LC-MS/MS و ارائه فرضیه‌های ساختاری متابولیت‌های دارویی ناشناخته معرفی می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 agentic AI · drug metabolites · mass spectrometry · structural elucidation · large language model</description>
-<category>agentic AI</category>
-<category>drug metabolites</category>
-<category>mass spectrometry</category>
-<category>structural elucidation</category>
-<category>large language model</category>
-</item>
-<item>
-<title>Site-Resolved Decoding of Structure–Glycosylation Crosstalk</title>
-<link>https://doi.org/10.1021/jacs.6c12497</link>
-<guid isPermaLink="false">10.1021/jacs.6c12497</guid>
-<pubDate>Wed, 09 Dec 2026 11:06:42 GMT</pubDate>
-<description>این مقاله با ترکیب LiP-MS و N-گلیکوپروتئومیکس، بازآرایی ساختاری مرتبط با گلیکوزیلاسیون را به‌صورت مکانی در مدل کمبود ویتامین A رمزگشایی می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 N-glycosylation · structural proteomics · LiP-MS · glycoproteomics · vitamin A deficiency</description>
-<category>N-glycosylation</category>
-<category>structural proteomics</category>
-<category>LiP-MS</category>
-<category>glycoproteomics</category>
-<category>vitamin A deficiency</category>
-</item>
-<item>
-<title>Redox Chemistry of the Cyclononatetraenyl Ligand: A Tale of Radical Coupling, Homo- and Möbius Aromaticity, and Comproportionation</title>
-<link>https://doi.org/10.1021/jacs.6c17967</link>
-<guid isPermaLink="false">10.1021/jacs.6c17967</guid>
-<pubDate>Wed, 09 Dec 2026 11:06:39 GMT</pubDate>
-<description>این مقاله شیمی ردوکس لیگاند سیکلونوناتترااننیل را بررسی کرده و جفت‌شدن رادیکالی، هوموآروماتیسیتی و آروماتیسیتی موبیوس را نشان می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 cyclononatetraenyl ligand · homoaromaticity · Möbius aromaticity · radical coupling · single-molecule magnet</description>
-<category>cyclononatetraenyl ligand</category>
-<category>homoaromaticity</category>
-<category>Möbius aromaticity</category>
-<category>radical coupling</category>
-<category>single-molecule magnet</category>
-</item>
-<item>
-<title>Electrochemical Patch-Clamp Sensor Resolves Perforin and Granzyme Dynamics at Single Immune Synapses</title>
-<link>https://doi.org/10.1021/jacs.6c18267</link>
-<guid isPermaLink="false">10.1021/jacs.6c18267</guid>
-<pubDate>Wed, 09 Dec 2026 11:06:35 GMT</pubDate>
-<description>این مقاله یک نانوسنسور الکتروشیمیایی پچ‌کلمپ را برای اندازه‌گیری هم‌زمان دینامیک پرفورین و گرانزیم B در سیناپس‌های ایمنی تک‌سلولی توسعه می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 electrochemical nanosensor · immune synapse · perforin · granzyme B · NK cell</description>
-<category>electrochemical nanosensor</category>
-<category>immune synapse</category>
-<category>perforin</category>
-<category>granzyme B</category>
-<category>NK cell</category>
-</item>
-<item>
-<title>Electrochemical switching of infrared radiative rectification for dynamic unidirectional thermoregulation films</title>
-<link>https://doi.org/10.1038/s41467-026-80250-z</link>
-<guid isPermaLink="false">10.1038/s41467-026-80250-z</guid>
-<pubDate>Wed, 09 Dec 2026 11:06:32 GMT</pubDate>
-<description>این مقاله فیلم‌هایی با سوئیچ الکتروشیمیایی یک‌طرفه‌سازی تابش فروسرخ برای تنظیم دمای پویا ارائه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 radiative rectification · electrochemical switching · thermoregulation film · infrared emission · unidirectional heat transfer</description>
-<category>radiative rectification</category>
-<category>electrochemical switching</category>
-<category>thermoregulation film</category>
-<category>infrared emission</category>
-<category>unidirectional heat transfer</category>
-</item>
-<item>
-<title>Dimeric arsenic-sulfur prodrug nanoassemblies maximize stability and antitumor activity</title>
-<link>https://doi.org/10.1038/s41467-026-80196-2</link>
-<guid isPermaLink="false">10.1038/s41467-026-80196-2</guid>
-<pubDate>Wed, 09 Dec 2026 11:06:29 GMT</pubDate>
-<description>این مقاله نانواسمبلی‌های دیمری پیش‌داروی آرسنیک-گوگرد را با پایداری و فعالیت ضدتوموری بهبودیافته معرفی می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 arsenic-sulfur prodrug · nanoassembly · dimeric prodrug · antitumor activity · drug stability</description>
-<category>arsenic-sulfur prodrug</category>
-<category>nanoassembly</category>
-<category>dimeric prodrug</category>
-<category>antitumor activity</category>
-<category>drug stability</category>
-</item>
-<item>
-<title>DYRK1A lactylation-driven feedback loop promotes chemotherapy resistance in esophageal cancer</title>
-<link>https://doi.org/10.1038/s41467-026-80156-w</link>
-<guid isPermaLink="false">10.1038/s41467-026-80156-w</guid>
-<pubDate>Wed, 09 Dec 2026 11:06:24 GMT</pubDate>
-<description>این مقاله نشان می‌دهد لاکتیله‌شدن DYRK1A یک حلقه بازخوردی خودتقویت‌کننده ایجاد می‌کند که گلیکولیز و مقاومت به شیمی‌درمانی را در سرطان مری پیش می‌برد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 DYRK1A lactylation · esophageal cancer · chemotherapy resistance · glycolysis · HIF-1α</description>
-<category>DYRK1A lactylation</category>
-<category>esophageal cancer</category>
-<category>chemotherapy resistance</category>
-<category>glycolysis</category>
-<category>HIF-1α</category>
-</item>
-<item>
-<title>Structural mechanisms of monoamine reuptake inhibition by three classes of antidepressants</title>
-<link>https://doi.org/10.1038/s41467-026-79777-y</link>
-<guid isPermaLink="false">10.1038/s41467-026-79777-y</guid>
-<pubDate>Wed, 09 Dec 2026 11:06:20 GMT</pubDate>
-<description>این مقاله سازوکارهای ساختاری مهار بازجذب مونوآمین توسط سه دسته از داروهای ضدافسردگی را روشن می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 monoamine transporter · antidepressant · reuptake inhibition · cryo-EM structure · structural mechanism</description>
-<category>monoamine transporter</category>
-<category>antidepressant</category>
-<category>reuptake inhibition</category>
-<category>cryo-EM structure</category>
-<category>structural mechanism</category>
-</item>
-<item>
-<title>Kinetic stabilization of weakly-coordinating inks toward industrial-scale fabrication of lead halide perovskites</title>
-<link>https://doi.org/10.1038/s41467-026-79868-w</link>
-<guid isPermaLink="false">10.1038/s41467-026-79868-w</guid>
-<pubDate>Wed, 09 Dec 2026 11:06:17 GMT</pubDate>
-<description>این مقاله با پایدارسازی سینتیکی جوهرهای کم‌کوئوردینه‌شونده، مسیری برای ساخت مقیاس‌صنعتی پروسکایت‌های هالید سرب ارائه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 lead halide perovskite · weakly-coordinating ink · kinetic stabilization · scalable fabrication · perovskite solar cell</description>
-<category>lead halide perovskite</category>
-<category>weakly-coordinating ink</category>
-<category>kinetic stabilization</category>
-<category>scalable fabrication</category>
-<category>perovskite solar cell</category>
 </item>
 </channel>
 </rss>
