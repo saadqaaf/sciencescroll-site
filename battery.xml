@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 16:02:26 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 17:01:29 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Design Strategy for Metallic Interlayers Based on the Influence of Electrophysical Properties on Li-Kinetics toward All-Solid-State Lithium-Metal Batteries</title>
+<link>https://doi.org/10.1039/d6ee04962a</link>
+<guid isPermaLink="false">10.1039/d6ee04962a</guid>
+<pubDate>Wed, 09 Dec 2026 17:01:24 GMT</pubDate>
+<description>راهبرد طراحی لایه‌های میانی فلزی بر پایه خواص الکتروفیزیکی برای بهبود سینتیک لیتیوم و کارایی باتری‌های لیتیوم-فلز تمام‌جامد ارائه شد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in linking metallic interlayers&amp;#x27; electrophysical properties to Li-kinetics in ASSLMBs, moving beyond empirical lithiophilicity. Significance: provides a property-based design strategy for interlayer selection, enabling rational interface engineering to improve performance and safety of all-solid-state lithium-metal batteries.&lt;br&gt;🏷 solid-state battery · lithium metal anode · metallic interlayer · lithiophilic interface · Li kinetics</description>
+<category>solid-state battery</category>
+<category>lithium metal anode</category>
+<category>metallic interlayer</category>
+<category>lithiophilic interface</category>
+<category>Li kinetics</category>
+</item>
 <item>
 <title>Halide–polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries</title>
 <link>https://doi.org/10.1038/s41565-026-02345-4</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>tannic acid</category>
 <category>protective layer</category>
 <category>zinc anode</category>
-</item>
-<item>
-<title>Preparation and mechanism of a unique composite separator for lithium‑sulfur batteries with superior rate performance and cycling stability</title>
-<link>https://doi.org/10.1016/j.est.2026.126194</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126194</guid>
-<pubDate>Tue, 08 Dec 2026 07:02:48 GMT</pubDate>
-<description>یک جداکننده کامپوزیتی جدید برای باتری‌های لیتیوم-گوگرد تهیه شد که عملکرد نرخ و پایداری چرخه‌ای برتر را بهبود می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-sulfur battery · composite separator · rate performance · cycling stability · polysulfide shuttle</description>
-<category>lithium-sulfur battery</category>
-<category>composite separator</category>
-<category>rate performance</category>
-<category>cycling stability</category>
-<category>polysulfide shuttle</category>
 </item>
 </channel>
 </rss>
