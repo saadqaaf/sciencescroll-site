@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 09:02:47 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 10:02:01 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Advanced materials for formaldehyde capture: Mechanistic insights and structure-function design principles</title>
+<link>https://doi.org/10.1016/j.cis.2026.104118</link>
+<guid isPermaLink="false">10.1016/j.cis.2026.104118</guid>
+<pubDate>Wed, 09 Dec 2026 10:01:59 GMT</pubDate>
+<description>این مقاله مروری مکانیسم‌های جذب فرمالدهید توسط مواد پیشرفته و اصول طراحی ساختار-تابع برای بهبود حذف آن را بررسی می‌کند.&lt;br&gt;Advances in Colloid and Interface Science | ⭐ Review&lt;br&gt;🏷 formaldehyde capture · porous adsorbents · structure-function design · adsorption mechanism · indoor air purification</description>
+<category>formaldehyde capture</category>
+<category>porous adsorbents</category>
+<category>structure-function design</category>
+<category>adsorption mechanism</category>
+<category>indoor air purification</category>
+</item>
 <item>
 <title>Redox-motif-driven design of organic anolytes for aqueous redox flow batteries</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105718</link>
@@ -1200,18 +1212,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 photoelectrochemical CO2 
 <category>electrocatalysis</category>
 <category>operando characterization</category>
 <category>theory-guided design</category>
-</item>
-<item>
-<title>Engineering transition-metal-based nanozymes for next-generation POCT: activity modulation, signal transduction, and device integration</title>
-<link>https://doi.org/10.1016/j.ccr.2026.218885</link>
-<guid isPermaLink="false">10.1016/j.ccr.2026.218885</guid>
-<pubDate>Tue, 08 Dec 2026 22:01:10 GMT</pubDate>
-<description>این مقاله مروری به مهندسی نانوزیم‌های مبتنی بر فلزات واسطه برای تشخیص در محل مراقبت (POCT) می‌پردازد و تنظیم فعالیت، تبدیل سیگنال و یکپارچه‌سازی دستگاه را بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 nanozymes · POCT · transition metals · signal transduction · device integration</description>
-<category>nanozymes</category>
-<category>POCT</category>
-<category>transition metals</category>
-<category>signal transduction</category>
-<category>device integration</category>
 </item>
 </channel>
 </rss>
