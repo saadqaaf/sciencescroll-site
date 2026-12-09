@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 20:04:12 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 21:03:38 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dual inhibition of radical generation enables durable diatomic catalysts for acidic oxygen reduction</title>
+<link>https://doi.org/10.1038/s41467-026-80100-y</link>
+<guid isPermaLink="false">10.1038/s41467-026-80100-y</guid>
+<pubDate>Wed, 09 Dec 2026 21:02:20 GMT</pubDate>
+<description>این کار با مهار دوگانه تولید رادیکال، کاتالیزورهای دواتمی پایدار برای واکنش کاهش اکسیژن در محیط اسیدی ارائه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using FeOx clusters to dually inhibit radical generation—suppressing H2O2 production and restraining Fenton activity of co-generated single atoms—rather than scavenging radicals. This shifts stabilization strategy while weakening oxygen adsorption to boost activity, achieving 0.835 V E1/2 and 1.13 W cm−2 with durable 50,000-cycle stability, significant for practical acidic fuel cells.&lt;br&gt;🏷 oxygen reduction reaction · diatomic catalyst · radical inhibition · acidic fuel cell · durability</description>
+<category>oxygen reduction reaction</category>
+<category>diatomic catalyst</category>
+<category>radical inhibition</category>
+<category>acidic fuel cell</category>
+<category>durability</category>
+</item>
+<item>
+<title>Synergistic polar texturing and antipolar clusters unlock an antiferroelectric-like relaxor for gigantic capacitive energy storage</title>
+<link>https://doi.org/10.1038/s41467-026-80145-z</link>
+<guid isPermaLink="false">10.1038/s41467-026-80145-z</guid>
+<pubDate>Wed, 09 Dec 2026 21:01:56 GMT</pubDate>
+<description>ترکیب بافت‌دهی قطبی و خوشه‌های آنتی‌قطبی یک ریلکسور آنتی‌فروالکتریک شبه‌آنتی‌فروالکتریک ایجاد می‌کند که ذخیره انرژی خازنی عظیم و کارایی بالایی ارائه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in integrating polar-textured laminate nanodomains with antipolar-cluster cellular nanodomains in a Bi0.5Na0.5TiO3-based ceramic, inducing antiferroelectric-like behavior distinct from conventional antiferroelectrics. This yields 11.20 J cm−3 recoverable energy density and 94.5% efficiency at 640 kV cm−1 with excellent stability, offering new design insights for advanced pulsed-power capacitors.&lt;br&gt;🏷 relaxor antiferroelectric · capacitive energy storage · polar texturing · antipolar clusters · dielectric capacitor</description>
+<category>relaxor antiferroelectric</category>
+<category>capacitive energy storage</category>
+<category>polar texturing</category>
+<category>antipolar clusters</category>
+<category>dielectric capacitor</category>
+</item>
+<item>
+<title>Tailoring Water Networks by Sulfonate-Functionalized Covalent Organic Frameworks Enables Quasi-Solid-State Zinc Batteries to Tolerate −40 °C</title>
+<link>https://doi.org/10.1021/acsnano.6c13897</link>
+<guid isPermaLink="false">10.1021/acsnano.6c13897</guid>
+<pubDate>Wed, 09 Dec 2026 21:01:36 GMT</pubDate>
+<description>افزودن COF عامل‌دار شده با سولفونیک اسید به شبکه پلیمری، ساختار آب را بازآرایی کرده و باتری روی شبه‌جامد را قادر می‌سازد تا دمای منفی ۴۰ درجه سانتی‌گراد پایدار بماند.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 Sulfonate-functionalized COFs are integrated into PAM/XG networks to tailor water hydrogen-bonding via chemical anchoring and nanoscale confinement, suppressing ice nucleation while keeping high ionic conductivity at −40 °C. This enables quasi-solid-state zinc batteries with ultra-stable cycling (7000 h at −30 °C) and high capacity retention, advancing safe, low-temperature grid-scale energy storage.&lt;br&gt;🏷 zinc battery · covalent organic framework · quasi-solid electrolyte · anti-freezing · hydrogen bond</description>
+<category>zinc battery</category>
+<category>covalent organic framework</category>
+<category>quasi-solid electrolyte</category>
+<category>anti-freezing</category>
+<category>hydrogen bond</category>
+</item>
 <item>
 <title>Plasmon–Enhanced Photoactive Cathode With Light–Driven Bulk–Phase Sulfur Anchoring for High–Performance Photoassisted Lithium–Sulfur Batteries</title>
 <link>https://doi.org/10.1002/adfm.80138</link>
@@ -1172,42 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>interfacial electronic asymmetry</category>
 <category>polysulfide conversion</category>
 <category>separator coating</category>
-</item>
-<item>
-<title>Dual‐Strong Ligand Intervention for Extreme‐Condition Aqueous Zn Batteries</title>
-<link>https://doi.org/10.1002/adma.76032</link>
-<guid isPermaLink="false">10.1002/adma.76032</guid>
-<pubDate>Tue, 08 Dec 2026 11:04:30 GMT</pubDate>
-<description>استراتژی لیگاند دوگانه قوی با اوره و هم‌حلال، سد دی‌سولواتاسیون Zn2+ را کاهش داد و باتری آبی Zn با عمر 3000 ساعت و بازده 99.2% در −40°C را ممکن ساخت.&lt;br&gt;Advanced Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a dual-strong ligand strategy using two co-solvents of distinct coordination strengths, with urea disrupting Zn²⁺–solvent/H₂O interactions to tune solvation. This lowers the desolvation barrier and extends operation to −40°C. Significance: 3000 h Zn//Zn life, 99.2% CE over 7500 cycles, and 2400-cycle full cells at −40°C, enabling extreme-condition aqueous ZIBs.&lt;br&gt;🏷 aqueous zinc battery · dual-strong ligand · desolvation · low temperature · electrolyte</description>
-<category>aqueous zinc battery</category>
-<category>dual-strong ligand</category>
-<category>desolvation</category>
-<category>low temperature</category>
-<category>electrolyte</category>
-</item>
-<item>
-<title>Molecularly Programmed Carbon Enables Persistent Li‐Ion Transport in Silicon Anodes</title>
-<link>https://doi.org/10.1002/adma.76037</link>
-<guid isPermaLink="false">10.1002/adma.76037</guid>
-<pubDate>Tue, 08 Dec 2026 11:03:56 GMT</pubDate>
-<description>کربن نانوبلوری-آمورف با فاصله بین‌لایه‌ای گسترده از طریق جداسازی نظم-بی‌نظمی مولکولی، انتقال پایدار Li-ion را حفظ کرده و آند میکروسیلیسیمی با شارژ فوق‌سریع را ممکن می‌سازد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a molecularly programmed order–disorder decoupling strategy using 2,2’-dibromobiphenyl radical reactions to create interlayer-expanded nanocrystalline–amorphous carbon, breaking monotonic graphitization. Its significance is enabling persistent Li-ion transport in silicon anodes, achieving 683 mAh g⁻¹ at 20 A g⁻¹ and 28.8 mAh cm⁻², and establishing ion-transport persistence as a carbon-interface design principle.&lt;br&gt;🏷 silicon anode · carbon coating · fast charging · Li-ion transport · order-disorder decoupling</description>
-<category>silicon anode</category>
-<category>carbon coating</category>
-<category>fast charging</category>
-<category>Li-ion transport</category>
-<category>order-disorder decoupling</category>
-</item>
-<item>
-<title>Interface‐Adaptive Catalysis Mediated High‐Decomposition‐Efficiency Prelithiation Agent for Practical Lithium‐Ion Batteries</title>
-<link>https://doi.org/10.1002/adma.75988</link>
-<guid isPermaLink="false">10.1002/adma.75988</guid>
-<pubDate>Tue, 08 Dec 2026 11:03:42 GMT</pubDate>
-<description>کاتالیزور تک‌اتمی Mn با ساختار سه‌بعدی سازگار با فصل‌مشترک، تجزیه Li2C2O4 را به ۹۹.۹۸٪ می‌رساند و چگالی انرژی و عمر باتری‌های LFP||گرافیت را افزایش می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an interface-adaptive catalysis strategy using single-atom Mn catalysts with a 3D structure, achieving a record 99.98% decomposition ratio for Li₂C₂O₄ prelithiation. This surpasses existing agents, enabling 1890 mAh g⁻¹ capacity and boosting energy density of 10 Ah LFP||Graphite pouch cells to 207.91 Wh kg⁻¹ with 45.39% longer lifespan, breaking energy density and lifespan bottlenecks in practical LIBs.&lt;br&gt;🏷 prelithiation · single-atom catalyst · lithium oxalate · Li-ion battery · interface-adaptive catalysis</description>
-<category>prelithiation</category>
-<category>single-atom catalyst</category>
-<category>lithium oxalate</category>
-<category>Li-ion battery</category>
-<category>interface-adaptive catalysis</category>
 </item>
 </channel>
 </rss>
