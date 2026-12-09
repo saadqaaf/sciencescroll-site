@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 14:01:27 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 15:03:22 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Stabilizing O3-type layered cathodes for sodium-ion batteries through combustion microenvironment regulation</title>
+<link>https://doi.org/10.1039/d6ta07200c</link>
+<guid isPermaLink="false">10.1039/d6ta07200c</guid>
+<pubDate>Wed, 09 Dec 2026 15:02:29 GMT</pubDate>
+<description>تنظیم نسبت گلیسین/اسید سیتریک محیط احتراق متعادل ایجاد کرده و ساختار لایه‌ای و انتقال Na+ کاتدهای O3-type را برای باتری سدیم-یون بهبود می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in tuning the glycine/citric acid ratio to regulate the combustion microenvironment, enabling controlled synthesis of O3-type layered cathodes. This optimizes the layered structure, enhancing Na+ transport and cycling stability. The approach offers a simple, scalable strategy for stabilizing high-energy O3-type sodium-ion battery cathodes, advancing practical deployment.&lt;br&gt;🏷 O3-type cathode · sodium-ion battery · combustion synthesis · glycine/citric acid · cycling stability</description>
+<category>O3-type cathode</category>
+<category>sodium-ion battery</category>
+<category>combustion synthesis</category>
+<category>glycine/citric acid</category>
+<category>cycling stability</category>
+</item>
+<item>
+<title>Phase regulated nanoflake Na 4 Fe 3 (PO 4 ) 2 P 2 O 7 cathode enabled by strategic precursor engineering for advanced sodium-ion batteries</title>
+<link>https://doi.org/10.1039/d6ta05485d</link>
+<guid isPermaLink="false">10.1039/d6ta05485d</guid>
+<pubDate>Wed, 09 Dec 2026 15:02:23 GMT</pubDate>
+<description>مهندسی پیش‌ماده با Na3Fe3(PO4)4 تشکیل ناخالصی را سرکوب کرده و کاتد نانوصفحه‌ای NFPP با ظرفیت بالا و پایداری چرخه‌ای عالی برای باتری سدیم-یون فراهم می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using a Na3Fe3(PO4)4 precursor to suppress impurity phases and enable nanoflake NFPP synthesis. This precursor engineering strategy yields a cathode with high capacity, excellent rate capability, and outstanding cycling stability, offering a significant advance for sodium-ion battery performance.&lt;br&gt;🏷 sodium-ion battery · NFPP cathode · precursor engineering · phase regulation · cycling stability</description>
+<category>sodium-ion battery</category>
+<category>NFPP cathode</category>
+<category>precursor engineering</category>
+<category>phase regulation</category>
+<category>cycling stability</category>
+</item>
+<item>
+<title>Structural Insights into Optimized Bulk Ionic Conductivity and Migration Pathways in La 1− x Sr x F 3− x</title>
+<link>https://doi.org/10.1039/d6ta06640b</link>
+<guid isPermaLink="false">10.1039/d6ta06640b</guid>
+<pubDate>Wed, 09 Dec 2026 15:02:18 GMT</pubDate>
+<description>بررسی ساختاری رسانایی یونی بهینه‌شده و مسیرهای مهاجرت در الکترولیت جامد La1−xSrxF3−x ناشی از جایگزینی Sr و تشکیل جای خالی F.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in linking La1−xSrxF3−x&amp;#x27;s enhanced bulk ionic conductivity to its detailed structural features and F-vacancy migration pathways. Its significance is providing structural insights that explain how Sr substitution creates vacancies and optimizes ion transport, guiding rational design of higher-performance fluoride solid electrolytes for batteries and other electrochemical devices.&lt;br&gt;🏷 solid electrolyte · LaF3 · fluoride ion conductor · ionic conductivity · vacancy migration</description>
+<category>solid electrolyte</category>
+<category>LaF3</category>
+<category>fluoride ion conductor</category>
+<category>ionic conductivity</category>
+<category>vacancy migration</category>
+</item>
+<item>
+<title>Amorphous-crystalline interfacial engineering in binder-free Cr2O3/Cr2Se3@C anodes for durable high-rate sodium-ion storage</title>
+<link>https://doi.org/10.1039/d6ta07748j</link>
+<guid isPermaLink="false">10.1039/d6ta07748j</guid>
+<pubDate>Wed, 09 Dec 2026 15:02:09 GMT</pubDate>
+<description>مهندسی فصل مشترک آمورف-کریستالی در آندهای بدون چسبان Cr2O3/Cr2Se3@C برای ذخیره‌سازی سریع و پایدار سدیم-یون.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engineering an amorphous-crystalline heterointerface between Cr2O3 and Cr2Se3 within a binder-free carbon matrix, creating built-in electric fields that accelerate ion diffusion and stabilize the structure. This design enables durable high-rate sodium-ion storage, addressing sluggish kinetics and poor cycling stability, and offers a promising strategy for flexible, fast-charging, long-life SIB anodes.&lt;br&gt;🏷 sodium-ion battery · Cr2O3/Cr2Se3 anode · heterointerface engineering · binder-free electrode · high-rate cycling</description>
+<category>sodium-ion battery</category>
+<category>Cr2O3/Cr2Se3 anode</category>
+<category>heterointerface engineering</category>
+<category>binder-free electrode</category>
+<category>high-rate cycling</category>
+</item>
 <item>
 <title>Short circuit diagnosis in lithium batteries with state of health compensation</title>
 <link>https://doi.org/10.1016/j.est.2026.126270</link>
@@ -1160,55 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>sodium-ion anode</category>
 <category>alkali passivation</category>
 <category>air atmosphere</category>
-</item>
-<item>
-<title>Physical-Field-Induced Turbostratic Layer Realignment and Pore Closure in Hard Carbon for Large-Capacity Reversible Sodium Storage</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122408</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122408</guid>
-<pubDate>Tue, 08 Dec 2026 06:02:32 GMT</pubDate>
-<description>اعمال میدان فیزیکی در hard carbon منجر به بازآرایی لایه‌های turbostratic و بسته شدن حفرات می‌شود و ظرفیت برگشت‌پذیر بالای ذخیره‌سازی سدیم را فراهم می‌کند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 hard carbon · sodium-ion battery · turbostratic layers · pore closure · physical field</description>
-<category>hard carbon</category>
-<category>sodium-ion battery</category>
-<category>turbostratic layers</category>
-<category>pore closure</category>
-<category>physical field</category>
-</item>
-<item>
-<title>Physics-guided feature engineering enabling parsimonious prediction of battery thermal runaway</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.047</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.047</guid>
-<pubDate>Tue, 08 Dec 2026 05:08:27 GMT</pubDate>
-<description>این مقاله با مهندسی ویژگی مبتنی بر فیزیک، مدلی کم‌پارامتر برای پیش‌بینی فرار حرارتی باتری ارائه می‌دهد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 thermal runaway · battery safety · feature engineering · physics-guided modeling · prediction</description>
-<category>thermal runaway</category>
-<category>battery safety</category>
-<category>feature engineering</category>
-<category>physics-guided modeling</category>
-<category>prediction</category>
-</item>
-<item>
-<title>Engineering the Coordination Capability and Molecular Orbital Energies of Cyclic Ether Electrolytes for High-Voltage Lithium-Metal Batteries</title>
-<link>https://doi.org/10.1021/jacs.6c14500</link>
-<guid isPermaLink="false">10.1021/jacs.6c14500</guid>
-<pubDate>Tue, 08 Dec 2026 05:07:39 GMT</pubDate>
-<description>طراحی حلال MODX با HOMO پایین و هم‌آرایی قوی، همراه با BTFE، پایداری الکترولیت را در باتری‌های لیتیوم-فلز ولتاژ بالا با کاتدهای NCM811 و LiCoO2 بهبود می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in designing 2-methoxy-1,3-dioxane (MODX), a cyclic ether with low HOMO energy and strong coordination, overcoming the trade-off in traditional weakly solvating solvents. Combined with BTFE-induced anion-dilute interaction, it enables stable high-voltage NCM811 and LiCoO2 cycling under lean lithium. This offers new molecular design insights for energy-dense lithium-metal batteries.&lt;br&gt;🏷 lithium-metal battery · cyclic ether electrolyte · high-voltage cathode · HOMO energy · solvation structure</description>
-<category>lithium-metal battery</category>
-<category>cyclic ether electrolyte</category>
-<category>high-voltage cathode</category>
-<category>HOMO energy</category>
-<category>solvation structure</category>
-</item>
-<item>
-<title>A mesoscale phase in water-in-salt electrolytes</title>
-<link>https://doi.org/10.1038/s41467-026-79811-z</link>
-<guid isPermaLink="false">10.1038/s41467-026-79811-z</guid>
-<pubDate>Tue, 08 Dec 2026 05:04:42 GMT</pubDate>
-<description>وجود یک فاز مزومقیاس در الکترولیت‌های water-in-salt شناسایی و مشخصه‌یابی شده است.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is the discovery of ~100 nm spherical anion-rich aggregates in water-in-salt electrolytes—two orders of magnitude larger than known ion clusters—visualized directly and reproduced by Cahn–Hilliard modeling. Significance: this challenges prevailing solvation and ion-transport views, recasts concentrated electrolytes as nanostructured soft matter, and opens routes to control nanoscale self-assembly and transport in electrochemical systems.&lt;br&gt;🏷 water-in-salt electrolyte · mesoscale phase · electrolyte structure · ion clustering · liquid structure</description>
-<category>water-in-salt electrolyte</category>
-<category>mesoscale phase</category>
-<category>electrolyte structure</category>
-<category>ion clustering</category>
-<category>liquid structure</category>
 </item>
 </channel>
 </rss>
