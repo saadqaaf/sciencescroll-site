@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 23:01:31 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:01:23 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Regulating the Solution-to-Solid Evolution of Thin Wide-Bandgap Perovskites for Semitransparent Photovoltaics</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02702</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02702</guid>
+<pubDate>Wed, 09 Dec 2026 00:01:19 GMT</pubDate>
+<description>با تنظیم تکامل محلول به جامد پروسکایت‌های نوار پهن نازک توسط MOPI، بازترکیب غیرتابشی کاهش یافته و سلول‌های نیمه‌شفاف با بازده ۱۹.۱۸٪ و عبور نور ۳۵.۳۷٪ ساخته شد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;🏷 wide-bandgap perovskite · semitransparent photovoltaics · molecular regulation · nonradiative recombination · carrier collection</description>
+<category>wide-bandgap perovskite</category>
+<category>semitransparent photovoltaics</category>
+<category>molecular regulation</category>
+<category>nonradiative recombination</category>
+<category>carrier collection</category>
+</item>
 <item>
 <title>Cathodic Modulation of Oxide Deconstruction-Reconstruction for Strain-Regulated Oxygen Evolution Reaction</title>
 <link>https://doi.org/10.1016/j.apcatb.2026.127910</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 cobalt
 <category>two-photon photoluminescence</category>
 <category>WS2 monolayer</category>
 <category>lattice resonance</category>
-</item>
-<item>
-<title>Surface affairs in rhombohedral graphene</title>
-<link>https://doi.org/10.1038/s41567-026-03545-4</link>
-<guid isPermaLink="false">10.1038/s41567-026-03545-4</guid>
-<pubDate>Tue, 08 Dec 2026 14:05:45 GMT</pubDate>
-<description>این دیدگاه به بررسی نقش و اهمیت حالت‌های سطحی در گرافن رومبوهدرال و تأثیر آن بر فیزیک الکترونی می‌پردازد.&lt;br&gt;Nature Physics | 💭 Perspective&lt;br&gt;🏷 rhombohedral graphene · surface states · flat band · electronic correlations · quantum transport</description>
-<category>rhombohedral graphene</category>
-<category>surface states</category>
-<category>flat band</category>
-<category>electronic correlations</category>
-<category>quantum transport</category>
 </item>
 </channel>
 </rss>
