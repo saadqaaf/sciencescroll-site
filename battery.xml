@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 17:06:52 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 18:03:09 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Predictive parametric inference of lithium-ion battery degradation trajectory through high-throughput physics-based simulation</title>
+<link>https://doi.org/10.1038/s41524-026-02421-2</link>
+<guid isPermaLink="false">10.1038/s41524-026-02421-2</guid>
+<pubDate>Thu, 10 Dec 2026 18:02:57 GMT</pubDate>
+<description>این مقاله با شبیه‌سازی فیزیکی پرتوان، استنتاج پارامتری مسیر تخریب باتری لیتیوم-یونی را برای پیش‌بینی دقیق عمر باتری ارائه می‌کند.&lt;br&gt;npj Computational Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in coupling a neural-network emulator of P2D simulations with Bayesian inversion to infer physical degradation parameters from limited data. This enables high-throughput forward evaluation and physics-grounded forecasting. Significance: using only early-life 95–100% state-of-health data, it predicts late-life degradation with RMSE of 59.00 cycles versus 79.62 for the best data-driven method, offering an efficient route where experimental data are scarce.&lt;br&gt;🏷 lithium-ion battery · degradation trajectory · physics-based simulation · parametric inference · high-throughput</description>
+<category>lithium-ion battery</category>
+<category>degradation trajectory</category>
+<category>physics-based simulation</category>
+<category>parametric inference</category>
+<category>high-throughput</category>
+</item>
+<item>
+<title>Digital Light Printed, Ultrahigh Mass Loading 3D Micro‐Supercapacitors with Superior Rate‐Capacitance Performance</title>
+<link>https://doi.org/10.1002/smll.77096</link>
+<guid isPermaLink="false">10.1002/smll.77096</guid>
+<pubDate>Thu, 10 Dec 2026 18:01:50 GMT</pubDate>
+<description>این مقاله با چاپ نوری دیجیتال، میکروابرخازن سه‌بعدی با بارگذاری جرمی فوق‌بالا می‌سازد و نشان می‌دهد عامل تعیین‌کننده عملکرد از سطح به رسانایی با افزایش بارگذاری تغییر می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a simplified bottom-up DLP-printed polymer scaffold converted to a 3D Ni current collector, filled by solution infiltration. Significance: it reveals a loading-dependent transition—surface area governs at low loading, conductivity at high loading—enabling an optimized mC–CNT electrode at 18.0 mg/cm² delivering 129.7 mF/cm² with excellent rate capability and cycling stability for high-mass-loading MSCs.&lt;br&gt;🏷 micro-supercapacitor · digital light printing · 3D current collector · mass loading · rate capability</description>
+<category>micro-supercapacitor</category>
+<category>digital light printing</category>
+<category>3D current collector</category>
+<category>mass loading</category>
+<category>rate capability</category>
+</item>
+<item>
+<title>Transient Solvent Strategy Enables Gradient‐Solvation in Polymer Electrolytes for Long‐Cycle and Fast‐Charging Lithium Metal Batteries</title>
+<link>https://doi.org/10.1002/smll.77091</link>
+<guid isPermaLink="false">10.1002/smll.77091</guid>
+<pubDate>Thu, 10 Dec 2026 18:01:44 GMT</pubDate>
+<description>این کار با راهبرد حلال گذرا، الکترولیت پلیمری PVDF-HFP با سولواسیون گرادیانی می‌سازد که باتری‌های لیتیوم-فلز را با چرخه‌پذیری طولانی و شارژ سریع ممکن می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using Flory–Huggins theory to guide a transient THF solvent strategy that suppresses phase separation in PVDF-HFP electrolytes, creating gradient solvation with a PEGDME core and FEC shell. This yields a LiF-rich interphase, 4.6 V stability, and 7.4×10⁻⁴ S/cm conductivity, enabling 3000 h cycling, fast charging, and 502 Wh/kg pouch cells—advancing solid-state lithium metal batteries.&lt;br&gt;🏷 polymer electrolyte · lithium metal battery · gradient solvation · PVDF-HFP · fast charging</description>
+<category>polymer electrolyte</category>
+<category>lithium metal battery</category>
+<category>gradient solvation</category>
+<category>PVDF-HFP</category>
+<category>fast charging</category>
+</item>
+<item>
+<title>Morphology‐Regulated Interfacial Ion Accessibility in Polyaniline Electrochromic Zinc‐Ion Batteries</title>
+<link>https://doi.org/10.1002/smll.76830</link>
+<guid isPermaLink="false">10.1002/smll.76830</guid>
+<pubDate>Thu, 10 Dec 2026 18:01:37 GMT</pubDate>
+<description>این مقاله با کنترل مورفولوژی PANi، دسترسی یونی و چشم‌انداز انرژی سطح مشترک را در باتری‌های یون‌روی الکتروکرومیک تنظیم کرده و ظرفیت و پایداری چرخه‌ای را بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Morphology control of polyaniline electrodes is shown to tune interfacial ion-adsorption energy landscapes, resolving the stabilization–mobility trade-off governing ion transport reversibility in Zn-ion electrolytes. The optimized porous electrode achieves 149.3 mAh g⁻¹, 97.3% rate retention, and 1,400-cycle stability, with pouch-cell practicality. This establishes interfacial energy landscape engineering as a design strategy for conductive-polymer electrochromic Zn-ion batteries.&lt;br&gt;🏷 polyaniline · zinc-ion battery · electrochromic · morphology control · ion accessibility</description>
+<category>polyaniline</category>
+<category>zinc-ion battery</category>
+<category>electrochromic</category>
+<category>morphology control</category>
+<category>ion accessibility</category>
+</item>
 <item>
 <title>Interfacial Chemo-Mechanical Decoupling Stabilizes High-Voltage LiCoO2 Cathode</title>
 <link>https://doi.org/10.1021/jacs.6c17232</link>
@@ -1160,54 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>lithium-ion battery</category>
 <category>forced flow</category>
 <category>thermal management</category>
-</item>
-<item>
-<title>Online self-discharge diagnosis of LiFePO4 batteries via hybrid deep learning under dynamic conditions</title>
-<link>https://doi.org/10.1016/j.est.2026.126280</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126280</guid>
-<pubDate>Wed, 09 Dec 2026 03:03:28 GMT</pubDate>
-<description>یک روش تشخیص آنلاین خودتخلیه باتری‌های LiFePO4 با یادگیری عمیق ترکیبی تحت شرایط دینامیکی ارائه می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 self-discharge diagnosis · LiFePO4 · deep learning · dynamic conditions · online diagnosis</description>
-<category>self-discharge diagnosis</category>
-<category>LiFePO4</category>
-<category>deep learning</category>
-<category>dynamic conditions</category>
-<category>online diagnosis</category>
-</item>
-<item>
-<title>Electro-thermal coupling induced thermal runaway in parallel modules under variable heating power</title>
-<link>https://doi.org/10.1016/j.est.2026.126061</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126061</guid>
-<pubDate>Wed, 09 Dec 2026 03:03:25 GMT</pubDate>
-<description>فرار حرارتی ناشی از جفت‌شدگی الکترو-حرارتی در ماژول‌های موازی باتری تحت توان گرمایشی متغیر بررسی می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 thermal runaway · parallel modules · electro-thermal coupling · heating power · lithium-ion</description>
-<category>thermal runaway</category>
-<category>parallel modules</category>
-<category>electro-thermal coupling</category>
-<category>heating power</category>
-<category>lithium-ion</category>
-</item>
-<item>
-<title>Three-dimensional analysis of uneven electrode–electrolyte resistance in lithium garnet solid-state pouch cells</title>
-<link>https://doi.org/10.1016/j.est.2026.126158</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126158</guid>
-<pubDate>Wed, 09 Dec 2026 03:03:18 GMT</pubDate>
-<description>مقاومت ناهموار الکترود-الکترولیت در پاکت‌سل‌های حالت‌جامد گارنت لیتیومی به‌صورت سه‌بعدی تحلیل می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 garnet solid electrolyte · solid-state pouch cell · electrode-electrolyte resistance · 3D analysis · lithium metal</description>
-<category>garnet solid electrolyte</category>
-<category>solid-state pouch cell</category>
-<category>electrode-electrolyte resistance</category>
-<category>3D analysis</category>
-<category>lithium metal</category>
-</item>
-<item>
-<title>A dual-carbon hollow MnS@C@rGO architecture confining lithiation-induced expansion toward high-rate and long-term stable lithium storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126238</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126238</guid>
-<pubDate>Wed, 09 Dec 2026 03:03:12 GMT</pubDate>
-<description>ساختار دوقطرانی MnS@C@rGO با محدودکردن انبساط ناشی از لیتیوم‌دارشدن، ذخیره‌سازی لیتیوم با نرخ بالا و پایداری بلندمدت را ممکن می‌سازد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MnS@C@rGO · lithium storage · dual-carbon · volume expansion · anode</description>
-<category>MnS@C@rGO</category>
-<category>lithium storage</category>
-<category>dual-carbon</category>
-<category>volume expansion</category>
-<category>anode</category>
 </item>
 </channel>
 </rss>
