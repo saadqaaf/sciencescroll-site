@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 12:01:53 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 13:02:45 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A pH‐Buffering Additive Reconciles Proton‐Demanding Cathode With Acid‐Sensitive Anode in High‐Voltage Zn||MnO 2 Batteries</title>
+<link>https://doi.org/10.1002/adma.76016</link>
+<guid isPermaLink="false">10.1002/adma.76016</guid>
+<pubDate>Thu, 10 Dec 2026 13:02:30 GMT</pubDate>
+<description>افزودنی DBSA با تنظیم پروتون و تشکیل لایه بین‌فازی محافظ روی آند، پایداری و بازدهی بالای باتری اسیدی Zn||MnO2 را ممکن می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using 2,3-dibromosuccinic acid (DBSA) as a dual-function additive: bromine substituents lower pH to ~1.7 for high-voltage MnO2/Mn2+ chemistry, while DBSA anions form a dynamic ZnCO3-rich interphase protecting the acid-sensitive Zn anode. This reconciles cathode-anode incompatibility, enabling 5000+ h Zn cycling, 99.97% efficiency, and high-capacity pouch cells—advancing acidic aqueous Zn||MnO2 batteries.&lt;br&gt;🏷 Zn-MnO2 battery · pH buffering additive · Zn anode protection · proton regulation · aqueous electrolyte</description>
+<category>Zn-MnO2 battery</category>
+<category>pH buffering additive</category>
+<category>Zn anode protection</category>
+<category>proton regulation</category>
+<category>aqueous electrolyte</category>
+</item>
+<item>
+<title>In Situ Revealing the TEMPO‐Regulated Interfacial Mechanism Toward High‐Performance Non‐Alkaline Zn‐Air Batteries</title>
+<link>https://doi.org/10.1002/adma.76017</link>
+<guid isPermaLink="false">10.1002/adma.76017</guid>
+<pubDate>Thu, 10 Dec 2026 13:02:19 GMT</pubDate>
+<description>TEMPO به‌عنوان واسطه ردوکس دوفункسیونی در الکترولیت H2O/DMSO، با مشاهده درجای AFM، سینتیک واکنش Zn-O2 و تخریب نانوصفحات ZnO2 را بهبود داده و ظرفیت و اضافه‌ولتاژ باتری Zn-air را ارتقا می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 TEMPO is introduced as a bifunctional redox mediator in H2O/DMSO electrolyte for non-alkaline Zn-air batteries, simultaneously boosting discharge capacity and cutting charge overpotential. In situ AFM reveals TEMPO alters ZnO2/ZnO nanosheet deposition and enables faster three-dimensional decomposition at lower overpotential. This provides nanoscale mechanistic insight into Zn-O2 interfacial reactions and a strategy for high-performance ZABs.&lt;br&gt;🏷 Zn-air battery · TEMPO mediator · in situ AFM · ZnO2 nanosheets · oxygen reduction</description>
+<category>Zn-air battery</category>
+<category>TEMPO mediator</category>
+<category>in situ AFM</category>
+<category>ZnO2 nanosheets</category>
+<category>oxygen reduction</category>
+</item>
+<item>
+<title>Ring‐to‐Ring Structured Nanofiltration Membranes for Efficient Lithium Recovery</title>
+<link>https://doi.org/10.1002/adma.76060</link>
+<guid isPermaLink="false">10.1002/adma.76060</guid>
+<pubDate>Thu, 10 Dec 2026 13:02:14 GMT</pubDate>
+<description>غشاهای نانوفیلتراسیون حلقه-به-حلقه بدون فاصله‌انداز با پلیمریزاسیون بین‌سطحی کاتالیزشده توسط مونومر ساخته شدند و بازیابی لیتیوم از محلول شویی باتری مستعمل را کارآمدتر کردند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty is a &amp;quot;ring-to-ring&amp;quot; nanofiltration membrane made via monomer-catalyzed interfacial polymerization, using a spirocyclic quaternary piperazine monomer that promotes rapid, scalable, spacer-free membrane formation at room temperature. Its significance lies in high permeance, markedly improved acid and thermal stability, and ~16-fold higher permeance × selectivity than commercial benchmarks for lithium recovery from spent battery leachate.&lt;br&gt;🏷 nanofiltration membrane · lithium recovery · interfacial polymerization · acid stability · spent battery leachate</description>
+<category>nanofiltration membrane</category>
+<category>lithium recovery</category>
+<category>interfacial polymerization</category>
+<category>acid stability</category>
+<category>spent battery leachate</category>
+</item>
+<item>
+<title>Automated screening of large-scale retired batteries without manual labeling via a pretrained vision model beyond the battery domain</title>
+<link>https://doi.org/10.1039/d6ee06163j</link>
+<guid isPermaLink="false">10.1039/d6ee06163j</guid>
+<pubDate>Thu, 10 Dec 2026 13:01:49 GMT</pubDate>
+<description>یک مدل بینایی از پیش آموزش‌دیده خارج از حوزه باتری، غربالگری خودکار و بدون برچسب دستی باتری‌های لیتیوم-یونی بازنشسته در مقیاس صنعتی را ممکن می‌سازد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using a pretrained vision model from outside the battery domain to screen retired lithium-ion batteries without manual labeling, enabling automated large-scale sorting. Its significance is advancing cost-effective, industry-scale battery screening that supports circular resource use and supply-chain security amid mass battery retirement.&lt;br&gt;🏷 retired lithium-ion batteries · automated screening · vision model · transfer learning · battery recycling</description>
+<category>retired lithium-ion batteries</category>
+<category>automated screening</category>
+<category>vision model</category>
+<category>transfer learning</category>
+<category>battery recycling</category>
+</item>
+<item>
+<title>Dual-Lewis-Base Covalent Organic Frameworks Synchronize Ion Transport and Interphase Chemistry for Ultra-stable Solid-State Lithium-Metal Batteries</title>
+<link>https://doi.org/10.1039/d6ee05233a</link>
+<guid isPermaLink="false">10.1039/d6ee05233a</guid>
+<pubDate>Thu, 10 Dec 2026 13:01:43 GMT</pubDate>
+<description>استراتژی هم‌آرایی دوگانه باز لوویس با COF در الکترولیت پلیمری جامد، انتقال یون و شیمی فصل مشترک را برای باتری لیتیوم-فلز حالت جامد فوق‌پایدار هم‌زمان بهبود می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dual-Lewis-base covalent organic framework that simultaneously accelerates ion transport and stabilizes interphase chemistry in solid polymer electrolytes. This synchronized approach addresses sluggish conduction, dendrite growth, and unstable SEIs, enabling ultra-stable solid-state lithium-metal batteries—a significant advance for safe, high-energy-density battery design.&lt;br&gt;🏷 solid polymer electrolyte · covalent organic framework · lithium-metal battery · Lewis base · solid electrolyte interphase</description>
+<category>solid polymer electrolyte</category>
+<category>covalent organic framework</category>
+<category>lithium-metal battery</category>
+<category>Lewis base</category>
+<category>solid electrolyte interphase</category>
+</item>
 <item>
 <title>A correction factor for the mineral resource scarcity of spodumene-based lithium extraction in ecoinvent for lithium-ion battery production LCAs</title>
 <link>https://doi.org/10.1016/j.est.2026.126148</link>
@@ -1147,67 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>probe accessibility</category>
 <category>sodium storage</category>
 <category>porosity</category>
-</item>
-<item>
-<title>Interfacial Hydroxyl Homeostasis via α-MoC-Directed Hydroxyl Trafficking for Ammonia Electrooxidation</title>
-<link>https://doi.org/10.1021/jacs.6c21118</link>
-<guid isPermaLink="false">10.1021/jacs.6c21118</guid>
-<pubDate>Wed, 09 Dec 2026 01:03:21 GMT</pubDate>
-<description>α-MoC به‌عنوان کنترل‌کننده ترافیک هیدروکسیل در فصل مشترک Pt/MoC، اکسیداسیون آمونیاک را تقویت کرده و باتری Zn-NH3 با بازده فارادایی 95% ارائه می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using α-MoC as a dynamic hydroxyl traffic controller at the Pt-MoC interface, balancing hydroxyl supply and consumption to enhance NHx dehydrogenation and suppress poisoning. This interfacial hydroxyl homeostasis concept yields 172.5 A g–1 AOR mass activity (3× Pt/C) and enables a Zn-NH3 battery with 95% Faradaic efficiency over 50 h, offering a new design principle for high-performance electrocatalysts.&lt;br&gt;🏷 ammonia oxidation · α-MoC · hydroxyl regulation · Pt catalyst · Zn-NH3 battery</description>
-<category>ammonia oxidation</category>
-<category>α-MoC</category>
-<category>hydroxyl regulation</category>
-<category>Pt catalyst</category>
-<category>Zn-NH3 battery</category>
-</item>
-<item>
-<title>A glocalized battery circular economy amidst the EU black mass export ban</title>
-<link>https://doi.org/10.1016/j.joule.2026.102783</link>
-<guid isPermaLink="false">10.1016/j.joule.2026.102783</guid>
-<pubDate>Tue, 08 Dec 2026 20:01:31 GMT</pubDate>
-<description>این مقاله پیامدهای ممنوعیت صادرات black mass در اتحادیه اروپا را برای اقتصاد چرخه‌ای جهانی‌شده باتری بررسی می‌کند.&lt;br&gt;Joule | 💭 Perspective&lt;br&gt;🏷 battery circular economy · black mass · export ban · recycling · EU regulation</description>
-<category>battery circular economy</category>
-<category>black mass</category>
-<category>export ban</category>
-<category>recycling</category>
-<category>EU regulation</category>
-</item>
-<item>
-<title>Electrochemical sulfidation modulation of Cu nanosheets for enhanced interphase formation in lithium metal anodes</title>
-<link>https://doi.org/10.1039/d6ta07696c</link>
-<guid isPermaLink="false">10.1039/d6ta07696c</guid>
-<pubDate>Tue, 08 Dec 2026 19:02:40 GMT</pubDate>
-<description>تنظیم سولفیداسیون الکتروشیمیایی نانوصفحات Cu برای بهبود تشکیل فاز میانی و پایداری آند لیتیوم-فلز نازک به کار می‌رود.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in electrochemical sulfidation of Cu nanosheets to create a Cu₂S-modified interphase, modulating Li nucleation and growth. This surface modification enables uniform Li deposition, suppresses dendrites, and enhances interphase formation, offering a scalable route to stable thin Li metal anodes for high-energy batteries.&lt;br&gt;🏷 lithium metal anode · Cu nanosheet · electrochemical sulfidation · interphase formation · current collector</description>
-<category>lithium metal anode</category>
-<category>Cu nanosheet</category>
-<category>electrochemical sulfidation</category>
-<category>interphase formation</category>
-<category>current collector</category>
-</item>
-<item>
-<title>Design of a CeO 2 -decorated PrNi 0.5 Co 0.5 O 3 air electrode: enhanced surface water adsorption and accelerated charge transfer for high-performance proton conducting reversible solid oxide cells</title>
-<link>https://doi.org/10.1039/d6ta08003k</link>
-<guid isPermaLink="false">10.1039/d6ta08003k</guid>
-<pubDate>Tue, 08 Dec 2026 19:02:35 GMT</pubDate>
-<description>تزئین CeO2 روی الکترود هوا PrNi0.5Co0.5O3 جذب آب سطحی و انتقال بار را در سلول‌های اکسید جامد برگشت‌پذیر پروتون‌رسانا تقویت می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 CeO₂ decoration of PrNi₀.₅Co₀.₅O₃ creates a heterojunction with an electron depletion layer that enhances surface water adsorption and accelerates charge transfer. This dual interfacial engineering boosts performance of proton-conducting reversible solid oxide cells, offering a novel strategy for designing efficient air electrodes via surface decoration and electronic structure optimization.&lt;br&gt;🏷 proton-conducting solid oxide cell · CeO2 decoration · PrNi0.5Co0.5O3 electrode · water adsorption · charge transfer</description>
-<category>proton-conducting solid oxide cell</category>
-<category>CeO2 decoration</category>
-<category>PrNi0.5Co0.5O3 electrode</category>
-<category>water adsorption</category>
-<category>charge transfer</category>
-</item>
-<item>
-<title>An iron complex with a hydroxy-functionalized alkanolamine ligand as an anolyte with ultrahigh cyclability for aqueous iron flow batteries</title>
-<link>https://doi.org/10.1039/d6ta08162b</link>
-<guid isPermaLink="false">10.1039/d6ta08162b</guid>
-<pubDate>Tue, 08 Dec 2026 19:02:30 GMT</pubDate>
-<description>کمپلکس آهن با لیگاند هیدروکسی-آلکانول‌آمین به عنوان آنولیت پایدار باتری جریانی آبی آهن با چرخه‌پذیری فوق‌العاده بالا معرفی می‌شود.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty is a hydroxy-functionalized alkanolamine iron complex (Fe(BHPAP)) as a stable anolyte, enabling an all-iron aqueous flow battery. Its significance lies in exceptional performance: 88.5% energy efficiency at 80 mA cm⁻², 99.9% capacity retention over 1500 cycles, and 332 mW cm⁻² power density at 0.8 M, demonstrating a rational design strategy for highly cyclable, low-cost iron electrolytes.&lt;br&gt;🏷 aqueous iron flow battery · iron complex anolyte · alkanolamine ligand · cyclability · energy efficiency</description>
-<category>aqueous iron flow battery</category>
-<category>iron complex anolyte</category>
-<category>alkanolamine ligand</category>
-<category>cyclability</category>
-<category>energy efficiency</category>
 </item>
 </channel>
 </rss>
