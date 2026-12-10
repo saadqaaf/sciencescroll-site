@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 22:01:20 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 23:01:53 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Thermodynamic–Kinetic Coupled Failure in Zero-Excess Solid-State Batteries</title>
+<link>https://doi.org/10.1039/d6ee07271b</link>
+<guid isPermaLink="false">10.1039/d6ee07271b</guid>
+<pubDate>Thu, 10 Dec 2026 23:01:43 GMT</pubDate>
+<description>این مرور، شکست فصل مشترک در باتری‌های حالت جامد بدون آند را با دیدگاه ترمودینامیکی-سینتیکی و نقش به‌دام‌افتادن برگشت‌ناپذیر لیتیوم در فصل مشترک الکترولیت/جمع‌کننده جریان بازتعریف می‌کند.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | ⭐ Review&lt;br&gt;💡 The novelty lies in reframing buried-interface failure in anode-free solid-state batteries through a coupled thermodynamic–kinetic lens, partitioning lithium sequestration into distinct driving forces. Its significance is unifying previously disconnected degradation observations into one predictive framework, guiding interface and current-collector design to extend AFSSB lifetime.&lt;br&gt;🏷 solid-state batteries · anode-free · interfacial failure · lithium sequestration · thermodynamic-kinetic coupling</description>
+<category>solid-state batteries</category>
+<category>anode-free</category>
+<category>interfacial failure</category>
+<category>lithium sequestration</category>
+<category>thermodynamic-kinetic coupling</category>
+</item>
 <item>
 <title>Fine-Conditioning Electrolyte Engineering for Anode-Free Zinc Batteries</title>
 <link>https://doi.org/10.1007/s41918-026-00308-w</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>nitrogen doping</category>
 <category>confined pyrolysis</category>
 <category>low-potential storage</category>
-</item>
-<item>
-<title>Van der Waals Engineering of Li 2 B 12 H 12 ‐Based Solid‐State Electrolytes Toward High Ionic Conductivity and High‐Voltage Tolerance</title>
-<link>https://doi.org/10.1002/smll.77127</link>
-<guid isPermaLink="false">10.1002/smll.77127</guid>
-<pubDate>Wed, 09 Dec 2026 12:04:42 GMT</pubDate>
-<description>افزودن ZrCl4 به الکترولیت جامد Li2B12H12 رسانایی یونی 2.06 mS cm−1 و پایداری در برابر کاتد ولتاژ بالا را فراهم کرده و باتری تمام‌جامد LiCoO2 را ممکن می‌سازد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using van der Waals ZrCl₄ with solid-state dissociation functionality to engineer Li₂B₁₂H₁₂-based composite electrolytes, achieving high ionic conductivity (2.06 mS cm⁻¹) and dual-electrode stability despite ZrCl₄&amp;#x27;s chemical incompatibility with Li metal. Significance: enables interlayer-free all-solid-state LiCoO₂ batteries with high Coulombic efficiency and stable cycling, advancing next-generation inorganic solid electrolytes.&lt;br&gt;🏷 solid electrolyte · Li2B12H12 · ZrCl4 · ionic conductivity · all-solid-state battery</description>
-<category>solid electrolyte</category>
-<category>Li2B12H12</category>
-<category>ZrCl4</category>
-<category>ionic conductivity</category>
-<category>all-solid-state battery</category>
 </item>
 </channel>
 </rss>
