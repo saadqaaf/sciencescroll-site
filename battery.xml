@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 20:01:43 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 21:02:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cation redistribution-induced modifications of spin dynamics and enhancement of interfacial charge transfer in ZnFe 2 O 4 anodes by aliovalent substitution</title>
+<link>https://doi.org/10.1039/d6ta08109f</link>
+<guid isPermaLink="false">10.1039/d6ta08109f</guid>
+<pubDate>Thu, 10 Dec 2026 21:01:23 GMT</pubDate>
+<description>جانشینی ناهم‌ظرفیت در آندهای اسپینلی ZnFe2O4 با بازتوزیع کاتیونی، دینامیک اسپین را اصلاح و انتقال بار بین‌سطحی را تقویت می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using aliovalent substitution to deliberately redistribute cations in ZnFe₂O₄, thereby coupling electronic transport, Li⁺ kinetics, and interfacial stability—an approach rarely applied to conversion-type spinel anodes. Its significance is enhancing interfacial charge transfer and spin dynamics, offering a design strategy to overcome the poor conductivity and cycling instability that limit conversion-type anode performance.&lt;br&gt;🏷 ZnFe2O4 anode · aliovalent substitution · cation redistribution · spin dynamics · interfacial charge transfer</description>
+<category>ZnFe2O4 anode</category>
+<category>aliovalent substitution</category>
+<category>cation redistribution</category>
+<category>spin dynamics</category>
+<category>interfacial charge transfer</category>
+</item>
+<item>
+<title>Poly(1,4-anthraquinone) as an Organic Cathode Material: Simulation of Observable Bonding Properties to Li, Na, Mg, and Ca</title>
+<link>https://doi.org/10.1039/d6ta07410c</link>
+<guid isPermaLink="false">10.1039/d6ta07410c</guid>
+<pubDate>Thu, 10 Dec 2026 21:01:15 GMT</pubDate>
+<description>شبیه‌سازی خواص پیوند قابل مشاهده پلی(1,4-آنتراکینون) به Li، Na، Mg و Ca برای درک مکانیسم‌های اتمی اتصال یون فلزی در کاتد آلی انجام شد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using first-principles simulation to reveal atomic-scale binding mechanisms of Li, Na, Mg, and Ca to poly(1,4-anthraquinone), which were previously poorly understood. Its significance is providing mechanistic insight into metal-ion storage, guiding rational design of high-capacity, stable organic cathodes for multivalent-ion batteries.&lt;br&gt;🏷 organic cathode · poly(1,4-anthraquinone) · metal-ion binding · DFT simulation · multivalent batteries</description>
+<category>organic cathode</category>
+<category>poly(1,4-anthraquinone)</category>
+<category>metal-ion binding</category>
+<category>DFT simulation</category>
+<category>multivalent batteries</category>
+</item>
 <item>
 <title>3D hydrophobic zincophilic anode design for enhanced performance in aqueous zinc-ion batteries</title>
 <link>https://doi.org/10.1016/j.est.2026.126233</link>
@@ -1183,30 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>solvation structure</category>
 <category>electrolyte</category>
 <category>Zn anode stability</category>
-</item>
-<item>
-<title>High-entropy mitigation of planar defects enables fast Li+ kinetics and structural stability in zero-cobalt high-nickel cathodes</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.051</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.051</guid>
-<pubDate>Wed, 09 Dec 2026 11:07:39 GMT</pubDate>
-<description>رویکرد آنتروپی بالا با کاهش نقصهای صفحهای، سینتیک سریع Li+ و پایداری ساختاری را در کاتدهای پرنیکل بدون کبالت فراهم میکند.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 high-entropy cathode · cobalt-free cathode · high-nickel cathode · planar defects · Li+ kinetics</description>
-<category>high-entropy cathode</category>
-<category>cobalt-free cathode</category>
-<category>high-nickel cathode</category>
-<category>planar defects</category>
-<category>Li+ kinetics</category>
-</item>
-<item>
-<title>Electrolyte modification strategies for manganese-based cathodes in aqueous zinc-ion batteries: Advances and perspectives</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.055</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.055</guid>
-<pubDate>Wed, 09 Dec 2026 11:07:31 GMT</pubDate>
-<description>این مرور، راهبردهای اصلاح الکترولیت برای کاتدهای منگنزی در باتریهای آبی روی-یون و چشماندازهای آن را جمعبندی میکند.&lt;br&gt;Journal of Energy Chemistry | ⭐ Review&lt;br&gt;🏷 aqueous zinc-ion battery · manganese cathode · electrolyte modification · cathode stability · zinc batteries</description>
-<category>aqueous zinc-ion battery</category>
-<category>manganese cathode</category>
-<category>electrolyte modification</category>
-<category>cathode stability</category>
-<category>zinc batteries</category>
 </item>
 </channel>
 </rss>
