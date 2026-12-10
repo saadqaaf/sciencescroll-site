@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 02:01:24 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:02:40 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Critical Entanglement Density as a Universal Geometric Criterion for Self‐Supporting Carbon Nanotube–Sulfur Cathodes for High‐Energy‐Density Li–S Batteries</title>
+<link>https://doi.org/10.1002/adma.76041</link>
+<guid isPermaLink="false">10.1002/adma.76041</guid>
+<pubDate>Thu, 10 Dec 2026 03:02:08 GMT</pubDate>
+<description>با تعریف چگالی درهم‌تنیدگی بحرانی وابسته به نسبت ابعاد CNT، کاتدهای گوگردی خودایستا و بدون بایندر ساخته شد که در پیل Li-S به ۴۳۲ Wh/kg دست یافت.&lt;br&gt;Advanced Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is a quantitative, geometry-based criterion—critical entanglement density set by CNT aspect ratio (&amp;gt;≈400)—predicting when CNT–sulfur networks become freestanding. Its significance: a universal design rule enabling binder-free, 90 wt% sulfur cathodes with 94.4% utilization and a 432 Wh kg⁻¹ pouch cell, generalizable to cheap thin-walled CNTs.&lt;br&gt;🏷 Li-S battery · carbon nanotube · entanglement density · freestanding cathode · pouch cell</description>
+<category>Li-S battery</category>
+<category>carbon nanotube</category>
+<category>entanglement density</category>
+<category>freestanding cathode</category>
+<category>pouch cell</category>
+</item>
 <item>
 <title>Epitaxial oxygen-defect energetics prevents slip instability in layered Ni-rich cathodes</title>
 <link>https://doi.org/10.1016/j.esci.2026.100690</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>interlayer cation</category>
 <category>cathode</category>
 <category>machine learning</category>
-</item>
-<item>
-<title>Atomic‐Level High‐Density Indium Single‐Atom/Cluster Dual‐Active Sites via Reverse Ostwald Ripening for Fast and Durable Sodium Storage</title>
-<link>https://doi.org/10.1002/adfm.80155</link>
-<guid isPermaLink="false">10.1002/adfm.80155</guid>
-<pubDate>Tue, 08 Dec 2026 14:04:24 GMT</pubDate>
-<description>سایت‌های دوگانه In–N6 و In4 با بارگذاری بالای ۲۳٫۹۶ درصد وزنی روی نانورینگ کربنی، ظرفیت ۴۴۵ mAh g−1 و پایداری ۳۰۰۰ چرخه را در آند سدیم فراهم کردند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in constructing high-density In–N₆ single atoms coupled with In₄ clusters (23.96 wt.% loading) on hollow carbon nanorings via nanoconfinement and reverse Ostwald ripening. Significance: triple synergy (electronic modulation, geometric confinement, structural pinning) boosts Na⁺ adsorption and migration while stabilizing single atoms, enabling 445 mAh g⁻¹, superior rate capability, and 3000-cycle durability—advancing multi-site sodium-storage design.&lt;br&gt;🏷 sodium-ion battery · single-atom catalyst · indium clusters · reverse Ostwald ripening · carbon nanorings</description>
-<category>sodium-ion battery</category>
-<category>single-atom catalyst</category>
-<category>indium clusters</category>
-<category>reverse Ostwald ripening</category>
-<category>carbon nanorings</category>
 </item>
 </channel>
 </rss>
