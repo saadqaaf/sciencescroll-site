@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 09:02:20 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 10:01:37 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Monolithically Integrated Dual Wavelength, Polarization Selective Metalenses in Silicon Carbide</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c03936</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c03936</guid>
+<pubDate>Thu, 10 Dec 2026 10:01:35 GMT</pubDate>
+<description>عدسی‌های فلزی مونولیتیک از SiC برای جمع‌آوری همزمان نور در 860 و 1240 نانومتر ساخته شد و تشدید مغناطیسی نوری هر دو نقص را نشان داد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;🏷 silicon carbide · metalens · spin defects · quantum photonics · polarization selectivity</description>
+<category>silicon carbide</category>
+<category>metalens</category>
+<category>spin defects</category>
+<category>quantum photonics</category>
+<category>polarization selectivity</category>
+</item>
+<item>
+<title>How Does the Atomic Arrangement of the PtRu Active Site Influence MOR Catalysis?</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c04881</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c04881</guid>
+<pubDate>Thu, 10 Dec 2026 10:01:32 GMT</pubDate>
+<description>با کنترل تعداد اتم‌های Pt و Ru در خوشه‌های اتمی روی نانولوله‌های کربنی، رابطه بین آرایش اتمی و عملکرد MOR بررسی شد و خوشه‌های فشرده‌تر فعالیت را افزایش دادند.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;🏷 PtRu clusters · methanol oxidation · atomic arrangement · electrocatalysis · carbon nanotubes</description>
+<category>PtRu clusters</category>
+<category>methanol oxidation</category>
+<category>atomic arrangement</category>
+<category>electrocatalysis</category>
+<category>carbon nanotubes</category>
+</item>
 <item>
 <title>A correction factor for the mineral resource scarcity of spodumene-based lithium extraction in ecoinvent for lithium-ion battery production LCAs</title>
 <link>https://doi.org/10.1016/j.est.2026.126148</link>
@@ -1188,30 +1212,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 photor
 <category>cross-ply laminate</category>
 <category>forming simulation</category>
 <category>experimental validation</category>
-</item>
-<item>
-<title>Cryo-EM structures of brain-derived metabotropic glutamate receptors</title>
-<link>https://doi.org/10.1016/j.cell.2026.11.012</link>
-<guid isPermaLink="false">10.1016/j.cell.2026.11.012</guid>
-<pubDate>Thu, 10 Dec 2026 00:01:28 GMT</pubDate>
-<description>ساختارهای Cryo-EM گیرنده‌های متابوتروپیک گلوتامات مشتق از مغز را تعیین می‌کند و بینش ساختاری درباره این گیرنده‌ها ارائه می‌دهد.&lt;br&gt;Cell | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 metabotropic glutamate receptor · cryo-EM · brain receptor · GPCR structure · receptor conformation</description>
-<category>metabotropic glutamate receptor</category>
-<category>cryo-EM</category>
-<category>brain receptor</category>
-<category>GPCR structure</category>
-<category>receptor conformation</category>
-</item>
-<item>
-<title>Transposable element co-option drives transcription factor neofunctionalization</title>
-<link>https://doi.org/10.1016/j.cell.2026.11.011</link>
-<guid isPermaLink="false">10.1016/j.cell.2026.11.011</guid>
-<pubDate>Thu, 10 Dec 2026 00:01:25 GMT</pubDate>
-<description>این مقاله نشان می‌دهد که هم‌گزینی عناصر جابه‌جاشونده باعث نئوفانکشنالیزاسیون یک فاکتور رونویسی می‌شود.&lt;br&gt;Cell | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 transposable elements · transcription factor · neofunctionalization · co-option · gene regulation</description>
-<category>transposable elements</category>
-<category>transcription factor</category>
-<category>neofunctionalization</category>
-<category>co-option</category>
-<category>gene regulation</category>
 </item>
 </channel>
 </rss>
