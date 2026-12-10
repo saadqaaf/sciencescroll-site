@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 08:02:54 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 09:02:20 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A correction factor for the mineral resource scarcity of spodumene-based lithium extraction in ecoinvent for lithium-ion battery production LCAs</title>
+<link>https://doi.org/10.1016/j.est.2026.126148</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126148</guid>
+<pubDate>Thu, 10 Dec 2026 09:02:18 GMT</pubDate>
+<description>این مقاله یک ضریب تصحیح برای کمبود منابع معدنی استخراج لیتیوم از اسپودومن در ecoinvent برای ارزیابی چرخه عمر تولید باتری یون لیتیوم ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 spodumene · lithium extraction · life cycle assessment · ecoinvent · mineral resource scarcity</description>
+<category>spodumene</category>
+<category>lithium extraction</category>
+<category>life cycle assessment</category>
+<category>ecoinvent</category>
+<category>mineral resource scarcity</category>
+</item>
+<item>
+<title>Carbon crafted: Unlocking Li/Na/K-ion battery potential through polyol-based solvothermal engineering</title>
+<link>https://doi.org/10.1016/j.est.2026.125975</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125975</guid>
+<pubDate>Thu, 10 Dec 2026 09:02:10 GMT</pubDate>
+<description>این مقاله مهندسی کربن به روش سولوترمال پلی‌ال را برای بهبود عملکرد باتری‌های یون لیتیوم، سدیم و پتاسیم مرور می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 Li/Na/K-ion batteries · polyol solvothermal · carbon materials · anode · solvothermal synthesis</description>
+<category>Li/Na/K-ion batteries</category>
+<category>polyol solvothermal</category>
+<category>carbon materials</category>
+<category>anode</category>
+<category>solvothermal synthesis</category>
+</item>
 <item>
 <title>Hierarchical Regulation of Li Deposition and Interfacial Chemistry Through a Dual‑Functional Core–Shell Si@F‑Doped Carbon Layer</title>
 <link>https://doi.org/10.1002/smll.76993</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>alkanolamine ligand</category>
 <category>cyclability</category>
 <category>energy efficiency</category>
-</item>
-<item>
-<title>LaMer model-guided regulation of nucleation and crystal growth enables local coordination environment modulation in manganese-based Prussian blue cathodes</title>
-<link>https://doi.org/10.1039/d6ta08878c</link>
-<guid isPermaLink="false">10.1039/d6ta08878c</guid>
-<pubDate>Tue, 08 Dec 2026 19:02:23 GMT</pubDate>
-<description>با تنظیم هسته‌زنی و رشد بلور بر پایه مدل LaMer، محیط هماهنگی موضعی در کاتدهای پروسیان بلو آبی منگنز برای باتری سدیم-یون بهبود می‌یابد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using LaMer model-guided regulation to control nucleation and crystal growth of manganese-based Prussian blue, tuning local coordination environment. This enables optimized crystallinity and particle size, enhancing sodium-storage performance. Significance: provides a rational synthesis strategy linking classical nucleation theory to cathode design, advancing Prussian blue analogues for large-scale sodium-ion battery applications.&lt;br&gt;🏷 sodium-ion battery · Prussian blue cathode · LaMer model · nucleation control · local coordination</description>
-<category>sodium-ion battery</category>
-<category>Prussian blue cathode</category>
-<category>LaMer model</category>
-<category>nucleation control</category>
-<category>local coordination</category>
-</item>
-<item>
-<title>Discovery of electrolyte additives using generative artificial intelligence and dual loop active learning</title>
-<link>https://doi.org/10.1039/d6ta07521e</link>
-<guid isPermaLink="false">10.1039/d6ta07521e</guid>
-<pubDate>Tue, 08 Dec 2026 19:02:19 GMT</pubDate>
-<description>با هوش مصنوعی مولد و یادگیری فعال دوحلقه‌ای، افزودنی‌های الکترولیت برای باتری لیتیوم-فلز کشف می‌شوند تا ناپایداری سطح مشترک و رشد دندریتی کاهش یابد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupling generative AI with dual-loop active learning to discover electrolyte additives for lithium metal batteries, integrating molecular generation with experimental feedback. Its significance is accelerating additive discovery beyond trial-and-error screening, addressing interfacial instability and dendrite growth, and demonstrating a closed-loop AI-plus-experiment workflow that can generalize to other battery materials and energy-storage challenges.&lt;br&gt;🏷 lithium metal battery · electrolyte additive · generative AI · active learning · interfacial stability</description>
-<category>lithium metal battery</category>
-<category>electrolyte additive</category>
-<category>generative AI</category>
-<category>active learning</category>
-<category>interfacial stability</category>
 </item>
 </channel>
 </rss>
