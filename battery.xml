@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 01:02:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 02:01:24 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Epitaxial oxygen-defect energetics prevents slip instability in layered Ni-rich cathodes</title>
+<link>https://doi.org/10.1016/j.esci.2026.100690</link>
+<guid isPermaLink="false">10.1016/j.esci.2026.100690</guid>
+<pubDate>Thu, 10 Dec 2026 02:01:19 GMT</pubDate>
+<description>انرژی‌شناسی اپیتاکسیال نقص اکسیژن از ناپایداری لغزشی در کاتدهای لایه‌ای غنی از نیکل جلوگیری می‌کند.&lt;br&gt;eScience | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Ni-rich cathode · oxygen defect · slip instability · epitaxial energetics · layered oxide</description>
+<category>Ni-rich cathode</category>
+<category>oxygen defect</category>
+<category>slip instability</category>
+<category>epitaxial energetics</category>
+<category>layered oxide</category>
+</item>
 <item>
 <title>Open and Sealed Calorimetry Reveal Interphase- and Confinement-Controlled Thermal Reactivity of TiNb2O7 Negative Electrodes with Carbonate Electrolyte</title>
 <link>https://doi.org/10.1039/d6ta08708f</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>indium clusters</category>
 <category>reverse Ostwald ripening</category>
 <category>carbon nanorings</category>
-</item>
-<item>
-<title>Phosphate‐Based pH Buffering Electrolyte Enables Stable Four‐Electron Aqueous Hydrogen–Iodine Batteries</title>
-<link>https://doi.org/10.1002/adfm.80126</link>
-<guid isPermaLink="false">10.1002/adfm.80126</guid>
-<pubDate>Tue, 08 Dec 2026 14:03:57 GMT</pubDate>
-<description>الکترولیت بافری فسفاتدار با پایدارسازی pH و تضعیف هیدرولیز I+، جفت ردوکس چهارالکترونی I2/I+ را فعال کرده و باتری آبی هیدروژن-ید با ظرفیت ۴۳۴ mAh g−1 و پایداری ۲۰۰۰۰ چرخه را ممکن میسازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using a phosphate-based pH buffering electrolyte to activate the reversible I₂/I⁺ four-electron redox couple in aqueous H₂–I₂ batteries, suppressing I⁺ hydrolysis and stabilizing the H₂ anode. This doubles the electron transfer versus conventional two-electron systems, enabling high capacity (434 mAh g⁻¹), excellent rate performance, and 20,000-cycle stability, advancing high-energy aqueous battery design.&lt;br&gt;🏷 hydrogen-iodine battery · four-electron redox · pH buffering electrolyte · aqueous battery · I2/I+ couple</description>
-<category>hydrogen-iodine battery</category>
-<category>four-electron redox</category>
-<category>pH buffering electrolyte</category>
-<category>aqueous battery</category>
-<category>I2/I+ couple</category>
 </item>
 </channel>
 </rss>

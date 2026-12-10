@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 01:02:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 02:01:24 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Optoelectronic Reconfigurable Neuromorphic Devices for Adaptive Vision and In-Sensor Computing</title>
+<link>https://doi.org/10.1007/s40820-026-02341-2</link>
+<guid isPermaLink="false">10.1007/s40820-026-02341-2</guid>
+<pubDate>Thu, 10 Dec 2026 02:01:22 GMT</pubDate>
+<description>این مرور، دستگاه‌های نوروالکترونیکی بازپیکربندی‌پذیر نورومورفیک را برای بینایی تطبیقی و محاسبات درون‌حسگری بررسی می‌کند و سازوکارها، معماری‌ها و چالش‌های مقیاس‌پذیری را تحلیل می‌کند.&lt;br&gt;Nano-Micro Letters | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 neuromorphic device · optoelectronic reconfigurable · in-sensor computing · neuromorphic vision · ion migration</description>
+<category>neuromorphic device</category>
+<category>optoelectronic reconfigurable</category>
+<category>in-sensor computing</category>
+<category>neuromorphic vision</category>
+<category>ion migration</category>
+</item>
+<item>
+<title>Epitaxial oxygen-defect energetics prevents slip instability in layered Ni-rich cathodes</title>
+<link>https://doi.org/10.1016/j.esci.2026.100690</link>
+<guid isPermaLink="false">10.1016/j.esci.2026.100690</guid>
+<pubDate>Thu, 10 Dec 2026 02:01:19 GMT</pubDate>
+<description>انرژی‌شناسی اپیتاکسیال نقص اکسیژن از ناپایداری لغزشی در کاتدهای لایه‌ای غنی از نیکل جلوگیری می‌کند.&lt;br&gt;eScience | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Ni-rich cathode · oxygen defect · slip instability · epitaxial energetics · layered oxide</description>
+<category>Ni-rich cathode</category>
+<category>oxygen defect</category>
+<category>slip instability</category>
+<category>epitaxial energetics</category>
+<category>layered oxide</category>
+</item>
 <item>
 <title>Adeno-associated viruses</title>
 <link>https://doi.org/10.1038/s41587-026-03399-4</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 hyperp
 <category>Cu-NiOx</category>
 <category>PTAA</category>
 <category>perovskite solar cell</category>
-</item>
-<item>
-<title>Spatially Decoupled and Atomically Intermixed Core–Shell Nanozymes for Dual‐Mode Point‐of‐Care Testing</title>
-<link>https://doi.org/10.1002/adfm.80180</link>
-<guid isPermaLink="false">10.1002/adfm.80180</guid>
-<pubDate>Wed, 09 Dec 2026 20:04:03 GMT</pubDate>
-<description>نانوزیم هسته-پوسته Ag@Au@PtIr با جداسازی فضایی، نقاط داغ SERS و فعالیت پراکسیدازی را هم‌زمان فراهم کرده و آزمون ایمونواسی دوحالته با حساسیت بالا برای Helicobacter pylori را ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 core-shell nanozyme · SERS · peroxidase-like activity · lateral flow immunoassay · Helicobacter pylori</description>
-<category>core-shell nanozyme</category>
-<category>SERS</category>
-<category>peroxidase-like activity</category>
-<category>lateral flow immunoassay</category>
-<category>Helicobacter pylori</category>
-</item>
-<item>
-<title>Plasmon–Enhanced Photoactive Cathode With Light–Driven Bulk–Phase Sulfur Anchoring for High–Performance Photoassisted Lithium–Sulfur Batteries</title>
-<link>https://doi.org/10.1002/adfm.80138</link>
-<guid isPermaLink="false">10.1002/adfm.80138</guid>
-<pubDate>Wed, 09 Dec 2026 20:04:00 GMT</pubDate>
-<description>کاتد نوری پلاسمونی Au/TiO2 با جداسازی بار تقویت‌شده، تبدیل پلی‌سولفید و جای‌گیری حجمی گوگرد را در باتری لیتیوم-سولفور نوری بهبود می‌بخشد و افت ظرفیت را کاهش می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a plasmon-enhanced Au/TiO₂ nanotube cathode enabling light-driven bulk-phase sulfur anchoring, with DFT revealing Ti³⁺ site formation and trap-state depopulation. Significance: this overcomes charge recombination and kinetic limits of Li–S chemistry, achieving ultralow decay (0.035%/cycle over 300 cycles) and high performance at 6 mg cm⁻² loading, advancing photo-responsive energy storage.&lt;br&gt;🏷 lithium-sulfur battery · plasmonic Au · TiO2 nanotube · photoassisted cathode · polysulfide conversion</description>
-<category>lithium-sulfur battery</category>
-<category>plasmonic Au</category>
-<category>TiO2 nanotube</category>
-<category>photoassisted cathode</category>
-<category>polysulfide conversion</category>
 </item>
 </channel>
 </rss>
