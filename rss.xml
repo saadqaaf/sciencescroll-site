@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 04:01:18 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 05:01:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Intrinsic Reaction Kinetics in Multiphase Intercalation Electrodes Revealed through Coupled Population Dynamics</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105727</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105727</guid>
+<pubDate>Thu, 10 Dec 2026 05:01:05 GMT</pubDate>
+<description>این مقاله با مدل‌سازی دینامیک جمعیتی، سینتیک واکنش ذاتی در الکترودهای درج‌شونده چندفازی را بررسی می‌کند و سازوکار تبدیل فاز را روشن می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 intercalation electrodes · reaction kinetics · multiphase · population dynamics · phase transformation</description>
+<category>intercalation electrodes</category>
+<category>reaction kinetics</category>
+<category>multiphase</category>
+<category>population dynamics</category>
+<category>phase transformation</category>
+</item>
 <item>
 <title>Single Neurons Divide Cognitive and Sensory Processing Across Subcellular Compartments</title>
 <link>https://doi.org/10.1016/j.xinn.2026.101693</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 hyperp
 <category>Vernier configuration</category>
 <category>electro-optic modulation</category>
 <category>optical frequency metrology</category>
-</item>
-<item>
-<title>Ultra-low-noise Brillouin hybrid synthetic laser for sub-hertz lattice clock spectroscopy</title>
-<link>https://doi.org/10.1038/s41467-026-79843-5</link>
-<guid isPermaLink="false">10.1038/s41467-026-79843-5</guid>
-<pubDate>Wed, 09 Dec 2026 21:02:42 GMT</pubDate>
-<description>ترکیب کاویتای سیلیکونی برودتی با لیزر بریلوئن مجتمع، نویز فرکانسی را در گستره وسیعی کاهش داده و طیف‌سنجی رابی زیرهرتز در ساعت شبکه‌ای 87Sr را ممکن کرده است.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Brillouin laser · optical lattice clock · laser frequency noise · cryogenic silicon cavity · Rabi spectroscopy</description>
-<category>Brillouin laser</category>
-<category>optical lattice clock</category>
-<category>laser frequency noise</category>
-<category>cryogenic silicon cavity</category>
-<category>Rabi spectroscopy</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 04:01:18 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 05:01:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Intrinsic Reaction Kinetics in Multiphase Intercalation Electrodes Revealed through Coupled Population Dynamics</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105727</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105727</guid>
+<pubDate>Thu, 10 Dec 2026 05:01:05 GMT</pubDate>
+<description>این مقاله با مدل‌سازی دینامیک جمعیتی، سینتیک واکنش ذاتی در الکترودهای درج‌شونده چندفازی را بررسی می‌کند و سازوکار تبدیل فاز را روشن می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 intercalation electrodes · reaction kinetics · multiphase · population dynamics · phase transformation</description>
+<category>intercalation electrodes</category>
+<category>reaction kinetics</category>
+<category>multiphase</category>
+<category>population dynamics</category>
+<category>phase transformation</category>
+</item>
 <item>
 <title>Critical Entanglement Density as a Universal Geometric Criterion for Self‐Supporting Carbon Nanotube–Sulfur Cathodes for High‐Energy‐Density Li–S Batteries</title>
 <link>https://doi.org/10.1002/adma.76041</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>diphenylacetylene</category>
 <category>radical intermediates</category>
 <category>polysulfide conversion</category>
-</item>
-<item>
-<title>Interlayer Cation Regulation Enables Long‐life Calcium Storage in Hydrated Vanadate Cathodes</title>
-<link>https://doi.org/10.1002/adfm.80093</link>
-<guid isPermaLink="false">10.1002/adfm.80093</guid>
-<pubDate>Tue, 08 Dec 2026 14:04:29 GMT</pubDate>
-<description>مقایسه کاتیون‌های بین‌لایه‌ای در وانادات‌های هیدراته نشان داد NVO با سد مهاجرت کمتر Ca2+ و برگشت‌پذیری ساختاری بهتر، پایداری چرخه‌ای طولانی‌مدت در باتری کلسیمی دارد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 This work pioneers using interlayer cation identity (Ca, Na, K) in hydrated vanadates to decode calcium-storage mechanisms, revealing that long-life performance depends on cation-framework interactions and local structural reversibility, not just interlayer spacing. NVO&amp;#x27;s lower migration barrier and reversible V-O coordination enable superior cycling, while machine learning identifies key descriptors, guiding rational cathode design for calcium-ion batteries.&lt;br&gt;🏷 calcium-ion battery · hydrated vanadate · interlayer cation · cathode · machine learning</description>
-<category>calcium-ion battery</category>
-<category>hydrated vanadate</category>
-<category>interlayer cation</category>
-<category>cathode</category>
-<category>machine learning</category>
 </item>
 </channel>
 </rss>
