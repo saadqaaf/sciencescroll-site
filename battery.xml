@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 00:01:34 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 01:02:00 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Open and Sealed Calorimetry Reveal Interphase- and Confinement-Controlled Thermal Reactivity of TiNb2O7 Negative Electrodes with Carbonate Electrolyte</title>
+<link>https://doi.org/10.1039/d6ta08708f</link>
+<guid isPermaLink="false">10.1039/d6ta08708f</guid>
+<pubDate>Thu, 10 Dec 2026 01:01:24 GMT</pubDate>
+<description>کالری‌سنجی باز و بسته نشان می‌دهد واکنش‌پذیری گرمایی الکترود منفی TiNb2O7 با الکترولیت کربناته توسط لایه میانی و محدودشدگی کنترل می‌شود.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This study provides the first systematic thermal reactivity analysis of TiNb2O7 negative electrodes with carbonate electrolyte, using both open and sealed calorimetry to reveal interphase- and confinement-controlled degradation mechanisms. It identifies key safety differences from graphite, offering critical insights for designing safer high-rate TNO-based lithium-ion batteries.&lt;br&gt;🏷 TiNb2O7 anode · thermal reactivity · calorimetry · carbonate electrolyte · battery safety</description>
+<category>TiNb2O7 anode</category>
+<category>thermal reactivity</category>
+<category>calorimetry</category>
+<category>carbonate electrolyte</category>
+<category>battery safety</category>
+</item>
 <item>
 <title>Nanometer‐Scale Regulation for Efficient Hydrogen Evolution‐ Suppressed Aluminum Metal Anodes</title>
 <link>https://doi.org/10.1002/smll.76862</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>pH buffering electrolyte</category>
 <category>aqueous battery</category>
 <category>I2/I+ couple</category>
-</item>
-<item>
-<title>Oil–Water Emulsion Self‐Assembly of N,S Co‐Doped Acorn‐Shaped Mesoporous Carbons for Sodium‐Ion Batteries</title>
-<link>https://doi.org/10.1002/cey2.70371</link>
-<guid isPermaLink="false">10.1002/cey2.70371</guid>
-<pubDate>Tue, 08 Dec 2026 12:03:18 GMT</pubDate>
-<description>کربن مزوپور بلوطی‌شکل با آلایش همزمان N و S از طریق خودآرایی امولسیون روغن-آب ساخته شد و به‌عنوان آند SIB ظرفیت ۲۷۹ mAh g−1 و پایداری خوبی نشان داد.&lt;br&gt;Carbon Energy | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in an oil–water emulsion self-assembly route that tunes precursor morphology (acorn, wheel, pomegranate, spherical) and creates anisotropic mesoporous carbon with distinct pore-rich and compact regions. N,S co-doping enhances Na affinity and active sites. Significance: ASMCS-S anodes deliver 279 mAh g⁻¹ with stable cycling, offering a controllable design strategy for spatially differentiated, heteroatom-regulated carbon anodes in sodium-ion batteries.&lt;br&gt;🏷 sodium-ion battery · mesoporous carbon · N,S co-doping · emulsion self-assembly · anode</description>
-<category>sodium-ion battery</category>
-<category>mesoporous carbon</category>
-<category>N,S co-doping</category>
-<category>emulsion self-assembly</category>
-<category>anode</category>
 </item>
 </channel>
 </rss>
