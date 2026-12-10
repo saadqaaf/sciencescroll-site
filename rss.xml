@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 21:02:07 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 22:01:20 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Engineering life and matter with synthetic biology</title>
+<link>https://doi.org/10.1038/s41565-026-02368-x</link>
+<guid isPermaLink="false">10.1038/s41565-026-02368-x</guid>
+<pubDate>Thu, 10 Dec 2026 22:01:18 GMT</pubDate>
+<description>این مقاله مروری نشان می‌دهد چگونه زیست‌شناسی مصنوعی با مهندسی مدارهای ژنی و مواد زنده، هم زیست و هم ماده را طراحی و کنترل می‌کند.&lt;br&gt;Nature Nanotechnology | ⭐ Review&lt;br&gt;🏷 synthetic biology · engineering life · genetic circuits · biomaterials · living materials</description>
+<category>synthetic biology</category>
+<category>engineering life</category>
+<category>genetic circuits</category>
+<category>biomaterials</category>
+<category>living materials</category>
+</item>
+<item>
+<title>Fine-Conditioning Electrolyte Engineering for Anode-Free Zinc Batteries</title>
+<link>https://doi.org/10.1007/s41918-026-00308-w</link>
+<guid isPermaLink="false">10.1007/s41918-026-00308-w</guid>
+<pubDate>Thu, 10 Dec 2026 22:01:14 GMT</pubDate>
+<description>این مقاله با مهندسی و تنظیم دقیق الکترولیت، عملکرد باتری‌های زینک بدون آند را بهبود می‌بخشد.&lt;br&gt;Electrochemical Energy Reviews | ⭐ Review&lt;br&gt;🏷 anode-free zinc battery · electrolyte engineering · fine conditioning · zinc deposition · cycling stability</description>
+<category>anode-free zinc battery</category>
+<category>electrolyte engineering</category>
+<category>fine conditioning</category>
+<category>zinc deposition</category>
+<category>cycling stability</category>
+</item>
+<item>
+<title>Exciton–plasmon coupling of chalcogenide quantum dots, halide perovskites, and transition-metal dichalcogenides with metal nanoparticles: fundamentals and applications</title>
+<link>https://doi.org/10.1039/d6cs00539j</link>
+<guid isPermaLink="false">10.1039/d6cs00539j</guid>
+<pubDate>Thu, 10 Dec 2026 22:01:10 GMT</pubDate>
+<description>این مقاله مروری به بررسی جفت‌شدگی اکسایتون-پلاسمون میان نقاط کوانتومی کالکوژنیدی، پروسکایت‌های هالیدی و دیکالکوژنیدهای فلزات واسطه با نانوذرات فلزی و کاربردهای آن می‌پردازد.&lt;br&gt;Chemical Society Reviews | ⭐ Review&lt;br&gt;🏷 exciton-plasmon coupling · quantum dots · halide perovskites · transition-metal dichalcogenides · metal nanoparticles</description>
+<category>exciton-plasmon coupling</category>
+<category>quantum dots</category>
+<category>halide perovskites</category>
+<category>transition-metal dichalcogenides</category>
+<category>metal nanoparticles</category>
+</item>
 <item>
 <title>How to spot a sham scientific society — and protect your reputation</title>
 <link>https://doi.org/10.1038/d41586-026-03758-w</link>
@@ -1180,42 +1216,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 nickel catalysis · C-H a
 <category>brain activity prediction</category>
 <category>epilepsy</category>
 <category>inverse modeling</category>
-</item>
-<item>
-<title>A native atomic-photonic interface in silicon nitride circuits</title>
-<link>https://doi.org/10.1038/s41467-026-80153-z</link>
-<guid isPermaLink="false">10.1038/s41467-026-80153-z</guid>
-<pubDate>Thu, 10 Dec 2026 17:04:22 GMT</pubDate>
-<description>یک واسط اتمی-فوتونی بومی در مدارهای نیترید سیلیکون برای اتصال کارآمد اتم‌ها و فوتونیک ارائه شد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 silicon nitride · atomic-photonic interface · photonic circuits · quantum emitter · integration</description>
-<category>silicon nitride</category>
-<category>atomic-photonic interface</category>
-<category>photonic circuits</category>
-<category>quantum emitter</category>
-<category>integration</category>
-</item>
-<item>
-<title>PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction</title>
-<link>https://doi.org/10.1038/s41467-026-80211-6</link>
-<guid isPermaLink="false">10.1038/s41467-026-80211-6</guid>
-<pubDate>Thu, 10 Dec 2026 17:04:19 GMT</pubDate>
-<description>مدل انتشار فیزیک‌محور PhysDock با دقت بالا ساختار کمپلکس پروتئین-لیگاند را پیش‌بینی و در غربالگری مجازی کاربرد نشان داد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 protein-ligand complex · diffusion model · molecular docking · drug discovery · virtual screening</description>
-<category>protein-ligand complex</category>
-<category>diffusion model</category>
-<category>molecular docking</category>
-<category>drug discovery</category>
-<category>virtual screening</category>
-</item>
-<item>
-<title>Dynamic interlayer stretching and angstrom-scale confinement in a 2D Co-MOF for enhanced Fenton-like catalysis</title>
-<link>https://doi.org/10.1038/s41467-026-80107-5</link>
-<guid isPermaLink="false">10.1038/s41467-026-80107-5</guid>
-<pubDate>Thu, 10 Dec 2026 17:04:15 GMT</pubDate>
-<description>کشش دینامیکی بین‌لایه‌ای و محدودیت آنگسترومی در یک Co-MOF دوبعدی برای بهبود کاتالیز شبه‌فنتون بررسی شد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Co-MOF · Fenton-like catalysis · interlayer stretching · angstrom confinement · 2D material</description>
-<category>Co-MOF</category>
-<category>Fenton-like catalysis</category>
-<category>interlayer stretching</category>
-<category>angstrom confinement</category>
-<category>2D material</category>
 </item>
 </channel>
 </rss>

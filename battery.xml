@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 21:02:07 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 22:01:20 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Fine-Conditioning Electrolyte Engineering for Anode-Free Zinc Batteries</title>
+<link>https://doi.org/10.1007/s41918-026-00308-w</link>
+<guid isPermaLink="false">10.1007/s41918-026-00308-w</guid>
+<pubDate>Thu, 10 Dec 2026 22:01:14 GMT</pubDate>
+<description>این مقاله با مهندسی و تنظیم دقیق الکترولیت، عملکرد باتری‌های زینک بدون آند را بهبود می‌بخشد.&lt;br&gt;Electrochemical Energy Reviews | ⭐ Review&lt;br&gt;🏷 anode-free zinc battery · electrolyte engineering · fine conditioning · zinc deposition · cycling stability</description>
+<category>anode-free zinc battery</category>
+<category>electrolyte engineering</category>
+<category>fine conditioning</category>
+<category>zinc deposition</category>
+<category>cycling stability</category>
+</item>
 <item>
 <title>Cation redistribution-induced modifications of spin dynamics and enhancement of interfacial charge transfer in ZnFe 2 O 4 anodes by aliovalent substitution</title>
 <link>https://doi.org/10.1039/d6ta08109f</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>ZrCl4</category>
 <category>ionic conductivity</category>
 <category>all-solid-state battery</category>
-</item>
-<item>
-<title>Moderate hydrogen-bonding mediated solvation reorganization for stable Zn-ion batteries</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.050</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.050</guid>
-<pubDate>Wed, 09 Dec 2026 11:07:43 GMT</pubDate>
-<description>بازآرایی شبکه حل‌پوشی الکترولیت از طریق پیوند هیدروژنی متعادل برای دستیابی به پایداری آند روی در باتری‌های یون‌روی ارائه می‌شود.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 Zn-ion battery · hydrogen bonding · solvation structure · electrolyte · Zn anode stability</description>
-<category>Zn-ion battery</category>
-<category>hydrogen bonding</category>
-<category>solvation structure</category>
-<category>electrolyte</category>
-<category>Zn anode stability</category>
 </item>
 </channel>
 </rss>
