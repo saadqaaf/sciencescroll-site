@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 14:01:53 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 15:01:41 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dual-Scale Structural Anchoring for Stable Ni-rich Layered Cathodes</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105725</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105725</guid>
+<pubDate>Thu, 10 Dec 2026 15:01:36 GMT</pubDate>
+<description>این مقاله با ایجاد لنگر ساختاری دو مقیاسی در کاتدهای لایه‌ای غنی از Ni، پایداری ساختاری و عملکرد چرخه‌ای باتری لیتیوم-یون را بهبود می‌بخشد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Ni-rich cathode · layered oxide · structural anchoring · cycling stability · lithium-ion battery</description>
+<category>Ni-rich cathode</category>
+<category>layered oxide</category>
+<category>structural anchoring</category>
+<category>cycling stability</category>
+<category>lithium-ion battery</category>
+</item>
 <item>
 <title>Exploring the electro-chemo-mechanical behavior of NMC cathodes for Li-ion batteries by atomistic modeling</title>
 <link>https://doi.org/10.1016/j.mattod.2026.103597</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>CoBr synergy</category>
 <category>faradaic electrodes</category>
 <category>battery-type supercapacitor</category>
-</item>
-<item>
-<title>An adaptive tail-end capacity reconstruction method for lead-acid batteries with multi-rate polarization constraints</title>
-<link>https://doi.org/10.1016/j.est.2026.126255</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126255</guid>
-<pubDate>Wed, 09 Dec 2026 03:02:11 GMT</pubDate>
-<description>روشی تطبیقی برای بازسازی ظرفیت انتهای شارژ باتری‌های سرب-اسید با محدودیت‌های پلاریزاسیون چندنرخی ارائه می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lead-acid battery · capacity reconstruction · tail-end voltage · polarization constraints · multi-rate charging</description>
-<category>lead-acid battery</category>
-<category>capacity reconstruction</category>
-<category>tail-end voltage</category>
-<category>polarization constraints</category>
-<category>multi-rate charging</category>
 </item>
 </channel>
 </rss>
