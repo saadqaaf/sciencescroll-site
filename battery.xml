@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 13:02:45 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 14:01:53 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Exploring the electro-chemo-mechanical behavior of NMC cathodes for Li-ion batteries by atomistic modeling</title>
+<link>https://doi.org/10.1016/j.mattod.2026.103597</link>
+<guid isPermaLink="false">10.1016/j.mattod.2026.103597</guid>
+<pubDate>Thu, 10 Dec 2026 14:01:44 GMT</pubDate>
+<description>این مقاله با مدل‌سازی اتمی، رفتار الکتروشیمیایی-مکانیکی کاتدهای NMC در باتری‌های لیتیوم-یون را بررسی می‌کند.&lt;br&gt;Materials Today | 🔬 Research Article&lt;br&gt;🏷 NMC cathode · Li-ion battery · atomistic modeling · chemo-mechanical behavior · electrode degradation</description>
+<category>NMC cathode</category>
+<category>Li-ion battery</category>
+<category>atomistic modeling</category>
+<category>chemo-mechanical behavior</category>
+<category>electrode degradation</category>
+</item>
 <item>
 <title>A pH‐Buffering Additive Reconciles Proton‐Demanding Cathode With Acid‐Sensitive Anode in High‐Voltage Zn||MnO 2 Batteries</title>
 <link>https://doi.org/10.1002/adma.76016</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>tail-end voltage</category>
 <category>polarization constraints</category>
 <category>multi-rate charging</category>
-</item>
-<item>
-<title>Understanding Probe Accessibility to Open and Closed Pores in Hard Carbon</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122414</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122414</guid>
-<pubDate>Wed, 09 Dec 2026 02:01:59 GMT</pubDate>
-<description>دسترسی‌پذیری پروب به حفرات باز و بسته در کربن سخت بررسی شد که برای درک ذخیره‌سازی سدیم اهمیت دارد.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 hard carbon · closed pores · probe accessibility · sodium storage · porosity</description>
-<category>hard carbon</category>
-<category>closed pores</category>
-<category>probe accessibility</category>
-<category>sodium storage</category>
-<category>porosity</category>
 </item>
 </channel>
 </rss>
