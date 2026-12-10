@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 07:03:26 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 08:02:54 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Hierarchical Regulation of Li Deposition and Interfacial Chemistry Through a Dual‑Functional Core–Shell Si@F‑Doped Carbon Layer</title>
+<link>https://doi.org/10.1002/smll.76993</link>
+<guid isPermaLink="false">10.1002/smll.76993</guid>
+<pubDate>Thu, 10 Dec 2026 08:02:25 GMT</pubDate>
+<description>پوشش هسته-پوسته Si@F-doped carbon روی کلکتور Cu با تنظیم سلسله‌مراتبی رسوب Li و شیمی سطح، رشد دندریت را مهار و پایداری آند لیتیم فلزی را بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dual-functional core–shell Si@F-doped carbon coating that spatially decouples and temporally sequences interfacial chemistry (LiF-rich SEI) from bulk Li–Si alloying, enabling full-chain regulation of Li⁺ transport and plating. This transcends single-interface lithiophilic paradigms, delivering dendrite-free deposition, 1400 h cycling, and 75.2% capacity retention after 400 cycles—a significant structural engineering strategy for stable Li metal anodes.&lt;br&gt;🏷 lithium metal anode · Si@F-doped carbon · LiF-rich SEI · Li dendrite suppression · Li-Si alloying</description>
+<category>lithium metal anode</category>
+<category>Si@F-doped carbon</category>
+<category>LiF-rich SEI</category>
+<category>Li dendrite suppression</category>
+<category>Li-Si alloying</category>
+</item>
 <item>
 <title>Multifunctional Janus separators based on layered double hydroxides customized for advanced zinc-iodine batteries</title>
 <link>https://doi.org/10.1016/j.jechem.2026.11.059</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>generative AI</category>
 <category>active learning</category>
 <category>interfacial stability</category>
-</item>
-<item>
-<title>Penta-octa-graphene monolayers as advanced anodes for sodium-ion batteries: first-principles insights into high-capacity storage and rapid Na-ion transport</title>
-<link>https://doi.org/10.1039/d6ta08242d</link>
-<guid isPermaLink="false">10.1039/d6ta08242d</guid>
-<pubDate>Tue, 08 Dec 2026 19:02:02 GMT</pubDate>
-<description>با محاسبات اصول اولیه، مونولایه‌های پنتا-اکتا-گرافن به عنوان آند پیشرفته باتری سدیم-یون با ظرفیت بالا و انتقال سریع یون سدیم بررسی می‌شوند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in introducing penta-octa-graphene monolayers as a new carbon allotrope anode for sodium-ion batteries. First-principles calculations reveal high Na storage capacity and rapid ion transport, addressing key barriers of low capacity and sluggish kinetics. This significance advances carbon-based anode design and supports development of high-performance, sustainable sodium-ion batteries.&lt;br&gt;🏷 sodium-ion battery · carbon allotrope anode · first-principles · Na-ion transport · high capacity</description>
-<category>sodium-ion battery</category>
-<category>carbon allotrope anode</category>
-<category>first-principles</category>
-<category>Na-ion transport</category>
-<category>high capacity</category>
 </item>
 </channel>
 </rss>
