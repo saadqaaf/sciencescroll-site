@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 22:02:01 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 23:02:38 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Understanding the Electrochemical Impedance of Solid Electrolyte Interphase: From Physical Models to Experiments</title>
+<link>https://doi.org/10.1021/accountsmr.6c00176</link>
+<guid isPermaLink="false">10.1021/accountsmr.6c00176</guid>
+<pubDate>Fri, 11 Dec 2026 23:02:36 GMT</pubDate>
+<description>این مرور، مدل‌های فیزیکی و تفسیر طیف‌های EIS مربوط به SEI در باتری‌های لیتیوم-یونی را بررسی می‌کند و بر جداسازی پاسخ SEI از طیف کلی تأکید دارد.&lt;br&gt;Accounts of Materials Research | ⭐ Review&lt;br&gt;💡 This Conspectus advances SEI impedance interpretation by prioritizing physics-based models over empirical circuit fitting, offering criteria to reliably assign SEI responses, and linking EIS signatures to transport mechanisms and SEI evolution. Its significance lies in unifying models with experiments and posing open questions—capacitance potential dependence, nanopore effects, compositional reconstruction—to guide future mechanistic EIS research.&lt;br&gt;🏷 solid electrolyte interphase · electrochemical impedance spectroscopy · physical models · Nyquist plot · lithium-ion batteries</description>
+<category>solid electrolyte interphase</category>
+<category>electrochemical impedance spectroscopy</category>
+<category>physical models</category>
+<category>Nyquist plot</category>
+<category>lithium-ion batteries</category>
+</item>
+<item>
+<title>Engineering Fluorinated Channels with High Polarity in Metal–Organic Frameworks Toward Ultra-Stable Lithium Metal Batteries</title>
+<link>https://doi.org/10.1021/acsnano.6c16522</link>
+<guid isPermaLink="false">10.1021/acsnano.6c16522</guid>
+<pubDate>Fri, 11 Dec 2026 23:01:20 GMT</pubDate>
+<description>پوشش FMIL-53 روی جداکننده PP با ایجاد میدان الکترواستاتیک، تشکیل SEI غنی از نانوذرات Li2O را هدایت کرده و پایداری باتری لیتیوم-فلزی با کاتد NCM811 را بهبود می‌دهد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using fluorinated MOF (FMIL-53) coatings to create polarized C–F dipoles generating electrostatic fields that weaken anion bonds, driving Li2O-nanograin-enriched SEI formation. This yields abundant grain boundaries enabling efficient Li+ transport. Significance: Ah-level pouch cells achieve 81.7% retention after 324 cycles, demonstrating a molecularly tailored SEI design strategy for ultra-stable lithium metal batteries.&lt;br&gt;🏷 lithium metal battery · metal-organic framework · solid electrolyte interphase · Li2O nanograins · separator coating</description>
+<category>lithium metal battery</category>
+<category>metal-organic framework</category>
+<category>solid electrolyte interphase</category>
+<category>Li2O nanograins</category>
+<category>separator coating</category>
+</item>
 <item>
 <title>Thermodynamic Interfacial‐Energy Differentiation Facilitates the Regulation of Stable Lithium Plating/Stripping in Solid‐State Batteries</title>
 <link>https://doi.org/10.1002/adfm.80231</link>
@@ -1183,30 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>TiO2 nanotube</category>
 <category>photoassisted cathode</category>
 <category>polysulfide conversion</category>
-</item>
-<item>
-<title>In Situ Polymerized Electrolyte via Tailored Cyclic Structure of Ether for High‐Voltage Lithium Metal Batteries</title>
-<link>https://doi.org/10.1002/adfm.80168</link>
-<guid isPermaLink="false">10.1002/adfm.80168</guid>
-<pubDate>Wed, 09 Dec 2026 20:03:51 GMT</pubDate>
-<description>مونومر حلقوی TOP با نسبت اکسیژن بالاتر برای الکترولیت پلیمری درجای باتری لیتیوم-فلز طراحی شده و پایداری ولتاژ بالا، رسانایی یونی و عدد انتقال Li+ را بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in designing 1,3,5-trioxepane (TOP), a cyclic ether monomer with higher oxygen ratio than DOL, lowering HOMO energy to suppress high-voltage degradation. Its slow lithium-salt-initiated ring-opening polymerization simplifies manufacturing. The resulting poly-TOP electrolyte achieves high ionic conductivity (1.4 mS cm⁻¹), 4.8 V oxidative stability, and 0.53 Li⁺ transference number, enabling stable high-voltage lithium metal batteries with various cathodes.&lt;br&gt;🏷 in situ polymerization · polymer electrolyte · lithium metal battery · cyclic ether monomer · high-voltage cathode</description>
-<category>in situ polymerization</category>
-<category>polymer electrolyte</category>
-<category>lithium metal battery</category>
-<category>cyclic ether monomer</category>
-<category>high-voltage cathode</category>
-</item>
-<item>
-<title>Polyether Catholytes Link Iodine Association and Spatial Confinement for Multielectron Zinc‐Iodine Batteries</title>
-<link>https://doi.org/10.1002/adfm.80183</link>
-<guid isPermaLink="false">10.1002/adfm.80183</guid>
-<pubDate>Wed, 09 Dec 2026 20:03:19 GMT</pubDate>
-<description>کاتولیت پلی‌اتری mPEG با میزبانی ید و محدودسازی فضایی، ذخیره‌سازی چندالکترونی پایدار در باتری روی-ید را فراهم می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using mPEG as an iodine-hosting catholyte that combines molecular iodine association with sulfate-induced spatial stratification, guided by a descriptor-assisted screen of 11 polymer models. This reconciles soluble-intermediate retention with electrochemical accessibility, enabling ultralong cycling (90,000 and 40,000 cycles), separator-free and pouch operation, and reduced iodine crossover—advancing practical multielectron zinc-iodine battery design.&lt;br&gt;🏷 zinc-iodine battery · polyether catholyte · iodine confinement · multielectron storage · mPEG</description>
-<category>zinc-iodine battery</category>
-<category>polyether catholyte</category>
-<category>iodine confinement</category>
-<category>multielectron storage</category>
-<category>mPEG</category>
 </item>
 </channel>
 </rss>
