@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 02:01:55 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 03:03:05 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Exploring Secondary Phase Formation at the Solid-Electrolyte/Cathode Interface from Machine-Learning-Accelerated Atomistic Simulations</title>
+<link>https://doi.org/10.1021/acsnano.6c20227</link>
+<guid isPermaLink="false">10.1021/acsnano.6c20227</guid>
+<pubDate>Fri, 11 Dec 2026 03:01:48 GMT</pubDate>
+<description>شبیه‌سازی اتمی تسریع‌شده با یادگیری ماشین، سازوکار تشکیل فاز ثانویه LaCoO3 در فصل مشترک LLZO/LCO را در باتری حالت‌جامد روشن می‌کند.&lt;br&gt;ACS Nano | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a machine-learning-accelerated atomistic workflow combining DFT, ML-potential MD with metadynamics, and solid-state nudged elastic band methods to reveal the formation mechanism of LaCoO3 secondary phase at the LLZO/LCO interface. Its significance is identifying local volume changes during crystal seed formation/growth, providing an atomistic basis for suppressing secondary phases and a transferable approach for other interfaces.&lt;br&gt;🏷 solid-state battery · LLZO electrolyte · interface secondary phase · machine-learning potential · metadynamics</description>
+<category>solid-state battery</category>
+<category>LLZO electrolyte</category>
+<category>interface secondary phase</category>
+<category>machine-learning potential</category>
+<category>metadynamics</category>
+</item>
+<item>
+<title>Precisely Modulated Surface Compressive Strain via Pt-Skins Restructuring Engineering toward Durable Li–O2 Batteries with High Cycling Capacity</title>
+<link>https://doi.org/10.1021/acsnano.6c14460</link>
+<guid isPermaLink="false">10.1021/acsnano.6c14460</guid>
+<pubDate>Fri, 11 Dec 2026 03:01:43 GMT</pubDate>
+<description>با تنظیم لایه‌های پوسته Pt بر L12-Pt3Co، کرنش فشاری سطحی بهینه و باتری Li-O2 با ۴۸۴ چرخه در ۴۰۰ mA g–1 به دست آمد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in precisely constructing Pt-skins of one to four atomic layers on L12-Pt3Co intermetallic nanoparticles via programmable thermal and chemical dealloying, generating controllable gradient compressive strain. This establishes a volcano-type strain–activity relationship, with the 3-layer Pt-skin catalyst showing optimal bifunctional ORR/OER activity and enabling durable Li–O2 batteries (484 cycles; 318 h at high capacity), advancing atomic-level strain engineering.&lt;br&gt;🏷 Li-O2 battery · Pt3Co intermetallic · compressive strain · Pt skin · bifunctional catalysis</description>
+<category>Li-O2 battery</category>
+<category>Pt3Co intermetallic</category>
+<category>compressive strain</category>
+<category>Pt skin</category>
+<category>bifunctional catalysis</category>
+</item>
 <item>
 <title>From passive barriers to catalytic interfaces: Design principles for separator engineering in metal-sulfur batteries</title>
 <link>https://doi.org/10.1016/j.cis.2026.104123</link>
@@ -1183,30 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>oxygen evolution</category>
 <category>bifunctional catalysis</category>
 <category>flexible zinc-air battery</category>
-</item>
-<item>
-<title>Experimental validation of an adaptive fixed-time thermal controller for lithium-ion battery packs with perturbation estimation</title>
-<link>https://doi.org/10.1016/j.est.2026.125987</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125987</guid>
-<pubDate>Wed, 09 Dec 2026 13:02:49 GMT</pubDate>
-<description>یک کنترل‌کننده حرارتی تطبیقی با زمان ثابت و تخمین اغتشاش برای بسته‌های باتری لیتیوم-یون به‌صورت تجربی اعتبارسنجی می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery pack · thermal controller · fixed-time control · perturbation estimation · adaptive control</description>
-<category>lithium-ion battery pack</category>
-<category>thermal controller</category>
-<category>fixed-time control</category>
-<category>perturbation estimation</category>
-<category>adaptive control</category>
-</item>
-<item>
-<title>Deciphering electro-chemo-mechanical failure mechanisms in polycrystalline solid-state electrolytes and micromechanical and microstructural regulations</title>
-<link>https://doi.org/10.1016/j.est.2026.126227</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126227</guid>
-<pubDate>Wed, 09 Dec 2026 13:02:45 GMT</pubDate>
-<description>این مقاله مکانیزم‌های شکست الکترو-شیمیایی-مکانیکی الکترولیت‌های جامد پلی‌کریستالی و راهبردهای تنظیم میکرومکانیکی و ریزساختاری را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 solid-state electrolyte · polycrystalline · electro-chemo-mechanical failure · micromechanics · microstructure regulation</description>
-<category>solid-state electrolyte</category>
-<category>polycrystalline</category>
-<category>electro-chemo-mechanical failure</category>
-<category>micromechanics</category>
-<category>microstructure regulation</category>
 </item>
 </channel>
 </rss>
