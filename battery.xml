@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 08:02:06 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 09:01:59 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Function-oriented defect engineering in lithium-ion battery cathodes</title>
+<link>https://doi.org/10.1039/d6ee07407c</link>
+<guid isPermaLink="false">10.1039/d6ee07407c</guid>
+<pubDate>Fri, 11 Dec 2026 09:01:43 GMT</pubDate>
+<description>این مقاله مروری به مهندسی نقص هدفمند در کاتدهای باتری لیتیوم-یون برای افزایش چگالی انرژی و عمر مفید می‌پردازد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | ⭐ Review&lt;br&gt;💡 Defect engineering in Li-ion cathodes is an emerging strategy, but its function-oriented design remains underexplored. This work advances the field by linking specific defect types to targeted electrochemical functions, offering a systematic framework beyond empirical trial-and-error. Its significance lies in enabling rational cathode design for higher energy density and longer life, guiding future defect engineering toward precise performance optimization.&lt;br&gt;🏷 defect engineering · lithium-ion battery · cathode modification · energy density · cycling stability</description>
+<category>defect engineering</category>
+<category>lithium-ion battery</category>
+<category>cathode modification</category>
+<category>energy density</category>
+<category>cycling stability</category>
+</item>
 <item>
 <title>Engineering internal pore-size distribution and graphitic-N configuration in hard carbon for high-efficiency sodium storage</title>
 <link>https://doi.org/10.1039/d6ta09119a</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>control technology</category>
 <category>sustainable transformation</category>
 <category>battery management</category>
-</item>
-<item>
-<title>MXenes for lithium and sodium-ion batteries: Bridging computational predictions and experimental advances</title>
-<link>https://doi.org/10.1016/j.est.2026.125632</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125632</guid>
-<pubDate>Wed, 09 Dec 2026 13:03:08 GMT</pubDate>
-<description>این مرور به بررسی کاربردهای MXene در باتری‌های لیتیوم و سدیم-یون و پیوند میان پیش‌بینی‌های محاسباتی و پیشرفت‌های تجربی می‌پردازد.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 MXene · sodium-ion battery · lithium-ion battery · computational prediction · electrode design</description>
-<category>MXene</category>
-<category>sodium-ion battery</category>
-<category>lithium-ion battery</category>
-<category>computational prediction</category>
-<category>electrode design</category>
 </item>
 </channel>
 </rss>
