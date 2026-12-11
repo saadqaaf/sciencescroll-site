@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 23:01:53 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:02:15 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Entropy-driven design of electrodes and electrolytes for stable metal batteries</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218873</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218873</guid>
+<pubDate>Fri, 11 Dec 2026 00:02:06 GMT</pubDate>
+<description>این مقاله طراحی entropy-driven الکترودها و الکترولیت‌ها را برای دستیابی به metal batteries پایدار مرور می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 metal batteries · entropy-driven design · solid electrolyte · high-entropy materials · electrode stability</description>
+<category>metal batteries</category>
+<category>entropy-driven design</category>
+<category>solid electrolyte</category>
+<category>high-entropy materials</category>
+<category>electrode stability</category>
+</item>
 <item>
 <title>Thermodynamic–Kinetic Coupled Failure in Zero-Excess Solid-State Batteries</title>
 <link>https://doi.org/10.1039/d6ee07271b</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>silver-coated carbon cloth</category>
 <category>lithium nucleation</category>
 <category>NMC811</category>
-</item>
-<item>
-<title>Beyond High‐Voltage Adsorption: Nitrogen Sites Enable Low‐Potential Potassium Storage in Carbon Anodes</title>
-<link>https://doi.org/10.1002/smll.77059</link>
-<guid isPermaLink="false">10.1002/smll.77059</guid>
-<pubDate>Wed, 09 Dec 2026 12:04:52 GMT</pubDate>
-<description>پیرولیز محدودشده با پیوند C─S─C سایت‌های نیتروژنی غنی را در کربن حفظ کرده و ذخیره پتاسیم در پتانسیل پایین با ظرفیت 261.7 mAh g−1 را ممکن می‌سازد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a C─S─C bond-confined pyrolysis strategy that preserves 16.0 at% nitrogen at 1000 °C and reprograms nitrogen sites from high-potential adsorption to low-potential K+ storage. This yields 261.7 mAh g−1 below 1.0 V (55.7% of capacity), offering a design principle for high-energy potassium-ion batteries.&lt;br&gt;🏷 potassium-ion battery · carbon anode · nitrogen doping · confined pyrolysis · low-potential storage</description>
-<category>potassium-ion battery</category>
-<category>carbon anode</category>
-<category>nitrogen doping</category>
-<category>confined pyrolysis</category>
-<category>low-potential storage</category>
 </item>
 </channel>
 </rss>
