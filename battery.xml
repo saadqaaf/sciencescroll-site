@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 12:04:28 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:05:18 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>One-Step Fluorination Synthesis with Confined Lattice O–F Substitution to Unlock Efficient and Durable Conversion Reactions under Harsh Conditions</title>
+<link>https://doi.org/10.1021/acsnano.6c16931</link>
+<guid isPermaLink="false">10.1021/acsnano.6c16931</guid>
+<pubDate>Fri, 11 Dec 2026 13:03:31 GMT</pubDate>
+<description>سنتز فلوریناسیون یک‌مرحله‌ای با جانشینی محدود O-F در کاتد فلوراید آهن، بازده انرژی ۸۲٪ و ظرفیت ۵۸۵ mAh g–1 را در دمای ۶۰ درجه سانتی‌گراد فراهم می‌کند.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a one-step fluorination route using C–F···Fe3+ interactions to create confined O–F substitution in iron fluoride, retaining lattice oxygen to enhance dual conduction and guide a low-strain rhombohedral-to-rhombohedral conversion. This enables high energy efficiency (82% at 25 °C, 78% at −20 °C), durable cycling, and 1241 Wh kg–1 at 60 °C, advancing mixed-anion chemistry for safe, energy-dense fluoride cathodes.&lt;br&gt;🏷 iron fluoride cathode · conversion reaction · O-F substitution · fluorination synthesis · Li-ion battery</description>
+<category>iron fluoride cathode</category>
+<category>conversion reaction</category>
+<category>O-F substitution</category>
+<category>fluorination synthesis</category>
+<category>Li-ion battery</category>
+</item>
+<item>
+<title>Homogeneous Surface Reconstruction and Lattice Anchoring Stabilizes Ni-Rich Cathodes for High-Performance Lithium-Ion Batteries</title>
+<link>https://doi.org/10.1021/acsnano.6c16943</link>
+<guid isPermaLink="false">10.1021/acsnano.6c16943</guid>
+<pubDate>Fri, 11 Dec 2026 13:03:24 GMT</pubDate>
+<description>با دوپه کردن هم‌زمان Mg2+ و Mo6+ در NCM811، لایه سطحی نامنظم و لنگرگاه شبکه ایجاد شد که پایداری ساختاری و عملکرد چرخه‌ای کاتد غنی از نیکل را در 4.5 ولت بهبود می‌دهد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using Mg²⁺/Mo⁶⁺ dopant pairs with differing diffusion behaviors to achieve simultaneous bulk lattice anchoring and coherent surface-disordered reconstruction in Ni-rich NCM811. This dual strategy suppresses volume change, oxygen loss, and irreversible phase transitions, enabling stable 4.5 V operation with 98.9% retention over 100 half-cell cycles and 94.6% over 500 full-cell cycles, offering a generalizable design route for high-voltage cathodes.&lt;br&gt;🏷 Ni-rich cathode · NCM811 · lattice anchoring · surface reconstruction · high-voltage cycling</description>
+<category>Ni-rich cathode</category>
+<category>NCM811</category>
+<category>lattice anchoring</category>
+<category>surface reconstruction</category>
+<category>high-voltage cycling</category>
+</item>
+<item>
+<title>Improving robustness of state estimation for lithium-ion battery applications using automatic filter tuning</title>
+<link>https://doi.org/10.1016/j.etran.2026.100658</link>
+<guid isPermaLink="false">10.1016/j.etran.2026.100658</guid>
+<pubDate>Fri, 11 Dec 2026 13:03:09 GMT</pubDate>
+<description>این مقاله با تنظیم خودکار فیلتر، استحکام تخمین وضعیت باتری لیتیوم-یونی را در کاربردهای واقعی بهبود می‌بخشد.&lt;br&gt;eTransportation | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · state estimation · filter tuning · robustness · BMS</description>
+<category>lithium-ion battery</category>
+<category>state estimation</category>
+<category>filter tuning</category>
+<category>robustness</category>
+<category>BMS</category>
+</item>
 <item>
 <title>Breaking Electronic Symmetry of Fe─N 4 Sites via Adjacent Carbon Defects Toward Boosted Oxygen Reduction Electrocatalysis in Zinc‐Air Batteries</title>
 <link>https://doi.org/10.1002/adfm.80139</link>
@@ -1171,42 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>hetero-ion migration</category>
 <category>phase transition</category>
 <category>anionic redox</category>
-</item>
-<item>
-<title>Mitigating Electron‐Ion Coupling Dynamic Perturbations via Weak‐Field Ligand Coordination for Durable Hydroxide‐Ion Storage</title>
-<link>https://doi.org/10.1002/aenm.71906</link>
-<guid isPermaLink="false">10.1002/aenm.71906</guid>
-<pubDate>Wed, 09 Dec 2026 18:01:32 GMT</pubDate>
-<description>هماهنگی لیگاند میدان ضعیف F در α-Ni(OH)2 با کاهش اعوجاج Jahn–Teller و بهبود انتقال OH−، ظرفیت 306.4 mAh g−1 و حفظ 92% ظرفیت پس از 10000 چرخه را به‌دست می‌آورد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 Weak-field F coordination in α-Ni(OH)₂ lifts Ni orbital degeneracy, suppressing Jahn–Teller distortion and enabling electron delocalization, while forming an F-rich interphase and favorable hydrogen-bond network that accelerate OH⁻ transport. This dual electronic–ionic regulation yields 306.4 mAh g⁻¹ and 92% retention over 10,000 cycles, offering a conceptual framework for durable coupled electron–ion storage electrodes.&lt;br&gt;🏷 Ni(OH)2 · fluorine coordination · electron-ion coupling · hydroxide-ion storage · Ni-Zn battery</description>
-<category>Ni(OH)2</category>
-<category>fluorine coordination</category>
-<category>electron-ion coupling</category>
-<category>hydroxide-ion storage</category>
-<category>Ni-Zn battery</category>
-</item>
-<item>
-<title>4D Printing of Batteries and Energy Storage: Programmable Architectures and Self‐Adaptive Systems</title>
-<link>https://doi.org/10.1002/aenm.71887</link>
-<guid isPermaLink="false">10.1002/aenm.71887</guid>
-<pubDate>Wed, 09 Dec 2026 18:01:27 GMT</pubDate>
-<description>این مرور، چاپ چهاربعدی را به‌عنوان راهبردی برای سیستم‌های ذخیره‌سازی انرژی خودتطبیق‌شو بررسی می‌کند و مکانیسم‌های پاسخ‌گو، مواد و روش‌های چاپ را ارزیابی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review is novel in framing 4D printing as a route to self-adaptive batteries, distinguishing true 4D-printed cells from adjacent responsive systems. It critically maps stimuli-responsive mechanisms, printing techniques, and programmable architectures enabling adaptive interfaces, stress accommodation, and dynamic ion transport—highlighting potential for durable, self-regulating energy storage while identifying compatibility, scalability, and integration challenges.&lt;br&gt;🏷 4D printing · self-adaptive batteries · shape-memory materials · additive manufacturing · responsive electrolytes</description>
-<category>4D printing</category>
-<category>self-adaptive batteries</category>
-<category>shape-memory materials</category>
-<category>additive manufacturing</category>
-<category>responsive electrolytes</category>
-</item>
-<item>
-<title>Unlocking Ultrahigh Capacity and −80°C Adaptability in Alkaline Batteries via a Proton‐Relay Organic Anode</title>
-<link>https://doi.org/10.1002/aenm.71946</link>
-<guid isPermaLink="false">10.1002/aenm.71946</guid>
-<pubDate>Wed, 09 Dec 2026 18:01:21 GMT</pubDate>
-<description>آند آلی TAP با چهار سایت نیتروژنی فعال، ظرفیت 348.9 mAh g−1 و عملکرد پایدار تا −80°C را در باتری قلیایی Ni(OH)2 فراهم می‌کند و مکانیسم رله پروتونی Grotthuss جامد پیشنهاد می‌شود.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in designing 4,5,9,10-tetraazapyrene (TAP), a fused-ring organic anode with four redox-active nitrogen sites, and proposing a solid-state Grotthuss proton-relay mechanism for alkaline proton storage. Significance: TAP enables ultrahigh capacity (348.9 mAh g⁻¹), 50,000-cycle stability, and stable operation at −80°C, offering universal molecular design principles for next-generation organic electrodes in alkaline batteries.&lt;br&gt;🏷 alkaline battery · organic anode · tetraazapyrene · Grotthuss proton relay · low-temperature</description>
-<category>alkaline battery</category>
-<category>organic anode</category>
-<category>tetraazapyrene</category>
-<category>Grotthuss proton relay</category>
-<category>low-temperature</category>
 </item>
 </channel>
 </rss>
