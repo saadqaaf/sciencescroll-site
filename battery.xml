@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 16:01:40 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 17:02:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>In situ constructed LiI-rich organic–inorganic interphase for uniform lithium deposition in lithium metal batteries</title>
+<link>https://doi.org/10.1039/d6ta07778a</link>
+<guid isPermaLink="false">10.1039/d6ta07778a</guid>
+<pubDate>Fri, 11 Dec 2026 17:01:44 GMT</pubDate>
+<description>این مقاله با ساخت درجای لایه میانی غنی از LiI آلی-معدنی، رسوب یکنواخت لیتیم و عملکرد الکتروشیمیایی باتری‌های فلز لیتیم را بهبود می‌بخشد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in in situ constructing a LiI-rich organic–inorganic interphase (CPL modification) on Li metal anodes, which regulates uniform Li deposition. Its significance is enabling dendrite-free Li plating and improved electrochemical performance in symmetric batteries, offering a simple interfacial engineering strategy to enhance Li metal battery cycling stability and safety.&lt;br&gt;🏷 lithium metal battery · LiI-rich interphase · lithium deposition · organic-inorganic interphase · lithium anode</description>
+<category>lithium metal battery</category>
+<category>LiI-rich interphase</category>
+<category>lithium deposition</category>
+<category>organic-inorganic interphase</category>
+<category>lithium anode</category>
+</item>
 <item>
 <title>A binder-free and thermally regulating Li ion battery electrode</title>
 <link>https://doi.org/10.1016/j.est.2026.126256</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>defect regulation</category>
 <category>SEI</category>
 <category>phytic acid</category>
-</item>
-<item>
-<title>Interfacial Chemistry of Electrolyte With Uniform Solvent Structure via Quenching Treatment for a Stable Artificial SEI of Na Anode/Electrolyte Interface</title>
-<link>https://doi.org/10.1002/adfm.80179</link>
-<guid isPermaLink="false">10.1002/adfm.80179</guid>
-<pubDate>Wed, 09 Dec 2026 20:03:02 GMT</pubDate>
-<description>راهبرد کوئنچینگ با الکترولیت اتری غنی از SSIP لایه SEI مصنوعی یکنواخت‌تری روی آند Na تشکیل داده و پایداری چرخه را بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a quenching-assisted, polarization-free method to form artificial SEI on Na anodes, with electrolyte-dependent applicability governed by solvation structure (SSIP-rich ether vs. CIP/AGG-rich carbonate). Significance: SSIP-rich ether yields homogeneous SEI, and DMA coordination regulation produces a compact composite SEI, cutting interfacial resistance ~43.2% and enabling 87.8% retention over 1200 cycles, establishing local solvation regulation as a viable stabilization strategy.&lt;br&gt;🏷 sodium anode · artificial SEI · solvation structure · quenching treatment · ether electrolyte</description>
-<category>sodium anode</category>
-<category>artificial SEI</category>
-<category>solvation structure</category>
-<category>quenching treatment</category>
-<category>ether electrolyte</category>
 </item>
 </channel>
 </rss>
