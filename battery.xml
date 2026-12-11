@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 13:05:18 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 14:02:09 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Trace Lithium Iodide Redirects Formation‐Stage Interfacial Chemistry for Long‐Lived Lithium Metal Batteries</title>
+<link>https://doi.org/10.1002/smll.77113</link>
+<guid isPermaLink="false">10.1002/smll.77113</guid>
+<pubDate>Fri, 11 Dec 2026 14:02:07 GMT</pubDate>
+<description>افزودن مقدار جزئی LiI به الکترولیت DFOB-DME با تغییر شیمی سطح مشترک در مرحله formation، عمر چرخه باتری لیتیوم-فلزی را از حدود ۹۰ به ۳۰۰ چرخه افزایش می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Trace LiI (10 mmol/kg) redirects formation-stage interfacial chemistry in LiDFOB–DME electrolyte, creating an iodine-containing, inorganic-rich interphase and compact Li deposition. This extends Li||NCM811 full-cell life from ~90 to 300 cycles despite lower per-cycle Coulombic efficiency. The work decouples iodine redox cost from formation-encoded benefit, establishing interfacial reaction history as a distinct electrolyte-design variable for durable lithium-metal batteries.&lt;br&gt;🏷 lithium metal battery · lithium iodide · solid electrolyte interphase · formation cycle · LiNi0.8Co0.1Mn0.1O2</description>
+<category>lithium metal battery</category>
+<category>lithium iodide</category>
+<category>solid electrolyte interphase</category>
+<category>formation cycle</category>
+<category>LiNi0.8Co0.1Mn0.1O2</category>
+</item>
+<item>
+<title>Impact of Alkaline Earth Metal Doping in P2‐Type Na 2/3 Fe 1/2 Mn 1/2 O 2 for Na‐Ion Batteries</title>
+<link>https://doi.org/10.1002/smll.76882</link>
+<guid isPermaLink="false">10.1002/smll.76882</guid>
+<pubDate>Fri, 11 Dec 2026 14:02:01 GMT</pubDate>
+<description>دوپینگ ۱٪ مولی Ca در کاتد P2-Na2/3Fe1/2Mn1/2O2 بالاترین ظرفیت اولیه و پایداری محیطی را می‌دهد، در حالی که Sr سرعت انتقال Na+ را بهبود می‌بخشد.&lt;br&gt;Small | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This study pioneers Na-site doping of P2-type Na2/3Fe1/2Mn1/2O2 with alkaline earth metals, revealing dopant-size-dependent site occupancy: Ca2+/Sr2+ enter Na layers, Mg2+ enters transition metal layers, and Ba2+ has limited solubility. 1 mol% Ca improves capacity and air/water stability, while 0.5 mol% Sr enhances rate capability via interlayer expansion. These insights guide rational dopant selection for durable, high-performance Na-ion cathodes.&lt;br&gt;🏷 Na-ion battery · P2-type cathode · alkaline earth doping · Na2/3Fe1/2Mn1/2O2 · environmental stability</description>
+<category>Na-ion battery</category>
+<category>P2-type cathode</category>
+<category>alkaline earth doping</category>
+<category>Na2/3Fe1/2Mn1/2O2</category>
+<category>environmental stability</category>
+</item>
 <item>
 <title>One-Step Fluorination Synthesis with Confined Lattice O–F Substitution to Unlock Efficient and Durable Conversion Reactions under Harsh Conditions</title>
 <link>https://doi.org/10.1021/acsnano.6c16931</link>
@@ -1183,30 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>molecular bridging</category>
 <category>Li+ transport</category>
 <category>mediated catalysis</category>
-</item>
-<item>
-<title>Amide–Nitrile Association Modulates Local Succinonitrile Environments for Stable Lithium‐Metal Interfaces</title>
-<link>https://doi.org/10.1002/aenm.71930</link>
-<guid isPermaLink="false">10.1002/aenm.71930</guid>
-<pubDate>Wed, 09 Dec 2026 18:01:55 GMT</pubDate>
-<description>پیوند هیدروژنی آمید–نیتریل بین گروه‌های IBMA و SN در الکترولیت پلیمری، حل‌پوشی Li+ را تنظیم کرده، SEI نازک‌تر تشکیل داده و چرخه‌پذیری پایدار بیش از 2300 ساعت در آند لیتیم فراهم می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in covalently tethering amide side groups (IBMA) onto the PEGDA backbone to regulate succinonitrile&amp;#x27;s local environment via hydrogen-bonded amide–nitrile association, reducing SN&amp;#x27;s Li+ coordination and interfacial decomposition. This yields a thin inorganic-rich SEI, high conductivity (2.06 mS cm−1), transference number 0.63, and 99.79% Coulombic efficiency, enabling stable Li-metal batteries—demonstrating a viable strategy to decouple ion transport from interfacial reactivity.&lt;br&gt;🏷 lithium metal anode · succinonitrile electrolyte · amide-nitrile association · solid electrolyte interphase · polymer electrolyte</description>
-<category>lithium metal anode</category>
-<category>succinonitrile electrolyte</category>
-<category>amide-nitrile association</category>
-<category>solid electrolyte interphase</category>
-<category>polymer electrolyte</category>
-</item>
-<item>
-<title>Decoupling Deep Redox From Detrimental High‐Voltage Phase Transition via Dynamic Hetero‐Ion Migration for High‐Energy Sodium‐Ion Batteries</title>
-<link>https://doi.org/10.1002/aenm.71912</link>
-<guid isPermaLink="false">10.1002/aenm.71912</guid>
-<pubDate>Wed, 09 Dec 2026 18:01:37 GMT</pubDate>
-<description>ورود Zn به O3-NaNi0.33Mn0.33Fe0.33O2 با مهاجرت برگشت‌پذیر بین لایه‌ها، ردوکس عمیق را از گذار فازی پرولتاژ جدا کرده و ظرفیت 35.8% بیشتر و انرژی 518.57 Wh kg−1 در پاکت سل را ممکن می‌سازد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using dynamic Zn hetero-ion migration between Na layers and transition-metal slabs as an atomic-scale elastic regulator, decoupling deep redox from high-voltage phase transitions. This enables reversible, shallow phase transitions at lower voltages, yielding 35.8% higher capacity, 518.57 Wh kg⁻¹ energy density, and thermal resilience in pouch cells—offering a general design principle for high-energy sodium-ion batteries.&lt;br&gt;🏷 sodium-ion battery · O3 layered oxide · hetero-ion migration · phase transition · anionic redox</description>
-<category>sodium-ion battery</category>
-<category>O3 layered oxide</category>
-<category>hetero-ion migration</category>
-<category>phase transition</category>
-<category>anionic redox</category>
 </item>
 </channel>
 </rss>
