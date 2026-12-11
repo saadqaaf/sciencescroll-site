@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 21:01:28 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:02:01 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Thermodynamic Interfacial‐Energy Differentiation Facilitates the Regulation of Stable Lithium Plating/Stripping in Solid‐State Batteries</title>
+<link>https://doi.org/10.1002/adfm.80231</link>
+<guid isPermaLink="false">10.1002/adfm.80231</guid>
+<pubDate>Fri, 11 Dec 2026 22:01:50 GMT</pubDate>
+<description>با تمایز انرژی بین‌سطحی ترمودینامیکی و ایجاد میان‌فاز گرادیانی LiF/Li2O/LixSn روی گارنت LLZTO، پلاکینگ/استریپینگ پایدار لیتیوم و چرخه‌پذیری طولانی در باتری حالت جامد حاصل می‌شود.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using thermodynamic interfacial-energy differentiation via an FTO-derived gradient interphase (LiF/Li₂O/LiₓSn) to regulate Li plating/stripping. Significance: this design promotes lateral Li deposition and contact stability, enabling low interfacial resistance (8.5 Ω cm²), high critical current density (3.2 mA cm⁻²), and 10,000 h cycling, offering a thermodynamic strategy for stable garnet-based solid-state batteries.&lt;br&gt;🏷 solid-state battery · garnet electrolyte · lithium plating · interfacial energy · LiF interphase</description>
+<category>solid-state battery</category>
+<category>garnet electrolyte</category>
+<category>lithium plating</category>
+<category>interfacial energy</category>
+<category>LiF interphase</category>
+</item>
 <item>
 <title>A rapid and scalable observable for battery capacity loss detection enabled by symmetric bipolar pulse perturbations</title>
 <link>https://doi.org/10.1016/j.joule.2026.102758</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>iodine confinement</category>
 <category>multielectron storage</category>
 <category>mPEG</category>
-</item>
-<item>
-<title>Suppressing Cumulative Phase Transition and Enhancing Mg 2+ Diffusion Kinetics of Vanadium‐Based Spinel Cathode Materials by Mo Substitution</title>
-<link>https://doi.org/10.1002/adfm.80151</link>
-<guid isPermaLink="false">10.1002/adfm.80151</guid>
-<pubDate>Wed, 09 Dec 2026 20:03:14 GMT</pubDate>
-<description>جانشینی Mo در اسپینل وانادیومی Mg1.25V1.55Mo0.20O4 گذار فازی تجمعی را مهار کرده و سینتیک نفوذ Mg2+ و پایداری چرخه را بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Mo substitution in vanadium spinel cathodes suppresses cumulative spinel-to-VO2 phase transition, a newly revealed degradation mechanism. Strong Mo-O bonds stabilize the framework, while O 2p-Mo 4d hybridization boosts conductivity and lowers Mg2+ diffusion barriers, yielding 285.3 mAh g−1, 93.3% retention after 600 cycles, and improved rate performance—advancing stable, high-energy-density magnesium battery cathodes.&lt;br&gt;🏷 magnesium battery · spinel cathode · Mo substitution · phase transition · Mg2+ diffusion</description>
-<category>magnesium battery</category>
-<category>spinel cathode</category>
-<category>Mo substitution</category>
-<category>phase transition</category>
-<category>Mg2+ diffusion</category>
 </item>
 </channel>
 </rss>
