@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 06:01:17 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 07:05:05 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Engineering internal pore-size distribution and graphitic-N configuration in hard carbon for high-efficiency sodium storage</title>
+<link>https://doi.org/10.1039/d6ta09119a</link>
+<guid isPermaLink="false">10.1039/d6ta09119a</guid>
+<pubDate>Fri, 11 Dec 2026 07:02:25 GMT</pubDate>
+<description>این پژوهش توزیع اندازه حفرات و آرایش نیتروژن گرافیتی کربن سخت را مهندسی می‌کند تا بازدهی کولمبی اولیه و ظرفیت ذخیره سدیم بهبود یابد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in co-engineering internal pore-size distribution and graphitic-N configuration in hard carbon to overcome the trade-off among ICE, plateau capacity, and rate capability. Significance: this dual structural-chemical tuning enables high-efficiency sodium storage, offering a design strategy for high-performance hard carbon anodes in sodium-ion batteries.&lt;br&gt;🏷 hard carbon · sodium storage · pore-size distribution · graphitic nitrogen · initial Coulombic efficiency</description>
+<category>hard carbon</category>
+<category>sodium storage</category>
+<category>pore-size distribution</category>
+<category>graphitic nitrogen</category>
+<category>initial Coulombic efficiency</category>
+</item>
+<item>
+<title>Esterification-Induced Grafting Strategy for Designing Hard Carbon Anode Electrodes: Ultrafast Charging and High-Rate Performance for Sodium-Ion Batteries</title>
+<link>https://doi.org/10.1039/d6ta07733a</link>
+<guid isPermaLink="false">10.1039/d6ta07733a</guid>
+<pubDate>Fri, 11 Dec 2026 07:02:18 GMT</pubDate>
+<description>این مقاله با راهبرد پیوندزنی ناشی از استری‌سازی، آند کربن سخت را برای باتری‌های یون سدیم اصلاح می‌کند تا شارژ فوق‌سریع و عملکرد نرخ بالا حاصل شود.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an esterification-induced grafting strategy to engineer hard carbon anodes, addressing sluggish sodium storage kinetics. This approach enables ultrafast charging and high-rate performance in sodium-ion batteries, offering a significant advance toward practical, fast-charging SIBs by tailoring carbon surface chemistry and structure for improved ion transport.&lt;br&gt;🏷 hard carbon · sodium-ion battery · esterification grafting · anode · fast charging</description>
+<category>hard carbon</category>
+<category>sodium-ion battery</category>
+<category>esterification grafting</category>
+<category>anode</category>
+<category>fast charging</category>
+</item>
 <item>
 <title>Exploring Secondary Phase Formation at the Solid-Electrolyte/Cathode Interface from Machine-Learning-Accelerated Atomistic Simulations</title>
 <link>https://doi.org/10.1021/acsnano.6c20227</link>
@@ -1183,30 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>lithium-ion battery</category>
 <category>computational prediction</category>
 <category>electrode design</category>
-</item>
-<item>
-<title>Hierarchical predictive dispatch with a reference battery aging model for coal–ammonia–battery plants providing frequency regulation</title>
-<link>https://doi.org/10.1016/j.est.2026.126285</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126285</guid>
-<pubDate>Wed, 09 Dec 2026 13:03:03 GMT</pubDate>
-<description>این مقاله یک روش کنترل پیش‌بینانه سلسله‌مراتبی با مدل مرجع پیرشدگی باتری برای نیروگاه‌های زغال‌سنگ-آمونیاک-باتری ارائه‌شده در تنظیم فرکانس معرفی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 frequency regulation · battery aging model · predictive dispatch · coal-ammonia plant · hierarchical control</description>
-<category>frequency regulation</category>
-<category>battery aging model</category>
-<category>predictive dispatch</category>
-<category>coal-ammonia plant</category>
-<category>hierarchical control</category>
-</item>
-<item>
-<title>Synergistic effect of CoFeNi ternary alloy for enhanced oxygen reduction and oxygen evolution catalysis in flexible zinc–air batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126213</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126213</guid>
-<pubDate>Wed, 09 Dec 2026 13:02:59 GMT</pubDate>
-<description>اثر هم‌افزایی آلیاژ سه‌تایی CoFeNi برای بهبود کاتالیز ORR و OER در باتری‌های روی-هوا انعطاف‌پذیر نشان داده می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 CoFeNi alloy · oxygen reduction · oxygen evolution · bifunctional catalysis · flexible zinc-air battery</description>
-<category>CoFeNi alloy</category>
-<category>oxygen reduction</category>
-<category>oxygen evolution</category>
-<category>bifunctional catalysis</category>
-<category>flexible zinc-air battery</category>
 </item>
 </channel>
 </rss>
