@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 05:01:05 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 06:01:45 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Zinc anode engineering for aqueous zinc-ion batteries: from coupled failure mechanisms to reversible deposition</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218818</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218818</guid>
+<pubDate>Sat, 12 Dec 2026 06:01:28 GMT</pubDate>
+<description>این مرور مکانیزم‌های شکست جفت‌شده در آند روی باتری‌های آبی یون-روی را تحلیل و راهبردهای مهندسی برای رسوب برگشت‌پذیر ارائه می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 zinc-ion battery · zinc anode · aqueous electrolyte · dendrite growth · reversible deposition</description>
+<category>zinc-ion battery</category>
+<category>zinc anode</category>
+<category>aqueous electrolyte</category>
+<category>dendrite growth</category>
+<category>reversible deposition</category>
+</item>
 <item>
 <title>β-PbO₂ Positive Active Mass Formed with Bismuth Oxide and Sodium Tripolyphosphate: Crystallite Refinement, Discharge Capacity, Impedance, and a Cluster-Model View of Interfacial Binding</title>
 <link>https://doi.org/10.1039/d6ta08483d</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>calorimetry</category>
 <category>carbonate electrolyte</category>
 <category>battery safety</category>
-</item>
-<item>
-<title>Nanometer‐Scale Regulation for Efficient Hydrogen Evolution‐ Suppressed Aluminum Metal Anodes</title>
-<link>https://doi.org/10.1002/smll.76862</link>
-<guid isPermaLink="false">10.1002/smll.76862</guid>
-<pubDate>Wed, 09 Dec 2026 22:03:59 GMT</pubDate>
-<description>این مرور مکانیزم‌های تخریب آند آلومینیم در باتری‌های آبی آلومینیم-یون و راهکارهای نانومقیاس برای مهار آزادسازی هیدروژن و بهبود پایداری را بررسی می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 This review uniquely consolidates nanoscale strategies—electrolyte modulation, electrode architecture, and interfacial engineering—to suppress hydrogen evolution, corrosion, and passivation in aluminum anodes for aqueous aluminum-ion batteries. Its significance lies in systematically linking degradation mechanisms to rational nanomaterial design, offering a forward-looking framework to guide high-performance anode development and accelerate practical AAIB commercialization.&lt;br&gt;🏷 aluminum-ion battery · aluminum anode · hydrogen evolution · interfacial engineering · nanoscale design</description>
-<category>aluminum-ion battery</category>
-<category>aluminum anode</category>
-<category>hydrogen evolution</category>
-<category>interfacial engineering</category>
-<category>nanoscale design</category>
 </item>
 </channel>
 </rss>
