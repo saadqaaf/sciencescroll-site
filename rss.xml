@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 06:01:45 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 07:01:10 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Building stable platinum catalysts through reticular control</title>
+<link>https://doi.org/10.1038/s44160-026-01235-w</link>
+<guid isPermaLink="false">10.1038/s44160-026-01235-w</guid>
+<pubDate>Sat, 12 Dec 2026 07:01:08 GMT</pubDate>
+<description>این مقاله با کنترل شبکه‌ای، کاتالیزورهای پایدار پلاتینی می‌سازد و پایداری آن‌ها را در برابر تخریب بهبود می‌دهد.&lt;br&gt;Nature Synthesis | 🔬 Research Article&lt;br&gt;🏷 platinum catalyst · reticular control · catalyst stability · metal-organic framework · catalyst degradation</description>
+<category>platinum catalyst</category>
+<category>reticular control</category>
+<category>catalyst stability</category>
+<category>metal-organic framework</category>
+<category>catalyst degradation</category>
+</item>
+<item>
+<title>Operando Pressure Mapping Reveals and Regulates the Spatial Propagation of Structural-Heterogeneity-Associated Degradation in Lithium-Ion Batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105729</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105729</guid>
+<pubDate>Sat, 12 Dec 2026 07:01:04 GMT</pubDate>
+<description>با نقشه‌برداری فشار operando، انتشار مکانی تخریب مرتبط با ناهمگنی ساختاری در باتری‌های لیتیوم-یونی آشکار و تنظیم می‌شود.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · operando pressure mapping · structural heterogeneity · degradation propagation · electrode degradation</description>
+<category>lithium-ion battery</category>
+<category>operando pressure mapping</category>
+<category>structural heterogeneity</category>
+<category>degradation propagation</category>
+<category>electrode degradation</category>
+</item>
 <item>
 <title>AI-assisted visible volumetric bioprinting</title>
 <link>https://doi.org/10.1016/j.mattod.2026.103601</link>
@@ -1182,30 +1206,6 @@
 <category>ferroionic junction</category>
 <category>strain engineering</category>
 <category>nanoscale junction</category>
-</item>
-<item>
-<title>HEMTs that keep their current</title>
-<link>https://doi.org/10.1038/s41928-026-01761-7</link>
-<guid isPermaLink="false">10.1038/s41928-026-01761-7</guid>
-<pubDate>Fri, 11 Dec 2026 17:02:04 GMT</pubDate>
-<description>این مقاله به موضوع حفظ جریان در ترانزیستورهای HEMT می‌پردازد و راهکارهایی برای پایداری جریان و قابلیت اطمینان این ادوات را بررسی می‌کند.&lt;br&gt;Nature Electronics | 💭 Perspective&lt;br&gt;🏷 HEMT · current stability · transistor reliability · high electron mobility · device degradation</description>
-<category>HEMT</category>
-<category>current stability</category>
-<category>transistor reliability</category>
-<category>high electron mobility</category>
-<category>device degradation</category>
-</item>
-<item>
-<title>Atomically thin channels for ferroelectric 3D NAND</title>
-<link>https://doi.org/10.1038/s41928-026-01756-4</link>
-<guid isPermaLink="false">10.1038/s41928-026-01756-4</guid>
-<pubDate>Fri, 11 Dec 2026 17:02:01 GMT</pubDate>
-<description>این مقاله به بررسی کانال‌های اتمی نازک برای حافظه‌های NAND سه‌بعدی فروالکتریک می‌پردازد و پتانسیل آن‌ها را برای مقیاس‌پذیری حافظه تحلیل می‌کند.&lt;br&gt;Nature Electronics | 💭 Perspective&lt;br&gt;🏷 ferroelectric 3D NAND · atomically thin channels · memory scaling · ferroelectric polarization · vertical NAND</description>
-<category>ferroelectric 3D NAND</category>
-<category>atomically thin channels</category>
-<category>memory scaling</category>
-<category>ferroelectric polarization</category>
-<category>vertical NAND</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 06:01:45 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 07:01:10 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Operando Pressure Mapping Reveals and Regulates the Spatial Propagation of Structural-Heterogeneity-Associated Degradation in Lithium-Ion Batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105729</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105729</guid>
+<pubDate>Sat, 12 Dec 2026 07:01:04 GMT</pubDate>
+<description>با نقشه‌برداری فشار operando، انتشار مکانی تخریب مرتبط با ناهمگنی ساختاری در باتری‌های لیتیوم-یونی آشکار و تنظیم می‌شود.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · operando pressure mapping · structural heterogeneity · degradation propagation · electrode degradation</description>
+<category>lithium-ion battery</category>
+<category>operando pressure mapping</category>
+<category>structural heterogeneity</category>
+<category>degradation propagation</category>
+<category>electrode degradation</category>
+</item>
 <item>
 <title>Zinc anode engineering for aqueous zinc-ion batteries: from coupled failure mechanisms to reversible deposition</title>
 <link>https://doi.org/10.1016/j.ccr.2026.218818</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>slip instability</category>
 <category>epitaxial energetics</category>
 <category>layered oxide</category>
-</item>
-<item>
-<title>Open and Sealed Calorimetry Reveal Interphase- and Confinement-Controlled Thermal Reactivity of TiNb2O7 Negative Electrodes with Carbonate Electrolyte</title>
-<link>https://doi.org/10.1039/d6ta08708f</link>
-<guid isPermaLink="false">10.1039/d6ta08708f</guid>
-<pubDate>Thu, 10 Dec 2026 01:01:24 GMT</pubDate>
-<description>کالری‌سنجی باز و بسته نشان می‌دهد واکنش‌پذیری گرمایی الکترود منفی TiNb2O7 با الکترولیت کربناته توسط لایه میانی و محدودشدگی کنترل می‌شود.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This study provides the first systematic thermal reactivity analysis of TiNb2O7 negative electrodes with carbonate electrolyte, using both open and sealed calorimetry to reveal interphase- and confinement-controlled degradation mechanisms. It identifies key safety differences from graphite, offering critical insights for designing safer high-rate TNO-based lithium-ion batteries.&lt;br&gt;🏷 TiNb2O7 anode · thermal reactivity · calorimetry · carbonate electrolyte · battery safety</description>
-<category>TiNb2O7 anode</category>
-<category>thermal reactivity</category>
-<category>calorimetry</category>
-<category>carbonate electrolyte</category>
-<category>battery safety</category>
 </item>
 </channel>
 </rss>
