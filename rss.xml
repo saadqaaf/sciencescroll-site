@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 01:01:50 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 02:01:21 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>3D oriented cactus-like BN@Co-C/MXene skeleton for synergistic thermal management and microwave absorption</title>
+<link>https://doi.org/10.1016/j.compositesb.2026.114467</link>
+<guid isPermaLink="false">10.1016/j.compositesb.2026.114467</guid>
+<pubDate>Sat, 12 Dec 2026 02:01:19 GMT</pubDate>
+<description>یک اسکلت سه‌بعدی کاکتوس‌مانند BN@Co-C/MXene ساخته می‌شود که به‌طور هم‌زمان مدیریت حرارتی و جذب مایکروویو را بهبود می‌دهد.&lt;br&gt;Composites Part B: Engineering | 🔬 Research Article&lt;br&gt;🏷 MXene · BN@Co-C · microwave absorption · thermal management · cactus-like skeleton</description>
+<category>MXene</category>
+<category>BN@Co-C</category>
+<category>microwave absorption</category>
+<category>thermal management</category>
+<category>cactus-like skeleton</category>
+</item>
+<item>
+<title>Embedded-boss architecture for Type V composite hydrogen storage vessels: load-transfer mechanisms and room-temperature failure response</title>
+<link>https://doi.org/10.1016/j.compositesb.2026.114457</link>
+<guid isPermaLink="false">10.1016/j.compositesb.2026.114457</guid>
+<pubDate>Sat, 12 Dec 2026 02:01:16 GMT</pubDate>
+<description>معماری باس جاسازی‌شده برای مخازن کامپوزیتی هیدروژن Type V بررسی می‌شود و سازوکارهای انتقال بار و پاسخ شکست در دمای اتاق تحلیل می‌گردد.&lt;br&gt;Composites Part B: Engineering | 🔬 Research Article&lt;br&gt;🏷 Type V vessel · hydrogen storage · embedded boss · load transfer · composite pressure vessel</description>
+<category>Type V vessel</category>
+<category>hydrogen storage</category>
+<category>embedded boss</category>
+<category>load transfer</category>
+<category>composite pressure vessel</category>
+</item>
 <item>
 <title>Zinc-ion structural batteries for multifunctional energy storage: Materials, architectures, and perspectives</title>
 <link>https://doi.org/10.1016/j.est.2026.126214</link>
@@ -1181,30 +1205,6 @@
 <category>thermal regulation</category>
 <category>electrode architecture</category>
 <category>thermal management</category>
-</item>
-<item>
-<title>Real-time prediction and reconstruction of battery temperature: A digital twin driven by reduced-order modeling and residual attention</title>
-<link>https://doi.org/10.1016/j.est.2026.126142</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126142</guid>
-<pubDate>Fri, 11 Dec 2026 15:02:17 GMT</pubDate>
-<description>این مقاله یک دوقلوی دیجیتال مبتنی بر مدل‌سازی مرتبه‌کاهیده و توجه باقی‌مانده برای پیش‌بینی و بازسازی بلادرنگ دمای باتری ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 battery thermal management · digital twin · reduced-order modeling · residual attention · temperature prediction</description>
-<category>battery thermal management</category>
-<category>digital twin</category>
-<category>reduced-order modeling</category>
-<category>residual attention</category>
-<category>temperature prediction</category>
-</item>
-<item>
-<title>Coupled state-of-charge and loading-rate effects on mechanical failure of lithium-ion pouch cells</title>
-<link>https://doi.org/10.1016/j.est.2026.126300</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126300</guid>
-<pubDate>Fri, 11 Dec 2026 15:02:12 GMT</pubDate>
-<description>این مقاله اثرات کوپل‌شده وضعیت شارژ و نرخ بارگذاری بر شکست مکانیکی سلول‌های کیسه‌ای لیتیوم-یون را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 pouch cell · mechanical failure · state of charge · loading rate · lithium-ion battery</description>
-<category>pouch cell</category>
-<category>mechanical failure</category>
-<category>state of charge</category>
-<category>loading rate</category>
-<category>lithium-ion battery</category>
 </item>
 </channel>
 </rss>
