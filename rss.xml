@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 07:01:10 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 08:01:13 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Density functional theory for electrosorption at electrified interfaces: Material mechanisms and interfacial modeling</title>
+<link>https://doi.org/10.1016/j.cis.2026.104126</link>
+<guid isPermaLink="false">10.1016/j.cis.2026.104126</guid>
+<pubDate>Sat, 12 Dec 2026 08:01:11 GMT</pubDate>
+<description>این مقاله مروری، مبانی و کاربردهای نظریه تابعی چگالی را برای مدل‌سازی الکتروجذب در فصل مشترک‌های باردار و سازوکارهای مواد بررسی می‌کند.&lt;br&gt;Advances in Colloid and Interface Science | ⭐ Review&lt;br&gt;🏷 electrosorption · electrified interfaces · DFT · interfacial modeling · double layer</description>
+<category>electrosorption</category>
+<category>electrified interfaces</category>
+<category>DFT</category>
+<category>interfacial modeling</category>
+<category>double layer</category>
+</item>
 <item>
 <title>Building stable platinum catalysts through reticular control</title>
 <link>https://doi.org/10.1038/s44160-026-01235-w</link>
@@ -1194,18 +1206,6 @@
 <category>antibiofilm</category>
 <category>chemical modification</category>
 <category>stimuli-responsive</category>
-</item>
-<item>
-<title>Memristors based on strained CuInP2S6 ferroionic nanoscale junctions</title>
-<link>https://doi.org/10.1038/s41928-026-01745-7</link>
-<guid isPermaLink="false">10.1038/s41928-026-01745-7</guid>
-<pubDate>Fri, 11 Dec 2026 17:02:07 GMT</pubDate>
-<description>این مقاله ممریستورهای مبتنی بر اتصالات نانومقیاس فرویونی CuInP2S6 تحت کرنش را ارائه می‌دهد و رفتار مقاومتی آن‌ها را بررسی می‌کند.&lt;br&gt;Nature Electronics | 🔬 Research Article&lt;br&gt;🏷 CuInP2S6 · memristor · ferroionic junction · strain engineering · nanoscale junction</description>
-<category>CuInP2S6</category>
-<category>memristor</category>
-<category>ferroionic junction</category>
-<category>strain engineering</category>
-<category>nanoscale junction</category>
 </item>
 </channel>
 </rss>
