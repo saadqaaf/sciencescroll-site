@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 02:01:21 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 03:02:05 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>β-PbO₂ Positive Active Mass Formed with Bismuth Oxide and Sodium Tripolyphosphate: Crystallite Refinement, Discharge Capacity, Impedance, and a Cluster-Model View of Interfacial Binding</title>
+<link>https://doi.org/10.1039/d6ta08483d</link>
+<guid isPermaLink="false">10.1039/d6ta08483d</guid>
+<pubDate>Sat, 12 Dec 2026 03:01:57 GMT</pubDate>
+<description>این مقاله با هم‌دوبینگ الکترولیتی اکسید بیسموت و تری‌پلی‌فسفات سدیم، ریزساختار و ظرفیت دشارژ جرم فعال مثبت β-PbO2 باتری سرب-اسید را بهبود می‌دهد و اتصال بین‌سطحی را مدل‌سازی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-doping β-PbO₂ with bismuth oxide and sodium tripolyphosphate, a synergistic electrolyte strategy that refines crystallites and enhances interfacial binding. Its significance is linking gel–crystal constitution to improved discharge capacity, impedance, and cycle life, offering a cluster-model view of interfacial binding for rational design of lead–acid battery positive plates.&lt;br&gt;🏷 lead-acid battery · beta-PbO2 · bismuth oxide · sodium tripolyphosphate · impedance</description>
+<category>lead-acid battery</category>
+<category>beta-PbO2</category>
+<category>bismuth oxide</category>
+<category>sodium tripolyphosphate</category>
+<category>impedance</category>
+</item>
+<item>
+<title>Beyond barrier variance: topology and structural priors shape filamentary spanning in solid electrolytes</title>
+<link>https://doi.org/10.1039/d6ta08951h</link>
+<guid isPermaLink="false">10.1039/d6ta08951h</guid>
+<pubDate>Sat, 12 Dec 2026 03:01:49 GMT</pubDate>
+<description>این مقاله نشان می‌دهد که علاوه بر ارتفاع سد انرژی، توپولوژی و ساختار پیشین الکترولیت جامد شکل‌گیری رشته‌های دندریتی و اتصال کوتاه را تعیین می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in moving beyond scalar barrier-width metrics to show that topology and structural priors govern filamentary spanning in solid electrolytes. Significance: this reframes candidate ranking for dendrite resistance around connectivity and structure rather than migration-barrier variance alone, offering better-informed design criteria for safer solid electrolytes.&lt;br&gt;🏷 solid electrolyte · dendrite · migration barrier · topology · filamentary short circuit</description>
+<category>solid electrolyte</category>
+<category>dendrite</category>
+<category>migration barrier</category>
+<category>topology</category>
+<category>filamentary short circuit</category>
+</item>
 <item>
 <title>Zinc-ion structural batteries for multifunctional energy storage: Materials, architectures, and perspectives</title>
 <link>https://doi.org/10.1016/j.est.2026.126214</link>
@@ -1183,30 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>hydrogen evolution</category>
 <category>interfacial engineering</category>
 <category>nanoscale design</category>
-</item>
-<item>
-<title>Large‐Area Photo‐Rechargeable Zinc‐Ion Panel Cells Based on V 6 O 13 /NiO x Heterojunctions</title>
-<link>https://doi.org/10.1002/smll.76978</link>
-<guid isPermaLink="false">10.1002/smll.76978</guid>
-<pubDate>Wed, 09 Dec 2026 22:03:54 GMT</pubDate>
-<description>باتری روی-یونی نورقابل‌شارژ با فتوکاتد هتروجانکشن V6O13/NiOx و معماری پنل بزرگ، شارژ نوری و پایداری ۲۱۳۸ چرخه را نشان داد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a V6O13/NiOx heterojunction photocathode that enhances interfacial charge transfer and stability, combined with a transparent ITO-glass panel-cell architecture replacing metallic casings to enlarge light-active area (up to 5×5 cm² vs ~0.2 cm²). This boosts light input and photo-charging performance, enabling stable cycling (2138 cycles, 90% retention) and scalable, practical photo-rechargeable zinc-ion storage.&lt;br&gt;🏷 photo-rechargeable zinc-ion battery · V6O13/NiOx heterojunction · panel cell · photocathode · solar energy storage</description>
-<category>photo-rechargeable zinc-ion battery</category>
-<category>V6O13/NiOx heterojunction</category>
-<category>panel cell</category>
-<category>photocathode</category>
-<category>solar energy storage</category>
-</item>
-<item>
-<title>Hydrogen-bond configurational entropy modulation enables kinetic–thermodynamic synergy for low-temperature aqueous K-ion batteries</title>
-<link>https://doi.org/10.1126/sciadv.aej0320</link>
-<guid isPermaLink="false">10.1126/sciadv.aej0320</guid>
-<pubDate>Wed, 09 Dec 2026 22:03:07 GMT</pubDate>
-<description>تنظیم آنتروپی پیکربندی پیوند هیدروژنی در الکترولیت آبی، باتری یون پتاسیم را با عمر چرخه طولانی در دمای ۲۰- و ۴۰- درجه سانتی‌گراد ممکن می‌کند.&lt;br&gt;Science Advances | 🔬 Research Article&lt;br&gt;💡 The novelty lies in modulating hydrogen-bond configurational entropy to fragment water&amp;#x27;s continuous H-bond network into discrete microdomains, enabling kinetic suppression of hydrogen evolution and thermodynamic prevention of freezing. This kinetic–thermodynamic synergy yields exceptional low-temperature performance: 3000 cycles at −20°C, 1800 at −40°C, and stable pouch-cell operation at −40°C, offering a mechanism-driven paradigm for extreme low-temperature aqueous K-ion batteries.&lt;br&gt;🏷 aqueous K-ion battery · hydrogen-bond entropy · low temperature · hydrogen evolution · electrolyte design</description>
-<category>aqueous K-ion battery</category>
-<category>hydrogen-bond entropy</category>
-<category>low temperature</category>
-<category>hydrogen evolution</category>
-<category>electrolyte design</category>
 </item>
 </channel>
 </rss>
