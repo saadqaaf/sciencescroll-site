@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 23:02:38 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:01:13 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An integrated graphene-carbon nanofiber framework with a robust Si–O–C interface for high-loading freestanding silicon anodes</title>
+<link>https://doi.org/10.1016/j.jmst.2026.11.076</link>
+<guid isPermaLink="false">10.1016/j.jmst.2026.11.076</guid>
+<pubDate>Sat, 12 Dec 2026 00:01:11 GMT</pubDate>
+<description>یک چارچوب یکپارچه گرافن-نانوالیاف کربنی با رابط Si–O–C پایدار برای آندهای سیلیکونی خودایستا با بارگذاری بالا ارائه می‌شود.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 silicon anode · freestanding electrode · graphene nanofiber · Si-O-C interface · high-loading anode</description>
+<category>silicon anode</category>
+<category>freestanding electrode</category>
+<category>graphene nanofiber</category>
+<category>Si-O-C interface</category>
+<category>high-loading anode</category>
+</item>
 <item>
 <title>Understanding the Electrochemical Impedance of Solid Electrolyte Interphase: From Physical Models to Experiments</title>
 <link>https://doi.org/10.1021/accountsmr.6c00176</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>quasi-solid electrolyte</category>
 <category>anti-freezing</category>
 <category>hydrogen bond</category>
-</item>
-<item>
-<title>Plasmon–Enhanced Photoactive Cathode With Light–Driven Bulk–Phase Sulfur Anchoring for High–Performance Photoassisted Lithium–Sulfur Batteries</title>
-<link>https://doi.org/10.1002/adfm.80138</link>
-<guid isPermaLink="false">10.1002/adfm.80138</guid>
-<pubDate>Wed, 09 Dec 2026 20:04:00 GMT</pubDate>
-<description>کاتد نوری پلاسمونی Au/TiO2 با جداسازی بار تقویت‌شده، تبدیل پلی‌سولفید و جای‌گیری حجمی گوگرد را در باتری لیتیوم-سولفور نوری بهبود می‌بخشد و افت ظرفیت را کاهش می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a plasmon-enhanced Au/TiO₂ nanotube cathode enabling light-driven bulk-phase sulfur anchoring, with DFT revealing Ti³⁺ site formation and trap-state depopulation. Significance: this overcomes charge recombination and kinetic limits of Li–S chemistry, achieving ultralow decay (0.035%/cycle over 300 cycles) and high performance at 6 mg cm⁻² loading, advancing photo-responsive energy storage.&lt;br&gt;🏷 lithium-sulfur battery · plasmonic Au · TiO2 nanotube · photoassisted cathode · polysulfide conversion</description>
-<category>lithium-sulfur battery</category>
-<category>plasmonic Au</category>
-<category>TiO2 nanotube</category>
-<category>photoassisted cathode</category>
-<category>polysulfide conversion</category>
 </item>
 </channel>
 </rss>

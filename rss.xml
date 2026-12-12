@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 23:02:38 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:01:13 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An integrated graphene-carbon nanofiber framework with a robust Si–O–C interface for high-loading freestanding silicon anodes</title>
+<link>https://doi.org/10.1016/j.jmst.2026.11.076</link>
+<guid isPermaLink="false">10.1016/j.jmst.2026.11.076</guid>
+<pubDate>Sat, 12 Dec 2026 00:01:11 GMT</pubDate>
+<description>یک چارچوب یکپارچه گرافن-نانوالیاف کربنی با رابط Si–O–C پایدار برای آندهای سیلیکونی خودایستا با بارگذاری بالا ارائه می‌شود.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 silicon anode · freestanding electrode · graphene nanofiber · Si-O-C interface · high-loading anode</description>
+<category>silicon anode</category>
+<category>freestanding electrode</category>
+<category>graphene nanofiber</category>
+<category>Si-O-C interface</category>
+<category>high-loading anode</category>
+</item>
 <item>
 <title>Understanding the Electrochemical Impedance of Solid Electrolyte Interphase: From Physical Models to Experiments</title>
 <link>https://doi.org/10.1021/accountsmr.6c00176</link>
@@ -1193,18 +1205,6 @@
 <category>market bidding</category>
 <category>distributionally robust optimization</category>
 <category>Wasserstein metric</category>
-</item>
-<item>
-<title>From diagnostic measurements to onboard estimation: A deployment-oriented review of Lithium-ion battery state-of-health estimation</title>
-<link>https://doi.org/10.1016/j.est.2026.126153</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126153</guid>
-<pubDate>Fri, 11 Dec 2026 15:01:36 GMT</pubDate>
-<description>این مقاله مروری، روش‌های تخمین وضعیت سلامت باتری لیتیوم-یون را از اندازه‌گیری‌های تشخیصی تا پیاده‌سازی آنبورد در سیستم مدیریت باتری بررسی و دسته‌بندی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 state-of-health estimation · lithium-ion battery · onboard diagnostics · battery management system · deployment review</description>
-<category>state-of-health estimation</category>
-<category>lithium-ion battery</category>
-<category>onboard diagnostics</category>
-<category>battery management system</category>
-<category>deployment review</category>
 </item>
 </channel>
 </rss>
