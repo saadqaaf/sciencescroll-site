@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 15:01:26 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 16:01:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Crystal‐Facet‐Induced Spin Rearrangement Facilitating Bidirectional Catalysis of Polysulfides in Lithium‐Sulfur Batteries</title>
+<link>https://doi.org/10.1002/aenm.71950</link>
+<guid isPermaLink="false">10.1002/aenm.71950</guid>
+<pubDate>Sat, 12 Dec 2026 16:01:05 GMT</pubDate>
+<description>جفت وجه کریستالی Fe3O4/Co3O4 در جداکنندهٔ کاربردی، با بازآرایی اسپین و میدان الکتریکی داخلی، تبدیل دوسویه LiPS را در باتری Li-S تسریع و شاتل اثر را مهار می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using Fe3O4(400)/Co3O4(400) facet pairing to induce spin rearrangement, creating spin-matched Fe-Co dual active centers via a built-in electric field. This lowers conversion barriers and enables bidirectional polysulfide catalysis. Significance: achieves 753 mAh g−1 at 5C, 0.023% decay per cycle over 1000 cycles, and 4.9 mAh cm−2 under lean electrolyte, offering guidance for advanced separator design.&lt;br&gt;🏷 lithium-sulfur battery · spinel heterojunction · spin rearrangement · polysulfide catalysis · functional separator</description>
+<category>lithium-sulfur battery</category>
+<category>spinel heterojunction</category>
+<category>spin rearrangement</category>
+<category>polysulfide catalysis</category>
+<category>functional separator</category>
+</item>
 <item>
 <title>Liquid crystalline materials: Status and challenges</title>
 <link>https://doi.org/10.1016/j.physrep.2026.11.004</link>
@@ -1205,18 +1217,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 carbon rings · C8 · C12
 <category>cascade catalysis</category>
 <category>diabetic wound repair</category>
 <category>structure-degradation relationship</category>
-</item>
-<item>
-<title>GSDMD-dependent metabolite release from macrophages drives renal tubular repair after transplantation</title>
-<link>https://doi.org/10.1016/j.nantod.2026.103262</link>
-<guid isPermaLink="false">10.1016/j.nantod.2026.103262</guid>
-<pubDate>Sat, 12 Dec 2026 01:01:20 GMT</pubDate>
-<description>این مقاله نشان می‌دهد آزادسازی متابولیت‌های وابسته به GSDMD از ماکروفاژها پس از پیوند، ترمیم سلول‌های لوله‌ای کلیه را هدایت می‌کند.&lt;br&gt;Nano Today | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 GSDMD · macrophage metabolites · kidney transplantation · renal tubular repair · pyroptosis</description>
-<category>GSDMD</category>
-<category>macrophage metabolites</category>
-<category>kidney transplantation</category>
-<category>renal tubular repair</category>
-<category>pyroptosis</category>
 </item>
 </channel>
 </rss>

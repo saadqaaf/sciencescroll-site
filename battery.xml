@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 15:01:26 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 16:01:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Crystal‐Facet‐Induced Spin Rearrangement Facilitating Bidirectional Catalysis of Polysulfides in Lithium‐Sulfur Batteries</title>
+<link>https://doi.org/10.1002/aenm.71950</link>
+<guid isPermaLink="false">10.1002/aenm.71950</guid>
+<pubDate>Sat, 12 Dec 2026 16:01:05 GMT</pubDate>
+<description>جفت وجه کریستالی Fe3O4/Co3O4 در جداکنندهٔ کاربردی، با بازآرایی اسپین و میدان الکتریکی داخلی، تبدیل دوسویه LiPS را در باتری Li-S تسریع و شاتل اثر را مهار می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using Fe3O4(400)/Co3O4(400) facet pairing to induce spin rearrangement, creating spin-matched Fe-Co dual active centers via a built-in electric field. This lowers conversion barriers and enables bidirectional polysulfide catalysis. Significance: achieves 753 mAh g−1 at 5C, 0.023% decay per cycle over 1000 cycles, and 4.9 mAh cm−2 under lean electrolyte, offering guidance for advanced separator design.&lt;br&gt;🏷 lithium-sulfur battery · spinel heterojunction · spin rearrangement · polysulfide catalysis · functional separator</description>
+<category>lithium-sulfur battery</category>
+<category>spinel heterojunction</category>
+<category>spin rearrangement</category>
+<category>polysulfide catalysis</category>
+<category>functional separator</category>
+</item>
 <item>
 <title>Electromagnetic-Field-Assisted Solidification of Pb-Ag-Al Anodes with Improved Corrosion Resistance and Reduced Oxygen Evolution Overpotential</title>
 <link>https://doi.org/10.1039/d6ta08869d</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>closed pores</category>
 <category>carbon layer stacking</category>
 <category>precursor reconstruction</category>
-</item>
-<item>
-<title>Revealing dual energy storage mechanism and synergistic interlayer strain counterbalance of composite cathode in highly reversible iodine batteries</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.066</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.066</guid>
-<pubDate>Thu, 10 Dec 2026 07:03:10 GMT</pubDate>
-<description>مکانیزم ذخیره‌سازی انرژی دوگانه و تعادل کرنش بین‌لایه‌ای هم‌افزا در کاتد کامپوزیت، باتری‌های ید با برگشت‌پذیری بالا را ممکن می‌سازد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 iodine battery · dual energy storage · interlayer strain · composite cathode · reversibility</description>
-<category>iodine battery</category>
-<category>dual energy storage</category>
-<category>interlayer strain</category>
-<category>composite cathode</category>
-<category>reversibility</category>
 </item>
 </channel>
 </rss>
