@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 12:00:57 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 13:01:36 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Electromagnetic-Field-Assisted Solidification of Pb-Ag-Al Anodes with Improved Corrosion Resistance and Reduced Oxygen Evolution Overpotential</title>
+<link>https://doi.org/10.1039/d6ta08869d</link>
+<guid isPermaLink="false">10.1039/d6ta08869d</guid>
+<pubDate>Sat, 12 Dec 2026 13:01:32 GMT</pubDate>
+<description>انجماد آندهای Pb-Ag-Al تحت میدان الکترومغناطیسی مقاومت به خوردگی را افزایش و اضافه‌ولتاژ آزادسازی اکسیژن را در الکترووینینگ کاهش می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using electromagnetic-field-assisted solidification to tailor Pb-Ag-Al anode microstructure, enhancing corrosion resistance and lowering oxygen evolution overpotential. This improves service life and energy efficiency in nonferrous electrowinning and lead-acid battery grids, offering a practical processing route for high-performance lead alloys.&lt;br&gt;🏷 Pb-Ag-Al anode · electromagnetic field · corrosion resistance · oxygen evolution overpotential · electrowinning</description>
+<category>Pb-Ag-Al anode</category>
+<category>electromagnetic field</category>
+<category>corrosion resistance</category>
+<category>oxygen evolution overpotential</category>
+<category>electrowinning</category>
+</item>
+<item>
+<title>Nanoimprinted Sulfonated Polybenzimidazole Membranes with Well-Ordered Ion Nanochannels for Ultrastable Vanadium Redox Flow Batteries</title>
+<link>https://doi.org/10.1039/d6ta08179g</link>
+<guid isPermaLink="false">10.1039/d6ta08179g</guid>
+<pubDate>Sat, 12 Dec 2026 13:01:28 GMT</pubDate>
+<description>غشاهای نانوشابلون‌خورده‌ی پلی‌بنزیمیدازول سولفونه با کانال‌های یونی منظم برای دستیابی به باتری‌های جریان ردوکس وانادیوم فوق‌پایدار با گزینش‌پذیری یونی بالا ساخته شدند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 Nanoimprinting creates well-ordered ion nanochannels in sulfonated PBI membranes, overcoming the trade-off between conductivity and selectivity that limits dense PBI membranes. This architecture enables high ion selectivity and ultrastable VRFB performance, offering a scalable, nonfluorinated membrane design strategy for durable energy storage.&lt;br&gt;🏷 vanadium redox flow battery · polybenzimidazole membrane · nanoimprinting · ion nanochannels · ion selectivity</description>
+<category>vanadium redox flow battery</category>
+<category>polybenzimidazole membrane</category>
+<category>nanoimprinting</category>
+<category>ion nanochannels</category>
+<category>ion selectivity</category>
+</item>
 <item>
 <title>Membrane-integrated nanoliposomes boost the potency of whole tumor cell vaccines</title>
 <link>https://doi.org/10.1016/j.nantod.2026.103260</link>
@@ -1193,30 +1217,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 carbon rings · C8 · C12
 <category>graphene nanofiber</category>
 <category>Si-O-C interface</category>
 <category>high-loading anode</category>
-</item>
-<item>
-<title>Understanding the Electrochemical Impedance of Solid Electrolyte Interphase: From Physical Models to Experiments</title>
-<link>https://doi.org/10.1021/accountsmr.6c00176</link>
-<guid isPermaLink="false">10.1021/accountsmr.6c00176</guid>
-<pubDate>Fri, 11 Dec 2026 23:02:36 GMT</pubDate>
-<description>این مرور، مدل‌های فیزیکی و تفسیر طیف‌های EIS مربوط به SEI در باتری‌های لیتیوم-یونی را بررسی می‌کند و بر جداسازی پاسخ SEI از طیف کلی تأکید دارد.&lt;br&gt;Accounts of Materials Research | ⭐ Review&lt;br&gt;💡 This Conspectus advances SEI impedance interpretation by prioritizing physics-based models over empirical circuit fitting, offering criteria to reliably assign SEI responses, and linking EIS signatures to transport mechanisms and SEI evolution. Its significance lies in unifying models with experiments and posing open questions—capacitance potential dependence, nanopore effects, compositional reconstruction—to guide future mechanistic EIS research.&lt;br&gt;🏷 solid electrolyte interphase · electrochemical impedance spectroscopy · physical models · Nyquist plot · lithium-ion batteries</description>
-<category>solid electrolyte interphase</category>
-<category>electrochemical impedance spectroscopy</category>
-<category>physical models</category>
-<category>Nyquist plot</category>
-<category>lithium-ion batteries</category>
-</item>
-<item>
-<title>Observation-specific uncertainty modelling for latent-variable regression in high-dimensional analytical data</title>
-<link>https://doi.org/10.1038/s41467-026-79245-7</link>
-<guid isPermaLink="false">10.1038/s41467-026-79245-7</guid>
-<pubDate>Fri, 11 Dec 2026 23:02:30 GMT</pubDate>
-<description>چارچوبی مبتنی بر فرآیند گاوسی برای تخمین عدم‌قطعیت وابسته به مشاهده در رگرسیون متغیر پنهان ارائه می‌شود که سوگیری را تصحیح کرده و تشخیص آنالیت را در داده‌های رامان و حلالیت آبی بهبود می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 uncertainty quantification · latent-variable regression · Gaussian processes · Raman spectroscopy · solubility prediction</description>
-<category>uncertainty quantification</category>
-<category>latent-variable regression</category>
-<category>Gaussian processes</category>
-<category>Raman spectroscopy</category>
-<category>solubility prediction</category>
 </item>
 </channel>
 </rss>
