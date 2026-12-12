@@ -5,8 +5,33 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 08:01:13 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 09:02:50 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dual-Descriptor Solvent Screening Enables Rapid Presodiation of Hard Carbon Anodes</title>
+<link>https://doi.org/10.1021/jacs.6c20913</link>
+<guid isPermaLink="false">10.1021/jacs.6c20913</guid>
+<pubDate>Sat, 12 Dec 2026 09:02:32 GMT</pubDate>
+<description>یک استراتژی دو‌توصیفگری برای انتخاب حلال، پیش‌سدیم‌گذاری آند هارد کربن را در ۱۰ دقیقه ممکن کرده و با کاتد NFPP بازده کولمبی اولیه ۹۷٫۵٪ در باتری یون‌سدیم به دست می‌آید.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dual-descriptor strategy (Na+ dissolution-transport ΦDT and electrostatic potential uniformity UESP) to screen presodiation solvents, identifying DME for efficient soft-contact presodiation within 10 minutes. This eliminates long-duration limitations, enabling 97.5% ICE in coin cells and 91.2% ICE with 900-cycle stability in pouch cells, providing design guidelines for scalable presodiation technology.&lt;br&gt;🏷 hard carbon anode · presodiation · sodium-ion battery · solvent screening · initial Coulombic efficiency</description>
+<category>hard carbon anode</category>
+<category>presodiation</category>
+<category>sodium-ion battery</category>
+<category>solvent screening</category>
+<category>initial Coulombic efficiency</category>
+</item>
+<item>
+<title>Confined homogenization strategy unlocks exceptional energy storage in lead-free multilayer capacitors</title>
+<link>https://doi.org/10.1038/s41467-026-80776-2</link>
+<guid isPermaLink="false">10.1038/s41467-026-80776-2</guid>
+<pubDate>Sat, 12 Dec 2026 09:01:56 GMT</pubDate>
+<description>یک راهبرد همگن‌سازی محدودشده ذخیره‌سازی انرژی استثنایی را در خازن‌های چندلایه بدون سرب ممکن ساخت.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a confined homogenization strategy using multi-ion cooperative occupation to replace heterogeneous phase boundaries, simultaneously enhancing breakdown strength and inducing relaxor behavior. This yields exceptional energy density (20.38 J cm⁻³) and efficiency (84.74%), offering a new route for miniaturized lead-free dielectrics in next-generation high-power-density electronics.&lt;br&gt;🏷 lead-free capacitors · multilayer capacitors · energy storage · homogenization strategy · dielectric</description>
+<category>lead-free capacitors</category>
+<category>multilayer capacitors</category>
+<category>energy storage</category>
+<category>homogenization strategy</category>
+<category>dielectric</category>
+</item>
 <item>
 <title>Operando Pressure Mapping Reveals and Regulates the Spatial Propagation of Structural-Heterogeneity-Associated Degradation in Lithium-Ion Batteries</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105729</link>
@@ -1183,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>multiphase</category>
 <category>population dynamics</category>
 <category>phase transformation</category>
-</item>
-<item>
-<title>Critical Entanglement Density as a Universal Geometric Criterion for Self‐Supporting Carbon Nanotube–Sulfur Cathodes for High‐Energy‐Density Li–S Batteries</title>
-<link>https://doi.org/10.1002/adma.76041</link>
-<guid isPermaLink="false">10.1002/adma.76041</guid>
-<pubDate>Thu, 10 Dec 2026 03:02:08 GMT</pubDate>
-<description>با تعریف چگالی درهم‌تنیدگی بحرانی وابسته به نسبت ابعاد CNT، کاتدهای گوگردی خودایستا و بدون بایندر ساخته شد که در پیل Li-S به ۴۳۲ Wh/kg دست یافت.&lt;br&gt;Advanced Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is a quantitative, geometry-based criterion—critical entanglement density set by CNT aspect ratio (&amp;gt;≈400)—predicting when CNT–sulfur networks become freestanding. Its significance: a universal design rule enabling binder-free, 90 wt% sulfur cathodes with 94.4% utilization and a 432 Wh kg⁻¹ pouch cell, generalizable to cheap thin-walled CNTs.&lt;br&gt;🏷 Li-S battery · carbon nanotube · entanglement density · freestanding cathode · pouch cell</description>
-<category>Li-S battery</category>
-<category>carbon nanotube</category>
-<category>entanglement density</category>
-<category>freestanding cathode</category>
-<category>pouch cell</category>
-</item>
-<item>
-<title>Epitaxial oxygen-defect energetics prevents slip instability in layered Ni-rich cathodes</title>
-<link>https://doi.org/10.1016/j.esci.2026.100690</link>
-<guid isPermaLink="false">10.1016/j.esci.2026.100690</guid>
-<pubDate>Thu, 10 Dec 2026 02:01:19 GMT</pubDate>
-<description>انرژی‌شناسی اپیتاکسیال نقص اکسیژن از ناپایداری لغزشی در کاتدهای لایه‌ای غنی از نیکل جلوگیری می‌کند.&lt;br&gt;eScience | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Ni-rich cathode · oxygen defect · slip instability · epitaxial energetics · layered oxide</description>
-<category>Ni-rich cathode</category>
-<category>oxygen defect</category>
-<category>slip instability</category>
-<category>epitaxial energetics</category>
-<category>layered oxide</category>
 </item>
 </channel>
 </rss>
