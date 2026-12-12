@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 03:02:05 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 04:02:01 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Understanding the Stability of Cathode Materials in Advanced Proton Exchange Membrane Fuel Cells: From Principle to Application</title>
+<link>https://doi.org/10.1007/s41918-026-00301-3</link>
+<guid isPermaLink="false">10.1007/s41918-026-00301-3</guid>
+<pubDate>Sat, 12 Dec 2026 04:01:59 GMT</pubDate>
+<description>این مقاله مروری سازوکارهای ناپایداری کاتد در پیل‌های سوختی PEM پیشرفته را از اصول بنیادی تا کاربرد بررسی می‌کند.&lt;br&gt;Electrochemical Energy Reviews | ⭐ Review&lt;br&gt;🏷 PEM fuel cells · cathode stability · catalyst degradation · durability · degradation mechanisms</description>
+<category>PEM fuel cells</category>
+<category>cathode stability</category>
+<category>catalyst degradation</category>
+<category>durability</category>
+<category>degradation mechanisms</category>
+</item>
+<item>
+<title>From atomic layers to manufacturable functions: process–interface–property survival in two-dimensional materials for scalable electronics</title>
+<link>https://doi.org/10.1016/j.pmatsci.2026.101926</link>
+<guid isPermaLink="false">10.1016/j.pmatsci.2026.101926</guid>
+<pubDate>Sat, 12 Dec 2026 04:01:55 GMT</pubDate>
+<description>این مقاله مروری نشان می‌دهد چگونه فرآیند ساخت، رابط‌ها و خواص مواد دوبعدی در مقیاس‌پذیری الکترونیک حفظ می‌شود.&lt;br&gt;Progress in Materials Science | ⭐ Review&lt;br&gt;🏷 two-dimensional materials · scalable electronics · process-interface-property · thin-film transistors · interface engineering</description>
+<category>two-dimensional materials</category>
+<category>scalable electronics</category>
+<category>process-interface-property</category>
+<category>thin-film transistors</category>
+<category>interface engineering</category>
+</item>
 <item>
 <title>β-PbO₂ Positive Active Mass Formed with Bismuth Oxide and Sodium Tripolyphosphate: Crystallite Refinement, Discharge Capacity, Impedance, and a Cluster-Model View of Interfacial Binding</title>
 <link>https://doi.org/10.1039/d6ta08483d</link>
@@ -1181,30 +1205,6 @@
 <category>Pd doping</category>
 <category>oxygen buffering</category>
 <category>PEMWE</category>
-</item>
-<item>
-<title>Realizing All-Momentum Spin Splitting with a Switchable Spin Orientation in Conventional Antiferromagnets via Alternating Interfacial Potentials</title>
-<link>https://doi.org/10.1021/acs.nanolett.6c05107</link>
-<guid isPermaLink="false">10.1021/acs.nanolett.6c05107</guid>
-<pubDate>Fri, 11 Dec 2026 16:01:28 GMT</pubDate>
-<description>این مقاله نشان می‌دهد که پتانسیل بین‌سطحی متناوب ناشی از زیرلایه می‌تواند در آنتی‌فرومغناطیس MnPTe3 شکافتگی اسپینی در تمام فضای تکانه با جهت‌گیری قابل‌سوئیچ ایجاد کند.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;🏷 antiferromagnet · spin splitting · interfacial potential · MnPTe3 · spintronics</description>
-<category>antiferromagnet</category>
-<category>spin splitting</category>
-<category>interfacial potential</category>
-<category>MnPTe3</category>
-<category>spintronics</category>
-</item>
-<item>
-<title>Three-Dimensional Electron Diffraction Analysis of Nanoscale Lunar Regolith from the Chang’e-5 and Chang’e-6 Missions</title>
-<link>https://doi.org/10.1021/acs.nanolett.6c03439</link>
-<guid isPermaLink="false">10.1021/acs.nanolett.6c03439</guid>
-<pubDate>Fri, 11 Dec 2026 16:01:24 GMT</pubDate>
-<description>این مقاله با پراش الکترونی سه‌بعدی، کانی‌شناسی ذرات زیرمیکرونی و نانومقیاس خاک ماه مأموریت‌های Chang&amp;#x27;e-5 و Chang&amp;#x27;e-6 را شناسایی و تنوع کانی‌های آن‌ها را بررسی می‌کند.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;🏷 lunar regolith · 3D electron diffraction · Chang&amp;#x27;e-5 · nanoscale minerals · crystallography</description>
-<category>lunar regolith</category>
-<category>3D electron diffraction</category>
-<category>Chang&#x27;e-5</category>
-<category>nanoscale minerals</category>
-<category>crystallography</category>
 </item>
 </channel>
 </rss>
