@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 09:02:50 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 10:04:29 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Learning nonlinear heterogeneity in physical Kolmogorov-Arnold networks</title>
+<link>https://doi.org/10.1126/sciadv.aej4830</link>
+<guid isPermaLink="false">10.1126/sciadv.aej4830</guid>
+<pubDate>Sat, 12 Dec 2026 10:03:00 GMT</pubDate>
+<description>شبکه‌های فیزیکی Kolmogorov-Arnold با آموزش غیرخطی‌بودن سیناپسی در دستگاه‌های silicon-on-insulator ساخته شدند و با پارامترهای بسیار کمتر، دینامیک باتری Li-ion را بهتر پیش‌بینی کردند.&lt;br&gt;Science Advances | 🔬 Research Article&lt;br&gt;💡 The novelty lies in training synaptic nonlinearity itself (Kolmogorov-Arnold networks) rather than fixed linear weights, realized via silicon-on-insulator &amp;quot;synaptic nonlinear elements&amp;quot; operating at room temperature, microampere currents, 2 MHz, ~750 fJ per operation. Significance: physical KANs outperform equivalently parameterized MLPs with up to two orders of magnitude fewer parameters, establishing learned physical nonlinearity as an efficient hardware-native computing primitive.&lt;br&gt;🏷 Kolmogorov-Arnold network · physical neural network · silicon-on-insulator · synaptic nonlinearity · lithium-ion battery</description>
+<category>Kolmogorov-Arnold network</category>
+<category>physical neural network</category>
+<category>silicon-on-insulator</category>
+<category>synaptic nonlinearity</category>
+<category>lithium-ion battery</category>
+</item>
+<item>
+<title>Converting coherence into work with a cyclic quantum engine</title>
+<link>https://doi.org/10.1126/sciadv.aef9880</link>
+<guid isPermaLink="false">10.1126/sciadv.aef9880</guid>
+<pubDate>Sat, 12 Dec 2026 10:02:34 GMT</pubDate>
+<description>یک موتور کوانتومی جامد با اسپین الماس، همدوسی کوانتومی را در یک باتری اسپینی ذخیره و تا حدود ۲۰۰٪ کار بیشتری نسبت به موتور کلاسیک تولید می‌کند.&lt;br&gt;Science Advances | 🔬 Research Article&lt;br&gt;💡 The novelty is the experimental realization of a cyclic quantum engine using a single solid-state spin in diamond that converts quantum coherence into work, storing energy in a spin quantum battery. Its significance lies in demonstrating quantum-enhanced performance—nearly 200% more work than a classical engine—and establishing criteria for coherence-to-work conversion, advancing coherent solid-state nanomachines.&lt;br&gt;🏷 quantum engine · quantum coherence · spin quantum battery · NV center · quantum thermodynamics</description>
+<category>quantum engine</category>
+<category>quantum coherence</category>
+<category>spin quantum battery</category>
+<category>NV center</category>
+<category>quantum thermodynamics</category>
+</item>
 <item>
 <title>Dual-Descriptor Solvent Screening Enables Rapid Presodiation of Hard Carbon Anodes</title>
 <link>https://doi.org/10.1021/jacs.6c20913</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>ageing heterogeneity</category>
 <category>rapid diagnostics</category>
 <category>degradation patterns</category>
-</item>
-<item>
-<title>A cross-scale electrochemical-mechanical model for predicting lithium-ion battery swelling considering lithium plating under high-rate charging</title>
-<link>https://doi.org/10.1016/j.etran.2026.100662</link>
-<guid isPermaLink="false">10.1016/j.etran.2026.100662</guid>
-<pubDate>Thu, 10 Dec 2026 07:02:02 GMT</pubDate>
-<description>این مقاله یک مدل الکتروشیمیایی-مکانیکی چندمقیاسی برای پیش‌بینی تورم باتری لیتیوم-یونی با در نظر گرفتن آبکاری لیتیوم در شارژ سریع ارائه می‌دهد.&lt;br&gt;eTransportation | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · swelling prediction · lithium plating · electrochemical-mechanical model · fast charging</description>
-<category>lithium-ion battery</category>
-<category>swelling prediction</category>
-<category>lithium plating</category>
-<category>electrochemical-mechanical model</category>
-<category>fast charging</category>
-</item>
-<item>
-<title>Intrinsic Reaction Kinetics in Multiphase Intercalation Electrodes Revealed through Coupled Population Dynamics</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105727</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105727</guid>
-<pubDate>Thu, 10 Dec 2026 05:01:05 GMT</pubDate>
-<description>این مقاله با مدل‌سازی دینامیک جمعیتی، سینتیک واکنش ذاتی در الکترودهای درج‌شونده چندفازی را بررسی می‌کند و سازوکار تبدیل فاز را روشن می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 intercalation electrodes · reaction kinetics · multiphase · population dynamics · phase transformation</description>
-<category>intercalation electrodes</category>
-<category>reaction kinetics</category>
-<category>multiphase</category>
-<category>population dynamics</category>
-<category>phase transformation</category>
 </item>
 </channel>
 </rss>
