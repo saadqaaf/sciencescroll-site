@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 04:01:05 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 05:01:40 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Multi-state co-estimation for lithium-ion batteries based on advanced fiber-optic sensing</title>
+<link>https://doi.org/10.1016/j.etran.2026.100664</link>
+<guid isPermaLink="false">10.1016/j.etran.2026.100664</guid>
+<pubDate>Sun, 13 Dec 2026 05:01:25 GMT</pubDate>
+<description>این مقاله روشی برای هم‌تخمینی چندوضعیتی باتری‌های لیتیوم-یونی بر پایه حسگری فیبر نوری پیشرفته ارائه می‌دهد.&lt;br&gt;eTransportation | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · fiber-optic sensing · state estimation · multi-state co-estimation · battery management</description>
+<category>lithium-ion battery</category>
+<category>fiber-optic sensing</category>
+<category>state estimation</category>
+<category>multi-state co-estimation</category>
+<category>battery management</category>
+</item>
 <item>
 <title>Quantity–Structure Synergy Strategy: A Versatile Electrolyte Design Paradigm for Stable Sodium Metal Batteries</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105730</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>Zn anode protection</category>
 <category>proton regulation</category>
 <category>aqueous electrolyte</category>
-</item>
-<item>
-<title>In Situ Revealing the TEMPO‐Regulated Interfacial Mechanism Toward High‐Performance Non‐Alkaline Zn‐Air Batteries</title>
-<link>https://doi.org/10.1002/adma.76017</link>
-<guid isPermaLink="false">10.1002/adma.76017</guid>
-<pubDate>Thu, 10 Dec 2026 13:02:19 GMT</pubDate>
-<description>TEMPO به‌عنوان واسطه ردوکس دوفункسیونی در الکترولیت H2O/DMSO، با مشاهده درجای AFM، سینتیک واکنش Zn-O2 و تخریب نانوصفحات ZnO2 را بهبود داده و ظرفیت و اضافه‌ولتاژ باتری Zn-air را ارتقا می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 TEMPO is introduced as a bifunctional redox mediator in H2O/DMSO electrolyte for non-alkaline Zn-air batteries, simultaneously boosting discharge capacity and cutting charge overpotential. In situ AFM reveals TEMPO alters ZnO2/ZnO nanosheet deposition and enables faster three-dimensional decomposition at lower overpotential. This provides nanoscale mechanistic insight into Zn-O2 interfacial reactions and a strategy for high-performance ZABs.&lt;br&gt;🏷 Zn-air battery · TEMPO mediator · in situ AFM · ZnO2 nanosheets · oxygen reduction</description>
-<category>Zn-air battery</category>
-<category>TEMPO mediator</category>
-<category>in situ AFM</category>
-<category>ZnO2 nanosheets</category>
-<category>oxygen reduction</category>
 </item>
 </channel>
 </rss>
