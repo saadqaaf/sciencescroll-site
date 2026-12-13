@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 01:01:44 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 02:02:27 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Low-Cost Quasi-Solid-State Electrolyte with Hierarchical Ion-Transport Architecture for Interface-Stabilized Sodium Metal Batteries</title>
+<link>https://doi.org/10.1016/j.apmate.2026.100496</link>
+<guid isPermaLink="false">10.1016/j.apmate.2026.100496</guid>
+<pubDate>Sun, 13 Dec 2026 02:01:57 GMT</pubDate>
+<description>الکترولیت شبه‌جامد کم‌هزینه با معماری سلسله‌مراتبی انتقال یون برای پایدارسازی سطح مشترک در باتری‌های فلز سدیم ارائه می‌شود.&lt;br&gt;Advanced Powder Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 sodium metal battery · quasi-solid electrolyte · ion transport · interface stability · hierarchical architecture</description>
+<category>sodium metal battery</category>
+<category>quasi-solid electrolyte</category>
+<category>ion transport</category>
+<category>interface stability</category>
+<category>hierarchical architecture</category>
+</item>
 <item>
 <title>Tailored non-dynamic amphoteric interfacial chemistry enables regular zinc plating and stripping for practical aqueous zinc-ion batteries</title>
 <link>https://doi.org/10.1093/nsr/nwag768</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>lithium-metal battery</category>
 <category>Lewis base</category>
 <category>solid electrolyte interphase</category>
-</item>
-<item>
-<title>A correction factor for the mineral resource scarcity of spodumene-based lithium extraction in ecoinvent for lithium-ion battery production LCAs</title>
-<link>https://doi.org/10.1016/j.est.2026.126148</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126148</guid>
-<pubDate>Thu, 10 Dec 2026 09:02:18 GMT</pubDate>
-<description>این مقاله یک ضریب تصحیح برای کمبود منابع معدنی استخراج لیتیوم از اسپودومن در ecoinvent برای ارزیابی چرخه عمر تولید باتری یون لیتیوم ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 spodumene · lithium extraction · life cycle assessment · ecoinvent · mineral resource scarcity</description>
-<category>spodumene</category>
-<category>lithium extraction</category>
-<category>life cycle assessment</category>
-<category>ecoinvent</category>
-<category>mineral resource scarcity</category>
 </item>
 </channel>
 </rss>
