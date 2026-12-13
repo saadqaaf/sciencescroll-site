@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 15:03:32 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 16:01:20 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Deep inverse design of patchy particles for mesoscale assembly of superlattices</title>
+<link>https://doi.org/10.1038/s41524-026-02424-z</link>
+<guid isPermaLink="false">10.1038/s41524-026-02424-z</guid>
+<pubDate>Sun, 13 Dec 2026 16:01:17 GMT</pubDate>
+<description>طراحی معکوس مبتنی بر یادگیری عمیق برای ذرات وصله‌دار ارائه می‌دهد تا خودآرایی مزومقیاس ابرشبکه‌ها را ممکن سازد.&lt;br&gt;npj Computational Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 patchy particles · inverse design · superlattices · mesoscale assembly · deep learning</description>
+<category>patchy particles</category>
+<category>inverse design</category>
+<category>superlattices</category>
+<category>mesoscale assembly</category>
+<category>deep learning</category>
+</item>
+<item>
+<title>Data-driven design of high-performance inoculants via atomic-scale interface manipulation</title>
+<link>https://doi.org/10.1038/s41524-026-02422-1</link>
+<guid isPermaLink="false">10.1038/s41524-026-02422-1</guid>
+<pubDate>Sun, 13 Dec 2026 16:01:14 GMT</pubDate>
+<description>با غربالگری پرتوان و بازسازی رابط القاشده توسط هترواتم، تلقیح‌های Mg-Zr-O برای ریزدانه‌سازی آلیاژهای منیزیم طراحی می‌کند که مقاومت به مسمومیت و کارایی هسته‌زایی بالایی دارند.&lt;br&gt;npj Computational Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 inoculants · grain refinement · magnesium alloys · interface reconstruction · high-throughput screening</description>
+<category>inoculants</category>
+<category>grain refinement</category>
+<category>magnesium alloys</category>
+<category>interface reconstruction</category>
+<category>high-throughput screening</category>
+</item>
+<item>
+<title>First-principles Floquet analysis from real-time propagation</title>
+<link>https://doi.org/10.1038/s41524-026-02412-3</link>
+<guid isPermaLink="false">10.1038/s41524-026-02412-3</guid>
+<pubDate>Sun, 13 Dec 2026 16:01:11 GMT</pubDate>
+<description>روشی برای تحلیل Floquet در زمان واقعی ارائه می‌دهد که شبه‌انرژی‌ها و حالت‌های Floquet را مستقیماً از توابع موج منتشرشده استخراج کرده و ساختار الکترونی نورمحور مواد را تحلیل می‌کند.&lt;br&gt;npj Computational Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Floquet analysis · real-time propagation · light-driven electronic structure · quasi-energies · first-principles</description>
+<category>Floquet analysis</category>
+<category>real-time propagation</category>
+<category>light-driven electronic structure</category>
+<category>quasi-energies</category>
+<category>first-principles</category>
+</item>
 <item>
 <title>Risk-aware optimization reconciles productivity and sustainability in China’s wheat systems</title>
 <link>https://doi.org/10.1038/s41467-026-80496-7</link>
@@ -1170,42 +1206,6 @@
 <category>corrosion resistance</category>
 <category>oxygen evolution overpotential</category>
 <category>electrowinning</category>
-</item>
-<item>
-<title>Nanoimprinted Sulfonated Polybenzimidazole Membranes with Well-Ordered Ion Nanochannels for Ultrastable Vanadium Redox Flow Batteries</title>
-<link>https://doi.org/10.1039/d6ta08179g</link>
-<guid isPermaLink="false">10.1039/d6ta08179g</guid>
-<pubDate>Sat, 12 Dec 2026 13:01:28 GMT</pubDate>
-<description>غشاهای نانوشابلون‌خورده‌ی پلی‌بنزیمیدازول سولفونه با کانال‌های یونی منظم برای دستیابی به باتری‌های جریان ردوکس وانادیوم فوق‌پایدار با گزینش‌پذیری یونی بالا ساخته شدند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 Nanoimprinting creates well-ordered ion nanochannels in sulfonated PBI membranes, overcoming the trade-off between conductivity and selectivity that limits dense PBI membranes. This architecture enables high ion selectivity and ultrastable VRFB performance, offering a scalable, nonfluorinated membrane design strategy for durable energy storage.&lt;br&gt;🏷 vanadium redox flow battery · polybenzimidazole membrane · nanoimprinting · ion nanochannels · ion selectivity</description>
-<category>vanadium redox flow battery</category>
-<category>polybenzimidazole membrane</category>
-<category>nanoimprinting</category>
-<category>ion nanochannels</category>
-<category>ion selectivity</category>
-</item>
-<item>
-<title>Membrane-integrated nanoliposomes boost the potency of whole tumor cell vaccines</title>
-<link>https://doi.org/10.1016/j.nantod.2026.103260</link>
-<guid isPermaLink="false">10.1016/j.nantod.2026.103260</guid>
-<pubDate>Sat, 12 Dec 2026 11:01:16 GMT</pubDate>
-<description>نانولیپوزوم‌های ادغام‌شده در غشا توان واکسن‌های سلول توموری کامل را افزایش می‌دهند و راهکاری برای تقویت ایمنی‌درمانی سرطان ارائه می‌کنند.&lt;br&gt;Nano Today | 🔬 Research Article&lt;br&gt;🏷 nanoliposomes · whole tumor cell vaccine · membrane integration · cancer immunotherapy · vaccine potency</description>
-<category>nanoliposomes</category>
-<category>whole tumor cell vaccine</category>
-<category>membrane integration</category>
-<category>cancer immunotherapy</category>
-<category>vaccine potency</category>
-</item>
-<item>
-<title>Towards sustainable 316L auxetic meta-biomaterials through micro selective laser melting (µSLM)</title>
-<link>https://doi.org/10.1016/j.addma.2026.105473</link>
-<guid isPermaLink="false">10.1016/j.addma.2026.105473</guid>
-<pubDate>Sat, 12 Dec 2026 11:01:13 GMT</pubDate>
-<description>متا-زیست‌مواد آگزتیک 316L پایدار با ذوب لیزری انتخابی میکرو ساخته و بررسی می‌شوند تا رفتار مکانیکی و پایداری آن‌ها ارزیابی شود.&lt;br&gt;Additive Manufacturing | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 316L stainless steel · auxetic metamaterials · micro selective laser melting · meta-biomaterials · sustainability</description>
-<category>316L stainless steel</category>
-<category>auxetic metamaterials</category>
-<category>micro selective laser melting</category>
-<category>meta-biomaterials</category>
-<category>sustainability</category>
 </item>
 </channel>
 </rss>
