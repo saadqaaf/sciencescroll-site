@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 00:01:09 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 01:01:44 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Fifteen years of MXenes progress and emerging opportunities</title>
+<link>https://doi.org/10.1016/j.mser.2026.101362</link>
+<guid isPermaLink="false">10.1016/j.mser.2026.101362</guid>
+<pubDate>Sun, 13 Dec 2026 01:01:42 GMT</pubDate>
+<description>این مقاله مروری، پانزده سال پیشرفت در MXeneها از سنتز و شیمی سطح تا کاربردهای emerging را بررسی و فرصتهای آینده را ترسیم میکند.&lt;br&gt;Materials Science and Engineering: R: Reports | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 MXene · 2D materials · MAX phase · surface termination · synthesis</description>
+<category>MXene</category>
+<category>2D materials</category>
+<category>MAX phase</category>
+<category>surface termination</category>
+<category>synthesis</category>
+</item>
 <item>
 <title>Fatigue behavior of CFRP interference-fit bolted joints: A critical review from influencing factors and damage characterization to failure models</title>
 <link>https://doi.org/10.1016/j.compositesb.2026.114462</link>
@@ -1205,18 +1217,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 carbon rings · C8 · C12
 <category>chiral emission</category>
 <category>bidirectional emission</category>
 <category>nanophotonics</category>
-</item>
-<item>
-<title>Metafiber spectrometer enabled by TPP-printed volumetric freeform metasurfaces</title>
-<link>https://doi.org/10.1038/s41467-026-80140-4</link>
-<guid isPermaLink="false">10.1038/s41467-026-80140-4</guid>
-<pubDate>Sat, 12 Dec 2026 09:01:43 GMT</pubDate>
-<description>یک اسپکترومتر متافیبر با متاسطح‌های حجمی آزاد چاپ‌شده به روش TPP ساخته شد که تشخیص طیفی را ممکن می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 metafiber spectrometer · TPP printing · freeform metasurfaces · volumetric optics · spectral detection</description>
-<category>metafiber spectrometer</category>
-<category>TPP printing</category>
-<category>freeform metasurfaces</category>
-<category>volumetric optics</category>
-<category>spectral detection</category>
 </item>
 </channel>
 </rss>
