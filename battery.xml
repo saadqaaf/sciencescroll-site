@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 11:01:25 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 12:01:36 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Coulombic efficiency as the defining metric for anode-free sodium metal batteries: mechanisms, interphase design, and practical benchmarking</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218869</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218869</guid>
+<pubDate>Sun, 13 Dec 2026 12:01:28 GMT</pubDate>
+<description>این مقاله بازده کولمبی را به‌عنوان معیار تعیین‌کننده باتری‌های سدیم بدون آند بررسی کرده و سازوکارها، طراحی لایه میانی و روش‌های ارزیابی عملی را مرور می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 anode-free sodium battery · Coulombic efficiency · interphase design · sodium metal anode · benchmarking</description>
+<category>anode-free sodium battery</category>
+<category>Coulombic efficiency</category>
+<category>interphase design</category>
+<category>sodium metal anode</category>
+<category>benchmarking</category>
+</item>
+<item>
+<title>A comprehensive review of electrode materials, energy storage mechanisms, electrolytes, and future perspectives for emerging aqueous copper-ion batteries</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218908</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218908</guid>
+<pubDate>Sun, 13 Dec 2026 12:01:24 GMT</pubDate>
+<description>این مرور جامع، مواد الکترودی، سازوکارهای ذخیره انرژی، الکترولیت‌ها و چشم‌اندازهای آینده باتری‌های آبی یون-مس را بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 aqueous copper-ion battery · electrode materials · energy storage mechanism · electrolyte · Cu-ion batteries</description>
+<category>aqueous copper-ion battery</category>
+<category>electrode materials</category>
+<category>energy storage mechanism</category>
+<category>electrolyte</category>
+<category>Cu-ion batteries</category>
+</item>
 <item>
 <title>Multi-state co-estimation for lithium-ion batteries based on advanced fiber-optic sensing</title>
 <link>https://doi.org/10.1016/j.etran.2026.100664</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>structural anchoring</category>
 <category>cycling stability</category>
 <category>lithium-ion battery</category>
-</item>
-<item>
-<title>Exploring the electro-chemo-mechanical behavior of NMC cathodes for Li-ion batteries by atomistic modeling</title>
-<link>https://doi.org/10.1016/j.mattod.2026.103597</link>
-<guid isPermaLink="false">10.1016/j.mattod.2026.103597</guid>
-<pubDate>Thu, 10 Dec 2026 14:01:44 GMT</pubDate>
-<description>این مقاله با مدل‌سازی اتمی، رفتار الکتروشیمیایی-مکانیکی کاتدهای NMC در باتری‌های لیتیوم-یون را بررسی می‌کند.&lt;br&gt;Materials Today | 🔬 Research Article&lt;br&gt;🏷 NMC cathode · Li-ion battery · atomistic modeling · chemo-mechanical behavior · electrode degradation</description>
-<category>NMC cathode</category>
-<category>Li-ion battery</category>
-<category>atomistic modeling</category>
-<category>chemo-mechanical behavior</category>
-<category>electrode degradation</category>
-</item>
-<item>
-<title>A pH‐Buffering Additive Reconciles Proton‐Demanding Cathode With Acid‐Sensitive Anode in High‐Voltage Zn||MnO 2 Batteries</title>
-<link>https://doi.org/10.1002/adma.76016</link>
-<guid isPermaLink="false">10.1002/adma.76016</guid>
-<pubDate>Thu, 10 Dec 2026 13:02:30 GMT</pubDate>
-<description>افزودنی DBSA با تنظیم پروتون و تشکیل لایه بین‌فازی محافظ روی آند، پایداری و بازدهی بالای باتری اسیدی Zn||MnO2 را ممکن می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using 2,3-dibromosuccinic acid (DBSA) as a dual-function additive: bromine substituents lower pH to ~1.7 for high-voltage MnO2/Mn2+ chemistry, while DBSA anions form a dynamic ZnCO3-rich interphase protecting the acid-sensitive Zn anode. This reconciles cathode-anode incompatibility, enabling 5000+ h Zn cycling, 99.97% efficiency, and high-capacity pouch cells—advancing acidic aqueous Zn||MnO2 batteries.&lt;br&gt;🏷 Zn-MnO2 battery · pH buffering additive · Zn anode protection · proton regulation · aqueous electrolyte</description>
-<category>Zn-MnO2 battery</category>
-<category>pH buffering additive</category>
-<category>Zn anode protection</category>
-<category>proton regulation</category>
-<category>aqueous electrolyte</category>
 </item>
 </channel>
 </rss>
