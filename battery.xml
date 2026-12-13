@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 02:02:27 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 03:01:48 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Quantity–Structure Synergy Strategy: A Versatile Electrolyte Design Paradigm for Stable Sodium Metal Batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105730</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105730</guid>
+<pubDate>Sun, 13 Dec 2026 03:01:46 GMT</pubDate>
+<description>یک پارادایم طراحی الکترولیت مبتنی بر هم‌افزایی کمیت-ساختار برای باتری‌های فلزی سدیم پایدار ارائه شد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 sodium metal battery · electrolyte design · quantity-structure synergy · stable cycling · solvation structure</description>
+<category>sodium metal battery</category>
+<category>electrolyte design</category>
+<category>quantity-structure synergy</category>
+<category>stable cycling</category>
+<category>solvation structure</category>
+</item>
+<item>
+<title>Radial Acceptor-Donor Configuration in Li+-Solvation Shell to Influence Interphase Construction and Li+-Transfer in Lithium-Ion Batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105711</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105711</guid>
+<pubDate>Sun, 13 Dec 2026 03:01:42 GMT</pubDate>
+<description>پیکربندی شعاعی پذیرنده-دهنده در پوسته حل‌پوشی Li+ برای تنظیم ساختار فاز میانی و انتقال Li+ در باتری‌های یون-لیتیوم به کار گرفته شد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Li+-solvation shell · interphase construction · Li+-transfer · acceptor-donor configuration · lithium-ion battery</description>
+<category>Li+-solvation shell</category>
+<category>interphase construction</category>
+<category>Li+-transfer</category>
+<category>acceptor-donor configuration</category>
+<category>lithium-ion battery</category>
+</item>
+<item>
+<title>Dielectric Engineering of Electrolytes: Bridging Molecular Polarization and Macroscopic Electrochemical Functionality</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105732</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105732</guid>
+<pubDate>Sun, 13 Dec 2026 03:01:38 GMT</pubDate>
+<description>این مقاله مروری مهندسی دی‌الکتریک الکترولیت‌ها را برای پیوند قطبش مولکولی با عملکرد الکتروشیمیایی ماکروسکوپی بررسی می‌کند.&lt;br&gt;Energy Storage Materials | ⭐ Review&lt;br&gt;🏷 dielectric engineering · electrolyte polarization · solvation structure · electrochemical functionality · molecular polarization</description>
+<category>dielectric engineering</category>
+<category>electrolyte polarization</category>
+<category>solvation structure</category>
+<category>electrochemical functionality</category>
+<category>molecular polarization</category>
+</item>
 <item>
 <title>Low-Cost Quasi-Solid-State Electrolyte with Hierarchical Ion-Transport Architecture for Interface-Stabilized Sodium Metal Batteries</title>
 <link>https://doi.org/10.1016/j.apmate.2026.100496</link>
@@ -1172,42 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>in situ AFM</category>
 <category>ZnO2 nanosheets</category>
 <category>oxygen reduction</category>
-</item>
-<item>
-<title>Ring‐to‐Ring Structured Nanofiltration Membranes for Efficient Lithium Recovery</title>
-<link>https://doi.org/10.1002/adma.76060</link>
-<guid isPermaLink="false">10.1002/adma.76060</guid>
-<pubDate>Thu, 10 Dec 2026 13:02:14 GMT</pubDate>
-<description>غشاهای نانوفیلتراسیون حلقه-به-حلقه بدون فاصله‌انداز با پلیمریزاسیون بین‌سطحی کاتالیزشده توسط مونومر ساخته شدند و بازیابی لیتیوم از محلول شویی باتری مستعمل را کارآمدتر کردند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty is a &amp;quot;ring-to-ring&amp;quot; nanofiltration membrane made via monomer-catalyzed interfacial polymerization, using a spirocyclic quaternary piperazine monomer that promotes rapid, scalable, spacer-free membrane formation at room temperature. Its significance lies in high permeance, markedly improved acid and thermal stability, and ~16-fold higher permeance × selectivity than commercial benchmarks for lithium recovery from spent battery leachate.&lt;br&gt;🏷 nanofiltration membrane · lithium recovery · interfacial polymerization · acid stability · spent battery leachate</description>
-<category>nanofiltration membrane</category>
-<category>lithium recovery</category>
-<category>interfacial polymerization</category>
-<category>acid stability</category>
-<category>spent battery leachate</category>
-</item>
-<item>
-<title>Automated screening of large-scale retired batteries without manual labeling via a pretrained vision model beyond the battery domain</title>
-<link>https://doi.org/10.1039/d6ee06163j</link>
-<guid isPermaLink="false">10.1039/d6ee06163j</guid>
-<pubDate>Thu, 10 Dec 2026 13:01:49 GMT</pubDate>
-<description>یک مدل بینایی از پیش آموزش‌دیده خارج از حوزه باتری، غربالگری خودکار و بدون برچسب دستی باتری‌های لیتیوم-یونی بازنشسته در مقیاس صنعتی را ممکن می‌سازد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using a pretrained vision model from outside the battery domain to screen retired lithium-ion batteries without manual labeling, enabling automated large-scale sorting. Its significance is advancing cost-effective, industry-scale battery screening that supports circular resource use and supply-chain security amid mass battery retirement.&lt;br&gt;🏷 retired lithium-ion batteries · automated screening · vision model · transfer learning · battery recycling</description>
-<category>retired lithium-ion batteries</category>
-<category>automated screening</category>
-<category>vision model</category>
-<category>transfer learning</category>
-<category>battery recycling</category>
-</item>
-<item>
-<title>Dual-Lewis-Base Covalent Organic Frameworks Synchronize Ion Transport and Interphase Chemistry for Ultra-stable Solid-State Lithium-Metal Batteries</title>
-<link>https://doi.org/10.1039/d6ee05233a</link>
-<guid isPermaLink="false">10.1039/d6ee05233a</guid>
-<pubDate>Thu, 10 Dec 2026 13:01:43 GMT</pubDate>
-<description>استراتژی هم‌آرایی دوگانه باز لوویس با COF در الکترولیت پلیمری جامد، انتقال یون و شیمی فصل مشترک را برای باتری لیتیوم-فلز حالت جامد فوق‌پایدار هم‌زمان بهبود می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dual-Lewis-base covalent organic framework that simultaneously accelerates ion transport and stabilizes interphase chemistry in solid polymer electrolytes. This synchronized approach addresses sluggish conduction, dendrite growth, and unstable SEIs, enabling ultra-stable solid-state lithium-metal batteries—a significant advance for safe, high-energy-density battery design.&lt;br&gt;🏷 solid polymer electrolyte · covalent organic framework · lithium-metal battery · Lewis base · solid electrolyte interphase</description>
-<category>solid polymer electrolyte</category>
-<category>covalent organic framework</category>
-<category>lithium-metal battery</category>
-<category>Lewis base</category>
-<category>solid electrolyte interphase</category>
 </item>
 </channel>
 </rss>
