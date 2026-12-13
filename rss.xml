@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 03:01:48 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 04:01:05 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Time-Domain Control of Nucleation and Crystal Growth for Perovskite Photovoltaics</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02980</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02980</guid>
+<pubDate>Sun, 13 Dec 2026 04:01:03 GMT</pubDate>
+<description>با راهبرد بلورینگی غیرتعادلی در حوزه زمان و برنامه‌ریزی فشار-زمان برای استخراج حلال، فیلم perovskite با کیفیت بالا و سلول معکوس با بازده ۲۶.۸۷٪ ساخته شد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;🏷 perovskite solar cells · nucleation control · crystal growth · vacuum-assisted crystallization · inverted perovskite</description>
+<category>perovskite solar cells</category>
+<category>nucleation control</category>
+<category>crystal growth</category>
+<category>vacuum-assisted crystallization</category>
+<category>inverted perovskite</category>
+</item>
 <item>
 <title>Quantity–Structure Synergy Strategy: A Versatile Electrolyte Design Paradigm for Stable Sodium Metal Batteries</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105730</link>
@@ -1199,19 +1211,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 plasma
 <category>albumin ligands</category>
 <category>nanoparticles</category>
 <category>low-abundance proteins</category>
-</item>
-<item>
-<title>Dual-Descriptor Solvent Screening Enables Rapid Presodiation of Hard Carbon Anodes</title>
-<link>https://doi.org/10.1021/jacs.6c20913</link>
-<guid isPermaLink="false">10.1021/jacs.6c20913</guid>
-<pubDate>Sat, 12 Dec 2026 09:02:32 GMT</pubDate>
-<description>یک استراتژی دو‌توصیفگری برای انتخاب حلال، پیش‌سدیم‌گذاری آند هارد کربن را در ۱۰ دقیقه ممکن کرده و با کاتد NFPP بازده کولمبی اولیه ۹۷٫۵٪ در باتری یون‌سدیم به دست می‌آید.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dual-descriptor strategy (Na+ dissolution-transport ΦDT and electrostatic potential uniformity UESP) to screen presodiation solvents, identifying DME for efficient soft-contact presodiation within 10 minutes. This eliminates long-duration limitations, enabling 97.5% ICE in coin cells and 91.2% ICE with 900-cycle stability in pouch cells, providing design guidelines for scalable presodiation technology.&lt;br&gt;🏷 hard carbon anode · presodiation · sodium-ion battery · solvent screening · initial Coulombic efficiency</description>
-<category>hard carbon anode</category>
-<category>presodiation</category>
-<category>sodium-ion battery</category>
-<category>solvent screening</category>
-<category>initial Coulombic efficiency</category>
 </item>
 </channel>
 </rss>
