@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 14:01:23 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 15:03:32 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Impact-adaptive phase-transition electrolyte enabling improved safety in liquid electrolyte-based batteries</title>
+<link>https://doi.org/10.1038/s41467-026-80963-1</link>
+<guid isPermaLink="false">10.1038/s41467-026-80963-1</guid>
+<pubDate>Sun, 13 Dec 2026 15:01:53 GMT</pubDate>
+<description>یک الکترولیت گذار فازی سازگار با ضربه، ایمنی باتری‌های الکترولیت مایع را بهبود می‌بخشد و پایداری چرخه‌ای بالایی حفظ می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is an impact-adaptive phase-transition electrolyte that dynamically changes mechanical properties under impact while remaining compatible with existing liquid-electrolyte production lines. Its significance: pouch cells survive impact with negligible capacity loss versus complete failure in liquid cells, plus 5000 cycles at 5 C, offering a scalable route to solid-state-level safety for liquid-based batteries.&lt;br&gt;🏷 phase-transition electrolyte · battery safety · impact resistance · liquid electrolyte · pouch cell</description>
+<category>phase-transition electrolyte</category>
+<category>battery safety</category>
+<category>impact resistance</category>
+<category>liquid electrolyte</category>
+<category>pouch cell</category>
+</item>
 <item>
 <title>Coulombic efficiency as the defining metric for anode-free sodium metal batteries: mechanisms, interphase design, and practical benchmarking</title>
 <link>https://doi.org/10.1016/j.ccr.2026.218869</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fun
 <category>wide temperature</category>
 <category>wearable electronics</category>
 <category>structural regulation</category>
-</item>
-<item>
-<title>Dual-Scale Structural Anchoring for Stable Ni-rich Layered Cathodes</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105725</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105725</guid>
-<pubDate>Thu, 10 Dec 2026 15:01:36 GMT</pubDate>
-<description>این مقاله با ایجاد لنگر ساختاری دو مقیاسی در کاتدهای لایه‌ای غنی از Ni، پایداری ساختاری و عملکرد چرخه‌ای باتری لیتیوم-یون را بهبود می‌بخشد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Ni-rich cathode · layered oxide · structural anchoring · cycling stability · lithium-ion battery</description>
-<category>Ni-rich cathode</category>
-<category>layered oxide</category>
-<category>structural anchoring</category>
-<category>cycling stability</category>
-<category>lithium-ion battery</category>
 </item>
 </channel>
 </rss>
