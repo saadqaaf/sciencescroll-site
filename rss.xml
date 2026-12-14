@@ -5,8 +5,164 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 15:02:57 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 16:02:29 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Massively parallel analysis of coding mutations with CodonPrime</title>
+<link>https://doi.org/10.1038/s41592-026-03364-8</link>
+<guid isPermaLink="false">10.1038/s41592-026-03364-8</guid>
+<pubDate>Mon, 14 Dec 2026 16:02:27 GMT</pubDate>
+<description>این مقاله چارچوب CodonPrime را برای طراحی pegRNA بهینه‌شده با کدون معرفی می‌کند و با غربالگری موتاسیون‌های سرطانی، کارایی ویرایش و شناسایی موتاسیون‌های انکوژنیک را افزایش می‌دهد.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 prime editing · codon optimization · cancer mutations · pegRNA design · functional screening</description>
+<category>prime editing</category>
+<category>codon optimization</category>
+<category>cancer mutations</category>
+<category>pegRNA design</category>
+<category>functional screening</category>
+</item>
+<item>
+<title>HBMAP: Bayesian inference of neural circuits from barcoded projection mapping</title>
+<link>https://doi.org/10.1038/s41592-026-03354-w</link>
+<guid isPermaLink="false">10.1038/s41592-026-03354-w</guid>
+<pubDate>Mon, 14 Dec 2026 16:02:24 GMT</pubDate>
+<description>این مقاله روش HBMAP را برای خوشه‌بندی بیزی داده‌های بارکد نقشه‌برداری آکسونی معرفی می‌کند و الگوهای پرتاب و عدم‌قطعیت را در مغز شناسایی می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 barcoded projection mapping · Bayesian clustering · axonal projections · neural circuits · statistical analysis</description>
+<category>barcoded projection mapping</category>
+<category>Bayesian clustering</category>
+<category>axonal projections</category>
+<category>neural circuits</category>
+<category>statistical analysis</category>
+</item>
+<item>
+<title>Optically reconfigurable canalization of exciton–polaritons in a non-hyperbolic perovskite</title>
+<link>https://doi.org/10.1038/s41566-026-02053-4</link>
+<guid isPermaLink="false">10.1038/s41566-026-02053-4</guid>
+<pubDate>Mon, 14 Dec 2026 16:02:20 GMT</pubDate>
+<description>این مقاله کانالیزه‌شدن قابل بازآرایی نوری اکسایتون-پلاریتون‌ها را در یک پروسکایت غیرهیپربولیک بررسی می‌کند و امکان کنترل نوری انتشار را نشان می‌دهد.&lt;br&gt;Nature Photonics | 🔬 Research Article&lt;br&gt;🏷 exciton-polariton · canalization · perovskite · optical reconfiguration · non-hyperbolic</description>
+<category>exciton-polariton</category>
+<category>canalization</category>
+<category>perovskite</category>
+<category>optical reconfiguration</category>
+<category>non-hyperbolic</category>
+</item>
+<item>
+<title>Atomically resolved light emission from gated monolayer semiconductors</title>
+<link>https://doi.org/10.1038/s41565-026-02334-7</link>
+<guid isPermaLink="false">10.1038/s41565-026-02334-7</guid>
+<pubDate>Mon, 14 Dec 2026 16:02:17 GMT</pubDate>
+<description>این مقاله گسیل نور با تفکیک اتمی از نیمه‌رسانای تک‌لایه‌ای گیت‌دار را بررسی می‌کند و ویژگی‌های گسیل را در مقیاس اتمی نشان می‌دهد.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article&lt;br&gt;🏷 monolayer semiconductor · gated emission · light emission · atomic resolution · exciton</description>
+<category>monolayer semiconductor</category>
+<category>gated emission</category>
+<category>light emission</category>
+<category>atomic resolution</category>
+<category>exciton</category>
+</item>
+<item>
+<title>A monolithic route to achromatic metalenses</title>
+<link>https://doi.org/10.1038/s41565-026-02357-0</link>
+<guid isPermaLink="false">10.1038/s41565-026-02357-0</guid>
+<pubDate>Mon, 14 Dec 2026 16:02:14 GMT</pubDate>
+<description>این مقاله یک مسیر یکپارچه برای ساخت متالنزهای آکروماتیک ارائه می‌دهد.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article&lt;br&gt;🏷 achromatic metalenses · monolithic metalens · metalens fabrication · broadband focusing · flat optics</description>
+<category>achromatic metalenses</category>
+<category>monolithic metalens</category>
+<category>metalens fabrication</category>
+<category>broadband focusing</category>
+<category>flat optics</category>
+</item>
+<item>
+<title>Missing atoms, missing photons</title>
+<link>https://doi.org/10.1038/s41565-026-02356-1</link>
+<guid isPermaLink="false">10.1038/s41565-026-02356-1</guid>
+<pubDate>Mon, 14 Dec 2026 16:02:11 GMT</pubDate>
+<description>این دیدگاه به نقش اتم‌ها و فوتون‌های غایب در فیزیک نقص و فوتونیک می‌پردازد.&lt;br&gt;Nature Nanotechnology | 💭 Perspective&lt;br&gt;🏷 missing atoms · missing photons · atomic defects · photonics · defect physics</description>
+<category>missing atoms</category>
+<category>missing photons</category>
+<category>atomic defects</category>
+<category>photonics</category>
+<category>defect physics</category>
+</item>
+<item>
+<title>Ultramicroscopy of superconfined photonic modes in 2D materials</title>
+<link>https://doi.org/10.1038/s41565-026-02352-5</link>
+<guid isPermaLink="false">10.1038/s41565-026-02352-5</guid>
+<pubDate>Mon, 14 Dec 2026 16:02:08 GMT</pubDate>
+<description>این پژوهش مدهای فوتونی فوق‌محصور را در مواد دوبعدی با اولترامیکروسکوپی بررسی می‌کند.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article&lt;br&gt;🏷 photonic modes · 2D materials · ultramicroscopy · superconfined modes · nanophotonics</description>
+<category>photonic modes</category>
+<category>2D materials</category>
+<category>ultramicroscopy</category>
+<category>superconfined modes</category>
+<category>nanophotonics</category>
+</item>
+<item>
+<title>Extruding semiconductors at the nanoscale</title>
+<link>https://doi.org/10.1038/s41565-026-02358-z</link>
+<guid isPermaLink="false">10.1038/s41565-026-02358-z</guid>
+<pubDate>Mon, 14 Dec 2026 16:02:05 GMT</pubDate>
+<description>این مقاله روشی برای اکستروژن نیمه‌رساناها در مقیاس نانومتری ارائه می‌دهد.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article&lt;br&gt;🏷 semiconductor extrusion · nanoscale extrusion · semiconductor nanostructures · nanoscale manufacturing · extrusion process</description>
+<category>semiconductor extrusion</category>
+<category>nanoscale extrusion</category>
+<category>semiconductor nanostructures</category>
+<category>nanoscale manufacturing</category>
+<category>extrusion process</category>
+</item>
+<item>
+<title>Near-field imaging of hyperbolic whispering-gallery modes in boron nitride nanocavities</title>
+<link>https://doi.org/10.1038/s41565-026-02338-3</link>
+<guid isPermaLink="false">10.1038/s41565-026-02338-3</guid>
+<pubDate>Mon, 14 Dec 2026 16:02:01 GMT</pubDate>
+<description>این پژوهش مدهای ویسپرینگ‌گالری هایپربولیک را در نانوحفره‌های نیترید بور با تصویربرداری میدان نزدیک بررسی می‌کند.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article&lt;br&gt;🏷 hyperbolic whispering-gallery modes · boron nitride nanocavities · near-field imaging · nanocavities · polaritons</description>
+<category>hyperbolic whispering-gallery modes</category>
+<category>boron nitride nanocavities</category>
+<category>near-field imaging</category>
+<category>nanocavities</category>
+<category>polaritons</category>
+</item>
+<item>
+<title>Single-shot four-dimensional light-field imaging with a monolithic broadband achromatic metalens array</title>
+<link>https://doi.org/10.1038/s41565-026-02346-3</link>
+<guid isPermaLink="false">10.1038/s41565-026-02346-3</guid>
+<pubDate>Mon, 14 Dec 2026 16:01:58 GMT</pubDate>
+<description>این مقاله تصویربرداری چهاربعدی میدان نور تک‌شات را با آرایه متالنز پهن‌باند آکروماتیک یکپارچه ارائه می‌دهد.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article&lt;br&gt;🏷 light-field imaging · achromatic metalens array · monolithic metalens · four-dimensional imaging · single-shot imaging</description>
+<category>light-field imaging</category>
+<category>achromatic metalens array</category>
+<category>monolithic metalens</category>
+<category>four-dimensional imaging</category>
+<category>single-shot imaging</category>
+</item>
+<item>
+<title>Low-temperature growth of sub-10 nm SnS nanopillars for multilevel memory</title>
+<link>https://doi.org/10.1038/s41565-026-02347-2</link>
+<guid isPermaLink="false">10.1038/s41565-026-02347-2</guid>
+<pubDate>Mon, 14 Dec 2026 16:01:54 GMT</pubDate>
+<description>این پژوهش رشد نانوپیلارهای SnS زیر ۱۰ نانومتر در دمای پایین را برای حافظه چندسطحی گزارش می‌کند.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article&lt;br&gt;🏷 SnS nanopillars · low-temperature growth · multilevel memory · sub-10 nm · nanopillar arrays</description>
+<category>SnS nanopillars</category>
+<category>low-temperature growth</category>
+<category>multilevel memory</category>
+<category>sub-10 nm</category>
+<category>nanopillar arrays</category>
+</item>
+<item>
+<title>Low-energy in-memory computing with high-resistance and low-current memristor arrays</title>
+<link>https://doi.org/10.1038/s41563-026-02821-1</link>
+<guid isPermaLink="false">10.1038/s41563-026-02821-1</guid>
+<pubDate>Mon, 14 Dec 2026 16:01:51 GMT</pubDate>
+<description>این مقاله آرایه‌های ممریستور با مقاومت بالا و جریان کم را برای محاسبات درون‌حافظه‌ای کم‌انرژی بررسی می‌کند.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;🏷 in-memory computing · memristor arrays · low-energy computing · high-resistance memristors · low-current operation</description>
+<category>in-memory computing</category>
+<category>memristor arrays</category>
+<category>low-energy computing</category>
+<category>high-resistance memristors</category>
+<category>low-current operation</category>
+</item>
+<item>
+<title>Cellular nanoparticles: engineering principles and biomedical applications</title>
+<link>https://doi.org/10.1039/d6cs01339b</link>
+<guid isPermaLink="false">10.1039/d6cs01339b</guid>
+<pubDate>Mon, 14 Dec 2026 16:01:48 GMT</pubDate>
+<description>این مرور، انتخاب غشا، طراحی هسته و راهبردهای پوشش‌دهی نانوذرات سلولی را به عملکرد زیستی و کاربردهای زیست‌پزشکی مرتبط می‌کند.&lt;br&gt;Chemical Society Reviews | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 cellular nanoparticles · cell-derived membranes · engineered cores · biomedical applications · nano-bio interfaces</description>
+<category>cellular nanoparticles</category>
+<category>cell-derived membranes</category>
+<category>engineered cores</category>
+<category>biomedical applications</category>
+<category>nano-bio interfaces</category>
+</item>
 <item>
 <title>An interposer-based stacked memory that keeps GPUs cool</title>
 <link>https://doi.org/10.1038/s41928-026-01768-0</link>
@@ -1050,165 +1206,6 @@
 <category>tandem solar cells</category>
 <category>doping</category>
 <category>single-junction</category>
-</item>
-<item>
-<title>Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement</title>
-<link>https://doi.org/10.1021/jacs.6c20965</link>
-<guid isPermaLink="false">10.1021/jacs.6c20965</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:44 GMT</pubDate>
-<description>بازآرایی دیوتروپیک کاتالیز شده با نیکل، ویرایش اسکلتی مراکز کواترنری کربنی غیرحلقوی را با گزینش‌پذیری بالا ممکن می‌سازد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 skeletal editing · quaternary stereocenters · nickel catalysis · dyotropic rearrangement · C-C bond activation</description>
-<category>skeletal editing</category>
-<category>quaternary stereocenters</category>
-<category>nickel catalysis</category>
-<category>dyotropic rearrangement</category>
-<category>C-C bond activation</category>
-</item>
-<item>
-<title>Bidirectional Sergeant–Soldier Effects in Fully Chiral Copolymers</title>
-<link>https://doi.org/10.1021/jacs.6c21657</link>
-<guid isPermaLink="false">10.1021/jacs.6c21657</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:41 GMT</pubDate>
-<description>این پژوهش ارتباط کنفورماسیونی دوطرفه بین کومونومرهای کایرال را نشان می‌دهد و جهت اثر گروهبان-سرباز را قابل کنترل می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 chiral copolymers · sergeant-soldier effect · conformational communication · helical polymers · asymmetry amplification</description>
-<category>chiral copolymers</category>
-<category>sergeant-soldier effect</category>
-<category>conformational communication</category>
-<category>helical polymers</category>
-<category>asymmetry amplification</category>
-</item>
-<item>
-<title>Affinity-Driven Displacement Effect Enables Efficient Light Olefin Separation from MTO Products over Aluminophosphate Zeolites</title>
-<link>https://doi.org/10.1021/jacs.6c21482</link>
-<guid isPermaLink="false">10.1021/jacs.6c21482</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:37 GMT</pubDate>
-<description>زئولیت AlPO-34 با اثر جابجایی قوی، جداسازی کارآمد اتیلن و پروپیلن از محصولات MTO را ممکن می‌سازد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 aluminophosphate zeolites · olefin separation · MTO products · displacement effect · adsorption</description>
-<category>aluminophosphate zeolites</category>
-<category>olefin separation</category>
-<category>MTO products</category>
-<category>displacement effect</category>
-<category>adsorption</category>
-</item>
-<item>
-<title>Laterally differentiated polymorphs: a route to multifunctional nanostructures</title>
-<link>https://doi.org/10.1038/s41467-026-80282-5</link>
-<guid isPermaLink="false">10.1038/s41467-026-80282-5</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:34 GMT</pubDate>
-<description>این مقاله روشی برای ایجاد نانوساختارهای چندمنظوره از طریق تمایز جانبی پلی‌مورف‌ها ارائه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 polymorphs · nanostructures · lateral differentiation · multifunctional materials · synthesis</description>
-<category>polymorphs</category>
-<category>nanostructures</category>
-<category>lateral differentiation</category>
-<category>multifunctional materials</category>
-<category>synthesis</category>
-</item>
-<item>
-<title>The 3D nuclear position and compartmentalization of genes prime their response to mechano-confinement</title>
-<link>https://doi.org/10.1038/s41467-026-81129-9</link>
-<guid isPermaLink="false">10.1038/s41467-026-81129-9</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:30 GMT</pubDate>
-<description>این مطالعه با Hi-C و ترنسکریپتومیکس نشان می‌دهد که موقعیت سه‌بعدی ژن‌ها در هسته پاسخ آن‌ها به محدودیت مکانیکی را تعیین می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 3D genome · mechano-confinement · Hi-C · nuclear organization · transcription</description>
-<category>3D genome</category>
-<category>mechano-confinement</category>
-<category>Hi-C</category>
-<category>nuclear organization</category>
-<category>transcription</category>
-</item>
-<item>
-<title>Wafer-scale complementary integrated LiNbO3/Bi2Se3 heterostructures for intelligent optoelectronics</title>
-<link>https://doi.org/10.1038/s41467-026-80842-9</link>
-<guid isPermaLink="false">10.1038/s41467-026-80842-9</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:25 GMT</pubDate>
-<description>این پژوهش هتروستراکچرهای مکمل LiNbO3/Bi2Se3 در مقیاس ویفر را برای اپتوالکترونیک هوشمند توسعه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 LiNbO3 · Bi2Se3 · heterostructures · optoelectronics · wafer-scale</description>
-<category>LiNbO3</category>
-<category>Bi2Se3</category>
-<category>heterostructures</category>
-<category>optoelectronics</category>
-<category>wafer-scale</category>
-</item>
-<item>
-<title>SMAD7 contributes to T cell resistance to TGF-β and development of type 1 diabetes</title>
-<link>https://doi.org/10.1038/s41467-026-80139-x</link>
-<guid isPermaLink="false">10.1038/s41467-026-80139-x</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:22 GMT</pubDate>
-<description>این مطالعه نشان می‌دهد که SMAD7 با ایجاد مقاومت سلول‌های T به TGF-β در توسعه دیابت نوع ۱ نقش دارد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 SMAD7 · TGF-beta resistance · type 1 diabetes · T cells · immune tolerance</description>
-<category>SMAD7</category>
-<category>TGF-beta resistance</category>
-<category>type 1 diabetes</category>
-<category>T cells</category>
-<category>immune tolerance</category>
-</item>
-<item>
-<title>Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps</title>
-<link>https://doi.org/10.1038/s41467-026-80297-y</link>
-<guid isPermaLink="false">10.1038/s41467-026-80297-y</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:18 GMT</pubDate>
-<description>این مقاله یک روش توالی‌یابی نانوپور تنها را برای مونتاژ ژنوم دیپلوئید تلومر-به-تلومر و نقشه‌های کروماتین سه‌بعدی هاپلوتیپ‌محور ارائه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 nanopore sequencing · telomere-to-telomere assembly · diploid genome · haplotype phasing · chromatin conformation</description>
-<category>nanopore sequencing</category>
-<category>telomere-to-telomere assembly</category>
-<category>diploid genome</category>
-<category>haplotype phasing</category>
-<category>chromatin conformation</category>
-</item>
-<item>
-<title>Interface-directed charge regulation enables efficient quantum dots/organic hybrid tandem LEDs</title>
-<link>https://doi.org/10.1038/s41467-026-80665-8</link>
-<guid isPermaLink="false">10.1038/s41467-026-80665-8</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:15 GMT</pubDate>
-<description>این پژوهش با تنظیم بار در فصل مشترک، دیودهای نورگسیل تاندم هیبریدی کوانتوم‌دات/آلی کارآمد می‌سازد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 quantum dots · tandem LEDs · charge regulation · interface engineering · hybrid LEDs</description>
-<category>quantum dots</category>
-<category>tandem LEDs</category>
-<category>charge regulation</category>
-<category>interface engineering</category>
-<category>hybrid LEDs</category>
-</item>
-<item>
-<title>Bio-inspired compound eyes for autonomous multimodal endoscopic palpation</title>
-<link>https://doi.org/10.1038/s41467-026-80909-7</link>
-<guid isPermaLink="false">10.1038/s41467-026-80909-7</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:11 GMT</pubDate>
-<description>این مقاله چشم‌های مرکب الهام‌گرفته از طبیعت را برای لمس‌گرایی درون‌بینانه چندوجهی خودمختار طراحی و بررسی می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 compound eyes · endoscopic palpation · multimodal sensing · bio-inspired optics · autonomous endoscopy</description>
-<category>compound eyes</category>
-<category>endoscopic palpation</category>
-<category>multimodal sensing</category>
-<category>bio-inspired optics</category>
-<category>autonomous endoscopy</category>
-</item>
-<item>
-<title>Conserved candidate extracellular electron transfer machinery is widespread and transcriptionally active across deep peat profiles</title>
-<link>https://doi.org/10.1038/s41467-026-80363-5</link>
-<guid isPermaLink="false">10.1038/s41467-026-80363-5</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:08 GMT</pubDate>
-<description>این تحقیق با متاژنومیکس و متاترنسکریپتومیکس عمق‌محور، ماشین‌آلات کاندید انتقال الکترون خارج‌سلولی را در میکروب‌های peatland شناسایی می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 extracellular electron transfer · peatlands · metagenomics · metatranscriptomics · carbon cycling</description>
-<category>extracellular electron transfer</category>
-<category>peatlands</category>
-<category>metagenomics</category>
-<category>metatranscriptomics</category>
-<category>carbon cycling</category>
-</item>
-<item>
-<title>Adaptive and regenerative myelination engage distinct clonal oligodendrocyte generation routes in the developing zebrafish central nervous system</title>
-<link>https://doi.org/10.1038/s41467-026-79875-x</link>
-<guid isPermaLink="false">10.1038/s41467-026-79875-x</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:04 GMT</pubDate>
-<description>این مطالعه با تصویربرداری درون‌تنی در زبرافیش نشان می‌دهد که میلین‌سازی تطبیقی و بازساختی مسیرهای متمایز تولید الیگودندروسیت را فعال می‌کنند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 oligodendrocyte precursor cells · myelination · zebrafish · Gpr17 · oligodendrogenesis</description>
-<category>oligodendrocyte precursor cells</category>
-<category>myelination</category>
-<category>zebrafish</category>
-<category>Gpr17</category>
-<category>oligodendrogenesis</category>
-</item>
-<item>
-<title>Strain-Engineered highly lattice-mismatched epitaxial halide perovskite core-shell heterostructures</title>
-<link>https://doi.org/10.1038/s41467-026-80234-z</link>
-<guid isPermaLink="false">10.1038/s41467-026-80234-z</guid>
-<pubDate>Mon, 14 Dec 2026 11:05:00 GMT</pubDate>
-<description>این پژوهش ساخت هتروستراکچرهای هسته-پوسته اپیتاکسیال پروسکایت هالیدی با عدم تطابق شبکه‌ای بالا را با مهندسی کرنش بررسی می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 halide perovskite · core-shell heterostructure · strain engineering · epitaxial growth · lattice mismatch</description>
-<category>halide perovskite</category>
-<category>core-shell heterostructure</category>
-<category>strain engineering</category>
-<category>epitaxial growth</category>
-<category>lattice mismatch</category>
 </item>
 </channel>
 </rss>
