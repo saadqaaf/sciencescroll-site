@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 14:01:32 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 15:02:57 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Trimodal particle packing preserves ion transport in high-loading solid-state cathodes</title>
+<link>https://doi.org/10.1038/s41560-026-02169-5</link>
+<guid isPermaLink="false">10.1038/s41560-026-02169-5</guid>
+<pubDate>Mon, 14 Dec 2026 15:02:24 GMT</pubDate>
+<description>این مقاله نشان می‌دهد بسته‌بندی سه‌وجهی ذرات، انتقال یون را در کاتدهای حالت جامد با بارگذاری بالا حفظ می‌کند.&lt;br&gt;Nature Energy | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using digital-twin analysis and particle-packing simulations to show that the high-loading ion-transport bottleneck stems from inefficient particle packing, then designing a trimodal packing architecture. Its significance is a solid-state cathode with 92 wt% active material that preserves continuous ion transport pathways, overcoming the trade-off between active material fraction and ion transport.&lt;br&gt;🏷 solid-state cathodes · trimodal particle packing · ion transport · high-loading cathode · solid-state battery</description>
+<category>solid-state cathodes</category>
+<category>trimodal particle packing</category>
+<category>ion transport</category>
+<category>high-loading cathode</category>
+<category>solid-state battery</category>
+</item>
+<item>
+<title>Designing lithium precursor chemistry for direct liquid-to-solid Li-garnet battery-electrolyte film synthesis</title>
+<link>https://doi.org/10.1039/d6ta09085k</link>
+<guid isPermaLink="false">10.1039/d6ta09085k</guid>
+<pubDate>Mon, 14 Dec 2026 15:02:07 GMT</pubDate>
+<description>این کار تأثیر شیمی پیش‌ماده لیتیم بر تشکیل فاز و تبلور فیلم‌های الکترولیت جامد Li-garnet تولیدشده از محلول را برای کنترل بهتر فرآیند تبلور بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in systematically linking lithium precursor chemistry to phase formation and crystallization in solution-processed Li-garnet solid electrolyte films. Its significance is enabling rational control over direct liquid-to-solid film synthesis, a key step toward scalable, low-cost manufacturing of solid-state battery electrolytes with tailored microstructure and phase purity.&lt;br&gt;🏷 Li-garnet electrolyte · lithium precursor · solid electrolyte film · solution processing · crystallization</description>
+<category>Li-garnet electrolyte</category>
+<category>lithium precursor</category>
+<category>solid electrolyte film</category>
+<category>solution processing</category>
+<category>crystallization</category>
+</item>
+<item>
+<title>From Shared Instabilities to Divergent Failure Modes: Degradation Mechanisms and Crystal-Form-Specific Stabilization of Polycrystalline and Single-Crystalline Ni-Rich Cathodes</title>
+<link>https://doi.org/10.1039/d6ta08059f</link>
+<guid isPermaLink="false">10.1039/d6ta08059f</guid>
+<pubDate>Mon, 14 Dec 2026 15:02:02 GMT</pubDate>
+<description>این مقاله مکانیسم‌های تخریب و راهکارهای پایدارسازی کاتدهای غنی از Ni چندبلوری و تک‌بلوری را مقایسه می‌کند و ناپایداری‌های مشترک و حالت‌های شکست واگرا را نشان می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 This study reveals that polycrystalline and single-crystal Ni-rich cathodes share initial degradation instabilities but diverge into distinct failure modes, and identifies crystal-form-specific stabilization strategies. Its significance lies in moving beyond generic degradation narratives toward tailored mitigation, guiding rational design of high-energy cathodes by matching stabilization approaches to each morphology&amp;#x27;s dominant failure pathway.&lt;br&gt;🏷 Ni-rich cathodes · single-crystal cathode · polycrystalline cathode · degradation mechanisms · cathode stabilization</description>
+<category>Ni-rich cathodes</category>
+<category>single-crystal cathode</category>
+<category>polycrystalline cathode</category>
+<category>degradation mechanisms</category>
+<category>cathode stabilization</category>
+</item>
+<item>
+<title>Synergistic Reconstruction of the Electric Double Layer and Solid Electrolyte Interphase for Durable Aqueous Zinc-Ion Batteries</title>
+<link>https://doi.org/10.1039/d6ta09318c</link>
+<guid isPermaLink="false">10.1039/d6ta09318c</guid>
+<pubDate>Mon, 14 Dec 2026 15:01:50 GMT</pubDate>
+<description>این مقاله بازسازی هم‌افزای لایه دوگانه الکتریکی و لایه بین‌فازی الکترولیت جامد را برای پایدارسازی رابط Zn/الکترولیت و بهبود دوام باتری‌های یون‌روی آبی بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in synergistically reconstructing both the electric double layer and solid electrolyte interphase to stabilize the Zn/electrolyte interface. This dual-interface engineering suppresses dendrite growth and parasitic reactions, offering a significant pathway toward durable, safe, and cost-effective aqueous zinc-ion batteries for practical energy storage.&lt;br&gt;🏷 aqueous zinc-ion battery · electric double layer · solid electrolyte interphase · Zn anode · interface reconstruction</description>
+<category>aqueous zinc-ion battery</category>
+<category>electric double layer</category>
+<category>solid electrolyte interphase</category>
+<category>Zn anode</category>
+<category>interface reconstruction</category>
+</item>
 <item>
 <title>Steric Hindrance-Induced Coordination Saturation Enables Low-Defect Prussian Blue Analogues toward Ultrastable Potassium-Ion Batteries</title>
 <link>https://doi.org/10.1021/acs.nanolett.6c04608</link>
@@ -1160,54 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>dendrite suppression</category>
 <category>thermal safety</category>
 <category>lithium-ion battery</category>
-</item>
-<item>
-<title>Sodium-enrich structure modulated Na3.2+xMn1.1Ti0.9 (PO4)3 cathode materials for high-rate and extended cycle life sodium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126303</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126303</guid>
-<pubDate>Thu, 10 Dec 2026 19:02:43 GMT</pubDate>
-<description>ساختار غنی از سدیم در کاتد Na3.2+xMn1.1Ti0.9(PO4)3، نرخ بالا و عمر چرخه‌ای طولانی برای باتری‌های یون سدیم فراهم می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 sodium-ion battery · NASICON cathode · sodium enrichment · rate capability · cycling stability</description>
-<category>sodium-ion battery</category>
-<category>NASICON cathode</category>
-<category>sodium enrichment</category>
-<category>rate capability</category>
-<category>cycling stability</category>
-</item>
-<item>
-<title>Overlap of MXene and graphene oxide achieves long cycle stability of a 3D-printed Si-based thick electrode</title>
-<link>https://doi.org/10.1016/j.est.2026.126195</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126195</guid>
-<pubDate>Thu, 10 Dec 2026 19:02:39 GMT</pubDate>
-<description>ترکیب MXene و گرافن اکساید در الکترود ضخیم سیلیکونی چاپ سه‌بعدی، پایداری چرخه‌ای طولانی‌مدت را به دست می‌آورد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MXene · graphene oxide · silicon anode · 3D printing · thick electrode</description>
-<category>MXene</category>
-<category>graphene oxide</category>
-<category>silicon anode</category>
-<category>3D printing</category>
-<category>thick electrode</category>
-</item>
-<item>
-<title>Microstructure regulation of pitch-derived hard carbon via polyethylene glycol-assisted pre-oxidative crosslinking for enhanced sodium storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126289</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126289</guid>
-<pubDate>Thu, 10 Dec 2026 19:02:35 GMT</pubDate>
-<description>تنظیم ریزساختار کربن سخت مشتق از قطران با اتصال عرضی پیش‌اکسایشی کمک‌شده با پلی‌اتیلن گلیکول، ذخیره‌سازی سدیم را بهبود می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 hard carbon · sodium storage · pitch-derived carbon · pre-oxidative crosslinking · polyethylene glycol</description>
-<category>hard carbon</category>
-<category>sodium storage</category>
-<category>pitch-derived carbon</category>
-<category>pre-oxidative crosslinking</category>
-<category>polyethylene glycol</category>
-</item>
-<item>
-<title>Data-driven approaches in energy storage: A systematic review of methods, applications, and future directions</title>
-<link>https://doi.org/10.1016/j.est.2026.126216</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126216</guid>
-<pubDate>Thu, 10 Dec 2026 19:02:31 GMT</pubDate>
-<description>این مرور نظام‌مند روش‌ها، کاربردها و جهت‌های آینده رویکردهای داده‌محور در ذخیره‌سازی انرژی را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 energy storage · data-driven methods · machine learning · systematic review · battery</description>
-<category>energy storage</category>
-<category>data-driven methods</category>
-<category>machine learning</category>
-<category>systematic review</category>
-<category>battery</category>
 </item>
 </channel>
 </rss>
