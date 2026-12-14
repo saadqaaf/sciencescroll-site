@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 17:02:54 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 18:02:02 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Water-polar solvent hybrid electrolytes for aqueous aluminum-ion batteries: Solvation chemistry and interfacial regulation</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218910</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218910</guid>
+<pubDate>Mon, 14 Dec 2026 18:01:58 GMT</pubDate>
+<description>الکترولیت‌های هیبریدی آب-حلال قطبی را برای باتری‌های آلومینیوم-یونی آبی بررسی می‌کند و شیمی حل‌پوشانی و تنظیم رابط را برای بهبود عملکرد الکتروشیمیایی روشن می‌سازد.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 aqueous aluminum-ion battery · hybrid electrolyte · solvation chemistry · interfacial regulation · water-polar solvent</description>
+<category>aqueous aluminum-ion battery</category>
+<category>hybrid electrolyte</category>
+<category>solvation chemistry</category>
+<category>interfacial regulation</category>
+<category>water-polar solvent</category>
+</item>
+<item>
+<title>Metal‐Phenolic Network Coatings Reveal Liquid‐Interfacial Transport Coupling in Batteries</title>
+<link>https://doi.org/10.1002/aenm.71960</link>
+<guid isPermaLink="false">10.1002/aenm.71960</guid>
+<pubDate>Mon, 14 Dec 2026 18:01:35 GMT</pubDate>
+<description>نشان می‌دهد پوشش‌های نانویی شبکه فلز-فنولی در کاتدهای لیتیوم-یون، انتقال یون لیتیوم در رابط را تنظیم کرده و امکان عملکرد کاتدهای ضخیم با بارگذاری جرمی بالا را فراهم می‌کنند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in showing that interfacial lithium-ion transfer acts as a kinetic boundary condition reshaping liquid-phase transport, demonstrated via metal–phenolic network nanocoatings with divalent to tetravalent ions. Significance: this resolves the thickness–loading trade-off, enabling thicker cathodes to perform like thinner ones, offering a design strategy for high-energy-density batteries with high areal mass loading.&lt;br&gt;🏷 lithium-ion battery · thick cathode · metal-phenolic network · interfacial kinetics · ion transport</description>
+<category>lithium-ion battery</category>
+<category>thick cathode</category>
+<category>metal-phenolic network</category>
+<category>interfacial kinetics</category>
+<category>ion transport</category>
+</item>
 <item>
 <title>Promoting Solid‐Gas LiCl/Cl 2 Interconversion by Hydroxyl‐Functionalized MOFs for Highly Reversible Lithium‐Chlorine Batteries</title>
 <link>https://doi.org/10.1002/adma.76113</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>solid electrolyte</category>
 <category>high-entropy materials</category>
 <category>electrode stability</category>
-</item>
-<item>
-<title>Thermodynamic–Kinetic Coupled Failure in Zero-Excess Solid-State Batteries</title>
-<link>https://doi.org/10.1039/d6ee07271b</link>
-<guid isPermaLink="false">10.1039/d6ee07271b</guid>
-<pubDate>Thu, 10 Dec 2026 23:01:43 GMT</pubDate>
-<description>این مرور، شکست فصل مشترک در باتری‌های حالت جامد بدون آند را با دیدگاه ترمودینامیکی-سینتیکی و نقش به‌دام‌افتادن برگشت‌ناپذیر لیتیوم در فصل مشترک الکترولیت/جمع‌کننده جریان بازتعریف می‌کند.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | ⭐ Review&lt;br&gt;💡 The novelty lies in reframing buried-interface failure in anode-free solid-state batteries through a coupled thermodynamic–kinetic lens, partitioning lithium sequestration into distinct driving forces. Its significance is unifying previously disconnected degradation observations into one predictive framework, guiding interface and current-collector design to extend AFSSB lifetime.&lt;br&gt;🏷 solid-state batteries · anode-free · interfacial failure · lithium sequestration · thermodynamic-kinetic coupling</description>
-<category>solid-state batteries</category>
-<category>anode-free</category>
-<category>interfacial failure</category>
-<category>lithium sequestration</category>
-<category>thermodynamic-kinetic coupling</category>
-</item>
-<item>
-<title>Fine-Conditioning Electrolyte Engineering for Anode-Free Zinc Batteries</title>
-<link>https://doi.org/10.1007/s41918-026-00308-w</link>
-<guid isPermaLink="false">10.1007/s41918-026-00308-w</guid>
-<pubDate>Thu, 10 Dec 2026 22:01:14 GMT</pubDate>
-<description>این مقاله با مهندسی و تنظیم دقیق الکترولیت، عملکرد باتری‌های زینک بدون آند را بهبود می‌بخشد.&lt;br&gt;Electrochemical Energy Reviews | ⭐ Review&lt;br&gt;🏷 anode-free zinc battery · electrolyte engineering · fine conditioning · zinc deposition · cycling stability</description>
-<category>anode-free zinc battery</category>
-<category>electrolyte engineering</category>
-<category>fine conditioning</category>
-<category>zinc deposition</category>
-<category>cycling stability</category>
 </item>
 </channel>
 </rss>
