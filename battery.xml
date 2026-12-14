@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 19:01:37 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 20:02:26 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Standardizing the Electrochemical Voltage Window of Na 4 Fe 3 (PO 4 ) 2 P 2 O 7 Cathodes for Sodium‐Ion Batteries: A 2.0–3.9 V Benchmark</title>
+<link>https://doi.org/10.1002/adfm.80261</link>
+<guid isPermaLink="false">10.1002/adfm.80261</guid>
+<pubDate>Mon, 14 Dec 2026 20:01:36 GMT</pubDate>
+<description>این مقاله با بررسی پنجره‌های ولتاژی گزارش‌شده برای کاتد NFPP در باتری‌های سدیم‌یون، پنجره ۲٫۰ تا ۳٫۹ ولت را به‌عنوان معیار استاندارد برای ارزیابی این ماده پیشنهاد می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in surveying NFPP voltage windows since 2012, identifying discrepancy sources (Fe²⁺/Fe³⁺ boundaries, extra redox couples, electrolyte stability), and proposing a standardized 2.0–3.9 V window. Its significance is enabling direct comparison of materials and modification strategies, suppressing electrolyte decomposition and structural degradation, and accelerating SIB standardization and industrialization.&lt;br&gt;🏷 sodium-ion battery · NFPP cathode · voltage window · Fe redox · electrolyte stability</description>
+<category>sodium-ion battery</category>
+<category>NFPP cathode</category>
+<category>voltage window</category>
+<category>Fe redox</category>
+<category>electrolyte stability</category>
+</item>
 <item>
 <title>Metal chalcogenide quantum dot nanomaterials: emerging frontiers in energy storage</title>
 <link>https://doi.org/10.1007/s42114-026-02226-3</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>FSI anion</category>
 <category>interphase reactivity</category>
 <category>cycling stability</category>
-</item>
-<item>
-<title>Shaping battery insertion electrodes for resilience and performance</title>
-<link>https://doi.org/10.1016/j.chempr.2026.103289</link>
-<guid isPermaLink="false">10.1016/j.chempr.2026.103289</guid>
-<pubDate>Fri, 11 Dec 2026 02:01:24 GMT</pubDate>
-<description>این مقاله به بررسی طراحی الکترودهای درجی باتری برای افزایش تاب‌آوری مکانیکی و بهبود عملکرد و پایداری چرخه‌ای می‌پردازد.&lt;br&gt;Chem | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 battery electrodes · insertion electrodes · mechanical resilience · electrode design · cycling performance</description>
-<category>battery electrodes</category>
-<category>insertion electrodes</category>
-<category>mechanical resilience</category>
-<category>electrode design</category>
-<category>cycling performance</category>
 </item>
 </channel>
 </rss>
