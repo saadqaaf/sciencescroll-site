@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 18:02:02 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 19:01:37 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Metal chalcogenide quantum dot nanomaterials: emerging frontiers in energy storage</title>
+<link>https://doi.org/10.1007/s42114-026-02226-3</link>
+<guid isPermaLink="false">10.1007/s42114-026-02226-3</guid>
+<pubDate>Mon, 14 Dec 2026 19:01:15 GMT</pubDate>
+<description>این مقاله مروری، کاربرد نانومواد نقاط کوانتومی کالکوژنید فلزی را در ذخیره‌سازی انرژی بررسی می‌کند و چشم‌اندازهای نوظهور آن را نشان می‌دهد.&lt;br&gt;Advanced Composites and Hybrid Materials | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 metal chalcogenide · quantum dots · energy storage · nanomaterials · electrochemistry</description>
+<category>metal chalcogenide</category>
+<category>quantum dots</category>
+<category>energy storage</category>
+<category>nanomaterials</category>
+<category>electrochemistry</category>
+</item>
 <item>
 <title>Water-polar solvent hybrid electrolytes for aqueous aluminum-ion batteries: Solvation chemistry and interfacial regulation</title>
 <link>https://doi.org/10.1016/j.ccr.2026.218910</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>mechanical resilience</category>
 <category>electrode design</category>
 <category>cycling performance</category>
-</item>
-<item>
-<title>Entropy-driven design of electrodes and electrolytes for stable metal batteries</title>
-<link>https://doi.org/10.1016/j.ccr.2026.218873</link>
-<guid isPermaLink="false">10.1016/j.ccr.2026.218873</guid>
-<pubDate>Fri, 11 Dec 2026 00:02:06 GMT</pubDate>
-<description>این مقاله طراحی entropy-driven الکترودها و الکترولیت‌ها را برای دستیابی به metal batteries پایدار مرور می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 metal batteries · entropy-driven design · solid electrolyte · high-entropy materials · electrode stability</description>
-<category>metal batteries</category>
-<category>entropy-driven design</category>
-<category>solid electrolyte</category>
-<category>high-entropy materials</category>
-<category>electrode stability</category>
 </item>
 </channel>
 </rss>
