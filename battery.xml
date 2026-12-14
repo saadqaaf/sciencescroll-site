@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 05:01:17 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 06:01:38 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Closed-Loop Electrochemically Upcyclable Organophosphate-Based Waste for Electrolyte Modulation Toward Practical Zn Battery</title>
+<link>https://doi.org/10.1007/s40820-026-02356-9</link>
+<guid isPermaLink="false">10.1007/s40820-026-02356-9</guid>
+<pubDate>Mon, 14 Dec 2026 06:01:36 GMT</pubDate>
+<description>تبدیل حلقه‌بسته‌ی زباله‌های ارگانوفسفات به افزودنی الکترولیت، با تشکیل لایه SEI غنی از Zn3(PO4)2، پایداری چرخه‌ای باتری روی را بهبود می‌دهد.&lt;br&gt;Nano-Micro Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a closed-loop strategy converting organophosphate ester waste into a Zn battery electrolyte additive, forming a Zn₃(PO₄)₂-rich interphase that improves desolvation and ion flux. Its significance is dual: efficient pollutant remediation plus enhanced battery stability, validated by techno-economic and sustainability analyses, bridging waste upcycling with sustainable energy storage.&lt;br&gt;🏷 organophosphate waste · zinc battery · electrolyte additive · upcycling · solid electrolyte interphase</description>
+<category>organophosphate waste</category>
+<category>zinc battery</category>
+<category>electrolyte additive</category>
+<category>upcycling</category>
+<category>solid electrolyte interphase</category>
+</item>
 <item>
 <title>Noninnocent Ligands in the Li+ Solvation Shell: Ligand Exchange Governs Interfacial Chemistry in Lithium Metal Batteries</title>
 <link>https://doi.org/10.1021/jacs.6c16673</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>physics-based simulation</category>
 <category>parametric inference</category>
 <category>high-throughput</category>
-</item>
-<item>
-<title>Digital Light Printed, Ultrahigh Mass Loading 3D Micro‐Supercapacitors with Superior Rate‐Capacitance Performance</title>
-<link>https://doi.org/10.1002/smll.77096</link>
-<guid isPermaLink="false">10.1002/smll.77096</guid>
-<pubDate>Thu, 10 Dec 2026 18:01:50 GMT</pubDate>
-<description>این مقاله با چاپ نوری دیجیتال، میکروابرخازن سه‌بعدی با بارگذاری جرمی فوق‌بالا می‌سازد و نشان می‌دهد عامل تعیین‌کننده عملکرد از سطح به رسانایی با افزایش بارگذاری تغییر می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a simplified bottom-up DLP-printed polymer scaffold converted to a 3D Ni current collector, filled by solution infiltration. Significance: it reveals a loading-dependent transition—surface area governs at low loading, conductivity at high loading—enabling an optimized mC–CNT electrode at 18.0 mg/cm² delivering 129.7 mF/cm² with excellent rate capability and cycling stability for high-mass-loading MSCs.&lt;br&gt;🏷 micro-supercapacitor · digital light printing · 3D current collector · mass loading · rate capability</description>
-<category>micro-supercapacitor</category>
-<category>digital light printing</category>
-<category>3D current collector</category>
-<category>mass loading</category>
-<category>rate capability</category>
 </item>
 </channel>
 </rss>
