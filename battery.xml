@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 21:05:18 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 22:01:56 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Lewis Base Solvent‐Induced Modulation of Sulfur Redox Chemistry and Zinc Stability in Zn–S Battery</title>
+<link>https://doi.org/10.1002/advs.78606</link>
+<guid isPermaLink="false">10.1002/advs.78606</guid>
+<pubDate>Mon, 14 Dec 2026 22:01:41 GMT</pubDate>
+<description>این مقاله با افزودن حلال باز لوئیس به الکترولیت Zn-S آبی، سینتیک ردوکس گوگرد و پایداری آند Zn را هم‌زمان بهبود می‌دهد و چرخه‌پذیری طولانی‌مدت را ممکن می‌سازد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using a Lewis base solvent to modulate the zinc triflate electrolyte, simultaneously enhancing sulfur redox kinetics and Zn anode stability via altered solvation structure and a bilayer organic–inorganic interphase. Significance: enables low overpotential (0.59 V), high capacity (1449 mAh g⁻¹), and 500-cycle stability, highlighting dual-electrode strategies for practical Zn–S batteries.&lt;br&gt;🏷 Zn-S battery · Lewis base solvent · sulfur redox chemistry · Zn anode stability · electrolyte modulation</description>
+<category>Zn-S battery</category>
+<category>Lewis base solvent</category>
+<category>sulfur redox chemistry</category>
+<category>Zn anode stability</category>
+<category>electrolyte modulation</category>
+</item>
 <item>
 <title>A clean slate after stripping? Rethinking reversibility in aqueous zinc metal batteries</title>
 <link>https://doi.org/10.1016/j.jechem.2026.11.077</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>lithium-ion battery</category>
 <category>solvation structure</category>
 <category>interfacial chemistry</category>
-</item>
-<item>
-<title>Function-oriented defect engineering in lithium-ion battery cathodes</title>
-<link>https://doi.org/10.1039/d6ee07407c</link>
-<guid isPermaLink="false">10.1039/d6ee07407c</guid>
-<pubDate>Fri, 11 Dec 2026 09:01:43 GMT</pubDate>
-<description>این مقاله مروری به مهندسی نقص هدفمند در کاتدهای باتری لیتیوم-یون برای افزایش چگالی انرژی و عمر مفید می‌پردازد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | ⭐ Review&lt;br&gt;💡 Defect engineering in Li-ion cathodes is an emerging strategy, but its function-oriented design remains underexplored. This work advances the field by linking specific defect types to targeted electrochemical functions, offering a systematic framework beyond empirical trial-and-error. Its significance lies in enabling rational cathode design for higher energy density and longer life, guiding future defect engineering toward precise performance optimization.&lt;br&gt;🏷 defect engineering · lithium-ion battery · cathode modification · energy density · cycling stability</description>
-<category>defect engineering</category>
-<category>lithium-ion battery</category>
-<category>cathode modification</category>
-<category>energy density</category>
-<category>cycling stability</category>
 </item>
 </channel>
 </rss>
