@@ -5,8 +5,21 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:01:09 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 01:01:54 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Noninnocent Ligands in the Li+ Solvation Shell: Ligand Exchange Governs Interfacial Chemistry in Lithium Metal Batteries</title>
+<link>https://doi.org/10.1021/jacs.6c16673</link>
+<guid isPermaLink="false">10.1021/jacs.6c16673</guid>
+<pubDate>Mon, 14 Dec 2026 01:01:52 GMT</pubDate>
+<description>در الکترولیت اتری فلوئوره، ورود BTFE به پوسته حل‌پوشی Li+ و تبادل لیگاندی سریع، شیمی سطح مشترک را کنترل کرده و پایداری باتری لیتیوم-فلز را بهبود می‌دهد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in showing that a diluent (BTFE) enters the Li+ primary solvation shell as a weakly bound, rapidly exchanging ligand, overturning the static-solvation and noncoordinating-diluent assumptions. This ligand lability strengthens Li+–FSI– pairing, sustains anion delivery to the electrode, and yields thin, dense interphases, enabling 97.86% retention over 100 cycles. Ligand lability is established as a design criterion for cosolvent selection.&lt;br&gt;🏷 lithium metal battery · solvation shell · ligand exchange · solid-electrolyte interphase · fluorinated ether</description>
+<category>lithium metal battery</category>
+<category>solvation shell</category>
+<category>ligand exchange</category>
+<category>solid-electrolyte interphase</category>
+<category>fluorinated ether</category>
+</item>
 <item>
 <title>A tri-level synergistic optimization strategy for battery swapping station coalition across user, market, and coalition tiers</title>
 <link>https://doi.org/10.1016/j.est.2026.126248</link>
@@ -1195,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>3D current collector</category>
 <category>mass loading</category>
 <category>rate capability</category>
-</item>
-<item>
-<title>Transient Solvent Strategy Enables Gradient‐Solvation in Polymer Electrolytes for Long‐Cycle and Fast‐Charging Lithium Metal Batteries</title>
-<link>https://doi.org/10.1002/smll.77091</link>
-<guid isPermaLink="false">10.1002/smll.77091</guid>
-<pubDate>Thu, 10 Dec 2026 18:01:44 GMT</pubDate>
-<description>این کار با راهبرد حلال گذرا، الکترولیت پلیمری PVDF-HFP با سولواسیون گرادیانی می‌سازد که باتری‌های لیتیوم-فلز را با چرخه‌پذیری طولانی و شارژ سریع ممکن می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using Flory–Huggins theory to guide a transient THF solvent strategy that suppresses phase separation in PVDF-HFP electrolytes, creating gradient solvation with a PEGDME core and FEC shell. This yields a LiF-rich interphase, 4.6 V stability, and 7.4×10⁻⁴ S/cm conductivity, enabling 3000 h cycling, fast charging, and 502 Wh/kg pouch cells—advancing solid-state lithium metal batteries.&lt;br&gt;🏷 polymer electrolyte · lithium metal battery · gradient solvation · PVDF-HFP · fast charging</description>
-<category>polymer electrolyte</category>
-<category>lithium metal battery</category>
-<category>gradient solvation</category>
-<category>PVDF-HFP</category>
-<category>fast charging</category>
 </item>
 </channel>
 </rss>
