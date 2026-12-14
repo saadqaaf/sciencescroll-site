@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 13:02:27 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 14:01:32 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Steric Hindrance-Induced Coordination Saturation Enables Low-Defect Prussian Blue Analogues toward Ultrastable Potassium-Ion Batteries</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c04608</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c04608</guid>
+<pubDate>Mon, 14 Dec 2026 14:01:29 GMT</pubDate>
+<description>با راهبرد اشباع کوئوردیناسیون ناشی از ممان استری، کاتد Prussian blue analogue کم‌نقص برای باتری‌های یون پتاسیم ساخته شد که پایداری چرخه‌ای بسیار بالایی ارائه می‌دهد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a steric hindrance-induced coordination saturation strategy that regulates nucleation-stage competition between H2O and [Fe(CN)6]4–, suppressing vacancies during PBA crystallization. Significance: the optimized PW-30 cathode reactivates inactive Fe redox sites, delivers 75.1 mAh g–1 at 10C with 80% retention over 6000 cycles, and enables full cells retaining 95.1% after 500 cycles, offering a general route to high-performance PIB materials.&lt;br&gt;🏷 Prussian blue analogues · potassium-ion batteries · coordination saturation · vacancy suppression · cathode materials</description>
+<category>Prussian blue analogues</category>
+<category>potassium-ion batteries</category>
+<category>coordination saturation</category>
+<category>vacancy suppression</category>
+<category>cathode materials</category>
+</item>
 <item>
 <title>Guests Encapsulated in Metal-Organic Frameworks for Rechargeable Lithium-Based Batteries</title>
 <link>https://doi.org/10.1039/d6mh02366e</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>machine learning</category>
 <category>systematic review</category>
 <category>battery</category>
-</item>
-<item>
-<title>Uniformly dispersed Fe2O3 nanoparticles in N-doped hierarchical porous carbon fibers as free-standing anodes for lithium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126309</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126309</guid>
-<pubDate>Thu, 10 Dec 2026 19:02:24 GMT</pubDate>
-<description>نانوذرات Fe2O3 به‌طور یکنواخت در الیاف کربنی متخلخل سلسله‌مراتبی N-doped پخش شده و آندهای خودایستا برای باتری لیتیوم-یون فراهم می‌کنند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Fe2O3 nanoparticles · porous carbon fibers · free-standing anode · lithium-ion battery · N-doped carbon</description>
-<category>Fe2O3 nanoparticles</category>
-<category>porous carbon fibers</category>
-<category>free-standing anode</category>
-<category>lithium-ion battery</category>
-<category>N-doped carbon</category>
 </item>
 </channel>
 </rss>
