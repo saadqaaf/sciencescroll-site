@@ -5,8 +5,92 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 11:06:11 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:05:51 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>MPDE Modeling for All-Solid-State Batteries: AI-Accelerated Prediction and State-of-Charge Estimation</title>
+<link>https://doi.org/10.1016/j.eng.2026.12.004</link>
+<guid isPermaLink="false">10.1016/j.eng.2026.12.004</guid>
+<pubDate>Mon, 14 Dec 2026 12:05:42 GMT</pubDate>
+<description>این مقاله مدل‌سازی MPDE را با هوش مصنوعی برای پیش‌بینی و تخمین وضعیت شارژ باتری‌های تمام‌جامد تسریع می‌کند.&lt;br&gt;Engineering | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 all-solid-state battery · MPDE modeling · state-of-charge estimation · AI acceleration · battery prediction</description>
+<category>all-solid-state battery</category>
+<category>MPDE modeling</category>
+<category>state-of-charge estimation</category>
+<category>AI acceleration</category>
+<category>battery prediction</category>
+</item>
+<item>
+<title>Hidden Dynamics‐Aware Inverse Design of Composition Gradient Ni‐Rich Cathode Precursors with Physics‐Informed AI</title>
+<link>https://doi.org/10.1002/advs.79224</link>
+<guid isPermaLink="false">10.1002/advs.79224</guid>
+<pubDate>Mon, 14 Dec 2026 12:05:09 GMT</pubDate>
+<description>چارچوب PINN-FCG با شبکه عصبی فیزیک‌آگاه برنامه تغذیه صنعتی پیش‌ماده کاتد Ni-rich با گرادیان ترکیب را معکوس طراحی می‌کند و نرخ موفقیت دسته‌ای را به 97.1% می‌رساند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 PINN-FCG is a physics-informed inverse-design framework that predicts industrial feeding schedules for Ni-rich cathode precursors. Its novelty lies in embedding a differentiable premixer model to recover hidden concentration lag, monitoring NH4OH chelation deficits, and using gated curriculum training on sparse data. Significance: raising batch pass rate from 72.0% to 97.1% without hardware changes, linking material targets to executable production schedules.&lt;br&gt;🏷 Ni-rich cathode precursor · composition gradient · physics-informed neural network · inverse design · lithium-ion battery</description>
+<category>Ni-rich cathode precursor</category>
+<category>composition gradient</category>
+<category>physics-informed neural network</category>
+<category>inverse design</category>
+<category>lithium-ion battery</category>
+</item>
+<item>
+<title>Potassium‐Stabilized Medium‐Entropy Prussian Blue Analogues for Ultralong Cycle Life and Wide‐Temperature Sodium‐Ion Batteries</title>
+<link>https://doi.org/10.1002/advs.79307</link>
+<guid isPermaLink="false">10.1002/advs.79307</guid>
+<pubDate>Mon, 14 Dec 2026 12:04:57 GMT</pubDate>
+<description>کاتد Prussian blue analogue با آنتروپی متوسط و دوپینگ K+ برای باتری سدیم-یون ساخته شد که پایداری ساختاری و انتقال Na+ را بهبود داده و عمر چرخه فوق‌طولانی در دمای گسترده ارائه می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in combining medium-entropy multi-cation engineering with K+ pillar doping in Prussian blue analogue cathodes. This dual-stabilization suppresses lattice strain (~8.0% volume change), lowers the Na+ migration barrier (0.62 to 0.49 eV), and enables ultralong life (74.8% retention after 33,200 cycles at −20°C) plus wide-temperature operation (−30 to 60°C), advancing high-power, durable sodium-ion batteries.&lt;br&gt;🏷 Prussian blue analogue · sodium-ion battery · medium-entropy cathode · potassium pillar doping · wide-temperature cycling</description>
+<category>Prussian blue analogue</category>
+<category>sodium-ion battery</category>
+<category>medium-entropy cathode</category>
+<category>potassium pillar doping</category>
+<category>wide-temperature cycling</category>
+</item>
+<item>
+<title>Chemical Regulation of the Cathode–Electrolyte Interphase in High‐Voltage LiNi 0.5 Mn 1.5 O 4 by an Amine‐Functionalized Metal–Organic Framework Additive</title>
+<link>https://doi.org/10.1002/advs.79225</link>
+<guid isPermaLink="false">10.1002/advs.79225</guid>
+<pubDate>Mon, 14 Dec 2026 12:04:29 GMT</pubDate>
+<description>افزودن UiO-66-NH2 به الکترولیت باتری لیتیوم-یونی ولتاژ بالا، با جذب انتخابی HF، شیمی CEI را اصلاح کرده و پایداری چرخه‌ای کاتد LNMO را به‌ویژه در دمای بالا بهبود می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using amine-functionalized UiO-66-NH₂ as a chemically active additive that selectively captures HF via its amine groups, reshaping the CEI from LiF/LiₓPF_yO_z-dominated to compact, carbonate-rich—not merely acting as a passive barrier. Significance: it suppresses CEI degradation and transition-metal dissolution, boosting LNMO capacity retention by 7.8 and 55.7 percentage points at 30°C and 55°C after 200 cycles, offering a new interfacial engineering strategy for high-voltage LIBs.&lt;br&gt;🏷 LNMO cathode · metal-organic framework · cathode-electrolyte interphase · HF capture · high-voltage battery</description>
+<category>LNMO cathode</category>
+<category>metal-organic framework</category>
+<category>cathode-electrolyte interphase</category>
+<category>HF capture</category>
+<category>high-voltage battery</category>
+</item>
+<item>
+<title>Unveiling the Exceptional Atomic and Electronic Structure of Alkali‐Metal‐Sulfide‐Intercalated 1T’‐Phase‐Pure MoS 2 for High‐Capacity and Durable Li–S Batteries</title>
+<link>https://doi.org/10.1002/advs.79132</link>
+<guid isPermaLink="false">10.1002/advs.79132</guid>
+<pubDate>Mon, 14 Dec 2026 12:04:08 GMT</pubDate>
+<description>MoS2 خالص فاز 1T&amp;#x27; با درون‌کالیسیون سولفید فلز قلیایی، کاتالیز پلی‌سولفیدها و انتشار Li+ را بهبود می‌بخشد و باتری Li-S با ظرفیت ۱۵۱۴ mAh g−1 و پایداری ۸۰۰ چرخه ارائه می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in achieving near-100% phase-pure 1T’ MoS₂ stabilized by self-intercalated alkali metal sulfides, overcoming its instability and synthesis difficulty. Its zigzag-chain Mo clusters enhance charge transfer and electrocatalysis, while intercalation expands van der Waals gaps for faster Li-ion diffusion. Significance: Li–S batteries deliver 1514 mAh g⁻¹ at 0.1C and 83% retention over 800 cycles at 2C, revealing new electrochemical potential for pure 1T’ TMDs.&lt;br&gt;🏷 Li-S battery · 1T&amp;#x27; MoS2 · alkali metal sulfide intercalation · polysulfide electrocatalysis · lithium-ion diffusion</description>
+<category>Li-S battery</category>
+<category>1T&#x27; MoS2</category>
+<category>alkali metal sulfide intercalation</category>
+<category>polysulfide electrocatalysis</category>
+<category>lithium-ion diffusion</category>
+</item>
+<item>
+<title>From Data to Design: Physics‐Informed Symbolic Regression Reveals Ionic Mobility Descriptors in Batteries</title>
+<link>https://doi.org/10.1002/advs.79179</link>
+<guid isPermaLink="false">10.1002/advs.79179</guid>
+<pubDate>Mon, 14 Dec 2026 12:03:50 GMT</pubDate>
+<description>چارچوب DISCOVER و پایگاه داده ۷۶۵ ترکیب اسپینلی، توصیف‌گر فیزیکی جهانی برای تحرک یونی بر پایه رقابت ترجیح سایت ترمودینامیکی و پارامتر موقعیت آنیون را شناسایی می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in DISCOVER, an open-source descriptor analysis framework, paired with an open-access DFT database of 765 spinel compounds. Its significance is uncovering a universal, physics-informed descriptor showing ionic migration barriers are governed by competition between thermodynamic site preference and geometric anion positional parameter, enabling interpretable, data-driven design of high-performance battery materials across oxide, sulfide, and selenide spinels.&lt;br&gt;🏷 spinel compounds · ionic mobility · symbolic regression · DFT database · migration barrier</description>
+<category>spinel compounds</category>
+<category>ionic mobility</category>
+<category>symbolic regression</category>
+<category>DFT database</category>
+<category>migration barrier</category>
+</item>
+<item>
+<title>Interfacial Chemical Modulation via Molecular Bridging‐Enabled Tough Hydrogel Protective Layer for Stabilizing Zn Anodes</title>
+<link>https://doi.org/10.1002/advs.79299</link>
+<guid isPermaLink="false">10.1002/advs.79299</guid>
+<pubDate>Mon, 14 Dec 2026 12:03:32 GMT</pubDate>
+<description>لایه محافظ هیدروژل سخت و نازک با اتصال مولکولی به سطح روی، رسوب بدون دندریت و پایداری چرخه‌ای بیش از ۶۰۰ ساعت در باتری آبی روی-یون فراهم می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using a bifunctional coupling agent to chemically anchor an ultrathin tough hydrogel onto Zn and covalently integrate it into the polymer matrix, creating a robust, adaptive interface. This molecular bridging strategy regulates Zn²⁺ transport, redistributes electric fields, and buffers stress, enabling dendrite-free deposition under deformation, with 600 h cycling and 64.2% retention after 6000 cycles.&lt;br&gt;🏷 zinc anode · hydrogel protective layer · aqueous zinc battery · molecular bridging · dendrite suppression</description>
+<category>zinc anode</category>
+<category>hydrogel protective layer</category>
+<category>aqueous zinc battery</category>
+<category>molecular bridging</category>
+<category>dendrite suppression</category>
+</item>
 <item>
 <title>Spatial coordination topology regulates Li+ solvation and interfacial kinetics in lithium batteries</title>
 <link>https://doi.org/10.1016/j.jechem.2026.11.071</link>
@@ -1124,90 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>energy ecosystem</category>
 <category>integration</category>
 <category>collaboration</category>
-</item>
-<item>
-<title>Formulating 5 V-class high energy electrodes by scalable molecular-level engineered binder</title>
-<link>https://doi.org/10.1016/j.est.2026.126288</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126288</guid>
-<pubDate>Thu, 10 Dec 2026 19:02:16 GMT</pubDate>
-<description>با طراحی binder در سطح مولکولی و مقیاس‌پذیر، الکترودهای ۵ ولتی پرانرژی برای باتری‌های لیتیوم-یون فرموله می‌شوند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 5 V electrode · binder · high energy · molecular engineering · lithium-ion battery</description>
-<category>5 V electrode</category>
-<category>binder</category>
-<category>high energy</category>
-<category>molecular engineering</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>Conductive carbon cloth-in situ induced binder- and conductive agent-free anode: Achieving high-performance for flexible lithium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126290</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126290</guid>
-<pubDate>Thu, 10 Dec 2026 19:02:13 GMT</pubDate>
-<description>آند بدون چسب و بدون عامل رسانا با پارچه کربنی رسانا به‌صورت درجا برای باتری لیتیوم-یون انعطاف‌پذیر با عملکرد بالا ساخته می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 carbon cloth · binder-free anode · flexible lithium-ion battery · in situ · conductive agent-free</description>
-<category>carbon cloth</category>
-<category>binder-free anode</category>
-<category>flexible lithium-ion battery</category>
-<category>in situ</category>
-<category>conductive agent-free</category>
-</item>
-<item>
-<title>Pathways to sustainability: A systematic review of the zinc‑carbon battery waste recycling</title>
-<link>https://doi.org/10.1016/j.est.2026.125661</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125661</guid>
-<pubDate>Thu, 10 Dec 2026 19:02:09 GMT</pubDate>
-<description>این مرور نظام‌مند مسیرهای بازیافت پسماند باتری زینک-کربن و راهکارهای پایداری آن را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 zinc-carbon battery · battery recycling · waste management · sustainability · circular economy</description>
-<category>zinc-carbon battery</category>
-<category>battery recycling</category>
-<category>waste management</category>
-<category>sustainability</category>
-<category>circular economy</category>
-</item>
-<item>
-<title>Experimental assessment of gravity- and capillary-driven cylindrical heat pipes for thermal management of Li-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126223</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126223</guid>
-<pubDate>Thu, 10 Dec 2026 19:02:05 GMT</pubDate>
-<description>عملکرد حرارتی لوله‌های گرمایی استوانه‌ای گرانشی و مویینگی برای مدیریت گرمایی باتری لیتیوم-یون به‌صورت تجربی ارزیابی می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 heat pipe · thermal management · Li-ion battery · capillary · gravity</description>
-<category>heat pipe</category>
-<category>thermal management</category>
-<category>Li-ion battery</category>
-<category>capillary</category>
-<category>gravity</category>
-</item>
-<item>
-<title>Accelerated state of charge reference data generation through adaptive open-circuit voltage relaxation in lithium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126294</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126294</guid>
-<pubDate>Thu, 10 Dec 2026 19:02:01 GMT</pubDate>
-<description>روشی برای تولید سریع داده‌های مرجع وضعیت شارژ باتری لیتیوم-یون بر پایه آسایش تطبیقی ولتاژ مدار باز ارائه می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 lithium-ion battery · state of charge · open-circuit voltage · relaxation · reference data</description>
-<category>lithium-ion battery</category>
-<category>state of charge</category>
-<category>open-circuit voltage</category>
-<category>relaxation</category>
-<category>reference data</category>
-</item>
-<item>
-<title>Solid-state microwave-assisted surface engineering of reduced graphene oxide/cobalt oxide/nickel oxide ternary nanocomposite for aqueous asymmetric supercapacitor devices</title>
-<link>https://doi.org/10.1016/j.est.2026.126155</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126155</guid>
-<pubDate>Thu, 10 Dec 2026 19:01:58 GMT</pubDate>
-<description>نانوکامپوزیت سه‌تایی rGO/Co3O4/NiO با مهندسی سطح به کمک مایکروویو حالت جامد برای ابرخازن نامتقارن آبی ساخته می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 reduced graphene oxide · cobalt oxide · nickel oxide · asymmetric supercapacitor · microwave synthesis</description>
-<category>reduced graphene oxide</category>
-<category>cobalt oxide</category>
-<category>nickel oxide</category>
-<category>asymmetric supercapacitor</category>
-<category>microwave synthesis</category>
-</item>
-<item>
-<title>Experimental study of heat transfer during condensation of R1234yf in a plate heat exchanger for electric vehicle battery heating</title>
-<link>https://doi.org/10.1016/j.est.2026.126283</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126283</guid>
-<pubDate>Thu, 10 Dec 2026 19:01:54 GMT</pubDate>
-<description>انتقال حرارت در چگالش R1234yf در مبدل حرارتی صفحه‌ای برای گرمایش باتری خودروی برقی به‌صورت تجربی مطالعه می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 R1234yf condensation · plate heat exchanger · battery heating · electric vehicle · heat transfer</description>
-<category>R1234yf condensation</category>
-<category>plate heat exchanger</category>
-<category>battery heating</category>
-<category>electric vehicle</category>
-<category>heat transfer</category>
 </item>
 </channel>
 </rss>
