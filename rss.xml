@@ -5,8 +5,92 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 11:02:13 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:02:30 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Generative semantic multiplexing (SemaPlex) for accessible and scalable multiplexed fluorescence imaging</title>
+<link>https://doi.org/10.1038/s41592-026-03343-z</link>
+<guid isPermaLink="false">10.1038/s41592-026-03343-z</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:27 GMT</pubDate>
+<description>SemaPlex با ترکیب نشانگرها در یک کانال و جداسازی معنایی مبتنی بر یادگیری عمیق، چندگانه‌سازی تصویربرداری فلورسانس را مقیاس‌پذیر و در دسترس می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 semantic multiplexing · fluorescence imaging · deep learning · multiplexed imaging · single-cell phenotyping</description>
+<category>semantic multiplexing</category>
+<category>fluorescence imaging</category>
+<category>deep learning</category>
+<category>multiplexed imaging</category>
+<category>single-cell phenotyping</category>
+</item>
+<item>
+<title>High-contrast photo-crosslinking MS of dynamic protein complexes</title>
+<link>https://doi.org/10.1038/s41592-026-03393-3</link>
+<guid isPermaLink="false">10.1038/s41592-026-03393-3</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:23 GMT</pubDate>
+<description>کراس‌لینکینگ نوری با طیف‌سنجی جرمی، توپولوژی‌ها و مجموعه‌های کانفورماسیونی غالب پروتئین‌های دینامیک و برهم‌کنش با نواحی بی‌ساختار را آشکار می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 photo-crosslinking · crosslinking mass spectrometry · dynamic protein complexes · conformational ensembles · protein topology</description>
+<category>photo-crosslinking</category>
+<category>crosslinking mass spectrometry</category>
+<category>dynamic protein complexes</category>
+<category>conformational ensembles</category>
+<category>protein topology</category>
+</item>
+<item>
+<title>Mixture of experts enables efficient, effective and interpretable protein representation</title>
+<link>https://doi.org/10.1038/s41592-026-03410-5</link>
+<guid isPermaLink="false">10.1038/s41592-026-03410-5</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:20 GMT</pubDate>
+<description>روش mixture of experts بازنمایی پروتئین را کارآمد، مؤثر و تفسیرپذیر می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 mixture of experts · protein representation · interpretability · protein language model · efficient learning</description>
+<category>mixture of experts</category>
+<category>protein representation</category>
+<category>interpretability</category>
+<category>protein language model</category>
+<category>efficient learning</category>
+</item>
+<item>
+<title>REFLEX: massively scalable single-cell immune repertoire and multiomic profiling</title>
+<link>https://doi.org/10.1038/s41592-026-03326-0</link>
+<guid isPermaLink="false">10.1038/s41592-026-03326-0</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:17 GMT</pubDate>
+<description>REFLEX روشی مقیاس‌پذیر برای پروفایل‌سازی تک‌سلولی رپرتوار ایمنی و چنداومیکس ارائه می‌دهد.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 single-cell profiling · immune repertoire · multiomics · scalable profiling · REFLEX</description>
+<category>single-cell profiling</category>
+<category>immune repertoire</category>
+<category>multiomics</category>
+<category>scalable profiling</category>
+<category>REFLEX</category>
+</item>
+<item>
+<title>Bacteria trigger lipopeptide assembly for immune memory</title>
+<link>https://doi.org/10.1038/s41563-026-02831-z</link>
+<guid isPermaLink="false">10.1038/s41563-026-02831-z</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:13 GMT</pubDate>
+<description>باکتری‌ها با القای مونتاژ لیپوپپتیدها حافظه ایمنی را فعال می‌کنند.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;🏷 lipopeptide assembly · immune memory · bacteria · self-assembly · host immunity</description>
+<category>lipopeptide assembly</category>
+<category>immune memory</category>
+<category>bacteria</category>
+<category>self-assembly</category>
+<category>host immunity</category>
+</item>
+<item>
+<title>Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis</title>
+<link>https://doi.org/10.1038/s41563-026-02823-z</link>
+<guid isPermaLink="false">10.1038/s41563-026-02823-z</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:09 GMT</pubDate>
+<description>گذار همکاری‌آمیز DNA از B به Z امکان درمان پاسخ‌دهنده به پاتوژن را در سپسیس ناشی از باکتری‌های مقاوم به چند دارو فراهم می‌کند.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;🏷 B-to-Z DNA · pathogen-responsive · multidrug-resistant sepsis · DNA transition · antibacterial therapy</description>
+<category>B-to-Z DNA</category>
+<category>pathogen-responsive</category>
+<category>multidrug-resistant sepsis</category>
+<category>DNA transition</category>
+<category>antibacterial therapy</category>
+</item>
+<item>
+<title>Biomass fiber materials: from hierarchical assembly to sustainable manufacturing and industrial translation</title>
+<link>https://doi.org/10.1039/d5cs00461f</link>
+<guid isPermaLink="false">10.1039/d5cs00461f</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:06 GMT</pubDate>
+<description>این مرور به مونتاژ سلسله‌مراتبی، اصلاح، کاربردها و تحلیل چرخه عمر الیاف زیست‌توده می‌پردازد و موانع صنعتی‌سازی را برای تولید پایدار ترسیم می‌کند.&lt;br&gt;Chemical Society Reviews | ⭐ Review&lt;br&gt;🏷 biomass fibers · hierarchical assembly · sustainable manufacturing · industrial translation · lifecycle analysis</description>
+<category>biomass fibers</category>
+<category>hierarchical assembly</category>
+<category>sustainable manufacturing</category>
+<category>industrial translation</category>
+<category>lifecycle analysis</category>
+</item>
 <item>
 <title>Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition</title>
 <link>https://doi.org/10.1038/s41928-026-01736-8</link>
@@ -1129,90 +1213,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 platinum-acetylide framew
 <category>vaccination</category>
 <category>disease elimination</category>
 <category>public health</category>
-</item>
-<item>
-<title>Is mathematics solved? How AI took over a field in four years</title>
-<link>https://doi.org/10.1038/d41586-026-04090-z</link>
-<guid isPermaLink="false">10.1038/d41586-026-04090-z</guid>
-<pubDate>Tue, 15 Dec 2026 01:02:56 GMT</pubDate>
-<description>این مقاله دیدگاهی درباره چگونگی تسخیر حوزه ریاضیات توسط هوش مصنوعی در چهار سال و پیامدهای آن برای حل مسائل ریاضی ارائه می‌دهد.&lt;br&gt;Nature | 💭 Perspective&lt;br&gt;🏷 artificial intelligence · mathematics · automated theorem proving · AI takeover · field transformation</description>
-<category>artificial intelligence</category>
-<category>mathematics</category>
-<category>automated theorem proving</category>
-<category>AI takeover</category>
-<category>field transformation</category>
-</item>
-<item>
-<title>Eutectic High-Entropy Alloys in the Past Decade: Progress, Challenges, and Future Perspectives</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00614</link>
-<guid isPermaLink="false">10.1021/acs.chemrev.6c00614</guid>
-<pubDate>Tue, 15 Dec 2026 01:02:53 GMT</pubDate>
-<description>این مرور، پیشرفت‌ها، چالش‌ها و چشم‌اندازهای آلیاژهای فوق‌العاده‌بالا-آنتروپی یوتکتیک را در طراحی آلیاژ، انجماد، ریزساختار و خواص مکانیکی و عملکردی بررسی می‌کند.&lt;br&gt;Chemical Reviews | ⭐ Review&lt;br&gt;🏷 eutectic high-entropy alloys · alloy design · solidification · microstructure · mechanical behavior</description>
-<category>eutectic high-entropy alloys</category>
-<category>alloy design</category>
-<category>solidification</category>
-<category>microstructure</category>
-<category>mechanical behavior</category>
-</item>
-<item>
-<title>Anion-engineering-induced lattice softening in hollow Sb 2 (S,Se) 3 @N-doped carbon nanorods for enhanced potassium-ion storage</title>
-<link>https://doi.org/10.1039/d6ta07480d</link>
-<guid isPermaLink="false">10.1039/d6ta07480d</guid>
-<pubDate>Tue, 15 Dec 2026 01:02:49 GMT</pubDate>
-<description>این مقاله با مهندسی آنیونی و نرم‌سازی زیرشبکه آنیونی در نانومیله‌های توخالی Sb2(S,Se)3@NC، ذخیره‌سازی یون پتاسیم را بهبود می‌بخشد و ظرفیت 457 mAh g−1 را پس از 2000 چرخه حفظ می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combining PDA-derived N-doped carbon encapsulation with Se anion substitution to soften the Sb₂(S,Se)₃ anion sublattice and widen K⁺ diffusion channels in hollow nanorods. This dual strategy yields exceptional potassium-ion storage: 457 mAh g⁻¹ retained after 2000 cycles at 0.5 A g⁻¹, demonstrating anion engineering as a viable route to durable, high-capacity anodes.&lt;br&gt;🏷 potassium-ion storage · Sb2(S,Se)3 · anion engineering · hollow nanorods · N-doped carbon</description>
-<category>potassium-ion storage</category>
-<category>Sb2(S,Se)3</category>
-<category>anion engineering</category>
-<category>hollow nanorods</category>
-<category>N-doped carbon</category>
-</item>
-<item>
-<title>Biomass-derived hygroscopic carbon gel for day–night adaptive heat and moisture regulation in greenhouses</title>
-<link>https://doi.org/10.1039/d6ta08501f</link>
-<guid isPermaLink="false">10.1039/d6ta08501f</guid>
-<pubDate>Tue, 15 Dec 2026 01:02:44 GMT</pubDate>
-<description>این پژوهش ژل کربنی جاذب رطوبت مشتق از زیست‌توده را برای تنظیم تطبیقی گرما و رطوبت شبانه‌روزی در گلخانه‌ها ارائه می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;🏷 hygroscopic carbon gel · biomass · greenhouse · heat regulation · moisture regulation</description>
-<category>hygroscopic carbon gel</category>
-<category>biomass</category>
-<category>greenhouse</category>
-<category>heat regulation</category>
-<category>moisture regulation</category>
-</item>
-<item>
-<title>Revisiting Percolation and Molecular Diffusion in Disordered Pore Networks</title>
-<link>https://doi.org/10.1039/d6ta09314k</link>
-<guid isPermaLink="false">10.1039/d6ta09314k</guid>
-<pubDate>Tue, 15 Dec 2026 01:02:40 GMT</pubDate>
-<description>این مقاله دو انتخاب روش‌شناختی را بازبینی می‌کند که ممکن است روابط ناسازگار ساختار-نفوذ را در شبکه‌های حفره‌ای نامنظم نانوحفره‌ای توضیح دهند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 percolation · molecular diffusion · disordered pores · nanoporous materials · pore networks</description>
-<category>percolation</category>
-<category>molecular diffusion</category>
-<category>disordered pores</category>
-<category>nanoporous materials</category>
-<category>pore networks</category>
-</item>
-<item>
-<title>A silk fibroin-crosslinked poly(ionic liquid) hydrogel for multimodal sensing, triboelectric energy harvesting, and machine-learning-assisted object recognition</title>
-<link>https://doi.org/10.1039/d6ta08873b</link>
-<guid isPermaLink="false">10.1039/d6ta08873b</guid>
-<pubDate>Tue, 15 Dec 2026 01:02:37 GMT</pubDate>
-<description>این مقاله هیدروژل پلی(مایع یونی) شبکه‌ای‌شده با فیبروئین ابریشم را برای حسگری چندحالته، برداشت انرژی تریبوالکتریک و تشخیص اشیا با یادگیری ماشین معرفی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;🏷 silk fibroin hydrogel · poly(ionic liquid) · triboelectric harvesting · multimodal sensing · machine learning</description>
-<category>silk fibroin hydrogel</category>
-<category>poly(ionic liquid)</category>
-<category>triboelectric harvesting</category>
-<category>multimodal sensing</category>
-<category>machine learning</category>
-</item>
-<item>
-<title>Plasma-induced oxygen vacancies and proton solvation-engineered electrolytes: enabling the development of ultra-stable MoO 3 -based flexible supercapacitors for all-weather conditions</title>
-<link>https://doi.org/10.1039/d6ta08475c</link>
-<guid isPermaLink="false">10.1039/d6ta08475c</guid>
-<pubDate>Tue, 15 Dec 2026 01:02:33 GMT</pubDate>
-<description>این پژوهش با ایجاد نقص اکسیژن پلاسمایی و مهندسی حلالیت پروتون در الکترولیت، ابرخازن انعطاف‌پذیر MoO3 با پایداری فوق‌العاده در شرایط همه‌جوی را توسعه می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in synergistically combining plasma-induced oxygen vacancies in MoO₃ with proton solvation-engineered electrolytes. This dual strategy enhances flexible supercapacitor stability, enabling ultra-stable performance across all-weather conditions—a significant advance for durable, weather-tolerant flexible energy storage.&lt;br&gt;🏷 flexible supercapacitor · MoO3 · oxygen vacancies · proton solvation · plasma treatment</description>
-<category>flexible supercapacitor</category>
-<category>MoO3</category>
-<category>oxygen vacancies</category>
-<category>proton solvation</category>
-<category>plasma treatment</category>
 </item>
 </channel>
 </rss>
