@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 18:03:04 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 19:01:58 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Study on the integration of stage-by-stage preheating and thermal insulation for mining-used lithium-ion batteries based on dynamic flow regulation</title>
+<link>https://doi.org/10.1016/j.est.2026.126293</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126293</guid>
+<pubDate>Tue, 15 Dec 2026 19:01:56 GMT</pubDate>
+<description>این مقاله ادغام پیش‌گرمایش مرحله‌ای و عایق‌بندی حرارتی را برای باتری‌های لیتیوم-یون معدنی بر پایه تنظیم جریان دینامیک بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion batteries · mining · preheating · thermal insulation · dynamic flow</description>
+<category>lithium-ion batteries</category>
+<category>mining</category>
+<category>preheating</category>
+<category>thermal insulation</category>
+<category>dynamic flow</category>
+</item>
+<item>
+<title>A novel dual-time-scale ellipsoid bundle filtering framework integrated with tri-stream long short-term memory for uncertainty-bounded lithium-ion battery state-of-charge estimation</title>
+<link>https://doi.org/10.1016/j.est.2026.126242</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126242</guid>
+<pubDate>Tue, 15 Dec 2026 19:01:50 GMT</pubDate>
+<description>این مقاله یک چارچوب فیلترگیری بسته بیضوی دو مقیاس زمانی همراه با LSTM سه‌جریانی را برای تخمین شارژ باتری لیتیوم-یون با کران عدم قطعیت معرفی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state-of-charge estimation · lithium-ion battery · ellipsoid bundle filtering · LSTM · uncertainty bounds</description>
+<category>state-of-charge estimation</category>
+<category>lithium-ion battery</category>
+<category>ellipsoid bundle filtering</category>
+<category>LSTM</category>
+<category>uncertainty bounds</category>
+</item>
+<item>
+<title>Taming stacking faults in layered oxide cathodes: from mechanistic insights to performance control</title>
+<link>https://doi.org/10.1016/j.est.2026.126260</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126260</guid>
+<pubDate>Tue, 15 Dec 2026 19:01:45 GMT</pubDate>
+<description>این مقاله مروری، بینش‌های مکانیستی و راهبردهای کنترل عملکرد مرتبط با عیوب چیدمان در کاتدهای اکسید لایه‌ای باتری‌های لیتیوم-یون را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 layered oxide cathodes · stacking faults · mechanistic insights · performance control · lithium-ion batteries</description>
+<category>layered oxide cathodes</category>
+<category>stacking faults</category>
+<category>mechanistic insights</category>
+<category>performance control</category>
+<category>lithium-ion batteries</category>
+</item>
 <item>
 <title>Design Strategies and Applications of High‐Temperature‐Resistant Electrolytes in Solid‐State Lithium Batteries</title>
 <link>https://doi.org/10.1002/smll.77057</link>
@@ -1174,42 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in showi
 <category>quantity-structure synergy</category>
 <category>stable cycling</category>
 <category>solvation structure</category>
-</item>
-<item>
-<title>Radial Acceptor-Donor Configuration in Li+-Solvation Shell to Influence Interphase Construction and Li+-Transfer in Lithium-Ion Batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105711</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105711</guid>
-<pubDate>Sun, 13 Dec 2026 03:01:42 GMT</pubDate>
-<description>پیکربندی شعاعی پذیرنده-دهنده در پوسته حل‌پوشی Li+ برای تنظیم ساختار فاز میانی و انتقال Li+ در باتری‌های یون-لیتیوم به کار گرفته شد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Li+-solvation shell · interphase construction · Li+-transfer · acceptor-donor configuration · lithium-ion battery</description>
-<category>Li+-solvation shell</category>
-<category>interphase construction</category>
-<category>Li+-transfer</category>
-<category>acceptor-donor configuration</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>Dielectric Engineering of Electrolytes: Bridging Molecular Polarization and Macroscopic Electrochemical Functionality</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105732</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105732</guid>
-<pubDate>Sun, 13 Dec 2026 03:01:38 GMT</pubDate>
-<description>این مقاله مروری مهندسی دی‌الکتریک الکترولیت‌ها را برای پیوند قطبش مولکولی با عملکرد الکتروشیمیایی ماکروسکوپی بررسی می‌کند.&lt;br&gt;Energy Storage Materials | ⭐ Review&lt;br&gt;🏷 dielectric engineering · electrolyte polarization · solvation structure · electrochemical functionality · molecular polarization</description>
-<category>dielectric engineering</category>
-<category>electrolyte polarization</category>
-<category>solvation structure</category>
-<category>electrochemical functionality</category>
-<category>molecular polarization</category>
-</item>
-<item>
-<title>Low-Cost Quasi-Solid-State Electrolyte with Hierarchical Ion-Transport Architecture for Interface-Stabilized Sodium Metal Batteries</title>
-<link>https://doi.org/10.1016/j.apmate.2026.100496</link>
-<guid isPermaLink="false">10.1016/j.apmate.2026.100496</guid>
-<pubDate>Sun, 13 Dec 2026 02:01:57 GMT</pubDate>
-<description>الکترولیت شبه‌جامد کم‌هزینه با معماری سلسله‌مراتبی انتقال یون برای پایدارسازی سطح مشترک در باتری‌های فلز سدیم ارائه می‌شود.&lt;br&gt;Advanced Powder Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 sodium metal battery · quasi-solid electrolyte · ion transport · interface stability · hierarchical architecture</description>
-<category>sodium metal battery</category>
-<category>quasi-solid electrolyte</category>
-<category>ion transport</category>
-<category>interface stability</category>
-<category>hierarchical architecture</category>
 </item>
 </channel>
 </rss>
