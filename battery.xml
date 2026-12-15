@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 19:01:58 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 20:01:25 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Multifunctional Surface Engineering Enables Chemomechanical Stabilization of Li-Rich Layered Oxides</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c04813</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c04813</guid>
+<pubDate>Tue, 15 Dec 2026 20:01:20 GMT</pubDate>
+<description>این پژوهش با مهندسی سطح چندلایه از طریق واکنش گاز-جامد، آزادسازی اکسیژن و تخریب مکانیکی کاتد اکسید لایه‌ای غنی از لیتیوم را هم‌زمان مهار می‌کند.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a gas–solid interfacial reaction creating a functionally complementary surface architecture: an outer polyanionic Li+-conducting shield, an intermediate P–O–TM covalent network stabilizing lattice oxygen, and an inner coherent nanodomain layer relieving strain. This simultaneously suppresses oxygen release, enhances Li+ diffusion, and improves fracture tolerance, enabling 93.3% capacity retention over 400 cycles—a significant advance toward high-energy, long-life Li-rich cathodes.&lt;br&gt;🏷 Li-rich layered oxide · surface engineering · lattice oxygen · chemomechanical stability · lithium-ion cathode</description>
+<category>Li-rich layered oxide</category>
+<category>surface engineering</category>
+<category>lattice oxygen</category>
+<category>chemomechanical stability</category>
+<category>lithium-ion cathode</category>
+</item>
+<item>
+<title>Sodiophilic Nanoporous Gold for Dendrite-Free Sodium Metal Anodes: Separator Modification Outperforms Current-Collector Modification</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c05061</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c05061</guid>
+<pubDate>Tue, 15 Dec 2026 20:01:15 GMT</pubDate>
+<description>این مقاله نشان می‌دهد اصلاح جداکننده با نانوگلد متخلخل نسبت به اصلاح جمع‌کننده جریان، رشد دندریت سدیم را بهتر مهار کرده و پایداری آند فلزی سدیم را بهبود می‌بخشد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;💡 The novelty is comparing identical ultrathin dealloyed nanoporous gold films on separator versus current collector, showing separator-side placement regulates Na+ flux upstream before deposition. Significance: PP@NPG achieves 4 mV nucleation overpotential, near-unity Coulombic efficiency over 1800 cycles, 1700 h symmetric cycling, and 96.8% capacity retention after 600 cycles at low N/P ratio, establishing separator modification as superior for dendrite-free sodium anodes.&lt;br&gt;🏷 sodium metal anode · nanoporous gold · separator modification · dendrite suppression · SEI stabilization</description>
+<category>sodium metal anode</category>
+<category>nanoporous gold</category>
+<category>separator modification</category>
+<category>dendrite suppression</category>
+<category>SEI stabilization</category>
+</item>
 <item>
 <title>Study on the integration of stage-by-stage preheating and thermal insulation for mining-used lithium-ion batteries based on dynamic flow regulation</title>
 <link>https://doi.org/10.1016/j.est.2026.126293</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in showi
 <category>energy storage mechanism</category>
 <category>electrolyte</category>
 <category>Cu-ion batteries</category>
-</item>
-<item>
-<title>Multi-state co-estimation for lithium-ion batteries based on advanced fiber-optic sensing</title>
-<link>https://doi.org/10.1016/j.etran.2026.100664</link>
-<guid isPermaLink="false">10.1016/j.etran.2026.100664</guid>
-<pubDate>Sun, 13 Dec 2026 05:01:25 GMT</pubDate>
-<description>این مقاله روشی برای هم‌تخمینی چندوضعیتی باتری‌های لیتیوم-یونی بر پایه حسگری فیبر نوری پیشرفته ارائه می‌دهد.&lt;br&gt;eTransportation | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · fiber-optic sensing · state estimation · multi-state co-estimation · battery management</description>
-<category>lithium-ion battery</category>
-<category>fiber-optic sensing</category>
-<category>state estimation</category>
-<category>multi-state co-estimation</category>
-<category>battery management</category>
-</item>
-<item>
-<title>Quantity–Structure Synergy Strategy: A Versatile Electrolyte Design Paradigm for Stable Sodium Metal Batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105730</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105730</guid>
-<pubDate>Sun, 13 Dec 2026 03:01:46 GMT</pubDate>
-<description>یک پارادایم طراحی الکترولیت مبتنی بر هم‌افزایی کمیت-ساختار برای باتری‌های فلزی سدیم پایدار ارائه شد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 sodium metal battery · electrolyte design · quantity-structure synergy · stable cycling · solvation structure</description>
-<category>sodium metal battery</category>
-<category>electrolyte design</category>
-<category>quantity-structure synergy</category>
-<category>stable cycling</category>
-<category>solvation structure</category>
 </item>
 </channel>
 </rss>
