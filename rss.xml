@@ -5,8 +5,380 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 15:02:57 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 16:04:01 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Platform-specific count-matrix preprocessing workflows for spatial transcriptomics data analysis</title>
+<link>https://doi.org/10.1038/s43588-026-01086-7</link>
+<guid isPermaLink="false">10.1038/s43588-026-01086-7</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:58 GMT</pubDate>
+<description>این مقاله گردش‌کارهای پیش‌پردازش ماتریس شمارش وابسته به پلتفرم را برای تحلیل داده‌های ترنسکریپتومیکس فضایی ارائه می‌دهد.&lt;br&gt;Nature Computational Science | 🔬 Research Article&lt;br&gt;🏷 spatial transcriptomics · count-matrix preprocessing · platform-specific workflows · data analysis · bioinformatics pipeline</description>
+<category>spatial transcriptomics</category>
+<category>count-matrix preprocessing</category>
+<category>platform-specific workflows</category>
+<category>data analysis</category>
+<category>bioinformatics pipeline</category>
+</item>
+<item>
+<title>Scalable phylogeny-guided alignment, genotyping and placement on pangenomes with Panmap</title>
+<link>https://doi.org/10.1038/s43588-026-01100-y</link>
+<guid isPermaLink="false">10.1038/s43588-026-01100-y</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:55 GMT</pubDate>
+<description>Panmap با ایندکس k-mer فشرده‌شده فیلوژنتیکی، هم‌ترازی و ژنوتیپ‌خوانی را روی پان‌ژنوم‌های میلیونی سریع و دقیق انجام می‌دهد و جای‌گذاری فیلوژنتیکی و تحلیل متاژنومی را ممکن می‌سازد.&lt;br&gt;Nature Computational Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 pangenome · phylogeny-guided alignment · k-mer index · genotyping · metagenomics</description>
+<category>pangenome</category>
+<category>phylogeny-guided alignment</category>
+<category>k-mer index</category>
+<category>genotyping</category>
+<category>metagenomics</category>
+</item>
+<item>
+<title>Scalable low-energy molecular conformer generation with quantum mechanical accuracy</title>
+<link>https://doi.org/10.1038/s43588-026-01072-z</link>
+<guid isPermaLink="false">10.1038/s43588-026-01072-z</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:52 GMT</pubDate>
+<description>این مقاله روشی مقیاس‌پذیر برای تولید کانفورمرهای مولکولی با دقت مکانیک کوانتومی ارائه می‌دهد که تولید کانفورمرهای کم‌انرژی را کارآمد می‌کند.&lt;br&gt;Nature Computational Science | 🔬 Research Article&lt;br&gt;🏷 molecular conformer generation · quantum mechanical accuracy · scalable algorithm · low-energy conformers · computational chemistry</description>
+<category>molecular conformer generation</category>
+<category>quantum mechanical accuracy</category>
+<category>scalable algorithm</category>
+<category>low-energy conformers</category>
+<category>computational chemistry</category>
+</item>
+<item>
+<title>A High-Rate Discharge Pulse at Low State of Charge Chemomechanically Extends the Cycle Life of Lithium-Ion Cells</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03282</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03282</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:45 GMT</pubDate>
+<description>جابه‌جایی پالس تخلیه پرقدرت به انتهای تخلیه، عمر چرخه سلول‌های لیتیوم-یونی را از طریق مکانیزم شیمی‌مکانیکی سه برابر می‌کند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty is showing that the SoC position of an identical high-rate discharge pulse determines whether it shortens or extends cycle life, with an end-of-discharge pulse tripling life via reduced lithium inventory loss and delayed winding buckling. Significance: high-power events like demand response can be scheduled toward end of discharge to extend battery life without hardware changes.&lt;br&gt;🏷 lithium-ion battery · high-rate pulse · state of charge · cycle life · chemomechanics</description>
+<category>lithium-ion battery</category>
+<category>high-rate pulse</category>
+<category>state of charge</category>
+<category>cycle life</category>
+<category>chemomechanics</category>
+</item>
+<item>
+<title>Hole Transport Layer Stack for Monolithic Perovskite-Silicon Tandem Solar Cells</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02843</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02843</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:27 GMT</pubDate>
+<description>ترکیب NiOx پاشیده‌شده با SAM تبخیری Me-4PACz در تندم پروسکایت-TOPCon، بازده 27.1% و پایداری عملیاتی بهتری در مساحت 20 cm2 ایجاد می‌کند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;🏷 perovskite-silicon tandem · hole transport layer · evaporated SAM · NiOx · operational stability</description>
+<category>perovskite-silicon tandem</category>
+<category>hole transport layer</category>
+<category>evaporated SAM</category>
+<category>NiOx</category>
+<category>operational stability</category>
+</item>
+<item>
+<title>Carrier‐Injection‐Induced Mn Valence Transformation in MnO x /Bi 2 MoO 6 /CNTs Type‐I Heterojunction Catalyst for Photothermal VOCs Oxidation</title>
+<link>https://doi.org/10.1002/adfm.80289</link>
+<guid isPermaLink="false">10.1002/adfm.80289</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:24 GMT</pubDate>
+<description>هتروجانکشن نوع I از MnOx/Bi2MoO6/CNTs با تزریق حامل، تبدیل ظرفیت Mn را القا کرده و اکسیداسیون فتوحرارتی VOCs را کامل می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 type-I heterojunction · MnOx/Bi2MoO6/CNTs · photothermal catalysis · VOC oxidation · carrier injection</description>
+<category>type-I heterojunction</category>
+<category>MnOx/Bi2MoO6/CNTs</category>
+<category>photothermal catalysis</category>
+<category>VOC oxidation</category>
+<category>carrier injection</category>
+</item>
+<item>
+<title>Ultrathin IWO Ferroelectric Thin‐Film Transistors for Rich Temporal Feature Representation</title>
+<link>https://doi.org/10.1002/adfm.80324</link>
+<guid isPermaLink="false">10.1002/adfm.80324</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:21 GMT</pubDate>
+<description>ترانزیستورهای نازک فروالکتریک IWO با مهندسی اکسیژن، دینامیک‌های زمانی کوتاه و بلندمدت را برای محاسبات مخزنی و تشخیص تصویر فراهم می‌کنند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 IWO ferroelectric transistor · reservoir computing · temporal dynamics · image recognition · oxide semiconductor</description>
+<category>IWO ferroelectric transistor</category>
+<category>reservoir computing</category>
+<category>temporal dynamics</category>
+<category>image recognition</category>
+<category>oxide semiconductor</category>
+</item>
+<item>
+<title>Interstitial Silicon Stabilizes Ordered IrSi Intermetallic for Efficient pH‐Universal Water Oxidation</title>
+<link>https://doi.org/10.1002/adfm.80274</link>
+<guid isPermaLink="false">10.1002/adfm.80274</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:18 GMT</pubDate>
+<description>نانوذرات بین‌فلزی IrSi با سیلیکون بین‌نشینی، فعالیت و پایداری واکنش آزادسازی اکسیژن را در شرایط pH جهانی بهبود می‌دهند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 IrSi intermetallic · interstitial silicon · oxygen evolution reaction · water oxidation · electrocatalyst</description>
+<category>IrSi intermetallic</category>
+<category>interstitial silicon</category>
+<category>oxygen evolution reaction</category>
+<category>water oxidation</category>
+<category>electrocatalyst</category>
+</item>
+<item>
+<title>An Anti‐Glare High‐Contrast Retinomorphic Eye With Segmented Visual Fields Based on Intrinsically Controllable Photo‐Excitatory/Inhibitory Neuromorphic Devices</title>
+<link>https://doi.org/10.1002/adfm.80162</link>
+<guid isPermaLink="false">10.1002/adfm.80162</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:13 GMT</pubDate>
+<description>یک چشم رتینومورفیک با میدان‌های بینایی بخش‌بندی‌شده و دستگاه‌های نورومورفیک تحریکی/مهاری، تابش خیره‌کننده را سرکوب و لبه‌ها را استخراج می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 retinomorphic vision · neuromorphic device · photo-excitation/inhibition · glare suppression · edge extraction</description>
+<category>retinomorphic vision</category>
+<category>neuromorphic device</category>
+<category>photo-excitation/inhibition</category>
+<category>glare suppression</category>
+<category>edge extraction</category>
+</item>
+<item>
+<title>Aqueous Zn‐Phenazine Batteries With Integrated Air Self‐Charging and H 2 O 2 Generation</title>
+<link>https://doi.org/10.1002/adfm.80296</link>
+<guid isPermaLink="false">10.1002/adfm.80296</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:10 GMT</pubDate>
+<description>باتری آبی روی-فنازین با خودشارژی هوایی، انرژی را بدون ورودی برق بازیابی کرده و هم‌زمان H2O2 تولید می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an air-self-charging aqueous Zn-phenazine battery that uses a two-electron oxygen reduction pathway, spontaneously regenerating the discharged PZ-2H cathode upon air exposure without external power while producing H2O2 as a value-added product. Its significance is establishing a closed-loop platform integrating energy storage, spontaneous rechargeability, and on-site chemical synthesis for sustainable off-grid devices.&lt;br&gt;🏷 aqueous zinc battery · phenazine cathode · air self-charging · H2O2 generation · oxygen reduction</description>
+<category>aqueous zinc battery</category>
+<category>phenazine cathode</category>
+<category>air self-charging</category>
+<category>H2O2 generation</category>
+<category>oxygen reduction</category>
+</item>
+<item>
+<title>Stereochemically Defined Tröger&#x27;s Base Derivatives for Interfacial Control in Inverted Perovskite Solar Cells</title>
+<link>https://doi.org/10.1002/adfm.80233</link>
+<guid isPermaLink="false">10.1002/adfm.80233</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:05 GMT</pubDate>
+<description>مشتقات دست‌سان‌شده Tröger&amp;#x27;s Base به‌عنوان لایه انتقال حفره در سلول‌های خورشیدی پروسکایتی معکوس، بازده و پایداری را تحت نور داخلی بهبود می‌دهند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 Tröger&amp;#x27;s base derivatives · inverted perovskite solar cells · hole-selective layer · chiral induction · indoor photovoltaics</description>
+<category>Tröger&#x27;s base derivatives</category>
+<category>inverted perovskite solar cells</category>
+<category>hole-selective layer</category>
+<category>chiral induction</category>
+<category>indoor photovoltaics</category>
+</item>
+<item>
+<title>In‐Sensor Illumination‐Autonomous Dynamic‐Range Shaping for Robust Recognition</title>
+<link>https://doi.org/10.1002/adfm.80253</link>
+<guid isPermaLink="false">10.1002/adfm.80253</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:02 GMT</pubDate>
+<description>پژوهشگران یک هتروساختار گرافن/MoS2/گرافن خمیده برای شکل‌دهی خودکار دامنه دینامیکی نور ساختند که تشخیص تصویر را در شرایط نوری متغیر بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 flexophotovoltaic device · graphene/MoS2 heterostructure · dynamic-range shaping · image recognition · illumination adaptation</description>
+<category>flexophotovoltaic device</category>
+<category>graphene/MoS2 heterostructure</category>
+<category>dynamic-range shaping</category>
+<category>image recognition</category>
+<category>illumination adaptation</category>
+</item>
+<item>
+<title>Anti‐Inflammatory Bioactive Modulators Enhance mRNA‐LNP Vaccine and Therapeutic Efficacy Through Structure‐Activity Guided Engineering</title>
+<link>https://doi.org/10.1002/adfm.80288</link>
+<guid isPermaLink="false">10.1002/adfm.80288</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:59 GMT</pubDate>
+<description>وارد کردن مدولاتورهای ضدالتهابی به نانوذرات لیپیدی mRNA، بیان پروتئین و ایمونوژنیسیتی را تا ۷ برابر افزایش داد بدون آنکه واکنش‌زایی را بالا ببرد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 mRNA-LNP · anti-inflammatory modulator · structure-activity relationship · immunogenicity · fusogenicity</description>
+<category>mRNA-LNP</category>
+<category>anti-inflammatory modulator</category>
+<category>structure-activity relationship</category>
+<category>immunogenicity</category>
+<category>fusogenicity</category>
+</item>
+<item>
+<title>Atomically Precise Au Cluster‐Peptide Recognition Enables High‐Affinity and Selective Neutrophil Elastase Inhibition</title>
+<link>https://doi.org/10.1002/adfm.80299</link>
+<guid isPermaLink="false">10.1002/adfm.80299</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:56 GMT</pubDate>
+<description>خوشه اتمی دقیق Au9Zn1 با اتصال به جیب کاتالیزوری و شناسایی پپتیدی، الاستاز نوتروفیل را مهار کرد و التهاب عصبی را در مدل سکته ایسکمیک کاهش داد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 gold cluster · neutrophil elastase · protease inhibition · antioxidant · neuroinflammation</description>
+<category>gold cluster</category>
+<category>neutrophil elastase</category>
+<category>protease inhibition</category>
+<category>antioxidant</category>
+<category>neuroinflammation</category>
+</item>
+<item>
+<title>In Situ Self‐Evolved Gradient Interphase Enabled Dendrite‐free and Stable Cycling Lithium‐Metal Batteries</title>
+<link>https://doi.org/10.1002/adfm.80270</link>
+<guid isPermaLink="false">10.1002/adfm.80270</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:52 GMT</pubDate>
+<description>پوشش Bi2X3 روی جمع‌کننده جریان مس به‌صورت درجا به فاز میانی گرادیانی تبدیل شد و رشد دندریت لیتیم را سرکوب کرد و پایداری ۳۰۰۰ ساعته را به دست آورد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using bismuth-based topological insulators (Bi₂X₃) as an in situ self-evolved gradient interphase on Cu current collectors, which spontaneously converts into a lithiophilic LiₓBi alloy network integrated with ion-conductive Li₂X and LiF. This design homogenizes Li⁺ flux, lowers nucleation barriers, and enables planar, dendrite-free Li deposition, delivering long cycling life (3000 h) and high capacity retention in full and pouch cells.&lt;br&gt;🏷 lithium metal battery · gradient interphase · bismuth topological insulator · dendrite-free · lithium alloy</description>
+<category>lithium metal battery</category>
+<category>gradient interphase</category>
+<category>bismuth topological insulator</category>
+<category>dendrite-free</category>
+<category>lithium alloy</category>
+</item>
+<item>
+<title>Interfacial Optimization of Proton Transport and Water Reactivity via Donor–Acceptor Intermolecular Interactions Toward Highly Reversible Zn Metal Anodes</title>
+<link>https://doi.org/10.1002/adfm.80294</link>
+<guid isPermaLink="false">10.1002/adfm.80294</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:48 GMT</pubDate>
+<description>برهم‌کنش‌های دهنده-پذیرنده بین ملامین و اسید نفتالندی‌سولفونیک، انتقال پروتون و فعالیت آب را در سطح روی تنظیم کرد و پایداری بیش از ۵۰۰۰ ساعت را ممکن ساخت.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using melamine/1,5-naphthalenedisulfonic acid donor–acceptor pairs to reconstruct the hydrogen-bond network, disrupting continuous proton-transfer pathways and suppressing hydrogen evolution while regulating Zn2+ solvation and forming an organic–inorganic hybrid interphase. This enables highly reversible Zn anodes with over 5000 h symmetric-cell stability, offering a molecular-level paradigm for stable aqueous metal batteries.&lt;br&gt;🏷 zinc metal anode · donor-acceptor interaction · proton transport · hydrogen evolution · aqueous electrolyte</description>
+<category>zinc metal anode</category>
+<category>donor-acceptor interaction</category>
+<category>proton transport</category>
+<category>hydrogen evolution</category>
+<category>aqueous electrolyte</category>
+</item>
+<item>
+<title>Polarity Driven Molecular Design for Anion Regulation Within the Inner Helmholtz Plane Toward Highly Reversible Zinc Anodes</title>
+<link>https://doi.org/10.1002/adfm.80276</link>
+<guid isPermaLink="false">10.1002/adfm.80276</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:43 GMT</pubDate>
+<description>طراحی مولکولی مبتنی بر قطبیت، دفع یون سولفات را در صفحه هلمهولتز داخلی تقویت کرد و آند روی را برای بیش از ۳۳۰۰ ساعت پایدار نگه داشت.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a polarity-driven molecular design strategy that uses high-polarity additives to strengthen adsorption on the Zn anode and repel SO₄²⁻ within the inner Helmholtz plane, creating an anion-poor microenvironment. This fundamentally shields Zn from corrosion, enabling ultra-long cycling (3300 h), 99.7% Coulombic efficiency, and stable full and pouch cells—offering a universal route to reversible Zn anodes.&lt;br&gt;🏷 zinc anode · inner Helmholtz plane · anion regulation · molecular polarity · aqueous zinc battery</description>
+<category>zinc anode</category>
+<category>inner Helmholtz plane</category>
+<category>anion regulation</category>
+<category>molecular polarity</category>
+<category>aqueous zinc battery</category>
+</item>
+<item>
+<title>Modulation of Proton Transfer Through the Electron‐Donating/Withdrawing Effect Within Supramolecular Organic Framework Materials</title>
+<link>https://doi.org/10.1002/adfm.80280</link>
+<guid isPermaLink="false">10.1002/adfm.80280</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:39 GMT</pubDate>
+<description>چارچوب‌های آلی فوق‌مولکولی HNU-77-R با گروه‌های الکترون‌دهنده، شبکه پیوند هیدروژنی یکنواخت‌تری ایجاد کردند و رسانندگی پروتونی غشای کامپوزیت Nafion را به ۰٫۷۲ S cm⁻¹ رساندند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 supramolecular organic framework · proton conductivity · Nafion composite · hydrogen-bond network · fuel cell</description>
+<category>supramolecular organic framework</category>
+<category>proton conductivity</category>
+<category>Nafion composite</category>
+<category>hydrogen-bond network</category>
+<category>fuel cell</category>
+</item>
+<item>
+<title>Hierarchical Color Programming of Room‐Temperature Phosphorescence in Self‐Protective Carbonized Polymer Dots via Precursor Architecture and Ionic Crosslinking</title>
+<link>https://doi.org/10.1002/adfm.80136</link>
+<guid isPermaLink="false">10.1002/adfm.80136</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:36 GMT</pubDate>
+<description>راهبرد پیوندزنی یونی برای برنامه‌ریزی رنگ فسفرسانس دمای اتاق در نقاط کربنی خودمحافظ، بازده کوانتومی را از ۳٫۸۵٪ به ۱۱٫۳۹٪ افزایش داد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 room-temperature phosphorescence · carbonized polymer dots · ionic crosslinking · color programming · triplet excitons</description>
+<category>room-temperature phosphorescence</category>
+<category>carbonized polymer dots</category>
+<category>ionic crosslinking</category>
+<category>color programming</category>
+<category>triplet excitons</category>
+</item>
+<item>
+<title>Carbon Dot–Microalgae Biohybrids Enable Efficient and Durable Biophotovoltaics</title>
+<link>https://doi.org/10.1002/adfm.80271</link>
+<guid isPermaLink="false">10.1002/adfm.80271</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:32 GMT</pubDate>
+<description>نقاط کربنی دوپ‌شده با نیتروژن و فسفر جریان الکترون فتوسنتزی را در ریزجلبک Tetradesmus obliquus بهبود دادند و توان ۲٫۶۷ میلی‌وات بر مترمربع را برای بیش از ۲۰ روز پایدار کردند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 biophotovoltaics · carbon dots · microalgae · extracellular electron transfer · photosynthesis</description>
+<category>biophotovoltaics</category>
+<category>carbon dots</category>
+<category>microalgae</category>
+<category>extracellular electron transfer</category>
+<category>photosynthesis</category>
+</item>
+<item>
+<title>Scalable Wet‐Spinning of High‐Performance Carbon Nanotube Fiber Tows Via Polyimide‐Assisted Cross‐Linking and Thermal Fusion</title>
+<link>https://doi.org/10.1002/adfm.80254</link>
+<guid isPermaLink="false">10.1002/adfm.80254</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:29 GMT</pubDate>
+<description>روش ریسندگی مرطوب با کمک پلی‌ایمید و پیوندزنی برای تولید الیاف نانولوله کربنی با استحکام ۳٫۶۱ گیگاپاسکال و رسانندگی گرمایی بالا ارائه شد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 carbon nanotube fiber · wet spinning · polyimide crosslinking · thermal fusion · 3D weaving</description>
+<category>carbon nanotube fiber</category>
+<category>wet spinning</category>
+<category>polyimide crosslinking</category>
+<category>thermal fusion</category>
+<category>3D weaving</category>
+</item>
+<item>
+<title>Stretchable Thermoelectric Textile for Thermal Management and Dual‐Modal Sensing with AI Touch Recognition</title>
+<link>https://doi.org/10.1002/adfm.80275</link>
+<guid isPermaLink="false">10.1002/adfm.80275</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:26 GMT</pubDate>
+<description>پارچه ترموالکتریک کشسان با مدیریت حرارتی دوطرفه و حسگری دوگانه ساخته شد که با یادگیری عمیق، الگوهای لمس را با دقت ۹۹٪ تشخیص می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 thermoelectric textile · thermal management · dual-modal sensing · deep learning · touch recognition</description>
+<category>thermoelectric textile</category>
+<category>thermal management</category>
+<category>dual-modal sensing</category>
+<category>deep learning</category>
+<category>touch recognition</category>
+</item>
+<item>
+<title>Unifying Iodine and Zn 2+ ‐Coupled Redox via Redox‐Active Molecular Co‐Host Strategy for High‐Loading Aqueous Zinc–Iodine Batteries</title>
+<link>https://doi.org/10.1002/adfm.80302</link>
+<guid isPermaLink="false">10.1002/adfm.80302</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:23 GMT</pubDate>
+<description>این پژوهش با استفاده از 1,5-naphthalenediamine و کربن فعال به عنوان میزبان مشترک، تبدیل ید و ذخیره‌سازی هم‌زمان Zn2+ را در باتری‌های آبی روی-ید تقویت کرده و ظرفیت و پایداری چرخه‌ای بالا حاصل می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using redox-active 1,5-naphthalenediamine with activated carbon as a co-host for iodine, enabling Zn2+-coupled dual-effect redox beyond iodine conversion while suppressing polyiodide shuttling via σ-π and σ-n interactions. Significance: high specific capacity (347.9 mAh/g), energy density (296.78 Wh/kg), and 99.24% capacity retention over 3000 cycles at high iodine loading, advancing practical AZIBs.&lt;br&gt;🏷 zinc-iodine battery · redox-active co-host · 1,5-naphthalenediamine · polyiodide shuttling · Zn2+ storage</description>
+<category>zinc-iodine battery</category>
+<category>redox-active co-host</category>
+<category>1,5-naphthalenediamine</category>
+<category>polyiodide shuttling</category>
+<category>Zn2+ storage</category>
+</item>
+<item>
+<title>Crystallization‐Coupled Reconstruction of Buried Interfaces in Perovskite/Silicon Tandem Solar Cells</title>
+<link>https://doi.org/10.1002/adfm.80244</link>
+<guid isPermaLink="false">10.1002/adfm.80244</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:19 GMT</pubDate>
+<description>این کار با افزودن مقدار ناچیز Yb(OTf)3 به پیش‌ماده، فصل مشترک مدفون پروسکایت/HTL را در حین تبلور بازسازی کرده و سلول‌های تاندم پروسکایت/سیلیکون با بازده 34.35% و پایداری عملیاتی بالا به دست می‌آورد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 perovskite/silicon tandem · buried interface · crystallization control · Yb(OTf)3 · operational stability</description>
+<category>perovskite/silicon tandem</category>
+<category>buried interface</category>
+<category>crystallization control</category>
+<category>Yb(OTf)3</category>
+<category>operational stability</category>
+</item>
+<item>
+<title>Polymorphism Controls Doping and Transport Properties in Oriented PBTTT‐ 8 O Films</title>
+<link>https://doi.org/10.1002/adfm.80269</link>
+<guid isPermaLink="false">10.1002/adfm.80269</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:16 GMT</pubDate>
+<description>این مطالعه نشان می‌دهد که کنترل پلی‌مورفیسم و نظم زنجیره‌های جانبی در فیلم‌های PBTTT-8O جهت‌دار، دوپینگ و خواص ترموالکتریک و عملکرد ترانزیستورهای الکتروشیمیایی آلی را به طور قابل توجهی تحت تأثیر قرار می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 polymer polymorphism · PBTTT-8O · doping · thermoelectric performance · OECTs</description>
+<category>polymer polymorphism</category>
+<category>PBTTT-8O</category>
+<category>doping</category>
+<category>thermoelectric performance</category>
+<category>OECTs</category>
+</item>
+<item>
+<title>Triplet Self‑Trapped Excitons Dynamic Luminescence via Reversible Structural Phase Transitions in Sb 3+ ‐Doped Indium Halides</title>
+<link>https://doi.org/10.1002/adfm.80278</link>
+<guid isPermaLink="false">10.1002/adfm.80278</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:13 GMT</pubDate>
+<description>این پژوهش سه کلرید هیبریدی ایندیم صفر‌بعدی دوپ‌شده با Sb3+ را سنتز کرده و نشان می‌دهد که گذارهای فازی برگشت‌پذیر همراه با تغییر اعوجاج اکتاهدرال [SbCl6]3−، لومینسانس قابل تنظیم از 608 به 552 نانومتر ایجاد می‌کنند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 indium halides · Sb3+ doping · self-trapped excitons · phase transitions · luminescence switching</description>
+<category>indium halides</category>
+<category>Sb3+ doping</category>
+<category>self-trapped excitons</category>
+<category>phase transitions</category>
+<category>luminescence switching</category>
+</item>
+<item>
+<title>A Mechanistic Approach to Unraveling the Role of ALD‐AlO x in Perovskite Solar Cell Performance</title>
+<link>https://doi.org/10.1002/adfm.80061</link>
+<guid isPermaLink="false">10.1002/adfm.80061</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:09 GMT</pubDate>
+<description>این مطالعه نشان می‌دهد که ALD-AlOx با کاهش نقص‌های سطحی پروسکایت و واکنش با فلوئور دوپانت LiTFSI و تشکیل AlOyFz در فصل مشترک، جداسازی بار و پایداری سلول‌های خورشیدی پروسکایتی را بهبود می‌بخشد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 perovskite solar cells · ALD-AlOx · interface passivation · AlOyFz · stability</description>
+<category>perovskite solar cells</category>
+<category>ALD-AlOx</category>
+<category>interface passivation</category>
+<category>AlOyFz</category>
+<category>stability</category>
+</item>
+<item>
+<title>Graphene Aqueous Chemimemristor for Robust Electrochemical Reservoir Computing</title>
+<link>https://doi.org/10.1002/adfm.80246</link>
+<guid isPermaLink="false">10.1002/adfm.80246</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:06 GMT</pubDate>
+<description>این پژوهش یک chemimemristor آبی مبتنی بر گرافن را معرفی می‌کند که با انتقال پروتون و پاسخ وابسته به pH، plasticity کوتاه‌مدت و محاسبات مخزنی الکتروشیمیایی کارآمد برای پردازش اطلاعات زمانی فراهم می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 graphene memristor · proton transport · reservoir computing · neuromorphic computing · short-term plasticity</description>
+<category>graphene memristor</category>
+<category>proton transport</category>
+<category>reservoir computing</category>
+<category>neuromorphic computing</category>
+<category>short-term plasticity</category>
+</item>
+<item>
+<title>Plasticization of Brittle van der Waals Layered Semiconductors by Engineering Thermally‐Activated Point Defects</title>
+<link>https://doi.org/10.1002/adfm.80305</link>
+<guid isPermaLink="false">10.1002/adfm.80305</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:03 GMT</pubDate>
+<description>این کار با مهندسی نقص‌های نقطه‌ای فعال‌شده حرارتی، نیمه‌رساناهای لایه‌ای van der Waals شکننده مانند Bi2Se3 و Sb2Te3 را انعطاف‌پذیر کرده و مواد ترموالکتریک انعطاف‌پذیر با کارایی بالا تولید می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 van der Waals semiconductors · plasticization · point defects · thermoelectric materials · flexible devices</description>
+<category>van der Waals semiconductors</category>
+<category>plasticization</category>
+<category>point defects</category>
+<category>thermoelectric materials</category>
+<category>flexible devices</category>
+</item>
+<item>
+<title>A sex-resolved single-cell multi-omic atlas of mouse liver ageing</title>
+<link>https://doi.org/10.1038/s41556-026-02138-w</link>
+<guid isPermaLink="false">10.1038/s41556-026-02138-w</guid>
+<pubDate>Tue, 15 Dec 2026 16:01:58 GMT</pubDate>
+<description>این پژوهش با ساخت اطلس چندومیک تک‌سلولی کبد موش در طول عمر و بین دو جنس، پویایی‌های تنظیمی غیرخطی، سنوتایپ‌های متمایز و فعال‌سازی گذرای زن‌اختصاصی Ascl1 را در هپاتوسیت‌ها آشکار می‌کند.&lt;br&gt;Nature Cell Biology | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 liver ageing · single-cell multi-omics · sex differences · chromatin accessibility · Ascl1</description>
+<category>liver ageing</category>
+<category>single-cell multi-omics</category>
+<category>sex differences</category>
+<category>chromatin accessibility</category>
+<category>Ascl1</category>
+</item>
+<item>
+<title>Fusing depth and breadth in plasma proteomics to scale deep Alzheimer’s phenotyping to global cohorts</title>
+<link>https://doi.org/10.1038/s43587-026-01280-2</link>
+<guid isPermaLink="false">10.1038/s43587-026-01280-2</guid>
+<pubDate>Tue, 15 Dec 2026 16:01:55 GMT</pubDate>
+<description>این مطالعه با انتقال فنوتیپ‌های بالینی از کوهورت‌های عمیق به داده‌های پروتئومیکس بزرگ، پیش‌بینی فنوتیپ‌های آلزایمر را ممکن کرده و پیشرفت بیماری مرتبط با APOE ε4 و تجمع سریع‌تر tau در زنان را نشان می‌دهد.&lt;br&gt;Nature Aging | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 plasma proteomics · Alzheimer&amp;#x27;s disease · phenotype prediction · APOE ε4 · precision medicine</description>
+<category>plasma proteomics</category>
+<category>Alzheimer&#x27;s disease</category>
+<category>phenotype prediction</category>
+<category>APOE ε4</category>
+<category>precision medicine</category>
+</item>
 <item>
 <title>Recreating tissue-like mechanical properties through liquid-crystal organization of natural polymers</title>
 <link>https://doi.org/10.1038/s44160-026-01227-w</link>
@@ -834,378 +1206,6 @@
 <category>MnO/Co heterostructure</category>
 <category>N-doped carbon</category>
 <category>graphitized carbon</category>
-</item>
-<item>
-<title>Design and performance analysis of an ejector-enhanced supercritical CO₂ thermal storage system integrated with coal-fired power plants</title>
-<link>https://doi.org/10.1016/j.est.2026.126298</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126298</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:36 GMT</pubDate>
-<description>این مقاله طراحی و تحلیل عملکرد یک سیستم ذخیره‌سازی حرارتی فوق‌بحرانی CO2 تقویت‌شده با اجکتور را یکپارچه با نیروگاه زغال‌سوز بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 supercritical CO2 · thermal storage · ejector · coal-fired power plant · performance analysis</description>
-<category>supercritical CO2</category>
-<category>thermal storage</category>
-<category>ejector</category>
-<category>coal-fired power plant</category>
-<category>performance analysis</category>
-</item>
-<item>
-<title>Influence of alkyl chain grafting-modified graphene on interfacial thermal transport properties of composite phase change materials</title>
-<link>https://doi.org/10.1016/j.est.2026.126360</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126360</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:33 GMT</pubDate>
-<description>این مقاله تأثیر اصلاح گرافن با پیوند زنجیره آلکیلی بر خواص انتقال حرارت بین‌سطحی مواد تغییر فاز کامپوزیتی را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 phase change materials · graphene · interfacial thermal transport · alkyl chain grafting · composites</description>
-<category>phase change materials</category>
-<category>graphene</category>
-<category>interfacial thermal transport</category>
-<category>alkyl chain grafting</category>
-<category>composites</category>
-</item>
-<item>
-<title>A bulk-like sulfur electrode exploiting Sn nanoparticles and carbon nanotubes in LiS battery: From structure to electrochemical features</title>
-<link>https://doi.org/10.1016/j.est.2026.126131</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126131</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:30 GMT</pubDate>
-<description>این مقاله یک الکترود گوگردی حجیم‌مانند با نانوذرات Sn و نانولوله‌های کربنی را برای باتری Li-S از ساختار تا ویژگی‌های الکتروشیمیایی بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 lithium-sulfur battery · sulfur electrode · Sn nanoparticles · carbon nanotubes · electrochemistry</description>
-<category>lithium-sulfur battery</category>
-<category>sulfur electrode</category>
-<category>Sn nanoparticles</category>
-<category>carbon nanotubes</category>
-<category>electrochemistry</category>
-</item>
-<item>
-<title>Demand-responsive energy management system for a standalone photovoltaic-integrated battery energy storage system for electric vehicle charging stations</title>
-<link>https://doi.org/10.1016/j.est.2026.126302</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126302</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:26 GMT</pubDate>
-<description>این مقاله یک سیستم مدیریت انرژی پاسخ‌گو به تقاضا را برای ایستگاه‌های شارژ خودروی برقی مجهز به فتوولتائیک و ذخیره‌سازی انرژی باتری طراحی و تحلیل می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 battery energy storage · electric vehicle charging · photovoltaic · energy management · demand response</description>
-<category>battery energy storage</category>
-<category>electric vehicle charging</category>
-<category>photovoltaic</category>
-<category>energy management</category>
-<category>demand response</category>
-</item>
-<item>
-<title>Mesoporous silica-modified electrospun poly(vinylidene fluoride-co-hexafluoropropylene) composite separators for improved electrolyte affinity and lithium-ion transport in lithium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126157</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126157</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:22 GMT</pubDate>
-<description>این مقاله جداکننده‌های کامپوزیتی الکتروریسی‌شده PVDF-HFP اصلاح‌شده با سیلیکای مزوپور را برای بهبود میل الکترولیت و انتقال لیتیوم در باتری‌های لیتیوم-یون بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · composite separator · mesoporous silica · electrospinning · electrolyte affinity</description>
-<category>lithium-ion battery</category>
-<category>composite separator</category>
-<category>mesoporous silica</category>
-<category>electrospinning</category>
-<category>electrolyte affinity</category>
-</item>
-<item>
-<title>Towards the decarbonization of district heating: flexibility through heat pump-coupling of thermochemical energy storage in an existing case-study</title>
-<link>https://doi.org/10.1016/j.est.2026.126278</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126278</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:18 GMT</pubDate>
-<description>این مطالعه انعطاف‌پذیری از طریق کوپلینگ پمپ حرارتی با ذخیره‌سازی انرژی ترموشیمیایی را برای کربن‌زدایی گرمایش ناحیه‌ای در یک مطالعه موردی موجود بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 district heating · thermochemical energy storage · heat pump · decarbonization · flexibility</description>
-<category>district heating</category>
-<category>thermochemical energy storage</category>
-<category>heat pump</category>
-<category>decarbonization</category>
-<category>flexibility</category>
-</item>
-<item>
-<title>Neutrophils in Abdominal Aortic Aneurysm: From Inflammatory Recruitment to Precision Immunotherapy</title>
-<link>https://doi.org/10.34133/research.1509</link>
-<guid isPermaLink="false">10.34133/research.1509</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:15 GMT</pubDate>
-<description>این مرور، نقش نوتروفیل‌ها را در آنوریسم آئورت شکمی از جذب التهابی تا ایمونوتراپی دقیق بررسی می‌کند.&lt;br&gt;Research | ⭐ Review&lt;br&gt;🏷 abdominal aortic aneurysm · neutrophils · inflammatory recruitment · immunotherapy · precision medicine</description>
-<category>abdominal aortic aneurysm</category>
-<category>neutrophils</category>
-<category>inflammatory recruitment</category>
-<category>immunotherapy</category>
-<category>precision medicine</category>
-</item>
-<item>
-<title>Acoustic Brain-Vagus Interface for Bidirectional Functional Coupling via Non-invasive Ultrasound Stimulation</title>
-<link>https://doi.org/10.34133/research.1508</link>
-<guid isPermaLink="false">10.34133/research.1508</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:12 GMT</pubDate>
-<description>این مقاله یک رابط آکوستیک مغز-واگ برای کوپلینگ عملکردی دوطرفه از طریق تحریک اولتراسوند غیرتهاجمی ارائه می‌دهد.&lt;br&gt;Research | 🔬 Research Article&lt;br&gt;🏷 brain-vagus interface · ultrasound stimulation · bidirectional coupling · non-invasive · neuromodulation</description>
-<category>brain-vagus interface</category>
-<category>ultrasound stimulation</category>
-<category>bidirectional coupling</category>
-<category>non-invasive</category>
-<category>neuromodulation</category>
-</item>
-<item>
-<title>Numerical study of light self-focusing-induced striations in tomographic volumetric additive manufacturing</title>
-<link>https://doi.org/10.1016/j.addma.2026.105468</link>
-<guid isPermaLink="false">10.1016/j.addma.2026.105468</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:09 GMT</pubDate>
-<description>این مطالعه عددی، رگه‌های ناشی از خودتمرکزی نور را در ساخت افزایشی حجمی توموگرافی بررسی می‌کند.&lt;br&gt;Additive Manufacturing | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 volumetric additive manufacturing · self-focusing · striations · numerical simulation · tomographic printing</description>
-<category>volumetric additive manufacturing</category>
-<category>self-focusing</category>
-<category>striations</category>
-<category>numerical simulation</category>
-<category>tomographic printing</category>
-</item>
-<item>
-<title>Hybrid inoculation extends the printability of high-Zn 7xxx aluminum alloys</title>
-<link>https://doi.org/10.1016/j.addma.2026.105479</link>
-<guid isPermaLink="false">10.1016/j.addma.2026.105479</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:06 GMT</pubDate>
-<description>این مقاله با استفاده از تلقیح هیبریدی قابلیت چاپ‌پذیری آلیاژهای آلومینیوم 7xxx با روی بالا را گسترش می‌دهد.&lt;br&gt;Additive Manufacturing | 🔬 Research Article&lt;br&gt;🏷 7xxx aluminum alloy · hybrid inoculation · printability · high-Zn · additive manufacturing</description>
-<category>7xxx aluminum alloy</category>
-<category>hybrid inoculation</category>
-<category>printability</category>
-<category>high-Zn</category>
-<category>additive manufacturing</category>
-</item>
-<item>
-<title>Nitrogen/Oxygen-Codoped Carbonaceous Networks Hybridized with ZnO Quantum Dots: Interfacial Barrier Engineering, Adsorption Thermodynamics, and Charge Transfer Dynamics</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122426</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122426</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:46 GMT</pubDate>
-<description>شبکه‌های کربنی کدپ‌شده با نیتروژن/اکسیژن و هیبریدشده با نقاط کوانتومی ZnO از نظر مهندسی سد بین‌سطحی، ترمودینامیک جذب و دینامیک انتقال بار بررسی شده‌اند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 N/O-codoped carbon · ZnO quantum dots · interfacial barrier · adsorption thermodynamics · charge transfer</description>
-<category>N/O-codoped carbon</category>
-<category>ZnO quantum dots</category>
-<category>interfacial barrier</category>
-<category>adsorption thermodynamics</category>
-<category>charge transfer</category>
-</item>
-<item>
-<title>FRAME: finite element reasoning and AI-agent model engine for generative physics understanding benchmark and fine-tuning</title>
-<link>https://doi.org/10.1038/s41524-026-02387-1</link>
-<guid isPermaLink="false">10.1038/s41524-026-02387-1</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:43 GMT</pubDate>
-<description>FRAME یک بنچمارک چندوجهی و چارچوب ریزتنظیم برای تفسیر فیلدهای FEA توسط مدل‌های چندوجهی ارائه می‌دهد و نشان می‌دهد ریزتنظیم، تولید استراتژی بهینه‌سازی را به‌طور چشمگیری بهبود می‌بخشد.&lt;br&gt;npj Computational Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 finite element analysis · multimodal benchmark · AI agent · fine-tuning · physics understanding</description>
-<category>finite element analysis</category>
-<category>multimodal benchmark</category>
-<category>AI agent</category>
-<category>fine-tuning</category>
-<category>physics understanding</category>
-</item>
-<item>
-<title>Tuning Orientation Anisotropy for Efficient Charge Transport in Quasi‐2D Perovskite/Silicon Tandem Solar Cells</title>
-<link>https://doi.org/10.1002/smll.77169</link>
-<guid isPermaLink="false">10.1002/smll.77169</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:39 GMT</pubDate>
-<description>بازآرایی حرارتی با واسطه رطوبت، آنیزوتروپی جهت‌گیری پروسکایت شبه‌دوبعدی را تنظیم کرده و سلول‌های تاندم پروسکایت/سیلیکون با بازده ۲۶٫۷۵٪ و پایداری بالا را ممکن می‌سازد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 quasi-2D perovskite · tandem solar cell · orientation anisotropy · charge transport · silicon</description>
-<category>quasi-2D perovskite</category>
-<category>tandem solar cell</category>
-<category>orientation anisotropy</category>
-<category>charge transport</category>
-<category>silicon</category>
-</item>
-<item>
-<title>Upcycling of Spent LiMn 2 O 4 into High‐Capacity Phosphate‐Stabilized Disordered Rocksalt Cathodes</title>
-<link>https://doi.org/10.1002/smll.77164</link>
-<guid isPermaLink="false">10.1002/smll.77164</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:36 GMT</pubDate>
-<description>مسیر مکانیکوشیمیایی، LiMn2O4 مستعمل را به کاتد راک‌سالت بی‌نظم غنی از لیتیوم و پایدارشده با فسفات تبدیل می‌کند که ظرفیت ۳۲۸ mAh g−1 و پایداری چرخه‌ای بهبودیافته دارد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in mechanochemically upcycling spent LiMn2O4 into a phosphate-stabilized, Li-excess disordered rocksalt cathode rather than merely recovering elements or restoring structure. Its significance is achieving 328 mAh g−1 at 20 mA g−1 and 73% retention after 200 cycles at 200 mA g−1, with phosphate stabilizing oxygen redox at high voltage, enabling spent cathodes to become value-added high-performance materials.&lt;br&gt;🏷 LiMn2O4 upcycling · disordered rocksalt · phosphate stabilization · oxygen redox · cathode</description>
-<category>LiMn2O4 upcycling</category>
-<category>disordered rocksalt</category>
-<category>phosphate stabilization</category>
-<category>oxygen redox</category>
-<category>cathode</category>
-</item>
-<item>
-<title>Photochemical Tuning of Ion Dynamics for High‐Retention Organic Synaptic Transistors</title>
-<link>https://doi.org/10.1002/smll.77178</link>
-<guid isPermaLink="false">10.1002/smll.77178</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:32 GMT</pubDate>
-<description>پس‌تیمار فوتوشیمیایی، حجم آزاد پلیمر را تنظیم و بازگشت یونی را مهار می‌کند و بدین‌ترتیب حفظ وزن سیناپسی و خطی‌بودن به‌روزرسانی در ترانزیستورهای سیناپسی آلی را بهبود می‌بخشد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 organic synaptic transistor · ion dynamics · photochemical treatment · neuromorphic device · ion retention</description>
-<category>organic synaptic transistor</category>
-<category>ion dynamics</category>
-<category>photochemical treatment</category>
-<category>neuromorphic device</category>
-<category>ion retention</category>
-</item>
-<item>
-<title>Bio‐Inspired Submicron‐Pillar‐Based Triboelectric Acoustic Sensor for High‐Sensitivity Wearable Throat Vibration Monitoring and Speech Recognition</title>
-<link>https://doi.org/10.1002/smll.77145</link>
-<guid isPermaLink="false">10.1002/smll.77145</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:29 GMT</pubDate>
-<description>حسگر صوتی تریبوالکتریک زیست‌الهام‌گرفته با آرایه نانوستون PDMS برای پایش ارتعاش گلو و تشخیص گفتار با حساسیت بالا و دقت بیش از ۹۹٪ ارائه شده است.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 triboelectric sensor · acoustic sensor · throat vibration · speech recognition · PDMS nanopillar</description>
-<category>triboelectric sensor</category>
-<category>acoustic sensor</category>
-<category>throat vibration</category>
-<category>speech recognition</category>
-<category>PDMS nanopillar</category>
-</item>
-<item>
-<title>Gasification‐Explosion‐Driven Assembly: Seconds‐Long Combustion Synthesis of Multifunctional SiC@SiO 2 Nanowire Aerogels</title>
-<link>https://doi.org/10.1002/smll.77184</link>
-<guid isPermaLink="false">10.1002/smll.77184</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:26 GMT</pubDate>
-<description>سنتز احتراقی مبتنی بر انفجار گازی‌شدن، آئروژل‌های نانوسیمی SiC@SiO2 را در چند ثانیه تولید کرده و خواص چندمنظوره عایق حرارتی، فیلتراسیون و محافظت الکترومغناطیسی را فراهم می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 SiC@SiO2 aerogel · combustion synthesis · nanowire aerogel · thermal insulation · EMI shielding</description>
-<category>SiC@SiO2 aerogel</category>
-<category>combustion synthesis</category>
-<category>nanowire aerogel</category>
-<category>thermal insulation</category>
-<category>EMI shielding</category>
-</item>
-<item>
-<title>Defect Engineering in MoO 3‐ x : A Critical Review of Oxygen Vacancy Structure‐Property Relationships</title>
-<link>https://doi.org/10.1002/smll.77175</link>
-<guid isPermaLink="false">10.1002/smll.77175</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:23 GMT</pubDate>
-<description>این مرور، روابط ساختار-خاصیت جای‌خالی اکسیژن در MoO3-x را بررسی کرده و نقش آن‌ها در جذب نور، انتقال الکترون و یون و کاربردهای کاتالیستی و ذخیره انرژی را تحلیل می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;🏷 MoO3-x · oxygen vacancies · defect engineering · LSPR · ion transport</description>
-<category>MoO3-x</category>
-<category>oxygen vacancies</category>
-<category>defect engineering</category>
-<category>LSPR</category>
-<category>ion transport</category>
-</item>
-<item>
-<title>Kinetically‐Locked and Single‐Crystal‐Like Molecular Packing in Organic Photocatalyst Nanoparticles for Hydrogen Evolution</title>
-<link>https://doi.org/10.1002/smll.77123</link>
-<guid isPermaLink="false">10.1002/smll.77123</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:19 GMT</pubDate>
-<description>مهندسی گروه انتهایی در نانوذرات فوتوکاتالیست آلی، آرایش مولکولی تک‌بلوری‌مانند را حفظ کرده و با افزایش انتشار اکسایتون، نرخ تولید هیدروژن را بهبود می‌بخشد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 organic photocatalyst · molecular packing · hydrogen evolution · exciton diffusion · end-group engineering</description>
-<category>organic photocatalyst</category>
-<category>molecular packing</category>
-<category>hydrogen evolution</category>
-<category>exciton diffusion</category>
-<category>end-group engineering</category>
-</item>
-<item>
-<title>Interplay of Au Deposition and Ag‐Mediated Passivation Governs Focused Growth During Gold Nanostar Formation</title>
-<link>https://doi.org/10.1002/smll.77177</link>
-<guid isPermaLink="false">10.1002/smll.77177</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:16 GMT</pubDate>
-<description>این مطالعه نشان می‌دهد که رقابت بین رسوب Au و غیرفعال‌سازی سطحی با واسطه Ag، رشد متمرکز و تشکیل نانوستاره‌های طلا را کنترل می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 gold nanostars · Ag-mediated passivation · focused growth · anisotropic growth · nanoparticle synthesis</description>
-<category>gold nanostars</category>
-<category>Ag-mediated passivation</category>
-<category>focused growth</category>
-<category>anisotropic growth</category>
-<category>nanoparticle synthesis</category>
-</item>
-<item>
-<title>Three Birds with One Stone: Backbone Engineering of Triarylamine‐Based Polyamides for Integrating Real‐Time Visualization, Energy Storage, and Solar‐Heat Modulation</title>
-<link>https://doi.org/10.1002/smll.77181</link>
-<guid isPermaLink="false">10.1002/smll.77181</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:13 GMT</pubDate>
-<description>این پژوهش با مهندسی زنجیره اصلی پلی‌آمیدهای تری‌آریل‌آمین، ابرخازن‌های الکتروکرومیک را برای تجسم بلادرنگ، ذخیره انرژی و تنظیم خورشیدی-حرارتی یکپارچه می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in backbone engineering of triarylamine-based polyamides with multiple redox centers and asymmetric architectures to tune oxidation potential, free volume, and ion transport. Significance: A7Ph balances high capacitance (291.3 F g⁻¹), 89.1% retention over 10,000 cycles, multicolor electrochromism, and solar-heat modulation, enabling integrated smart windows; excessive redox-site density (A9Ph) proved insufficient, revealing design limits.&lt;br&gt;🏷 electrochromic supercapacitor · triarylamine polyamide · energy storage · solar-heat modulation · backbone engineering</description>
-<category>electrochromic supercapacitor</category>
-<category>triarylamine polyamide</category>
-<category>energy storage</category>
-<category>solar-heat modulation</category>
-<category>backbone engineering</category>
-</item>
-<item>
-<title>Crystallographic Texture‐Mediated Polarization Dynamics and High‐Power Performance in PMS‐PZT Ceramics</title>
-<link>https://doi.org/10.1002/smll.77142</link>
-<guid isPermaLink="false">10.1002/smll.77142</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:09 GMT</pubDate>
-<description>این مقاله سرامیک‌های پیزوالکتریک PMS-PZT با بافت کریستالوگرافی [001] را ساخته و اثر بافت بر دینامیک قطبش و عملکرد توان بالا را بررسی می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 textured piezoelectric ceramics · PMS-PZT · polarization dynamics · high-power performance · templated grain growth</description>
-<category>textured piezoelectric ceramics</category>
-<category>PMS-PZT</category>
-<category>polarization dynamics</category>
-<category>high-power performance</category>
-<category>templated grain growth</category>
-</item>
-<item>
-<title>Weakly Coordinating Electrolytes Enabled by Halide Chemistry for Stable Multivalent Metal Batteries</title>
-<link>https://doi.org/10.1002/smll.77168</link>
-<guid isPermaLink="false">10.1002/smll.77168</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:06 GMT</pubDate>
-<description>این کار با طراحی الکترولیت‌های ضعیف‌کوئوردینه‌شده مبتنی بر هالید، SEI معدنی‌غنی برای آند کلسیم ایجاد کرده و باتری‌های فلزی چندظرفیتی پایدار را ممکن می‌سازد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Novelty: First theoretical elucidation of Ca²⁺ coordination reconstruction in the electric double layer via small halide anion additives; Br⁻ screened to create contact-ion-pair-rich electrolyte forming inorganic-rich SEI. Significance: Enables reversible, long-cycling Ca plating/stripping (&amp;gt;400 h, 0.2 V overpotential), high-energy Ca//PTCDI (116.5 Wh kg⁻¹) and Ca//CFx (504 mAh g⁻¹) cells, with generality extendable to other multivalent metal batteries.&lt;br&gt;🏷 calcium metal battery · halide electrolyte · solid electrolyte interphase · electric double layer · multivalent battery</description>
-<category>calcium metal battery</category>
-<category>halide electrolyte</category>
-<category>solid electrolyte interphase</category>
-<category>electric double layer</category>
-<category>multivalent battery</category>
-</item>
-<item>
-<title>High‐Entropy Engineering to Unlock Superior Thermoelectric Performance in Cubic PbSnGeTe 3</title>
-<link>https://doi.org/10.1002/smll.77180</link>
-<guid isPermaLink="false">10.1002/smll.77180</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:01 GMT</pubDate>
-<description>این مطالعه با مهندسی آنتروپی بالا در PbSnGeTe3 مکعبی، فاز پایدار و عملکرد ترموالکتریک برتر با ZT میانگین 1.01 را در دمای میانی به دست می‌آورد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 high-entropy engineering · thermoelectric · PbSnGeTe3 · cubic phase · ZT</description>
-<category>high-entropy engineering</category>
-<category>thermoelectric</category>
-<category>PbSnGeTe3</category>
-<category>cubic phase</category>
-<category>ZT</category>
-</item>
-<item>
-<title>Interfacial Interpenetrated Janus Aerogels via Gravity‐Induced Self‐Assembly for Absorption‐Dominant EMI Shielding</title>
-<link>https://doi.org/10.1002/smll.77163</link>
-<guid isPermaLink="false">10.1002/smll.77163</guid>
-<pubDate>Tue, 15 Dec 2026 08:01:58 GMT</pubDate>
-<description>این پژوهش آئروژل‌های Janus با ساختار درهم‌رفتهٔ بین‌سطحی را از طریق خودآرایی گرانشی برای سپر الکترومغناطیسی جذب‌محور می‌سازد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 Janus aerogel · EMI shielding · MXene · self-assembly · interfacial interpenetration</description>
-<category>Janus aerogel</category>
-<category>EMI shielding</category>
-<category>MXene</category>
-<category>self-assembly</category>
-<category>interfacial interpenetration</category>
-</item>
-<item>
-<title>I‐Motif DNA Nanoplatform Enables Dynamic Covalent Evolution of Telomerase Inhibiting Ligands</title>
-<link>https://doi.org/10.1002/smll.77165</link>
-<guid isPermaLink="false">10.1002/smll.77165</guid>
-<pubDate>Tue, 15 Dec 2026 08:01:55 GMT</pubDate>
-<description>این مقاله یک نانوپلتفرم DNA از نوع i-motif را برای تکامل کووالانسی دینامیک لیگاندهای مهارکننده تلومراز و کشف لیگاندهای انتخابی معرفی می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 i-motif DNA · dynamic covalent chemistry · telomerase inhibitor · ligand discovery · DNA nanoplatform</description>
-<category>i-motif DNA</category>
-<category>dynamic covalent chemistry</category>
-<category>telomerase inhibitor</category>
-<category>ligand discovery</category>
-<category>DNA nanoplatform</category>
-</item>
-<item>
-<title>Structural and Interfacial Engineering of Net‐Arched Ti 3 C 2 T x @MoS 2 Nanospheres for Stress Dissipation and Rapid Sodium Storage</title>
-<link>https://doi.org/10.1002/smll.77172</link>
-<guid isPermaLink="false">10.1002/smll.77172</guid>
-<pubDate>Tue, 15 Dec 2026 08:01:52 GMT</pubDate>
-<description>این کار نانوسفرهای Ti3C2Tx@MoS2 با ساختار قوسی‌شبکه‌ای را برای آند باتری سدیم‌یونی می‌سازد که تنش ساختاری را کاهش داده و ذخیره‌سازی سریع سدیم را بهبود می‌بخشد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a template-assisted, in situ sulfurized net-arched Ti3C2Tx@MoS2 nanosphere architecture with strong Ti─S covalent heterointerfaces. Significance: this bio-inspired design dissipates stress, shortens ion pathways, and stabilizes interfaces, enabling ultrahigh initial coulombic efficiency (92.4%), superior rate capability (257.8 mAh g−1 at 10 A g−1), durable cycling, and 180.4 Wh kg−1 full-cell energy density, advancing TMD-based sodium-ion anodes.&lt;br&gt;🏷 sodium-ion battery · Ti3C2Tx MXene · MoS2 nanospheres · heterointerface · anode</description>
-<category>sodium-ion battery</category>
-<category>Ti3C2Tx MXene</category>
-<category>MoS2 nanospheres</category>
-<category>heterointerface</category>
-<category>anode</category>
-</item>
-<item>
-<title>Low-temperature, precise fabrication of TiOx ceramic layers via nanosecond-pulse plasma spraying for enhanced insulation reliability in direct-bonded copper encapsulation</title>
-<link>https://doi.org/10.1016/j.jmst.2026.11.082</link>
-<guid isPermaLink="false">10.1016/j.jmst.2026.11.082</guid>
-<pubDate>Tue, 15 Dec 2026 08:01:47 GMT</pubDate>
-<description>این پژوهش لایه‌های سرامیکی TiOx را با پاشش پلاسمای نانوثانیه‌ای در دمای پایین برای بهبود قابلیت اطمینان عایقی در کپسوله‌سازی مس مستقیم‌جوش تولید می‌کند.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 TiOx ceramic layers · plasma spraying · direct-bonded copper · insulation reliability · low-temperature fabrication</description>
-<category>TiOx ceramic layers</category>
-<category>plasma spraying</category>
-<category>direct-bonded copper</category>
-<category>insulation reliability</category>
-<category>low-temperature fabrication</category>
-</item>
-<item>
-<title>Ferroelectric-semiconductor heterostructure for ultrabroadband photodetection and optical-thermal discrimination</title>
-<link>https://doi.org/10.1016/j.jmst.2026.10.097</link>
-<guid isPermaLink="false">10.1016/j.jmst.2026.10.097</guid>
-<pubDate>Tue, 15 Dec 2026 08:01:44 GMT</pubDate>
-<description>این مقاله یک هترواستراکنچر فروالکتریک-نیمه‌رسانا برای فوتودتکشن فوق‌پهن‌باند و تمایز نوری-حرارتی معرفی می‌کند.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 ferroelectric heterostructure · ultrabroadband photodetection · optical-thermal discrimination · semiconductor · photodetector</description>
-<category>ferroelectric heterostructure</category>
-<category>ultrabroadband photodetection</category>
-<category>optical-thermal discrimination</category>
-<category>semiconductor</category>
-<category>photodetector</category>
-</item>
-<item>
-<title>Single Microdroplets as Dynamic Reactive Optical Cavities</title>
-<link>https://doi.org/10.1021/accountsmr.6c00259</link>
-<guid isPermaLink="false">10.1021/accountsmr.6c00259</guid>
-<pubDate>Tue, 15 Dec 2026 07:03:23 GMT</pubDate>
-<description>این مرور، ریزقطره‌های منفرد را به‌عنوان حفره‌های نوری واکنشی پویا و نقش رابط و حالت بار آن‌ها در واکنش‌های شیمیایی بررسی می‌کند.&lt;br&gt;Accounts of Materials Research | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 microdroplets · optical cavities · interface chemistry · spectroscopy · reactive cavities</description>
-<category>microdroplets</category>
-<category>optical cavities</category>
-<category>interface chemistry</category>
-<category>spectroscopy</category>
-<category>reactive cavities</category>
-</item>
-<item>
-<title>Inkjet-Enabled Photonics: From Materials to Architectures and Light Manipulation</title>
-<link>https://doi.org/10.1021/accountsmr.6c00335</link>
-<guid isPermaLink="false">10.1021/accountsmr.6c00335</guid>
-<pubDate>Tue, 15 Dec 2026 07:03:20 GMT</pubDate>
-<description>این مرور، کاربرد چاپ جوهرافشان برای ساخت مواد و معماری‌های فوتونیکی و کنترل نور را از مواد تا ساختارها بررسی می‌کند.&lt;br&gt;Accounts of Materials Research | ⭐ Review&lt;br&gt;🏷 inkjet printing · photonics · micro/nanophotonic architectures · light manipulation · additive manufacturing</description>
-<category>inkjet printing</category>
-<category>photonics</category>
-<category>micro/nanophotonic architectures</category>
-<category>light manipulation</category>
-<category>additive manufacturing</category>
 </item>
 </channel>
 </rss>

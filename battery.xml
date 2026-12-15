@@ -5,8 +5,80 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 15:02:57 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 16:04:01 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A High-Rate Discharge Pulse at Low State of Charge Chemomechanically Extends the Cycle Life of Lithium-Ion Cells</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03282</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03282</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:45 GMT</pubDate>
+<description>جابه‌جایی پالس تخلیه پرقدرت به انتهای تخلیه، عمر چرخه سلول‌های لیتیوم-یونی را از طریق مکانیزم شیمی‌مکانیکی سه برابر می‌کند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty is showing that the SoC position of an identical high-rate discharge pulse determines whether it shortens or extends cycle life, with an end-of-discharge pulse tripling life via reduced lithium inventory loss and delayed winding buckling. Significance: high-power events like demand response can be scheduled toward end of discharge to extend battery life without hardware changes.&lt;br&gt;🏷 lithium-ion battery · high-rate pulse · state of charge · cycle life · chemomechanics</description>
+<category>lithium-ion battery</category>
+<category>high-rate pulse</category>
+<category>state of charge</category>
+<category>cycle life</category>
+<category>chemomechanics</category>
+</item>
+<item>
+<title>Aqueous Zn‐Phenazine Batteries With Integrated Air Self‐Charging and H 2 O 2 Generation</title>
+<link>https://doi.org/10.1002/adfm.80296</link>
+<guid isPermaLink="false">10.1002/adfm.80296</guid>
+<pubDate>Tue, 15 Dec 2026 16:03:10 GMT</pubDate>
+<description>باتری آبی روی-فنازین با خودشارژی هوایی، انرژی را بدون ورودی برق بازیابی کرده و هم‌زمان H2O2 تولید می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an air-self-charging aqueous Zn-phenazine battery that uses a two-electron oxygen reduction pathway, spontaneously regenerating the discharged PZ-2H cathode upon air exposure without external power while producing H2O2 as a value-added product. Its significance is establishing a closed-loop platform integrating energy storage, spontaneous rechargeability, and on-site chemical synthesis for sustainable off-grid devices.&lt;br&gt;🏷 aqueous zinc battery · phenazine cathode · air self-charging · H2O2 generation · oxygen reduction</description>
+<category>aqueous zinc battery</category>
+<category>phenazine cathode</category>
+<category>air self-charging</category>
+<category>H2O2 generation</category>
+<category>oxygen reduction</category>
+</item>
+<item>
+<title>In Situ Self‐Evolved Gradient Interphase Enabled Dendrite‐free and Stable Cycling Lithium‐Metal Batteries</title>
+<link>https://doi.org/10.1002/adfm.80270</link>
+<guid isPermaLink="false">10.1002/adfm.80270</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:52 GMT</pubDate>
+<description>پوشش Bi2X3 روی جمع‌کننده جریان مس به‌صورت درجا به فاز میانی گرادیانی تبدیل شد و رشد دندریت لیتیم را سرکوب کرد و پایداری ۳۰۰۰ ساعته را به دست آورد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using bismuth-based topological insulators (Bi₂X₃) as an in situ self-evolved gradient interphase on Cu current collectors, which spontaneously converts into a lithiophilic LiₓBi alloy network integrated with ion-conductive Li₂X and LiF. This design homogenizes Li⁺ flux, lowers nucleation barriers, and enables planar, dendrite-free Li deposition, delivering long cycling life (3000 h) and high capacity retention in full and pouch cells.&lt;br&gt;🏷 lithium metal battery · gradient interphase · bismuth topological insulator · dendrite-free · lithium alloy</description>
+<category>lithium metal battery</category>
+<category>gradient interphase</category>
+<category>bismuth topological insulator</category>
+<category>dendrite-free</category>
+<category>lithium alloy</category>
+</item>
+<item>
+<title>Interfacial Optimization of Proton Transport and Water Reactivity via Donor–Acceptor Intermolecular Interactions Toward Highly Reversible Zn Metal Anodes</title>
+<link>https://doi.org/10.1002/adfm.80294</link>
+<guid isPermaLink="false">10.1002/adfm.80294</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:48 GMT</pubDate>
+<description>برهم‌کنش‌های دهنده-پذیرنده بین ملامین و اسید نفتالندی‌سولفونیک، انتقال پروتون و فعالیت آب را در سطح روی تنظیم کرد و پایداری بیش از ۵۰۰۰ ساعت را ممکن ساخت.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using melamine/1,5-naphthalenedisulfonic acid donor–acceptor pairs to reconstruct the hydrogen-bond network, disrupting continuous proton-transfer pathways and suppressing hydrogen evolution while regulating Zn2+ solvation and forming an organic–inorganic hybrid interphase. This enables highly reversible Zn anodes with over 5000 h symmetric-cell stability, offering a molecular-level paradigm for stable aqueous metal batteries.&lt;br&gt;🏷 zinc metal anode · donor-acceptor interaction · proton transport · hydrogen evolution · aqueous electrolyte</description>
+<category>zinc metal anode</category>
+<category>donor-acceptor interaction</category>
+<category>proton transport</category>
+<category>hydrogen evolution</category>
+<category>aqueous electrolyte</category>
+</item>
+<item>
+<title>Polarity Driven Molecular Design for Anion Regulation Within the Inner Helmholtz Plane Toward Highly Reversible Zinc Anodes</title>
+<link>https://doi.org/10.1002/adfm.80276</link>
+<guid isPermaLink="false">10.1002/adfm.80276</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:43 GMT</pubDate>
+<description>طراحی مولکولی مبتنی بر قطبیت، دفع یون سولفات را در صفحه هلمهولتز داخلی تقویت کرد و آند روی را برای بیش از ۳۳۰۰ ساعت پایدار نگه داشت.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a polarity-driven molecular design strategy that uses high-polarity additives to strengthen adsorption on the Zn anode and repel SO₄²⁻ within the inner Helmholtz plane, creating an anion-poor microenvironment. This fundamentally shields Zn from corrosion, enabling ultra-long cycling (3300 h), 99.7% Coulombic efficiency, and stable full and pouch cells—offering a universal route to reversible Zn anodes.&lt;br&gt;🏷 zinc anode · inner Helmholtz plane · anion regulation · molecular polarity · aqueous zinc battery</description>
+<category>zinc anode</category>
+<category>inner Helmholtz plane</category>
+<category>anion regulation</category>
+<category>molecular polarity</category>
+<category>aqueous zinc battery</category>
+</item>
+<item>
+<title>Unifying Iodine and Zn 2+ ‐Coupled Redox via Redox‐Active Molecular Co‐Host Strategy for High‐Loading Aqueous Zinc–Iodine Batteries</title>
+<link>https://doi.org/10.1002/adfm.80302</link>
+<guid isPermaLink="false">10.1002/adfm.80302</guid>
+<pubDate>Tue, 15 Dec 2026 16:02:23 GMT</pubDate>
+<description>این پژوهش با استفاده از 1,5-naphthalenediamine و کربن فعال به عنوان میزبان مشترک، تبدیل ید و ذخیره‌سازی هم‌زمان Zn2+ را در باتری‌های آبی روی-ید تقویت کرده و ظرفیت و پایداری چرخه‌ای بالا حاصل می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using redox-active 1,5-naphthalenediamine with activated carbon as a co-host for iodine, enabling Zn2+-coupled dual-effect redox beyond iodine conversion while suppressing polyiodide shuttling via σ-π and σ-n interactions. Significance: high specific capacity (347.9 mAh/g), energy density (296.78 Wh/kg), and 99.24% capacity retention over 3000 cycles at high iodine loading, advancing practical AZIBs.&lt;br&gt;🏷 zinc-iodine battery · redox-active co-host · 1,5-naphthalenediamine · polyiodide shuttling · Zn2+ storage</description>
+<category>zinc-iodine battery</category>
+<category>redox-active co-host</category>
+<category>1,5-naphthalenediamine</category>
+<category>polyiodide shuttling</category>
+<category>Zn2+ storage</category>
+</item>
 <item>
 <title>Deciphering Sodium Storage in Hard Carbon through an Electrochemical Continuum Principle</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105735</link>
@@ -1137,79 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in showi
 <category>spin quantum battery</category>
 <category>NV center</category>
 <category>quantum thermodynamics</category>
-</item>
-<item>
-<title>Dual-Descriptor Solvent Screening Enables Rapid Presodiation of Hard Carbon Anodes</title>
-<link>https://doi.org/10.1021/jacs.6c20913</link>
-<guid isPermaLink="false">10.1021/jacs.6c20913</guid>
-<pubDate>Sat, 12 Dec 2026 09:02:32 GMT</pubDate>
-<description>یک استراتژی دو‌توصیفگری برای انتخاب حلال، پیش‌سدیم‌گذاری آند هارد کربن را در ۱۰ دقیقه ممکن کرده و با کاتد NFPP بازده کولمبی اولیه ۹۷٫۵٪ در باتری یون‌سدیم به دست می‌آید.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dual-descriptor strategy (Na+ dissolution-transport ΦDT and electrostatic potential uniformity UESP) to screen presodiation solvents, identifying DME for efficient soft-contact presodiation within 10 minutes. This eliminates long-duration limitations, enabling 97.5% ICE in coin cells and 91.2% ICE with 900-cycle stability in pouch cells, providing design guidelines for scalable presodiation technology.&lt;br&gt;🏷 hard carbon anode · presodiation · sodium-ion battery · solvent screening · initial Coulombic efficiency</description>
-<category>hard carbon anode</category>
-<category>presodiation</category>
-<category>sodium-ion battery</category>
-<category>solvent screening</category>
-<category>initial Coulombic efficiency</category>
-</item>
-<item>
-<title>Confined homogenization strategy unlocks exceptional energy storage in lead-free multilayer capacitors</title>
-<link>https://doi.org/10.1038/s41467-026-80776-2</link>
-<guid isPermaLink="false">10.1038/s41467-026-80776-2</guid>
-<pubDate>Sat, 12 Dec 2026 09:01:56 GMT</pubDate>
-<description>یک راهبرد همگن‌سازی محدودشده ذخیره‌سازی انرژی استثنایی را در خازن‌های چندلایه بدون سرب ممکن ساخت.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a confined homogenization strategy using multi-ion cooperative occupation to replace heterogeneous phase boundaries, simultaneously enhancing breakdown strength and inducing relaxor behavior. This yields exceptional energy density (20.38 J cm⁻³) and efficiency (84.74%), offering a new route for miniaturized lead-free dielectrics in next-generation high-power-density electronics.&lt;br&gt;🏷 lead-free capacitors · multilayer capacitors · energy storage · homogenization strategy · dielectric</description>
-<category>lead-free capacitors</category>
-<category>multilayer capacitors</category>
-<category>energy storage</category>
-<category>homogenization strategy</category>
-<category>dielectric</category>
-</item>
-<item>
-<title>Operando Pressure Mapping Reveals and Regulates the Spatial Propagation of Structural-Heterogeneity-Associated Degradation in Lithium-Ion Batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105729</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105729</guid>
-<pubDate>Sat, 12 Dec 2026 07:01:04 GMT</pubDate>
-<description>با نقشه‌برداری فشار operando، انتشار مکانی تخریب مرتبط با ناهمگنی ساختاری در باتری‌های لیتیوم-یونی آشکار و تنظیم می‌شود.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · operando pressure mapping · structural heterogeneity · degradation propagation · electrode degradation</description>
-<category>lithium-ion battery</category>
-<category>operando pressure mapping</category>
-<category>structural heterogeneity</category>
-<category>degradation propagation</category>
-<category>electrode degradation</category>
-</item>
-<item>
-<title>Zinc anode engineering for aqueous zinc-ion batteries: from coupled failure mechanisms to reversible deposition</title>
-<link>https://doi.org/10.1016/j.ccr.2026.218818</link>
-<guid isPermaLink="false">10.1016/j.ccr.2026.218818</guid>
-<pubDate>Sat, 12 Dec 2026 06:01:28 GMT</pubDate>
-<description>این مرور مکانیزم‌های شکست جفت‌شده در آند روی باتری‌های آبی یون-روی را تحلیل و راهبردهای مهندسی برای رسوب برگشت‌پذیر ارائه می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 zinc-ion battery · zinc anode · aqueous electrolyte · dendrite growth · reversible deposition</description>
-<category>zinc-ion battery</category>
-<category>zinc anode</category>
-<category>aqueous electrolyte</category>
-<category>dendrite growth</category>
-<category>reversible deposition</category>
-</item>
-<item>
-<title>β-PbO₂ Positive Active Mass Formed with Bismuth Oxide and Sodium Tripolyphosphate: Crystallite Refinement, Discharge Capacity, Impedance, and a Cluster-Model View of Interfacial Binding</title>
-<link>https://doi.org/10.1039/d6ta08483d</link>
-<guid isPermaLink="false">10.1039/d6ta08483d</guid>
-<pubDate>Sat, 12 Dec 2026 03:01:57 GMT</pubDate>
-<description>این مقاله با هم‌دوبینگ الکترولیتی اکسید بیسموت و تری‌پلی‌فسفات سدیم، ریزساختار و ظرفیت دشارژ جرم فعال مثبت β-PbO2 باتری سرب-اسید را بهبود می‌دهد و اتصال بین‌سطحی را مدل‌سازی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-doping β-PbO₂ with bismuth oxide and sodium tripolyphosphate, a synergistic electrolyte strategy that refines crystallites and enhances interfacial binding. Its significance is linking gel–crystal constitution to improved discharge capacity, impedance, and cycle life, offering a cluster-model view of interfacial binding for rational design of lead–acid battery positive plates.&lt;br&gt;🏷 lead-acid battery · beta-PbO2 · bismuth oxide · sodium tripolyphosphate · impedance</description>
-<category>lead-acid battery</category>
-<category>beta-PbO2</category>
-<category>bismuth oxide</category>
-<category>sodium tripolyphosphate</category>
-<category>impedance</category>
-</item>
-<item>
-<title>Beyond barrier variance: topology and structural priors shape filamentary spanning in solid electrolytes</title>
-<link>https://doi.org/10.1039/d6ta08951h</link>
-<guid isPermaLink="false">10.1039/d6ta08951h</guid>
-<pubDate>Sat, 12 Dec 2026 03:01:49 GMT</pubDate>
-<description>این مقاله نشان می‌دهد که علاوه بر ارتفاع سد انرژی، توپولوژی و ساختار پیشین الکترولیت جامد شکل‌گیری رشته‌های دندریتی و اتصال کوتاه را تعیین می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in moving beyond scalar barrier-width metrics to show that topology and structural priors govern filamentary spanning in solid electrolytes. Significance: this reframes candidate ranking for dendrite resistance around connectivity and structure rather than migration-barrier variance alone, offering better-informed design criteria for safer solid electrolytes.&lt;br&gt;🏷 solid electrolyte · dendrite · migration barrier · topology · filamentary short circuit</description>
-<category>solid electrolyte</category>
-<category>dendrite</category>
-<category>migration barrier</category>
-<category>topology</category>
-<category>filamentary short circuit</category>
 </item>
 </channel>
 </rss>
