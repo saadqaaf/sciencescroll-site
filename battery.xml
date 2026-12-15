@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 21:01:26 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 22:01:54 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Liquid electrolytes for potassium-ion batteries</title>
+<link>https://doi.org/10.1016/j.joule.2026.102788</link>
+<guid isPermaLink="false">10.1016/j.joule.2026.102788</guid>
+<pubDate>Tue, 15 Dec 2026 22:01:49 GMT</pubDate>
+<description>این مقاله الکترولیت‌های مایع برای باتری‌های یون پتاسیم را مرور می‌کند و نقش طراحی الکترولیت در انتقال یون و پایداری سطح مشترک را بررسی می‌کند.&lt;br&gt;Joule | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 potassium-ion batteries · liquid electrolytes · electrolyte design · ion transport · interfacial stability</description>
+<category>potassium-ion batteries</category>
+<category>liquid electrolytes</category>
+<category>electrolyte design</category>
+<category>ion transport</category>
+<category>interfacial stability</category>
+</item>
 <item>
 <title>Thermodynamic equilibration driven by chemical crosstalk in vanadium-based aqueous zinc-ion batteries</title>
 <link>https://doi.org/10.1039/d6ta08279c</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in showi
 <category>impact resistance</category>
 <category>liquid electrolyte</category>
 <category>pouch cell</category>
-</item>
-<item>
-<title>Coulombic efficiency as the defining metric for anode-free sodium metal batteries: mechanisms, interphase design, and practical benchmarking</title>
-<link>https://doi.org/10.1016/j.ccr.2026.218869</link>
-<guid isPermaLink="false">10.1016/j.ccr.2026.218869</guid>
-<pubDate>Sun, 13 Dec 2026 12:01:28 GMT</pubDate>
-<description>این مقاله بازده کولمبی را به‌عنوان معیار تعیین‌کننده باتری‌های سدیم بدون آند بررسی کرده و سازوکارها، طراحی لایه میانی و روش‌های ارزیابی عملی را مرور می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 anode-free sodium battery · Coulombic efficiency · interphase design · sodium metal anode · benchmarking</description>
-<category>anode-free sodium battery</category>
-<category>Coulombic efficiency</category>
-<category>interphase design</category>
-<category>sodium metal anode</category>
-<category>benchmarking</category>
 </item>
 </channel>
 </rss>
