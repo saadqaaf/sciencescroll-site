@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 01:03:04 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 02:02:15 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Electron and proton transport in low-iridium anodes for proton exchange membrane water electrolysis under fluctuating loads</title>
+<link>https://doi.org/10.1016/j.joule.2026.102755</link>
+<guid isPermaLink="false">10.1016/j.joule.2026.102755</guid>
+<pubDate>Tue, 15 Dec 2026 02:02:13 GMT</pubDate>
+<description>این مقاله انتقال الکترون و پروتون را در آندهای کم‌ایریدیم برای الکترولیز آب PEM تحت بارهای نوسانی بررسی می‌کند.&lt;br&gt;Joule | 🔬 Research Article&lt;br&gt;🏷 PEM water electrolysis · low-iridium anode · proton transport · electron transport · fluctuating loads</description>
+<category>PEM water electrolysis</category>
+<category>low-iridium anode</category>
+<category>proton transport</category>
+<category>electron transport</category>
+<category>fluctuating loads</category>
+</item>
+<item>
+<title>Localized condensation enables robust solar desalination under practical dilute irradiance</title>
+<link>https://doi.org/10.1016/j.joule.2026.102784</link>
+<guid isPermaLink="false">10.1016/j.joule.2026.102784</guid>
+<pubDate>Tue, 15 Dec 2026 02:02:09 GMT</pubDate>
+<description>این مقاله با تراکم موضعی بخار، شیرین‌سازی خورشیدی آب را در تابش رقیق و شرایط واقعی پایدار و کارآمد می‌کند.&lt;br&gt;Joule | 🔬 Research Article&lt;br&gt;🏷 solar desalination · localized condensation · dilute irradiance · freshwater production · evaporator design</description>
+<category>solar desalination</category>
+<category>localized condensation</category>
+<category>dilute irradiance</category>
+<category>freshwater production</category>
+<category>evaporator design</category>
+</item>
 <item>
 <title>Measles must be eradicated globally — country-wide eliminations are too fragile</title>
 <link>https://doi.org/10.1038/d41586-026-04033-8</link>
@@ -1200,30 +1224,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in progr
 <category>NMR spectroscopy</category>
 <category>hydrogen speciation</category>
 <category>plagioclase</category>
-</item>
-<item>
-<title>Polyethylene-bonded dry-processed electrodes</title>
-<link>https://doi.org/10.1093/nsr/nwag754</link>
-<guid isPermaLink="false">10.1093/nsr/nwag754</guid>
-<pubDate>Mon, 14 Dec 2026 21:01:48 GMT</pubDate>
-<description>این پژوهش پلی‌اتیلن را به‌عنوان چسبنده بدون فلوئور و پایدار الکتروشیمیایی در فرآیند خشک الکترودهای گرافیتی باتری لیتیوم-یون معرفی می‌کند که نانوفیبریلاسیون خودبه‌خودی و عملکرد چرخه‌ای پایدار را به همراه دارد.&lt;br&gt;National Science Review | 🔬 Research Article&lt;br&gt;💡 Novelty: First use of polyethylene as a fluorine-free binder via a new dry process, where PE undergoes spontaneous phase-transition-driven nanofibrillation during calendering at 130 °C, forming ~20 nm fibers; only 2.5 wt% suffices. Significance: Establishes a distinct binding mechanism, enables scalable, low-cost, electrochemically stable dry-processed graphite electrodes with improved cycling, and offers a fluorine-free pathway for diverse electrochemical systems.&lt;br&gt;🏷 polyethylene binder · dry electrode · lithium-ion battery · nanofibrillation · graphite electrode</description>
-<category>polyethylene binder</category>
-<category>dry electrode</category>
-<category>lithium-ion battery</category>
-<category>nanofibrillation</category>
-<category>graphite electrode</category>
-</item>
-<item>
-<title>Reconfigurable, non-volatile control of optical anisotropy in ReS2 via ferroelectric gating</title>
-<link>https://doi.org/10.1016/j.matt.2026.103134</link>
-<guid isPermaLink="false">10.1016/j.matt.2026.103134</guid>
-<pubDate>Mon, 14 Dec 2026 21:01:43 GMT</pubDate>
-<description>این مقاله کنترل غیرفرار و بازپیکربندی‌پذیر ناهمسانگردی نوری در ReS2 را از طریق گیت‌زنی فروالکتریک نشان می‌دهد.&lt;br&gt;Matter | 🔬 Research Article&lt;br&gt;🏷 ReS2 · ferroelectric gating · optical anisotropy · non-volatile control · reconfigurable</description>
-<category>ReS2</category>
-<category>ferroelectric gating</category>
-<category>optical anisotropy</category>
-<category>non-volatile control</category>
-<category>reconfigurable</category>
 </item>
 </channel>
 </rss>
