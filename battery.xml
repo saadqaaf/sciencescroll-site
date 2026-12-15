@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 22:01:54 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 23:02:08 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Quantitative Size Effect in Carbon Anodes for Alkali Metal‐Ion Batteries</title>
+<link>https://doi.org/10.1002/adma.76122</link>
+<guid isPermaLink="false">10.1002/adma.76122</guid>
+<pubDate>Tue, 15 Dec 2026 23:02:06 GMT</pubDate>
+<description>این مقاله اثر اندازه ذره بر ظرفیت فلات کم‌پتانسیل آندهای کربنی در باتری‌های یون‌فلز قلیایی را کمّی می‌کند و به‌دام‌افتادن یون ناشی از نقص را عامل آن می‌داند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 Novelty: Reveals a nonlinear parabolic size–capacity correlation for low-potential plateaus in disordered carbon anodes, quantified via reaction-depth modeling, with defect-induced ion trapping as the origin. Significance: Explains overlooked plateau behavior in potassium-ion batteries, shows disordered carbons are far more size-sensitive than graphitic ones, and guides rational particle-size design for alkali metal-ion battery anodes.&lt;br&gt;🏷 carbon anodes · alkali metal-ion batteries · size effect · low-potential plateau · ion trapping</description>
+<category>carbon anodes</category>
+<category>alkali metal-ion batteries</category>
+<category>size effect</category>
+<category>low-potential plateau</category>
+<category>ion trapping</category>
+</item>
+<item>
+<title>Crystalline water retention enables ultra-stable cycling of Prussian blue cathodes in NaPF6 -based electrolytes</title>
+<link>https://doi.org/10.1039/d6ee05142a</link>
+<guid isPermaLink="false">10.1039/d6ee05142a</guid>
+<pubDate>Tue, 15 Dec 2026 23:01:54 GMT</pubDate>
+<description>این مقاله نشان می‌دهد حفظ آب کریستالی در کاتدهای Prussian blue analogues سازگاری آن‌ها با الکترولیت NaPF6 و پایداری چرخه‌ای باتری سدیم-یون را بهبود می‌بخشد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in revealing that crystalline water in Prussian blue analogues enables ultra-stable cycling in NaPF6-based electrolytes, challenging the conventional view that water is detrimental. This insight clarifies PBA–electrolyte compatibility and supports low-cost, scalable sodium-ion cathodes, offering a practical route toward commercially viable, long-life batteries.&lt;br&gt;🏷 Prussian blue analogues · sodium-ion battery · NaPF6 electrolyte · crystalline water · cycling stability</description>
+<category>Prussian blue analogues</category>
+<category>sodium-ion battery</category>
+<category>NaPF6 electrolyte</category>
+<category>crystalline water</category>
+<category>cycling stability</category>
+</item>
 <item>
 <title>Liquid electrolytes for potassium-ion batteries</title>
 <link>https://doi.org/10.1016/j.joule.2026.102788</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in showi
 <category>phase-field modeling</category>
 <category>chemo-mechanical damage</category>
 <category>solid-state battery</category>
-</item>
-<item>
-<title>High-performance solid-state lithium batteries with P(VDF-TrFE-CFE)-MIL101-ZrO2 composite electrolytes featuring ordered ion channels</title>
-<link>https://doi.org/10.1016/j.est.2026.126109</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126109</guid>
-<pubDate>Sun, 13 Dec 2026 17:01:24 GMT</pubDate>
-<description>این مقاله باتری‌های لیتیوم حالت جامد با الکترولیت کامپوزیتی P(VDF-TrFE-CFE)-MIL101-ZrO2 و کانال‌های یونی منظم با عملکرد بالا ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 solid-state lithium battery · composite electrolyte · P(VDF-TrFE-CFE) · MIL-101 · ordered ion channels</description>
-<category>solid-state lithium battery</category>
-<category>composite electrolyte</category>
-<category>P(VDF-TrFE-CFE)</category>
-<category>MIL-101</category>
-<category>ordered ion channels</category>
-</item>
-<item>
-<title>Impact-adaptive phase-transition electrolyte enabling improved safety in liquid electrolyte-based batteries</title>
-<link>https://doi.org/10.1038/s41467-026-80963-1</link>
-<guid isPermaLink="false">10.1038/s41467-026-80963-1</guid>
-<pubDate>Sun, 13 Dec 2026 15:01:53 GMT</pubDate>
-<description>یک الکترولیت گذار فازی سازگار با ضربه، ایمنی باتری‌های الکترولیت مایع را بهبود می‌بخشد و پایداری چرخه‌ای بالایی حفظ می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is an impact-adaptive phase-transition electrolyte that dynamically changes mechanical properties under impact while remaining compatible with existing liquid-electrolyte production lines. Its significance: pouch cells survive impact with negligible capacity loss versus complete failure in liquid cells, plus 5000 cycles at 5 C, offering a scalable route to solid-state-level safety for liquid-based batteries.&lt;br&gt;🏷 phase-transition electrolyte · battery safety · impact resistance · liquid electrolyte · pouch cell</description>
-<category>phase-transition electrolyte</category>
-<category>battery safety</category>
-<category>impact resistance</category>
-<category>liquid electrolyte</category>
-<category>pouch cell</category>
 </item>
 </channel>
 </rss>
