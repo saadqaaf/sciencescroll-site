@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 02:02:15 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 03:01:25 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Positive-to-negative electrode cross-talk in lithium-ion batteries</title>
+<link>https://doi.org/10.1039/d6ee06572d</link>
+<guid isPermaLink="false">10.1039/d6ee06572d</guid>
+<pubDate>Tue, 15 Dec 2026 03:01:19 GMT</pubDate>
+<description>این مقاله به بررسی پدیده گفت‌وگوی متقابل الکترود مثبت و منفی در باتری‌های لیتیوم-یونی و نقش آن در کاهش عمر باتری می‌پردازد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in identifying positive-to-negative electrode cross-talk as a degradation mechanism, beyond the known graphite parasitic reactions. Its significance is revealing an additional pathway for cyclable lithium loss, offering new targets for interfacial engineering to extend lithium-ion battery lifetime.&lt;br&gt;🏷 lithium-ion battery · electrode cross-talk · graphite electrode · electrolyte reactivity · lithium inventory loss</description>
+<category>lithium-ion battery</category>
+<category>electrode cross-talk</category>
+<category>graphite electrode</category>
+<category>electrolyte reactivity</category>
+<category>lithium inventory loss</category>
+</item>
 <item>
 <title>Anion-engineering-induced lattice softening in hollow Sb 2 (S,Se) 3 @N-doped carbon nanorods for enhanced potassium-ion storage</title>
 <link>https://doi.org/10.1039/d6ta07480d</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>grain boundary engineering</category>
 <category>Zr-Y co-doping</category>
 <category>lithium-ion battery</category>
-</item>
-<item>
-<title>Interfacial Electric Pump Enables Ultra‐Fast Charging in Hard Carbon Anodes for Ah‐Level Sodium‐Ion Batteries</title>
-<link>https://doi.org/10.1002/adfm.80236</link>
-<guid isPermaLink="false">10.1002/adfm.80236</guid>
-<pubDate>Fri, 11 Dec 2026 12:03:37 GMT</pubDate>
-<description>پوشش Gmof روی آند کربن سخت با ایجاد میدان الکتریکی داخلی از اختلاف تابع کار، انتقال سریع یون سدیم و SEI پایدار را ممکن کرده و شارژ سریع در باتری سدیم-یون را بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using work function differences between a glassy MOF coating and hard carbon to create a self-driven interfacial electric field that accelerates sodium-ion transport and induces a stable inorganic-rich SEI. This enables ultra-fast charging, 92.5% retention over 1000 cycles at 2 A g⁻¹, and stable Ah-level high-loading performance, advancing interface engineering for practical sodium-ion batteries.&lt;br&gt;🏷 hard carbon anode · sodium-ion battery · fast charging · interfacial electric field · SEI engineering</description>
-<category>hard carbon anode</category>
-<category>sodium-ion battery</category>
-<category>fast charging</category>
-<category>interfacial electric field</category>
-<category>SEI engineering</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 02:02:15 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 03:01:25 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Trioctylphosphine‐Driven Symmetry Breaking in AgBiS 2 Janus Nanostructures for High‐Efficiency Noble‐Metal‐Free Piezo‐Photocatalytic Hydrogen Evolution</title>
+<link>https://doi.org/10.1002/adma.76086</link>
+<guid isPermaLink="false">10.1002/adma.76086</guid>
+<pubDate>Tue, 15 Dec 2026 03:01:23 GMT</pubDate>
+<description>این پژوهش با استفاده از لیگاند TOP نانوساختارهای Janus نامتقارن AgBiS2-CdS را سنتز کرده و فعالیت بالای پیزو-فتوکاتالیستی برای تولید هیدروژن بدون فلزات گرانبها نشان می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;🏷 AgBiS2 nanocrystals · Janus heterostructure · trioctylphosphine · piezo-photocatalysis · hydrogen evolution</description>
+<category>AgBiS2 nanocrystals</category>
+<category>Janus heterostructure</category>
+<category>trioctylphosphine</category>
+<category>piezo-photocatalysis</category>
+<category>hydrogen evolution</category>
+</item>
+<item>
+<title>Positive-to-negative electrode cross-talk in lithium-ion batteries</title>
+<link>https://doi.org/10.1039/d6ee06572d</link>
+<guid isPermaLink="false">10.1039/d6ee06572d</guid>
+<pubDate>Tue, 15 Dec 2026 03:01:19 GMT</pubDate>
+<description>این مقاله به بررسی پدیده گفت‌وگوی متقابل الکترود مثبت و منفی در باتری‌های لیتیوم-یونی و نقش آن در کاهش عمر باتری می‌پردازد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in identifying positive-to-negative electrode cross-talk as a degradation mechanism, beyond the known graphite parasitic reactions. Its significance is revealing an additional pathway for cyclable lithium loss, offering new targets for interfacial engineering to extend lithium-ion battery lifetime.&lt;br&gt;🏷 lithium-ion battery · electrode cross-talk · graphite electrode · electrolyte reactivity · lithium inventory loss</description>
+<category>lithium-ion battery</category>
+<category>electrode cross-talk</category>
+<category>graphite electrode</category>
+<category>electrolyte reactivity</category>
+<category>lithium inventory loss</category>
+</item>
 <item>
 <title>Electron and proton transport in low-iridium anodes for proton exchange membrane water electrolysis under fluctuating loads</title>
 <link>https://doi.org/10.1016/j.joule.2026.102755</link>
@@ -1200,30 +1224,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in progr
 <category>electrodes</category>
 <category>scalable synthesis</category>
 <category>electrocatalysis</category>
-</item>
-<item>
-<title>Rare-Earth Excitations Open a Magnetic Pathway to Enhanced Thermoelectrics</title>
-<link>https://doi.org/10.1093/nsr/nwag764</link>
-<guid isPermaLink="false">10.1093/nsr/nwag764</guid>
-<pubDate>Mon, 14 Dec 2026 21:01:55 GMT</pubDate>
-<description>این مقاله دیدگاهی نشان می‌دهد تحریکات 4f عناصر خاکی کمیاب در نیم‌فلزهای توپولوژیکی می‌توانند پراکندگی فونون را کنترل و عملکرد ترموالکتریک را بهبود دهند.&lt;br&gt;National Science Review | 💭 Perspective&lt;br&gt;🏷 rare-earth excitations · thermoelectrics · topological semimetals · phonon scattering · magnetic fields</description>
-<category>rare-earth excitations</category>
-<category>thermoelectrics</category>
-<category>topological semimetals</category>
-<category>phonon scattering</category>
-<category>magnetic fields</category>
-</item>
-<item>
-<title>Energetic space weathering generates and preserves molecular water on the lunar farside</title>
-<link>https://doi.org/10.1093/nsr/nwag776</link>
-<guid isPermaLink="false">10.1093/nsr/nwag776</guid>
-<pubDate>Mon, 14 Dec 2026 21:01:52 GMT</pubDate>
-<description>این مطالعه با NMR میکروسکوپی نشان می‌دهد هوازدگی فضایی پرانرژی در سمت پنهان ماه مولکول آب را تولید و در جایگاه‌های آلومینیوم کم‌کوئوردینه حفظ می‌کند.&lt;br&gt;National Science Review | 🔬 Research Article&lt;br&gt;🏷 lunar water · space weathering · NMR spectroscopy · hydrogen speciation · plagioclase</description>
-<category>lunar water</category>
-<category>space weathering</category>
-<category>NMR spectroscopy</category>
-<category>hydrogen speciation</category>
-<category>plagioclase</category>
 </item>
 </channel>
 </rss>
