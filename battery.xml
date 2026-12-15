@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 20:01:25 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 21:01:26 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Thermodynamic equilibration driven by chemical crosstalk in vanadium-based aqueous zinc-ion batteries</title>
+<link>https://doi.org/10.1039/d6ta08279c</link>
+<guid isPermaLink="false">10.1039/d6ta08279c</guid>
+<pubDate>Tue, 15 Dec 2026 21:01:24 GMT</pubDate>
+<description>این مقاله نشان می‌دهد جذب وانادیوم روی آند Zn از طریق رسوب قلیایی موضعی، تعادل ترمودینامیکی و افت ولتاژ مدار باز و تخریب سلول را در باتری‌های آبی Zn-ion هدایت می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in identifying vanadium scavenging on the Zn anode through localized alkaline precipitation as a chemical crosstalk mechanism that continuously dissipates high-energy cathode surfaces. Its significance is linking this process to thermodynamic equilibration, explaining open-circuit voltage decay and full-cell degradation in vanadium-based aqueous zinc-ion batteries, thereby revealing a degradation pathway beyond conventional cycling-induced mechanisms.&lt;br&gt;🏷 zinc-ion batteries · vanadium cathode · chemical crosstalk · thermodynamic equilibration · voltage decay</description>
+<category>zinc-ion batteries</category>
+<category>vanadium cathode</category>
+<category>chemical crosstalk</category>
+<category>thermodynamic equilibration</category>
+<category>voltage decay</category>
+</item>
 <item>
 <title>Multifunctional Surface Engineering Enables Chemomechanical Stabilization of Li-Rich Layered Oxides</title>
 <link>https://doi.org/10.1021/acs.nanolett.6c04813</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in showi
 <category>interphase design</category>
 <category>sodium metal anode</category>
 <category>benchmarking</category>
-</item>
-<item>
-<title>A comprehensive review of electrode materials, energy storage mechanisms, electrolytes, and future perspectives for emerging aqueous copper-ion batteries</title>
-<link>https://doi.org/10.1016/j.ccr.2026.218908</link>
-<guid isPermaLink="false">10.1016/j.ccr.2026.218908</guid>
-<pubDate>Sun, 13 Dec 2026 12:01:24 GMT</pubDate>
-<description>این مرور جامع، مواد الکترودی، سازوکارهای ذخیره انرژی، الکترولیت‌ها و چشم‌اندازهای آینده باتری‌های آبی یون-مس را بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 aqueous copper-ion battery · electrode materials · energy storage mechanism · electrolyte · Cu-ion batteries</description>
-<category>aqueous copper-ion battery</category>
-<category>electrode materials</category>
-<category>energy storage mechanism</category>
-<category>electrolyte</category>
-<category>Cu-ion batteries</category>
 </item>
 </channel>
 </rss>
