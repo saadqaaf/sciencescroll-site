@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:01:40 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 01:03:04 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Anion-engineering-induced lattice softening in hollow Sb 2 (S,Se) 3 @N-doped carbon nanorods for enhanced potassium-ion storage</title>
+<link>https://doi.org/10.1039/d6ta07480d</link>
+<guid isPermaLink="false">10.1039/d6ta07480d</guid>
+<pubDate>Tue, 15 Dec 2026 01:02:49 GMT</pubDate>
+<description>این مقاله با مهندسی آنیونی و نرم‌سازی زیرشبکه آنیونی در نانومیله‌های توخالی Sb2(S,Se)3@NC، ذخیره‌سازی یون پتاسیم را بهبود می‌بخشد و ظرفیت 457 mAh g−1 را پس از 2000 چرخه حفظ می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combining PDA-derived N-doped carbon encapsulation with Se anion substitution to soften the Sb₂(S,Se)₃ anion sublattice and widen K⁺ diffusion channels in hollow nanorods. This dual strategy yields exceptional potassium-ion storage: 457 mAh g⁻¹ retained after 2000 cycles at 0.5 A g⁻¹, demonstrating anion engineering as a viable route to durable, high-capacity anodes.&lt;br&gt;🏷 potassium-ion storage · Sb2(S,Se)3 · anion engineering · hollow nanorods · N-doped carbon</description>
+<category>potassium-ion storage</category>
+<category>Sb2(S,Se)3</category>
+<category>anion engineering</category>
+<category>hollow nanorods</category>
+<category>N-doped carbon</category>
+</item>
+<item>
+<title>Plasma-induced oxygen vacancies and proton solvation-engineered electrolytes: enabling the development of ultra-stable MoO 3 -based flexible supercapacitors for all-weather conditions</title>
+<link>https://doi.org/10.1039/d6ta08475c</link>
+<guid isPermaLink="false">10.1039/d6ta08475c</guid>
+<pubDate>Tue, 15 Dec 2026 01:02:33 GMT</pubDate>
+<description>این پژوهش با ایجاد نقص اکسیژن پلاسمایی و مهندسی حلالیت پروتون در الکترولیت، ابرخازن انعطاف‌پذیر MoO3 با پایداری فوق‌العاده در شرایط همه‌جوی را توسعه می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in synergistically combining plasma-induced oxygen vacancies in MoO₃ with proton solvation-engineered electrolytes. This dual strategy enhances flexible supercapacitor stability, enabling ultra-stable performance across all-weather conditions—a significant advance for durable, weather-tolerant flexible energy storage.&lt;br&gt;🏷 flexible supercapacitor · MoO3 · oxygen vacancies · proton solvation · plasma treatment</description>
+<category>flexible supercapacitor</category>
+<category>MoO3</category>
+<category>oxygen vacancies</category>
+<category>proton solvation</category>
+<category>plasma treatment</category>
+</item>
 <item>
 <title>Phase-dependent supercapacitive behaviour of rGO-functionalized Co-Ni-Zn ternary nanocomposites</title>
 <link>https://doi.org/10.1016/j.est.2026.126267</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>fast charging</category>
 <category>interfacial electric field</category>
 <category>SEI engineering</category>
-</item>
-<item>
-<title>Localized Zincophilicity via Engineered Covalent Triazine Polymers Enables Diffusion‐Constrained Nucleation for Dendrite‐Free Zinc Metal Batteries</title>
-<link>https://doi.org/10.1002/adfm.80167</link>
-<guid isPermaLink="false">10.1002/adfm.80167</guid>
-<pubDate>Fri, 11 Dec 2026 12:03:22 GMT</pubDate>
-<description>پلیمرهای تریازین کووالانسی مهندسی‌شده با تثبیت موضعی روی و محدودسازی نفوذ سطحی، هسته‌زنی کنترل‌شده و رشد بدون دندریت روی را در باتری‌های آبی روی-فلز ممکن می‌سازند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engineered covalent triazine polymers creating a zincophilic interphase that couples strong Zn adsorption with suppressed lateral diffusion, forming interfacial nucleation funnels. This diffusion-constrained nucleation enables dense, uniform Zn deposition, achieving 99.73% Coulombic efficiency and stable cycling across MnO₂, vanadium oxide, and I₂ cathodes, including pouch cells. It establishes Zn localization chemistry as a general design principle for dendrite-free metal anodes.&lt;br&gt;🏷 zinc metal battery · covalent triazine polymer · zincophilicity · nucleation · dendrite-free</description>
-<category>zinc metal battery</category>
-<category>covalent triazine polymer</category>
-<category>zincophilicity</category>
-<category>nucleation</category>
-<category>dendrite-free</category>
-</item>
-<item>
-<title>Cation‐Oxygen Coupled‐Engineering of Zirconium‐Based Halides for Long‐Cycle all‐Solid‐State Lithium Batteries</title>
-<link>https://doi.org/10.1002/adfm.80222</link>
-<guid isPermaLink="false">10.1002/adfm.80222</guid>
-<pubDate>Fri, 11 Dec 2026 12:03:15 GMT</pubDate>
-<description>مهندسی هم‌زمان کاتیون و اکسیژن در هالیدهای زیرکونیوم، رسانایی یونی و پایداری را افزایش داده و باتری تمام‌جامد لیتیومی با نگهداشت ظرفیت 78.64% پس از 3500 چرخه ارائه می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a cation-oxygen coupled-engineering strategy that induces lattice expansion and amorphization in zirconium-based halides, simultaneously boosting ionic conductivity (1.16×10⁻³ S cm⁻¹) and stability. This enables an all-solid-state battery with 78.64% capacity retention after 3500 cycles, offering a practical route to long-cycle halide electrolytes.&lt;br&gt;🏷 halide electrolyte · all-solid-state battery · ionic conductivity · zirconium halide · cation-oxygen engineering</description>
-<category>halide electrolyte</category>
-<category>all-solid-state battery</category>
-<category>ionic conductivity</category>
-<category>zirconium halide</category>
-<category>cation-oxygen engineering</category>
 </item>
 </channel>
 </rss>
