@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 05:01:53 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 06:01:37 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Reorganizing Interfacial Solvation with an Anion-Tugging Electrolyte for Potassium Metal Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03166</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03166</guid>
+<pubDate>Tue, 15 Dec 2026 06:01:35 GMT</pubDate>
+<description>الکترولیت آنیون‌کشنده نسوز با بازآرایی حلال‌پوشی، CEI غنی از فسفات و پایدار در کاتد تشکیل می‌دهد و پایداری باتری پتاسیم فلزی ولتاژ بالا را بهبود می‌بخشد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fire-resistant anion-tugging electrolyte where the anion raises the HOMO level of a solvation cluster and forms a negatively charged cluster, enabling solvent-derived phosphate-rich CEI rather than conventional anion-derived interphases. Significance: this yields a robust, resilient CEI suppressing side reactions, enabling safe high-voltage potassium metal batteries with 110.91 mAh g−1 at 0.5 C and 72.64% retention after 400 cycles.&lt;br&gt;🏷 potassium metal battery · anion-tugging electrolyte · cathode electrolyte interphase · solvation structure · high-voltage stability</description>
+<category>potassium metal battery</category>
+<category>anion-tugging electrolyte</category>
+<category>cathode electrolyte interphase</category>
+<category>solvation structure</category>
+<category>high-voltage stability</category>
+</item>
 <item>
 <title>Positive-to-negative electrode cross-talk in lithium-ion batteries</title>
 <link>https://doi.org/10.1039/d6ee06572d</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>oxygen reduction reaction</category>
 <category>zinc-air battery</category>
 <category>electronic symmetry</category>
-</item>
-<item>
-<title>Synergistic Zr‐Y Doping and Co‐Mediated Grain Boundary Engineering for 4.8 V High‐Voltage NCM Cathodes</title>
-<link>https://doi.org/10.1002/adfm.79736</link>
-<guid isPermaLink="false">10.1002/adfm.79736</guid>
-<pubDate>Fri, 11 Dec 2026 12:03:49 GMT</pubDate>
-<description>ترکیب دوپینگ Zr/Y و نواحی مرز دانه غنی از Co در کاتد NCM92، پایداری ساختاری و بازداشت ظرفیت را در ولتاژ بالا تا ۴٫۸ ولت به‌طور چشمگیری بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combining trace Zr/Y co-doping with nanoscale Co-rich spinel-like grain-boundary engineering in ultrahigh-Ni NCM92. This dual strategy expands the lattice, strengthens metal–oxygen bonds, and stabilizes intergranular contacts, enabling 93.6% capacity retention over 100 cycles at 4.8 V and 92.2% in a 3.2 Ah pouch cell—significantly advancing high-voltage cathode stability.&lt;br&gt;🏷 Ni-rich NCM cathode · high-voltage cycling · grain boundary engineering · Zr-Y co-doping · lithium-ion battery</description>
-<category>Ni-rich NCM cathode</category>
-<category>high-voltage cycling</category>
-<category>grain boundary engineering</category>
-<category>Zr-Y co-doping</category>
-<category>lithium-ion battery</category>
 </item>
 </channel>
 </rss>

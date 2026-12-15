@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 05:01:53 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 06:01:37 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Reorganizing Interfacial Solvation with an Anion-Tugging Electrolyte for Potassium Metal Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03166</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03166</guid>
+<pubDate>Tue, 15 Dec 2026 06:01:35 GMT</pubDate>
+<description>الکترولیت آنیون‌کشنده نسوز با بازآرایی حلال‌پوشی، CEI غنی از فسفات و پایدار در کاتد تشکیل می‌دهد و پایداری باتری پتاسیم فلزی ولتاژ بالا را بهبود می‌بخشد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fire-resistant anion-tugging electrolyte where the anion raises the HOMO level of a solvation cluster and forms a negatively charged cluster, enabling solvent-derived phosphate-rich CEI rather than conventional anion-derived interphases. Significance: this yields a robust, resilient CEI suppressing side reactions, enabling safe high-voltage potassium metal batteries with 110.91 mAh g−1 at 0.5 C and 72.64% retention after 400 cycles.&lt;br&gt;🏷 potassium metal battery · anion-tugging electrolyte · cathode electrolyte interphase · solvation structure · high-voltage stability</description>
+<category>potassium metal battery</category>
+<category>anion-tugging electrolyte</category>
+<category>cathode electrolyte interphase</category>
+<category>solvation structure</category>
+<category>high-voltage stability</category>
+</item>
+<item>
+<title>Stimuli-responsive smart hydrogels for biomedical applications</title>
+<link>https://doi.org/10.1016/j.cis.2026.104124</link>
+<guid isPermaLink="false">10.1016/j.cis.2026.104124</guid>
+<pubDate>Tue, 15 Dec 2026 06:01:29 GMT</pubDate>
+<description>این مقاله مروری به بررسی هیدروژل‌های هوشمند پاسخ‌گو به محرک‌ها و کاربردهای زیست‌پزشکی آن‌ها می‌پردازد.&lt;br&gt;Advances in Colloid and Interface Science | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 smart hydrogels · stimuli-responsive · biomedical applications · drug delivery · tissue engineering</description>
+<category>smart hydrogels</category>
+<category>stimuli-responsive</category>
+<category>biomedical applications</category>
+<category>drug delivery</category>
+<category>tissue engineering</category>
+</item>
 <item>
 <title>Coordination Microenvironment of Single-Atom Catalysts Switches H2O2 Activation from Radical to Electron-Transfer Pathway for Selective Water Purification</title>
 <link>https://doi.org/10.1016/j.apcatb.2026.127931</link>
@@ -1200,30 +1224,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in progr
 <category>water limitation</category>
 <category>meta-analysis</category>
 <category>reproductive success</category>
-</item>
-<item>
-<title>A multifunctional integrated conical nanomotor platform based on metal-phenolic networks for plant disease management</title>
-<link>https://doi.org/10.1038/s41467-026-80057-y</link>
-<guid isPermaLink="false">10.1038/s41467-026-80057-y</guid>
-<pubDate>Mon, 14 Dec 2026 21:02:55 GMT</pubDate>
-<description>این مقاله یک پلتفرم نانوموتور مخروطی چندکاره بر پایه شبکه‌های فلز-فنولی برای مدیریت بیماری‌های گیاهی معرفی می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 conical nanomotor · metal-phenolic network · plant disease · multifunctional platform · nanomotor</description>
-<category>conical nanomotor</category>
-<category>metal-phenolic network</category>
-<category>plant disease</category>
-<category>multifunctional platform</category>
-<category>nanomotor</category>
-</item>
-<item>
-<title>Hybrid Nanoparticulated mRNA Nasal Vaccine with Planar Nanostructures for Mucosal Cancer Vaccination</title>
-<link>https://doi.org/10.1021/acsnano.6c10860</link>
-<guid isPermaLink="false">10.1021/acsnano.6c10860</guid>
-<pubDate>Mon, 14 Dec 2026 21:02:51 GMT</pubDate>
-<description>سیستم هیبریدی نانوصفحه LDH و لیپید، نفوذ مخاطی و انتقال mRNA را در بینی بهبود داده و پاسخ‌های ایمنی سیستمیک و مخاطی ضدتوموری را القا می‌کند.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;🏷 mRNA vaccine · nasal delivery · LDH nanosheet · mucosal immunity · cancer vaccination</description>
-<category>mRNA vaccine</category>
-<category>nasal delivery</category>
-<category>LDH nanosheet</category>
-<category>mucosal immunity</category>
-<category>cancer vaccination</category>
 </item>
 </channel>
 </rss>
