@@ -5,8 +5,69 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 16:04:01 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 17:05:55 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An Interpretable Framework Unlocking High-Energy-Density Aqueous Zinc Metal Batteries</title>
+<link>https://doi.org/10.1021/jacs.6c22249</link>
+<guid isPermaLink="false">10.1021/jacs.6c22249</guid>
+<pubDate>Tue, 15 Dec 2026 17:05:38 GMT</pubDate>
+<description>این کار چارچوبی تفسیرپذیر برای طراحی الکترولیت باتری‌های آبی روی ارائه می‌دهد و با لیگاند DMPU به چگالی انرژی ۸۹.۱ Wh kg–1 دست می‌یابد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a chemically interpretable framework quantitatively linking molecular descriptors to Zn2+ solvation across 100+ ligands, revealing cooperative donor strength, cohesion, hydrogen bonding, and stability effects. Guided by this, DMPU was identified, enabling 89.1 Wh kg–1 energy density. Significance: establishes a descriptor–solvation–performance relationship and general strategy for electrolyte design in complex electrochemical systems.&lt;br&gt;🏷 aqueous zinc batteries · electrolyte design · Zn2+ solvation · DMPU · energy density</description>
+<category>aqueous zinc batteries</category>
+<category>electrolyte design</category>
+<category>Zn2+ solvation</category>
+<category>DMPU</category>
+<category>energy density</category>
+</item>
+<item>
+<title>Liquid Metal-Enabled Anti-Dendrite and Thermally Switchable Separators for High-Safety Alkali Metal Batteries</title>
+<link>https://doi.org/10.1021/acsnano.6c17857</link>
+<guid isPermaLink="false">10.1021/acsnano.6c17857</guid>
+<pubDate>Tue, 15 Dec 2026 17:03:55 GMT</pubDate>
+<description>این کار یک جداکننده مبتنی بر فلز مایع برای باتری‌های فلزی لیتیوم/سدیم توسعه می‌دهد که رسانایی حرارتی را افزایش می‌دهد، رشد دندریت را مهار می‌کند و در دمای بالا مدار را قطع می‌کند.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a liquid metal-based platform for multifunctional separators that combine thermoresponsive circuit shutdown with dendrite suppression in alkali metal batteries. Significance: enhanced thermal conductivity prevents hotspots, resistance rises from 3.6 to 1957 Ω under thermal abuse, and the approach extends to Na batteries and gel electrolytes, with closed-loop liquid metal recovery and low carbon emissions.&lt;br&gt;🏷 liquid metal separator · alkali metal batteries · dendrite suppression · thermal shutdown · safety</description>
+<category>liquid metal separator</category>
+<category>alkali metal batteries</category>
+<category>dendrite suppression</category>
+<category>thermal shutdown</category>
+<category>safety</category>
+</item>
+<item>
+<title>Entropy Engineering Mechanisms for Performance Enhancement in Solid-State Electrolytes</title>
+<link>https://doi.org/10.1021/acsnano.6c16690</link>
+<guid isPermaLink="false">10.1021/acsnano.6c16690</guid>
+<pubDate>Tue, 15 Dec 2026 17:03:50 GMT</pubDate>
+<description>این مرور، مبانی ترمودینامیکی و کاربردهای مهندسی آنتروپی در الکترولیت‌های جامد معدنی، پلیمری و کامپوزیتی را برای بهبود رسانایی یونی، سازگاری بین‌سطحی و پایداری ساختاری در باتری‌های حالت جامد بررسی می‌کند.&lt;br&gt;ACS Nano | ⭐ Review&lt;br&gt;💡 This review uniquely frames entropy engineering across inorganic, polymer, and composite solid-state electrolytes, emphasizing nanoscale structure–entropy–property relationships. It distinguishes entropy origins and quantification in crystalline versus polymer systems, addresses attribution challenges from confounding factors, and highlights interfacial ordering and network connectivity in composites—advancing predictive, scalable electrolyte design beyond empirical regulation.&lt;br&gt;🏷 solid-state electrolytes · entropy engineering · ion transport · interfacial compatibility · solid-state batteries</description>
+<category>solid-state electrolytes</category>
+<category>entropy engineering</category>
+<category>ion transport</category>
+<category>interfacial compatibility</category>
+<category>solid-state batteries</category>
+</item>
+<item>
+<title>Interfacial Electronic Regulation Enables Reversible Oxygen Electrochemistry for Photo‐Assisted Lithium–Oxygen Batteries With Exceptional Round‐Trip Efficiency and Durability</title>
+<link>https://doi.org/10.1002/anie.4649970</link>
+<guid isPermaLink="false">10.1002/anie.4649970</guid>
+<pubDate>Tue, 15 Dec 2026 17:03:09 GMT</pubDate>
+<description>این پژوهش با تنظیم الکترونیکی رابط در فتوکاتد دارای پیوند شاتکی و جای خالی اکسیژن، واکنش‌های برگشت‌پذیر اکسیژن را در باتری لیتیوم-اکسیژن نوری تقویت کرده و راندمان رفت‌وبرگشت ۹۵٪ و پایداری ۶۰۰ ساعته را به دست می‌آورد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an interfacial electronic regulation technique creating a binder-free photocathode with oxygen-vacancy-regulated Schottky junctions and plasmonic resonance centers, enabling efficient carrier separation and reversible Li₂O₂ pathways. Its significance: exceptional 95% discharge-to-charge ratio, 2.89 V charging potential, and 600 h cycling stability, advancing low-cost, scalable photo-assisted lithium–oxygen batteries.&lt;br&gt;🏷 lithium-oxygen battery · photo-assisted · Schottky junction · oxygen vacancies · Li2O2</description>
+<category>lithium-oxygen battery</category>
+<category>photo-assisted</category>
+<category>Schottky junction</category>
+<category>oxygen vacancies</category>
+<category>Li2O2</category>
+</item>
+<item>
+<title>Nanofiber-Interlocked Gel Electrolytes Break the Mechanical Robustness–Ionic Conductivity Trade-Off for All-Climate and High-Voltage Lithium Metal Batteries</title>
+<link>https://doi.org/10.1016/j.nanoen.2026.112711</link>
+<guid isPermaLink="false">10.1016/j.nanoen.2026.112711</guid>
+<pubDate>Tue, 15 Dec 2026 17:01:54 GMT</pubDate>
+<description>این مقاله الکترولیت ژلی نانوالیاف‌درهم‌رفته را برای باتری‌های لیتیوم‌فلزی همه‌اقلیمی و ولتاژ بالا معرفی می‌کند که مبادله بین استحکام مکانیکی و رسانایی یونی را می‌شکند.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 gel electrolyte · lithium metal battery · nanofiber · ionic conductivity · mechanical robustness</description>
+<category>gel electrolyte</category>
+<category>lithium metal battery</category>
+<category>nanofiber</category>
+<category>ionic conductivity</category>
+<category>mechanical robustness</category>
+</item>
 <item>
 <title>A High-Rate Discharge Pulse at Low State of Charge Chemomechanically Extends the Cycle Life of Lithium-Ion Cells</title>
 <link>https://doi.org/10.1021/acsenergylett.6c03282</link>
@@ -1149,66 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in showi
 <category>interfacial bridging</category>
 <category>sodium-ion battery</category>
 <category>carbon domains</category>
-</item>
-<item>
-<title>Crystal‐Facet‐Induced Spin Rearrangement Facilitating Bidirectional Catalysis of Polysulfides in Lithium‐Sulfur Batteries</title>
-<link>https://doi.org/10.1002/aenm.71950</link>
-<guid isPermaLink="false">10.1002/aenm.71950</guid>
-<pubDate>Sat, 12 Dec 2026 16:01:05 GMT</pubDate>
-<description>جفت وجه کریستالی Fe3O4/Co3O4 در جداکنندهٔ کاربردی، با بازآرایی اسپین و میدان الکتریکی داخلی، تبدیل دوسویه LiPS را در باتری Li-S تسریع و شاتل اثر را مهار می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using Fe3O4(400)/Co3O4(400) facet pairing to induce spin rearrangement, creating spin-matched Fe-Co dual active centers via a built-in electric field. This lowers conversion barriers and enables bidirectional polysulfide catalysis. Significance: achieves 753 mAh g−1 at 5C, 0.023% decay per cycle over 1000 cycles, and 4.9 mAh cm−2 under lean electrolyte, offering guidance for advanced separator design.&lt;br&gt;🏷 lithium-sulfur battery · spinel heterojunction · spin rearrangement · polysulfide catalysis · functional separator</description>
-<category>lithium-sulfur battery</category>
-<category>spinel heterojunction</category>
-<category>spin rearrangement</category>
-<category>polysulfide catalysis</category>
-<category>functional separator</category>
-</item>
-<item>
-<title>Electromagnetic-Field-Assisted Solidification of Pb-Ag-Al Anodes with Improved Corrosion Resistance and Reduced Oxygen Evolution Overpotential</title>
-<link>https://doi.org/10.1039/d6ta08869d</link>
-<guid isPermaLink="false">10.1039/d6ta08869d</guid>
-<pubDate>Sat, 12 Dec 2026 13:01:32 GMT</pubDate>
-<description>انجماد آندهای Pb-Ag-Al تحت میدان الکترومغناطیسی مقاومت به خوردگی را افزایش و اضافه‌ولتاژ آزادسازی اکسیژن را در الکترووینینگ کاهش می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using electromagnetic-field-assisted solidification to tailor Pb-Ag-Al anode microstructure, enhancing corrosion resistance and lowering oxygen evolution overpotential. This improves service life and energy efficiency in nonferrous electrowinning and lead-acid battery grids, offering a practical processing route for high-performance lead alloys.&lt;br&gt;🏷 Pb-Ag-Al anode · electromagnetic field · corrosion resistance · oxygen evolution overpotential · electrowinning</description>
-<category>Pb-Ag-Al anode</category>
-<category>electromagnetic field</category>
-<category>corrosion resistance</category>
-<category>oxygen evolution overpotential</category>
-<category>electrowinning</category>
-</item>
-<item>
-<title>Nanoimprinted Sulfonated Polybenzimidazole Membranes with Well-Ordered Ion Nanochannels for Ultrastable Vanadium Redox Flow Batteries</title>
-<link>https://doi.org/10.1039/d6ta08179g</link>
-<guid isPermaLink="false">10.1039/d6ta08179g</guid>
-<pubDate>Sat, 12 Dec 2026 13:01:28 GMT</pubDate>
-<description>غشاهای نانوشابلون‌خورده‌ی پلی‌بنزیمیدازول سولفونه با کانال‌های یونی منظم برای دستیابی به باتری‌های جریان ردوکس وانادیوم فوق‌پایدار با گزینش‌پذیری یونی بالا ساخته شدند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 Nanoimprinting creates well-ordered ion nanochannels in sulfonated PBI membranes, overcoming the trade-off between conductivity and selectivity that limits dense PBI membranes. This architecture enables high ion selectivity and ultrastable VRFB performance, offering a scalable, nonfluorinated membrane design strategy for durable energy storage.&lt;br&gt;🏷 vanadium redox flow battery · polybenzimidazole membrane · nanoimprinting · ion nanochannels · ion selectivity</description>
-<category>vanadium redox flow battery</category>
-<category>polybenzimidazole membrane</category>
-<category>nanoimprinting</category>
-<category>ion nanochannels</category>
-<category>ion selectivity</category>
-</item>
-<item>
-<title>Learning nonlinear heterogeneity in physical Kolmogorov-Arnold networks</title>
-<link>https://doi.org/10.1126/sciadv.aej4830</link>
-<guid isPermaLink="false">10.1126/sciadv.aej4830</guid>
-<pubDate>Sat, 12 Dec 2026 10:03:00 GMT</pubDate>
-<description>شبکه‌های فیزیکی Kolmogorov-Arnold با آموزش غیرخطی‌بودن سیناپسی در دستگاه‌های silicon-on-insulator ساخته شدند و با پارامترهای بسیار کمتر، دینامیک باتری Li-ion را بهتر پیش‌بینی کردند.&lt;br&gt;Science Advances | 🔬 Research Article&lt;br&gt;💡 The novelty lies in training synaptic nonlinearity itself (Kolmogorov-Arnold networks) rather than fixed linear weights, realized via silicon-on-insulator &amp;quot;synaptic nonlinear elements&amp;quot; operating at room temperature, microampere currents, 2 MHz, ~750 fJ per operation. Significance: physical KANs outperform equivalently parameterized MLPs with up to two orders of magnitude fewer parameters, establishing learned physical nonlinearity as an efficient hardware-native computing primitive.&lt;br&gt;🏷 Kolmogorov-Arnold network · physical neural network · silicon-on-insulator · synaptic nonlinearity · lithium-ion battery</description>
-<category>Kolmogorov-Arnold network</category>
-<category>physical neural network</category>
-<category>silicon-on-insulator</category>
-<category>synaptic nonlinearity</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>Converting coherence into work with a cyclic quantum engine</title>
-<link>https://doi.org/10.1126/sciadv.aef9880</link>
-<guid isPermaLink="false">10.1126/sciadv.aef9880</guid>
-<pubDate>Sat, 12 Dec 2026 10:02:34 GMT</pubDate>
-<description>یک موتور کوانتومی جامد با اسپین الماس، همدوسی کوانتومی را در یک باتری اسپینی ذخیره و تا حدود ۲۰۰٪ کار بیشتری نسبت به موتور کلاسیک تولید می‌کند.&lt;br&gt;Science Advances | 🔬 Research Article&lt;br&gt;💡 The novelty is the experimental realization of a cyclic quantum engine using a single solid-state spin in diamond that converts quantum coherence into work, storing energy in a spin quantum battery. Its significance lies in demonstrating quantum-enhanced performance—nearly 200% more work than a classical engine—and establishing criteria for coherence-to-work conversion, advancing coherent solid-state nanomachines.&lt;br&gt;🏷 quantum engine · quantum coherence · spin quantum battery · NV center · quantum thermodynamics</description>
-<category>quantum engine</category>
-<category>quantum coherence</category>
-<category>spin quantum battery</category>
-<category>NV center</category>
-<category>quantum thermodynamics</category>
 </item>
 </channel>
 </rss>
