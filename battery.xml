@@ -5,8 +5,21 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 06:01:37 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 07:03:25 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Mitigating Voltage Decay of Li-Rich Mn-Based Cathode Materials via Locally Superlithiated Nanodomains</title>
+<link>https://doi.org/10.1021/jacs.6c21554</link>
+<guid isPermaLink="false">10.1021/jacs.6c21554</guid>
+<pubDate>Tue, 15 Dec 2026 07:03:08 GMT</pubDate>
+<description>این پژوهش با ساخت نانودومین‌های فوق‌لیتیوم‌دار موضعی در زیرفاز Li2MnO3 کاتدهای غنی از لیتیوم و منگنز، افت ولتاژ را با مهار آزادسازی اکسیژن کاهش می‌دهد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a phase-targeted local structural design that constructs locally superlithiated nanodomains within the Li2MnO3 subphase, reconstructing oxygen-centered coordination (Li4TM2 to Li5TM1) to stabilize surrounding oxygen-redox frameworks. Significance: these nanodomains raise oxygen-vacancy formation energy, suppress oxygen loss, and cut voltage decay to 0.27 mV per cycle after 300 cycles at 1C, offering guidance for Li-rich cathodes.&lt;br&gt;🏷 Li-rich Mn-based cathode · voltage decay · superlithiated nanodomains · oxygen redox · Li2MnO3 subphase</description>
+<category>Li-rich Mn-based cathode</category>
+<category>voltage decay</category>
+<category>superlithiated nanodomains</category>
+<category>oxygen redox</category>
+<category>Li2MnO3 subphase</category>
+</item>
 <item>
 <title>Reorganizing Interfacial Solvation with an Anion-Tugging Electrolyte for Potassium Metal Batteries</title>
 <link>https://doi.org/10.1021/acsenergylett.6c03166</link>
@@ -1197,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>filter tuning</category>
 <category>robustness</category>
 <category>BMS</category>
-</item>
-<item>
-<title>Breaking Electronic Symmetry of Fe─N 4 Sites via Adjacent Carbon Defects Toward Boosted Oxygen Reduction Electrocatalysis in Zinc‐Air Batteries</title>
-<link>https://doi.org/10.1002/adfm.80139</link>
-<guid isPermaLink="false">10.1002/adfm.80139</guid>
-<pubDate>Fri, 11 Dec 2026 12:04:05 GMT</pubDate>
-<description>با ایجاد نقص‌های کربنی مجاور سایت‌های Fe-N4، تقارن الکترونی شکسته شده و کاتالیزور Fe SAs@DNPC با پتانسیل نیم‌موج 0.911 V و توان 469 mW cm−2 در باتری Zn-air عملکرد ORR را بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using a self-template defect-engineering strategy to create Fe SAs@DNPC, where adjacent carbon defects break the electronic symmetry of Fe─N₄ sites, optimizing intermediate adsorption. This defect-site coupling boosts ORR activity (0.911 V half-wave, 68 mV improvement) and enables zinc-air batteries with 469 mW cm⁻² peak power and 1000 h stability, demonstrating a practical route for high-performance Fe─N─C catalysts.&lt;br&gt;🏷 Fe-N4 single atom · carbon defects · oxygen reduction reaction · zinc-air battery · electronic symmetry</description>
-<category>Fe-N4 single atom</category>
-<category>carbon defects</category>
-<category>oxygen reduction reaction</category>
-<category>zinc-air battery</category>
-<category>electronic symmetry</category>
 </item>
 </channel>
 </rss>
