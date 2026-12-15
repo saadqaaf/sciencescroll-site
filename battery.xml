@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 14:02:20 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 15:02:57 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Deciphering Sodium Storage in Hard Carbon through an Electrochemical Continuum Principle</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105735</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105735</guid>
+<pubDate>Tue, 15 Dec 2026 15:02:47 GMT</pubDate>
+<description>این پژوهش با استفاده از اصل پیوستار الکتروشیمیایی، مکانیسم ذخیره‌سازی سدیم در کربن سخت را برای کاربردهای باتری یون-سدیم رمزگشایی می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 hard carbon · sodium storage · electrochemical continuum · anode · sodium-ion battery</description>
+<category>hard carbon</category>
+<category>sodium storage</category>
+<category>electrochemical continuum</category>
+<category>anode</category>
+<category>sodium-ion battery</category>
+</item>
+<item>
+<title>Data-driven dual-response molecular screening enables polyiodide shuttle suppression in aqueous zinc–iodine flow batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105703</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105703</guid>
+<pubDate>Tue, 15 Dec 2026 15:02:42 GMT</pubDate>
+<description>این مقاله با غربالگری مولکولی داده‌محور و دوپاسخی، مهار شاتل پلی‌یدید را در باتری‌های جریان آبی روی-ید امکان‌پذیر می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 zinc-iodine flow battery · polyiodide shuttle · molecular screening · data-driven · dual-response</description>
+<category>zinc-iodine flow battery</category>
+<category>polyiodide shuttle</category>
+<category>molecular screening</category>
+<category>data-driven</category>
+<category>dual-response</category>
+</item>
 <item>
 <title>Upcycling Spent LiCoO 2 Into a Dual‐Reservoir Prelithiation Additive Enabling High Capacity and Air Tolerance</title>
 <link>https://doi.org/10.1002/adma.76111</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dua
 <category>migration barrier</category>
 <category>topology</category>
 <category>filamentary short circuit</category>
-</item>
-<item>
-<title>Zinc-ion structural batteries for multifunctional energy storage: Materials, architectures, and perspectives</title>
-<link>https://doi.org/10.1016/j.est.2026.126214</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126214</guid>
-<pubDate>Sat, 12 Dec 2026 01:01:48 GMT</pubDate>
-<description>این مرور باتری‌های ساختاری یون‌روی را برای ذخیره‌سازی انرژی چندمنظوره از نظر مواد، معماری و چشم‌اندازها بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 structural batteries · zinc-ion battery · multifunctional energy storage · battery architecture · load-bearing electrolyte</description>
-<category>structural batteries</category>
-<category>zinc-ion battery</category>
-<category>multifunctional energy storage</category>
-<category>battery architecture</category>
-<category>load-bearing electrolyte</category>
-</item>
-<item>
-<title>Tailoring indium‑manganese sulfide heterostructures on tungsten-doped titania nanotube scaffolds for efficient photo-assisted energy storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126122</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126122</guid>
-<pubDate>Sat, 12 Dec 2026 01:01:41 GMT</pubDate>
-<description>این پژوهش ناهم‌ساختارهای سولفید ایندیم-منگنز را روی نانولوله‌های TiO2 دوپ‌شده با تنگستن تنظیم می‌کند تا ذخیره‌سازی انرژی کمک‌نوری کارآمد حاصل شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 indium-manganese sulfide · titania nanotubes · heterostructure · photo-assisted energy storage · tungsten doping</description>
-<category>indium-manganese sulfide</category>
-<category>titania nanotubes</category>
-<category>heterostructure</category>
-<category>photo-assisted energy storage</category>
-<category>tungsten doping</category>
 </item>
 </channel>
 </rss>
