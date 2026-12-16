@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 08:02:16 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 09:02:19 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Engineered Living Materials: Emerging Applications and the Road to Translation</title>
+<link>https://doi.org/10.1002/adma.76120</link>
+<guid isPermaLink="false">10.1002/adma.76120</guid>
+<pubDate>Wed, 16 Dec 2026 09:02:17 GMT</pubDate>
+<description>این چشم‌انداز پیشرفت‌های مواد زنده مهندسی‌شده را در حس‌گری، رباتیک زیستی، ساخت‌وساز و درمان بررسی می‌کند و الزامات تولید مقیاس‌پذیر، پایداری زیستی، مهار زیستی و پذیرش عمومی برای ترجمه آن‌ها را برمی‌شمارد.&lt;br&gt;Advanced Materials | 💭 Perspective | 🔓 Open Access&lt;br&gt;🏷 engineered living materials · synthetic biology · biofabrication · biocontainment · translation barriers</description>
+<category>engineered living materials</category>
+<category>synthetic biology</category>
+<category>biofabrication</category>
+<category>biocontainment</category>
+<category>translation barriers</category>
+</item>
+<item>
+<title>Pathogen‐Preactivated Biomimetic Nanoparticles for Targeted Fusobacterium nucleatum Clearance and Microbiota Remodeling in Colorectal Cancer Therapy</title>
+<link>https://doi.org/10.1002/adma.76164</link>
+<guid isPermaLink="false">10.1002/adma.76164</guid>
+<pubDate>Wed, 16 Dec 2026 09:02:14 GMT</pubDate>
+<description>این پژوهش یک نانوپلتفرم زیست‌تقلیدی پیش‌فعال‌شده با پاتوژن را برای حذف هدفمند Fusobacterium nucleatum و بازآرایی میکروبیوتا در درمان سرطان کولورکتال معرفی می‌کند که تومور را مهار و ایمنی ضدتوموری را تقویت می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;🏷 Fusobacterium nucleatum · biomimetic nanoparticles · colorectal cancer · phototherapy · microbiota remodeling</description>
+<category>Fusobacterium nucleatum</category>
+<category>biomimetic nanoparticles</category>
+<category>colorectal cancer</category>
+<category>phototherapy</category>
+<category>microbiota remodeling</category>
+</item>
+<item>
+<title>Defect-Driven Ordered Fullerene Assembly via Exohedral-Group Engineering Enables High-Performance Inverted Perovskite Solar Cells</title>
+<link>https://doi.org/10.1039/d6ee06417e</link>
+<guid isPermaLink="false">10.1039/d6ee06417e</guid>
+<pubDate>Wed, 16 Dec 2026 09:02:11 GMT</pubDate>
+<description>این مقاله با مهندسی گروه‌های اگزوهدرال، خودآرایی منظم فولرن را در لایه انتقال الکترون PCBM بهبود می‌بخشد و سلول‌های خورشیدی پروسکایتی معکوس با کارایی بالا را ممکن می‌سازد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;🏷 perovskite solar cells · fullerene ETL · exohedral group engineering · ordered assembly · inverted structure</description>
+<category>perovskite solar cells</category>
+<category>fullerene ETL</category>
+<category>exohedral group engineering</category>
+<category>ordered assembly</category>
+<category>inverted structure</category>
+</item>
 <item>
 <title>Ferrites for energy applications: recent progress, challenges, and future perspectives</title>
 <link>https://doi.org/10.1016/j.pmatsci.2026.101927</link>
@@ -1179,42 +1215,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 iron catalysis · multiph
 <category>neutral-plane modulation</category>
 <category>interface reinforcement</category>
 <category>additive engineering</category>
-</item>
-<item>
-<title>Quantifying Mobile Ion Concentration in Perovskite Solar Cells via Impedance Spectroscopy: Exploiting Mobile‐Ion Screening of the Built‐In Electric Field</title>
-<link>https://doi.org/10.1002/aenm.71895</link>
-<guid isPermaLink="false">10.1002/aenm.71895</guid>
-<pubDate>Wed, 16 Dec 2026 00:02:47 GMT</pubDate>
-<description>مدلی الکترواستاتیکی برای غربالگری میدان داخلی توسط یون‌های متحرک ارائه شده و روشی مبتنی بر طیف‌سنجی امپدانس برای تعیین غلظت یون متحرک در سلول‌های خورشیدی پروسکایتی توسعه یافته است.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 perovskite solar cells · mobile ion concentration · impedance spectroscopy · ionic screening · drift-diffusion simulation</description>
-<category>perovskite solar cells</category>
-<category>mobile ion concentration</category>
-<category>impedance spectroscopy</category>
-<category>ionic screening</category>
-<category>drift-diffusion simulation</category>
-</item>
-<item>
-<title>Quantifying Interfacial Recombination to Resolve Voltage Losses in Perovskite Solar Stacks</title>
-<link>https://doi.org/10.1002/aenm.71938</link>
-<guid isPermaLink="false">10.1002/aenm.71938</guid>
-<pubDate>Wed, 16 Dec 2026 00:02:44 GMT</pubDate>
-<description>با ترکیب DPE-TRMC و شبیه‌سازی، بازترکیب بین‌سطحی در سلول‌های خورشیدی پروسکایتی کمّی شده و تله‌های بیشتر در فصل مشترک PVK/ETL و تلفات ولتاژ نشان داده شده است.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 perovskite solar cells · interfacial recombination · DPE-TRMC · drift-diffusion simulation · voltage loss</description>
-<category>perovskite solar cells</category>
-<category>interfacial recombination</category>
-<category>DPE-TRMC</category>
-<category>drift-diffusion simulation</category>
-<category>voltage loss</category>
-</item>
-<item>
-<title>Strategic Salt Combination in Electrolytes for Rechargeable Batteries</title>
-<link>https://doi.org/10.1002/aenm.71961</link>
-<guid isPermaLink="false">10.1002/aenm.71961</guid>
-<pubDate>Wed, 16 Dec 2026 00:02:41 GMT</pubDate>
-<description>این مقاله چارچوبی مفهومی برای جفت‌سازی راهبردی نمک‌ها در الکترولیت‌های مخلوط ارائه می‌دهد و نقش تمایز عملکردی آنیون‌ها، طراحی نمک و یادگیری ماشین را در باتری‌های قابل شارژ بررسی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 The novelty lies in establishing a unifying conceptual framework based on anion modular functional differentiation for rational salt pairing, revealing bidirectional interaction between electrolyte formulation and novel salt design, and integrating machine learning for accelerated discovery. Significance: enables predictable optimization of blended-salt electrolytes, resolves thermodynamic/kinetic bottlenecks across battery chemistries, and offers strategic perspectives for rational design and industrial translation in next-generation energy storage.&lt;br&gt;🏷 blended-salt electrolyte · solvation structure · anion design · machine learning · rechargeable battery</description>
-<category>blended-salt electrolyte</category>
-<category>solvation structure</category>
-<category>anion design</category>
-<category>machine learning</category>
-<category>rechargeable battery</category>
 </item>
 </channel>
 </rss>
