@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 16:01:50 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 17:03:42 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>How the oil crisis is reshaping the electric-vehicle transition</title>
+<link>https://doi.org/10.1038/d41586-026-04032-9</link>
+<guid isPermaLink="false">10.1038/d41586-026-04032-9</guid>
+<pubDate>Wed, 16 Dec 2026 17:03:24 GMT</pubDate>
+<description>این مقاله بررسی می‌کند که بحران نفت چگونه گذار به خودروهای برقی و تقاضای باتری را بازشکل‌دهی می‌کند.&lt;br&gt;Nature | 💭 Perspective&lt;br&gt;💡 The novelty lies in framing the EV transition as politically and industrially contingent rather than technologically determined, highlighting that current policy and industry choices—not innovation alone—will set its pace, cost, and benefits. Its significance is showing that the oil crisis is a pivotal juncture where decisions made now lock in long-term outcomes for electrification.&lt;br&gt;🏷 electric vehicles · oil crisis · energy transition · battery demand · transport electrification</description>
+<category>electric vehicles</category>
+<category>oil crisis</category>
+<category>energy transition</category>
+<category>battery demand</category>
+<category>transport electrification</category>
+</item>
+<item>
+<title>High-Voltage Fluorinated Carboxylate Ester-Based Electrolyte for Wide-Temperature-Range Lithium-Metal Batteries</title>
+<link>https://doi.org/10.1039/d6ta08775b</link>
+<guid isPermaLink="false">10.1039/d6ta08775b</guid>
+<pubDate>Wed, 16 Dec 2026 17:02:28 GMT</pubDate>
+<description>یک الکترولیت استر کربوکسیلات فلوئوردار دو نمکی برای باتری‌های لیتیم-فلز با عملکرد در محدوده دمایی گسترده و ولتاژ بالا طراحی و ارزیابی شد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 Novelty: a dual-salt (0.5 M LiDFOB/0.5 M LiBF4) fluorinated carboxylate ester electrolyte for lithium-metal batteries. Significance: it enables wide-temperature-range operation with high safety, addressing the key electrolyte challenge of simultaneously achieving broad temperature tolerance and safety in lithium-metal batteries.&lt;br&gt;🏷 fluorinated carboxylate electrolyte · lithium-metal battery · wide temperature range · dual-salt electrolyte · high-voltage electrolyte</description>
+<category>fluorinated carboxylate electrolyte</category>
+<category>lithium-metal battery</category>
+<category>wide temperature range</category>
+<category>dual-salt electrolyte</category>
+<category>high-voltage electrolyte</category>
+</item>
 <item>
 <title>Tailoring Al-doped bimetallic MOFs: Structural modification and enhanced energy storage for supercapacitors</title>
 <link>https://doi.org/10.1016/j.est.2026.126402</link>
@@ -1185,31 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a che
 <category>MoS2 nanospheres</category>
 <category>heterointerface</category>
 <category>anode</category>
-</item>
-<item>
-<title>Mitigating Voltage Decay of Li-Rich Mn-Based Cathode Materials via Locally Superlithiated Nanodomains</title>
-<link>https://doi.org/10.1021/jacs.6c21554</link>
-<guid isPermaLink="false">10.1021/jacs.6c21554</guid>
-<pubDate>Tue, 15 Dec 2026 07:03:08 GMT</pubDate>
-<description>این پژوهش با ساخت نانودومین‌های فوق‌لیتیوم‌دار موضعی در زیرفاز Li2MnO3 کاتدهای غنی از لیتیوم و منگنز، افت ولتاژ را با مهار آزادسازی اکسیژن کاهش می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a phase-targeted local structural design that constructs locally superlithiated nanodomains within the Li2MnO3 subphase, reconstructing oxygen-centered coordination (Li4TM2 to Li5TM1) to stabilize surrounding oxygen-redox frameworks. Significance: these nanodomains raise oxygen-vacancy formation energy, suppress oxygen loss, and cut voltage decay to 0.27 mV per cycle after 300 cycles at 1C, offering guidance for Li-rich cathodes.&lt;br&gt;🏷 Li-rich Mn-based cathode · voltage decay · superlithiated nanodomains · oxygen redox · Li2MnO3 subphase</description>
-<category>Li-rich Mn-based cathode</category>
-<category>voltage decay</category>
-<category>superlithiated nanodomains</category>
-<category>oxygen redox</category>
-<category>Li2MnO3 subphase</category>
-</item>
-<item>
-<title>Reorganizing Interfacial Solvation with an Anion-Tugging Electrolyte for Potassium Metal Batteries</title>
-<link>https://doi.org/10.1021/acsenergylett.6c03166</link>
-<guid isPermaLink="false">10.1021/acsenergylett.6c03166</guid>
-<pubDate>Tue, 15 Dec 2026 06:01:35 GMT</pubDate>
-<description>الکترولیت آنیون‌کشنده نسوز با بازآرایی حلال‌پوشی، CEI غنی از فسفات و پایدار در کاتد تشکیل می‌دهد و پایداری باتری پتاسیم فلزی ولتاژ بالا را بهبود می‌بخشد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fire-resistant anion-tugging electrolyte where the anion raises the HOMO level of a solvation cluster and forms a negatively charged cluster, enabling solvent-derived phosphate-rich CEI rather than conventional anion-derived interphases. Significance: this yields a robust, resilient CEI suppressing side reactions, enabling safe high-voltage potassium metal batteries with 110.91 mAh g−1 at 0.5 C and 72.64% retention after 400 cycles.&lt;br&gt;🏷 potassium metal battery · anion-tugging electrolyte · cathode electrolyte interphase · solvation structure · high-voltage stability</description>
-<category>potassium metal battery</category>
-<category>anion-tugging electrolyte</category>
-<category>cathode electrolyte interphase</category>
-<category>solvation structure</category>
-<category>high-voltage stability</category>
 </item>
 </channel>
 </rss>
