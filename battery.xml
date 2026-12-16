@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 13:08:50 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 14:05:43 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Molecular Hydroxyl‐Wall Regulation of Water Hydrogen‐Bond Networks Toward Stable Zinc Metal Anodes</title>
+<link>https://doi.org/10.1002/smll.77190</link>
+<guid isPermaLink="false">10.1002/smll.77190</guid>
+<pubDate>Wed, 16 Dec 2026 14:05:30 GMT</pubDate>
+<description>افزودن استاکیوز به الکترولیت با بازسازی شبکه پیوند هیدروژنی آب، پایداری آند روی و عملکرد باتری آبی Zn-ion را بهبود می‌بخشد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a &amp;quot;hydroxyl-wall effect&amp;quot; using low-concentration stachyose to create localized SHY-H₂O hydrogen-bond domains that disrupt long-range proton transport and regulate Zn²⁺ solvation and interfacial water. Significance: this molecular hydrogen-bond engineering enables highly reversible Zn anodes, achieving 99.67% Coulombic efficiency over 1700 cycles and stable operation beyond 5300 h, offering design principles for durable aqueous energy storage.&lt;br&gt;🏷 aqueous zinc-ion batteries · zinc anode · hydrogen-bond network · stachyose · electrolyte regulation</description>
+<category>aqueous zinc-ion batteries</category>
+<category>zinc anode</category>
+<category>hydrogen-bond network</category>
+<category>stachyose</category>
+<category>electrolyte regulation</category>
+</item>
+<item>
+<title>Electric‐Field‐Forced Ion‐Transport‐Induced Phase Separation (EFIPS): Membranes for Separation and Zinc‐Ion Battery Separators</title>
+<link>https://doi.org/10.1002/advs.79197</link>
+<guid isPermaLink="false">10.1002/advs.79197</guid>
+<pubDate>Wed, 16 Dec 2026 14:04:41 GMT</pubDate>
+<description>روش EFIPS با جداسازی فازی القاشده توسط انتقال یون، غشاهای پلیمری با کانال‌های عمودی و تراوایی بالا می‌سازد که به‌عنوان جداکننده باتری روی-یون، چرخه‌پذیری ۲۰۰۰ ساعته Zn//Zn و ۵۰۰۰۰ چرخه Zn//MnO2 را ممکن می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is an electric-field-forced ion-transport-induced phase separation (EFIPS) with ethanol pretreatment that tailors membrane pore geometry, connectivity, and surface properties. Significance: field-guided pores overcome the permeability-selectivity trade-off (960 L m⁻² h⁻¹ bar⁻¹ at 12 nm), and vertically aligned channels give Zn²⁺ transference of 0.76, enabling 2000 h Zn//Zn cycling and 50,000 cycles in Zn//MnO₂ cells.&lt;br&gt;🏷 EFIPS membrane · zinc-ion battery separator · phase separation · ion transport · pore architecture</description>
+<category>EFIPS membrane</category>
+<category>zinc-ion battery separator</category>
+<category>phase separation</category>
+<category>ion transport</category>
+<category>pore architecture</category>
+</item>
 <item>
 <title>In situ construction of MXene/Zn polyphthalocyanine heterostructures for high-energy soft-pack Zn-ion supercapacitors</title>
 <link>https://doi.org/10.1016/j.jechem.2026.12.004</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a pha
 <category>electronic structure</category>
 <category>supercapacitor</category>
 <category>hierarchical nanostructure</category>
-</item>
-<item>
-<title>Low-temperature pyrolyzed metal-organic frameworks-74 enhanced cellulose-based porous carbon for supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126371</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126371</guid>
-<pubDate>Mon, 14 Dec 2026 23:02:22 GMT</pubDate>
-<description>این پژوهش کربن متخلخل سلولزی تقویت‌شده با MOF-74 پیرولیز شده در دمای پایین را برای کاربرد ابرخازن معرفی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MOF-74 pyrolysis · cellulose-derived carbon · porous carbon · supercapacitor · low-temperature pyrolysis</description>
-<category>MOF-74 pyrolysis</category>
-<category>cellulose-derived carbon</category>
-<category>porous carbon</category>
-<category>supercapacitor</category>
-<category>low-temperature pyrolysis</category>
-</item>
-<item>
-<title>Synergistic structural tailoring of manganese-doped nickel cobalt oxide anchored on multi walled carbon nanotube for high-energy supercapacitor application</title>
-<link>https://doi.org/10.1016/j.est.2026.126154</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126154</guid>
-<pubDate>Mon, 14 Dec 2026 23:02:18 GMT</pubDate>
-<description>این مقاله اکسید نیکل کبالت دوپ‌شده با منگنز را روی نانولوله‌های کربنی چندجداره تثبیت کرده و بهبود عملکرد ابرخازن با انرژی بالا را نشان می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 manganese-doped NiCo oxide · MWCNT composite · supercapacitor · structural tailoring · high energy density</description>
-<category>manganese-doped NiCo oxide</category>
-<category>MWCNT composite</category>
-<category>supercapacitor</category>
-<category>structural tailoring</category>
-<category>high energy density</category>
 </item>
 </channel>
 </rss>
