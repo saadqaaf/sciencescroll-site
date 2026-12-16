@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 19:03:22 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 20:02:06 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Orbital‐tailored and interface‐confined vanadium oxide for enhanced low‐temperature Zn 2+ storage stability in aqueous batteries</title>
+<link>https://doi.org/10.1002/inf2.70213</link>
+<guid isPermaLink="false">10.1002/inf2.70213</guid>
+<pubDate>Wed, 16 Dec 2026 20:02:01 GMT</pubDate>
+<description>کاتد BN-V2O5@GO با پیش‌درجایش BTMA+ و شبکه گرافن اکساید، ظرفیت 422.2 mAh/g و حفظ 90% ظرفیت پس از 10000 چرخه و 91% در −20°C را در باتری Zn یونی آبی ارائه می‌دهد.&lt;br&gt;InfoMat | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in dual-modifying vanadium oxide with BTMA+ pre-intercalation and a GO coating: BTMA+ expands interlayers and tailors V 3d orbital occupancy to moderate Zn2+ binding, while GO provides conductive percolation and interfacial anchoring against vanadium dissolution. Significance: exceptional rate performance (422.2 mAh g−1) and 90% retention over 10,000 cycles, plus 91% retention at −20°C, advancing stable low-temperature AZIB cathodes.&lt;br&gt;🏷 aqueous zinc-ion battery · vanadium oxide cathode · BTMA intercalation · graphene oxide · low-temperature stability</description>
+<category>aqueous zinc-ion battery</category>
+<category>vanadium oxide cathode</category>
+<category>BTMA intercalation</category>
+<category>graphene oxide</category>
+<category>low-temperature stability</category>
+</item>
 <item>
 <title>Electronic Partitioning Stages Potassium Deposition Across Separator‒Interleaved Carbon Domains</title>
 <link>https://doi.org/10.1002/adma.76154</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a che
 <category>photovoltaic</category>
 <category>energy management</category>
 <category>demand response</category>
-</item>
-<item>
-<title>Mesoporous silica-modified electrospun poly(vinylidene fluoride-co-hexafluoropropylene) composite separators for improved electrolyte affinity and lithium-ion transport in lithium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126157</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126157</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:22 GMT</pubDate>
-<description>این مقاله جداکننده‌های کامپوزیتی الکتروریسی‌شده PVDF-HFP اصلاح‌شده با سیلیکای مزوپور را برای بهبود میل الکترولیت و انتقال لیتیوم در باتری‌های لیتیوم-یون بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · composite separator · mesoporous silica · electrospinning · electrolyte affinity</description>
-<category>lithium-ion battery</category>
-<category>composite separator</category>
-<category>mesoporous silica</category>
-<category>electrospinning</category>
-<category>electrolyte affinity</category>
 </item>
 </channel>
 </rss>
