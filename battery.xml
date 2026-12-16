@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 01:02:11 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 02:01:50 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Anion-Immobilized Functional Dielectric Framework as a Li+ Coordination-Structure Converter for Stable Solid-State Lithium Metal Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02501</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02501</guid>
+<pubDate>Wed, 16 Dec 2026 02:01:48 GMT</pubDate>
+<description>چارچوب دی‌الکتریک عاملی با پلی‌اتیلن‌ایمین در ماتریس PVDF-TrFE آنیون‌ها را تثبیت کرده و ساختار کوئوردیناسیون Li+ را تغییر می‌دهد تا دندریت‌ها را سرکوب و باتری لیتیم فلزی حالت جامد را پایدار کند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an electrospun functional dielectric framework (amino-rich polyethyleneimine in P(VDF-TrFE)) that both immobilizes anions via −NH2 electrostatic interactions and acts as a Li+-coordination converter, weakening Li+–DMF binding to enrich anion aggregates and stabilize the SEI. Significance: it breaks the conductivity–immobilization trade-off, raising Li+ transference to 0.53 and enabling 6900 h Li||Li cycling and stable high-loading NCM811 cells.&lt;br&gt;🏷 solid-state lithium battery · dielectric framework · anion immobilization · Li+ coordination · dendrite suppression</description>
+<category>solid-state lithium battery</category>
+<category>dielectric framework</category>
+<category>anion immobilization</category>
+<category>Li+ coordination</category>
+<category>dendrite suppression</category>
+</item>
 <item>
 <title>The “Pre‐Dendrite Formation Stage” During Zinc Electrodeposition: Coupling of Concentration Polarization and Nucleation Kinetics</title>
 <link>https://doi.org/10.1002/cey2.70389</link>
@@ -1197,19 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in progr
 <category>electrolyte additive</category>
 <category>upcycling</category>
 <category>solid electrolyte interphase</category>
-</item>
-<item>
-<title>Noninnocent Ligands in the Li+ Solvation Shell: Ligand Exchange Governs Interfacial Chemistry in Lithium Metal Batteries</title>
-<link>https://doi.org/10.1021/jacs.6c16673</link>
-<guid isPermaLink="false">10.1021/jacs.6c16673</guid>
-<pubDate>Mon, 14 Dec 2026 01:01:52 GMT</pubDate>
-<description>در الکترولیت اتری فلوئوره، ورود BTFE به پوسته حل‌پوشی Li+ و تبادل لیگاندی سریع، شیمی سطح مشترک را کنترل کرده و پایداری باتری لیتیوم-فلز را بهبود می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in showing that a diluent (BTFE) enters the Li+ primary solvation shell as a weakly bound, rapidly exchanging ligand, overturning the static-solvation and noncoordinating-diluent assumptions. This ligand lability strengthens Li+–FSI– pairing, sustains anion delivery to the electrode, and yields thin, dense interphases, enabling 97.86% retention over 100 cycles. Ligand lability is established as a design criterion for cosolvent selection.&lt;br&gt;🏷 lithium metal battery · solvation shell · ligand exchange · solid-electrolyte interphase · fluorinated ether</description>
-<category>lithium metal battery</category>
-<category>solvation shell</category>
-<category>ligand exchange</category>
-<category>solid-electrolyte interphase</category>
-<category>fluorinated ether</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 01:02:11 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 02:01:50 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Anion-Immobilized Functional Dielectric Framework as a Li+ Coordination-Structure Converter for Stable Solid-State Lithium Metal Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02501</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02501</guid>
+<pubDate>Wed, 16 Dec 2026 02:01:48 GMT</pubDate>
+<description>چارچوب دی‌الکتریک عاملی با پلی‌اتیلن‌ایمین در ماتریس PVDF-TrFE آنیون‌ها را تثبیت کرده و ساختار کوئوردیناسیون Li+ را تغییر می‌دهد تا دندریت‌ها را سرکوب و باتری لیتیم فلزی حالت جامد را پایدار کند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an electrospun functional dielectric framework (amino-rich polyethyleneimine in P(VDF-TrFE)) that both immobilizes anions via −NH2 electrostatic interactions and acts as a Li+-coordination converter, weakening Li+–DMF binding to enrich anion aggregates and stabilize the SEI. Significance: it breaks the conductivity–immobilization trade-off, raising Li+ transference to 0.53 and enabling 6900 h Li||Li cycling and stable high-loading NCM811 cells.&lt;br&gt;🏷 solid-state lithium battery · dielectric framework · anion immobilization · Li+ coordination · dendrite suppression</description>
+<category>solid-state lithium battery</category>
+<category>dielectric framework</category>
+<category>anion immobilization</category>
+<category>Li+ coordination</category>
+<category>dendrite suppression</category>
+</item>
+<item>
+<title>Synergistic Design of High-Entropy Alloys and Biomass-Derived Solvent: Steric Stabilization of the Electrolyte in Lithium-Mediated Electrochemical Nitrogen Reduction</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02231</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02231</guid>
+<pubDate>Wed, 16 Dec 2026 02:01:42 GMT</pubDate>
+<description>ترکیب کاتد آلیاژ با آنتروپی بالا CoCrFeMnNi با حلال زیست‌توده‌ای MeTHF تخریب الکترولیت را در احیای الکتروشیمیایی نیتروژن با واسطه لیتیم کاهش داده و بازده فارادایی 55.9٪ در فشار محیطی حاصل شد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 lithium-mediated nitrogen reduction · high-entropy alloy · 2-methyltetrahydrofuran · electrolyte degradation · ammonia synthesis</description>
+<category>lithium-mediated nitrogen reduction</category>
+<category>high-entropy alloy</category>
+<category>2-methyltetrahydrofuran</category>
+<category>electrolyte degradation</category>
+<category>ammonia synthesis</category>
+</item>
 <item>
 <title>Product-Preserving Axial N Coordination of Ni Single Sites for High-Rate Neutral H2O2 Electrosynthesis</title>
 <link>https://doi.org/10.1016/j.apcatb.2026.127935</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a che
 <category>Zr-based catalyst</category>
 <category>surface segregation</category>
 <category>ToF-SIMS</category>
-</item>
-<item>
-<title>Ultrasonic amygdala modulation promotes calmer responses and adaptive decisions under threat</title>
-<link>https://doi.org/10.1038/s41467-026-80657-8</link>
-<guid isPermaLink="false">10.1038/s41467-026-80657-8</guid>
-<pubDate>Tue, 15 Dec 2026 17:04:13 GMT</pubDate>
-<description>این مقاله نشان می‌دهد که مدولاسیون اولتراسونیک آمیگدال پاسخ‌های آرام‌تر و تصمیم‌گیری تطبیقی‌تر در شرایط تهدید ایجاد می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 ultrasonic neuromodulation · amygdala · threat response · adaptive decision-making · calm behavior</description>
-<category>ultrasonic neuromodulation</category>
-<category>amygdala</category>
-<category>threat response</category>
-<category>adaptive decision-making</category>
-<category>calm behavior</category>
-</item>
-<item>
-<title>Intrinsically waterproof high resolution bioinspired magnetic cilium sensor for underwater flow perception</title>
-<link>https://doi.org/10.1038/s41467-026-80572-y</link>
-<guid isPermaLink="false">10.1038/s41467-026-80572-y</guid>
-<pubDate>Tue, 15 Dec 2026 17:04:10 GMT</pubDate>
-<description>این پژوهش یک حسگر مژک مغناطیسی زیست‌الهام‌گرفته، ضدآب و با وضوح بالا برای ادراک جریان زیرآب توسعه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 magnetic cilium sensor · underwater flow perception · bioinspired sensor · waterproof · high resolution</description>
-<category>magnetic cilium sensor</category>
-<category>underwater flow perception</category>
-<category>bioinspired sensor</category>
-<category>waterproof</category>
-<category>high resolution</category>
 </item>
 </channel>
 </rss>
