@@ -5,8 +5,69 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 22:02:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 23:06:08 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Microwave-Assisted Vacancy Synthesis Enhancing the Anionic Redox Activity in Li-Rich Cathodes</title>
+<link>https://doi.org/10.1021/jacs.6c13354</link>
+<guid isPermaLink="false">10.1021/jacs.6c13354</guid>
+<pubDate>Wed, 16 Dec 2026 23:05:36 GMT</pubDate>
+<description>این پژوهش با روش مایکروویو، پیکربندی Li–O–□ را در کاتدهای Li-rich ایجاد کرده و فعالیت و برگشت‌پذیری ردوکس اکسیژن و ظرفیت باتری را افزایش می‌دهد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis of Li–O–□ (vacancy) configurations in Li-rich layered oxide cathodes via a two-step microwave-assisted route, creating new oxygen redox-active sites beyond the conventional Li–O–Li motif. Significance: This configuration boosts capacity from ~282 to ~305 mA h g–1 and energy density by 10% (985 to 1085 Wh kg–1), while achieving 94.1% capacity retention after 250 cycles, offering a practical strategy for high-energy-density Li-ion batteries.&lt;br&gt;🏷 Li-rich cathodes · oxygen redox · vacancy synthesis · microwave synthesis · Li-ion batteries</description>
+<category>Li-rich cathodes</category>
+<category>oxygen redox</category>
+<category>vacancy synthesis</category>
+<category>microwave synthesis</category>
+<category>Li-ion batteries</category>
+</item>
+<item>
+<title>Cascaded machine learning framework enables one-dimensional prediction of battery lifetime</title>
+<link>https://doi.org/10.1038/s41467-026-81194-0</link>
+<guid isPermaLink="false">10.1038/s41467-026-81194-0</guid>
+<pubDate>Wed, 16 Dec 2026 23:04:13 GMT</pubDate>
+<description>یک چارچوب یادگیری ماشین آبشاری، پیش‌بینی یک‌بعدی عمر باتری را امکان‌پذیر می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is a cascaded machine learning framework that shifts battery lifetime prediction from zero-dimensional single values to one-dimensional capacity degradation trajectory reconstruction, using three-channel image encoding, computer-vision-guided multi-domain features, and physically meaningful milestone predictions. Significance: interpretable aging characterization, 5.0–6.7% milestone error and 0.53–0.98% trajectory error, adaptable across chemistries and driving protocols.&lt;br&gt;🏷 battery lifetime prediction · machine learning · cascaded framework · one-dimensional prediction · lithium-ion battery</description>
+<category>battery lifetime prediction</category>
+<category>machine learning</category>
+<category>cascaded framework</category>
+<category>one-dimensional prediction</category>
+<category>lithium-ion battery</category>
+</item>
+<item>
+<title>Prediction of cycle life for lithium-ion batteries using dual-mode machine learning models</title>
+<link>https://doi.org/10.34133/energymatadv.0575</link>
+<guid isPermaLink="false">10.34133/energymatadv.0575</guid>
+<pubDate>Wed, 16 Dec 2026 23:03:51 GMT</pubDate>
+<description>این مقاله با استفاده از مدل‌های یادگیری ماشین دوحالته، عمر چرخه باتری‌های لیتیوم-یون را پیش‌بینی می‌کند.&lt;br&gt;Energy Material Advances | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · cycle life prediction · machine learning · dual-mode model · battery degradation</description>
+<category>lithium-ion battery</category>
+<category>cycle life prediction</category>
+<category>machine learning</category>
+<category>dual-mode model</category>
+<category>battery degradation</category>
+</item>
+<item>
+<title>Coupled Solvation and Interphase Engineering for Dendrite-free Zn Anodes</title>
+<link>https://doi.org/10.34133/energymatadv.0676</link>
+<guid isPermaLink="false">10.34133/energymatadv.0676</guid>
+<pubDate>Wed, 16 Dec 2026 23:03:42 GMT</pubDate>
+<description>این مقاله با مهندسی هم‌زمان سولواتاسیون و فاز بین‌سطحی، آندهای روی بدون دندریت برای باتری‌های آبی روی ارائه می‌دهد.&lt;br&gt;Energy Material Advances | 🔬 Research Article&lt;br&gt;🏷 Zn anode · solvation engineering · interphase engineering · dendrite-free · aqueous zinc battery</description>
+<category>Zn anode</category>
+<category>solvation engineering</category>
+<category>interphase engineering</category>
+<category>dendrite-free</category>
+<category>aqueous zinc battery</category>
+</item>
+<item>
+<title>Electrolyte-Catalyst Matching for Dynamic Control of Polysulfides in Lithium–Sulfur Batteries</title>
+<link>https://doi.org/10.1021/acsnano.6c18274</link>
+<guid isPermaLink="false">10.1021/acsnano.6c18274</guid>
+<pubDate>Wed, 16 Dec 2026 23:03:22 GMT</pubDate>
+<description>این پژوهش شاخص تطبیق الکترولیت-کاتالیست را معرفی می‌کند و با الکترولیت با حلالیت متوسط و Co اتمی روی گرافداین، باتری Li-S با ظرفیت و پایداری بالا می‌سازد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty is the electrolyte-catalyst matching index (ECMI), an empirically calibrated descriptor linking electrolyte solvation strength to catalyst activity for rational codesign. Significance: guided by ECMI, a moderate-solvation electrolyte paired with atomically dispersed Co on hydrogen-substituted graphdiyne balances polysulfide dissolution and conversion, enabling high-loading coin cells and a practical pouch cell (403.53 W h kg–1).&lt;br&gt;🏷 lithium-sulfur battery · polysulfide regulation · electrolyte-catalyst matching · cobalt single atoms · graphdiyne</description>
+<category>lithium-sulfur battery</category>
+<category>polysulfide regulation</category>
+<category>electrolyte-catalyst matching</category>
+<category>cobalt single atoms</category>
+<category>graphdiyne</category>
+</item>
 <item>
 <title>High-Performance Recyclable Cement-Based Supercapacitors with Hybrid Pseudocapacitive/Electric Double-Layer Storage for Structural Energy Storage in Buildings</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105722</link>
@@ -1149,66 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a che
 <category>ether electrolyte</category>
 <category>solvation structure</category>
 <category>interface reversibility</category>
-</item>
-<item>
-<title>Mixed valence nickel cobalt manganese layered double hydroxide/carbon nanofiber composites for high energy aqueous supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126218</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126218</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:55 GMT</pubDate>
-<description>این مقاله کامپوزیت‌های هیدروکسید لایه‌ای دوگانه نیکل-کبالت-منگنز با ظرفیت‌های مختلط و نانوالیاف کربنی را برای ابرخازن‌های آبی با انرژی بالا بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 aqueous supercapacitor · layered double hydroxide · carbon nanofiber · NiCoMn-LDH · mixed valence</description>
-<category>aqueous supercapacitor</category>
-<category>layered double hydroxide</category>
-<category>carbon nanofiber</category>
-<category>NiCoMn-LDH</category>
-<category>mixed valence</category>
-</item>
-<item>
-<title>Multiscale safety analysis of thermal runaway in lithium-ion battery energy storage systems: A review from thermal runaway mechanisms to comprehensive risk assessment</title>
-<link>https://doi.org/10.1016/j.est.2026.126272</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126272</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:51 GMT</pubDate>
-<description>این مرور، تحلیل چندمقیاسی ایمنی فرار حرارتی در سیستم‌های ذخیره‌سازی انرژی باتری لیتیوم-یون را از سازوکارها تا ارزیابی جامع ریسک ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 thermal runaway · lithium-ion battery · energy storage safety · risk assessment · multiscale analysis</description>
-<category>thermal runaway</category>
-<category>lithium-ion battery</category>
-<category>energy storage safety</category>
-<category>risk assessment</category>
-<category>multiscale analysis</category>
-</item>
-<item>
-<title>From printable inks to structured electrodes: Additive manufacturing strategies for silicon-based anodes</title>
-<link>https://doi.org/10.1016/j.est.2026.126284</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126284</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:48 GMT</pubDate>
-<description>این مقاله مروری، راهبردهای ساخت افزودنی از جوهرهای قابل چاپ تا الکترودهای ساختاریافته را برای آندهای سیلیکونی باتری‌های لیتیوم-یون بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 silicon anode · additive manufacturing · printable ink · structured electrode · lithium-ion battery</description>
-<category>silicon anode</category>
-<category>additive manufacturing</category>
-<category>printable ink</category>
-<category>structured electrode</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>Composition-engineered MnCo2O4/waste cardboard-derived graphitic porous carbon composites for symmetric supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126355</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126355</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:44 GMT</pubDate>
-<description>این پژوهش کامپوزیت‌های MnCo2O4 با کربن متخلخل گرافیتی مشتق از مقوای ضایعاتی را با مهندسی ترکیب برای ابرخازن‌های متقارن بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 symmetric supercapacitor · MnCo2O4 · waste cardboard · graphitic porous carbon · composition engineering</description>
-<category>symmetric supercapacitor</category>
-<category>MnCo2O4</category>
-<category>waste cardboard</category>
-<category>graphitic porous carbon</category>
-<category>composition engineering</category>
-</item>
-<item>
-<title>MnO/Co heterostructures encapsulated in graphitized N-doped carbon for bifunctional oxygen electrocatalysis in zinc–air batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126331</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126331</guid>
-<pubDate>Tue, 15 Dec 2026 09:02:40 GMT</pubDate>
-<description>این مقاله نانوساختارهای ناهمگون MnO/Co کپسوله‌شده در کربن دوپ‌شده با نیتروژن گرافیتی‌شده را برای الکتروکاتالیز دوعملکردی اکسیژن در باتری‌های روی-هوا معرفی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 zinc-air battery · bifunctional oxygen electrocatalysis · MnO/Co heterostructure · N-doped carbon · graphitized carbon</description>
-<category>zinc-air battery</category>
-<category>bifunctional oxygen electrocatalysis</category>
-<category>MnO/Co heterostructure</category>
-<category>N-doped carbon</category>
-<category>graphitized carbon</category>
 </item>
 </channel>
 </rss>
