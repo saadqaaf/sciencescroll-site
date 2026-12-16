@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 14:05:43 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 15:02:36 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tailoring Al-doped bimetallic MOFs: Structural modification and enhanced energy storage for supercapacitors</title>
+<link>https://doi.org/10.1016/j.est.2026.126402</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126402</guid>
+<pubDate>Wed, 16 Dec 2026 15:02:34 GMT</pubDate>
+<description>اصلاح ساختاری MOFهای دومتالیک دوپ‌شده با Al، ذخیره‌سازی انرژی را برای ابرخازن‌ها بهبود می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Al-doped MOF · bimetallic MOF · supercapacitor · structural modification · energy storage</description>
+<category>Al-doped MOF</category>
+<category>bimetallic MOF</category>
+<category>supercapacitor</category>
+<category>structural modification</category>
+<category>energy storage</category>
+</item>
+<item>
+<title>Integration of Grid-to-Vehicle, Vehicle-to-Grid, and Vehicle-for-Grid charging in smart grids: A review with insights for Morocco</title>
+<link>https://doi.org/10.1016/j.est.2026.126318</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126318</guid>
+<pubDate>Wed, 16 Dec 2026 15:02:30 GMT</pubDate>
+<description>مروری بر یکپارچه‌سازی شارژ G2V، V2G و V4G در شبکه‌های هوشمند با بینش‌هایی برای مراکش ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 vehicle-to-grid · grid-to-vehicle · smart grids · Morocco · electric vehicles</description>
+<category>vehicle-to-grid</category>
+<category>grid-to-vehicle</category>
+<category>smart grids</category>
+<category>Morocco</category>
+<category>electric vehicles</category>
+</item>
+<item>
+<title>Fabrication and electrochemical insights into novel rGO-modified FeAl2O4 for supercapacitor applications</title>
+<link>https://doi.org/10.1016/j.est.2026.126353</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126353</guid>
+<pubDate>Wed, 16 Dec 2026 15:02:18 GMT</pubDate>
+<description>ساخت و بررسی الکتروشیمیایی FeAl2O4 اصلاح‌شده با rGO، کاربرد آن را در ابرخازن‌ها نشان می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 rGO-FeAl2O4 · supercapacitor · electrochemical insights · reduced graphene oxide · fabrication</description>
+<category>rGO-FeAl2O4</category>
+<category>supercapacitor</category>
+<category>electrochemical insights</category>
+<category>reduced graphene oxide</category>
+<category>fabrication</category>
+</item>
+<item>
+<title>Thermally induced Sn-O-C interphase engineering in mixed-phase Sn/SnO₂@C anodes for stable lithium-ion storage</title>
+<link>https://doi.org/10.1016/j.est.2026.126144</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126144</guid>
+<pubDate>Wed, 16 Dec 2026 15:02:14 GMT</pubDate>
+<description>مهندسی حرارتی فاز میانی Sn-O-C در آندهای Sn/SnO₂@C، ذخیره‌سازی پایدار لیتیم-یون را ممکن می‌سازد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Sn/SnO2@C anode · lithium-ion storage · Sn-O-C interphase · mixed-phase · thermal engineering</description>
+<category>Sn/SnO2@C anode</category>
+<category>lithium-ion storage</category>
+<category>Sn-O-C interphase</category>
+<category>mixed-phase</category>
+<category>thermal engineering</category>
+</item>
+<item>
+<title>Ni-Ti codoped MnO2 enables high electrochemical performance in aqueous zinc-ion batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.126372</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126372</guid>
+<pubDate>Wed, 16 Dec 2026 15:02:10 GMT</pubDate>
+<description>کدپینگ Ni-Ti در MnO2 عملکرد الکتروشیمیایی کاتد را در باتری‌های آبی یون-روی بهبود می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 aqueous zinc-ion battery · MnO2 cathode · Ni-Ti codoping · electrochemical performance · doping</description>
+<category>aqueous zinc-ion battery</category>
+<category>MnO2 cathode</category>
+<category>Ni-Ti codoping</category>
+<category>electrochemical performance</category>
+<category>doping</category>
+</item>
 <item>
 <title>Molecular Hydroxyl‐Wall Regulation of Water Hydrogen‐Bond Networks Toward Stable Zinc Metal Anodes</title>
 <link>https://doi.org/10.1002/smll.77190</link>
@@ -1150,66 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a pha
 <category>cathode electrolyte interphase</category>
 <category>solvation structure</category>
 <category>high-voltage stability</category>
-</item>
-<item>
-<title>Positive-to-negative electrode cross-talk in lithium-ion batteries</title>
-<link>https://doi.org/10.1039/d6ee06572d</link>
-<guid isPermaLink="false">10.1039/d6ee06572d</guid>
-<pubDate>Tue, 15 Dec 2026 03:01:19 GMT</pubDate>
-<description>این مقاله به بررسی پدیده گفت‌وگوی متقابل الکترود مثبت و منفی در باتری‌های لیتیوم-یونی و نقش آن در کاهش عمر باتری می‌پردازد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in identifying positive-to-negative electrode cross-talk as a degradation mechanism, beyond the known graphite parasitic reactions. Its significance is revealing an additional pathway for cyclable lithium loss, offering new targets for interfacial engineering to extend lithium-ion battery lifetime.&lt;br&gt;🏷 lithium-ion battery · electrode cross-talk · graphite electrode · electrolyte reactivity · lithium inventory loss</description>
-<category>lithium-ion battery</category>
-<category>electrode cross-talk</category>
-<category>graphite electrode</category>
-<category>electrolyte reactivity</category>
-<category>lithium inventory loss</category>
-</item>
-<item>
-<title>Anion-engineering-induced lattice softening in hollow Sb 2 (S,Se) 3 @N-doped carbon nanorods for enhanced potassium-ion storage</title>
-<link>https://doi.org/10.1039/d6ta07480d</link>
-<guid isPermaLink="false">10.1039/d6ta07480d</guid>
-<pubDate>Tue, 15 Dec 2026 01:02:49 GMT</pubDate>
-<description>این مقاله با مهندسی آنیونی و نرم‌سازی زیرشبکه آنیونی در نانومیله‌های توخالی Sb2(S,Se)3@NC، ذخیره‌سازی یون پتاسیم را بهبود می‌بخشد و ظرفیت 457 mAh g−1 را پس از 2000 چرخه حفظ می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combining PDA-derived N-doped carbon encapsulation with Se anion substitution to soften the Sb₂(S,Se)₃ anion sublattice and widen K⁺ diffusion channels in hollow nanorods. This dual strategy yields exceptional potassium-ion storage: 457 mAh g⁻¹ retained after 2000 cycles at 0.5 A g⁻¹, demonstrating anion engineering as a viable route to durable, high-capacity anodes.&lt;br&gt;🏷 potassium-ion storage · Sb2(S,Se)3 · anion engineering · hollow nanorods · N-doped carbon</description>
-<category>potassium-ion storage</category>
-<category>Sb2(S,Se)3</category>
-<category>anion engineering</category>
-<category>hollow nanorods</category>
-<category>N-doped carbon</category>
-</item>
-<item>
-<title>Plasma-induced oxygen vacancies and proton solvation-engineered electrolytes: enabling the development of ultra-stable MoO 3 -based flexible supercapacitors for all-weather conditions</title>
-<link>https://doi.org/10.1039/d6ta08475c</link>
-<guid isPermaLink="false">10.1039/d6ta08475c</guid>
-<pubDate>Tue, 15 Dec 2026 01:02:33 GMT</pubDate>
-<description>این پژوهش با ایجاد نقص اکسیژن پلاسمایی و مهندسی حلالیت پروتون در الکترولیت، ابرخازن انعطاف‌پذیر MoO3 با پایداری فوق‌العاده در شرایط همه‌جوی را توسعه می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in synergistically combining plasma-induced oxygen vacancies in MoO₃ with proton solvation-engineered electrolytes. This dual strategy enhances flexible supercapacitor stability, enabling ultra-stable performance across all-weather conditions—a significant advance for durable, weather-tolerant flexible energy storage.&lt;br&gt;🏷 flexible supercapacitor · MoO3 · oxygen vacancies · proton solvation · plasma treatment</description>
-<category>flexible supercapacitor</category>
-<category>MoO3</category>
-<category>oxygen vacancies</category>
-<category>proton solvation</category>
-<category>plasma treatment</category>
-</item>
-<item>
-<title>Phase-dependent supercapacitive behaviour of rGO-functionalized Co-Ni-Zn ternary nanocomposites</title>
-<link>https://doi.org/10.1016/j.est.2026.126267</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126267</guid>
-<pubDate>Mon, 14 Dec 2026 23:02:31 GMT</pubDate>
-<description>این مقاله رفتار ابرخازنی وابسته به فاز نانوکامپوزیت‌های سه‌تایی Co-Ni-Zn عامل‌دار شده با rGO را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 rGO-functionalized nanocomposite · Co-Ni-Zn ternary · phase-dependent behavior · supercapacitor · nanocomposite</description>
-<category>rGO-functionalized nanocomposite</category>
-<category>Co-Ni-Zn ternary</category>
-<category>phase-dependent behavior</category>
-<category>supercapacitor</category>
-<category>nanocomposite</category>
-</item>
-<item>
-<title>Cu/Ce Co-regulated growth and electronic structure of hierarchical NiCoFeCuCeOx/CoP heterostructures for enhanced supercapacitive energy storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126316</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126316</guid>
-<pubDate>Mon, 14 Dec 2026 23:02:27 GMT</pubDate>
-<description>این مقاله رشد و ساختار الکترونی هتروستراکچر سلسله‌مراتبی NiCoFeCuCeOx/CoP را با تنظیم هم‌زمان Cu/Ce برای ذخیره انرژی ابرخازنی بهبود می‌بخشد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 NiCoFeCuCeOx/CoP heterostructure · Cu/Ce co-regulation · electronic structure · supercapacitor · hierarchical nanostructure</description>
-<category>NiCoFeCuCeOx/CoP heterostructure</category>
-<category>Cu/Ce co-regulation</category>
-<category>electronic structure</category>
-<category>supercapacitor</category>
-<category>hierarchical nanostructure</category>
 </item>
 </channel>
 </rss>
