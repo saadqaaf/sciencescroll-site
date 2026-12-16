@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 17:03:42 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 18:03:09 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Pump probe measurement of thermal properties for battery electrolytes</title>
+<link>https://doi.org/10.1016/j.joule.2026.102787</link>
+<guid isPermaLink="false">10.1016/j.joule.2026.102787</guid>
+<pubDate>Wed, 16 Dec 2026 18:02:24 GMT</pubDate>
+<description>اندازه‌گیری پمپ-پروب خواص حرارتی الکترولیت‌های باتری را برای درک بهتر رفتار گرمایی آن‌ها فراهم می‌کند.&lt;br&gt;Joule | 🔬 Research Article&lt;br&gt;🏷 pump-probe measurement · thermal properties · battery electrolytes · thermal conductivity · electrolyte characterization</description>
+<category>pump-probe measurement</category>
+<category>thermal properties</category>
+<category>battery electrolytes</category>
+<category>thermal conductivity</category>
+<category>electrolyte characterization</category>
+</item>
+<item>
+<title>High-entropy high-nickel layered oxides as cathode materials for high-energy Li-ion batteries</title>
+<link>https://doi.org/10.1039/d6cs00822d</link>
+<guid isPermaLink="false">10.1039/d6cs00822d</guid>
+<pubDate>Wed, 16 Dec 2026 18:01:58 GMT</pubDate>
+<description>چهار اثر آنتروپی بالا به‌طور هم‌افزا کاتدهای اکسید نیکل بالا را برای باتری‌های لیتیوم-یون با کارایی بالا فعال می‌کنند.&lt;br&gt;Chemical Society Reviews | ⭐ Review&lt;br&gt;💡 The novelty lies in leveraging four high-entropy effects—structural stability, sluggish diffusion, lattice distortion, and cocktail effect—synergistically in high-nickel layered oxide cathodes. This approach addresses the instability and degradation of high-nickel materials, enabling high-performance cathodes for high-energy Li-ion batteries, thus advancing next-generation energy storage.&lt;br&gt;🏷 high-entropy oxides · high-nickel cathode · Li-ion battery · structural stability · lattice distortion</description>
+<category>high-entropy oxides</category>
+<category>high-nickel cathode</category>
+<category>Li-ion battery</category>
+<category>structural stability</category>
+<category>lattice distortion</category>
+</item>
 <item>
 <title>How the oil crisis is reshaping the electric-vehicle transition</title>
 <link>https://doi.org/10.1038/d41586-026-04032-9</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a che
 <category>energy storage</category>
 <category>solar-heat modulation</category>
 <category>backbone engineering</category>
-</item>
-<item>
-<title>Weakly Coordinating Electrolytes Enabled by Halide Chemistry for Stable Multivalent Metal Batteries</title>
-<link>https://doi.org/10.1002/smll.77168</link>
-<guid isPermaLink="false">10.1002/smll.77168</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:06 GMT</pubDate>
-<description>این کار با طراحی الکترولیت‌های ضعیف‌کوئوردینه‌شده مبتنی بر هالید، SEI معدنی‌غنی برای آند کلسیم ایجاد کرده و باتری‌های فلزی چندظرفیتی پایدار را ممکن می‌سازد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Novelty: First theoretical elucidation of Ca²⁺ coordination reconstruction in the electric double layer via small halide anion additives; Br⁻ screened to create contact-ion-pair-rich electrolyte forming inorganic-rich SEI. Significance: Enables reversible, long-cycling Ca plating/stripping (&amp;gt;400 h, 0.2 V overpotential), high-energy Ca//PTCDI (116.5 Wh kg⁻¹) and Ca//CFx (504 mAh g⁻¹) cells, with generality extendable to other multivalent metal batteries.&lt;br&gt;🏷 calcium metal battery · halide electrolyte · solid electrolyte interphase · electric double layer · multivalent battery</description>
-<category>calcium metal battery</category>
-<category>halide electrolyte</category>
-<category>solid electrolyte interphase</category>
-<category>electric double layer</category>
-<category>multivalent battery</category>
-</item>
-<item>
-<title>Structural and Interfacial Engineering of Net‐Arched Ti 3 C 2 T x @MoS 2 Nanospheres for Stress Dissipation and Rapid Sodium Storage</title>
-<link>https://doi.org/10.1002/smll.77172</link>
-<guid isPermaLink="false">10.1002/smll.77172</guid>
-<pubDate>Tue, 15 Dec 2026 08:01:52 GMT</pubDate>
-<description>این کار نانوسفرهای Ti3C2Tx@MoS2 با ساختار قوسی‌شبکه‌ای را برای آند باتری سدیم‌یونی می‌سازد که تنش ساختاری را کاهش داده و ذخیره‌سازی سریع سدیم را بهبود می‌بخشد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a template-assisted, in situ sulfurized net-arched Ti3C2Tx@MoS2 nanosphere architecture with strong Ti─S covalent heterointerfaces. Significance: this bio-inspired design dissipates stress, shortens ion pathways, and stabilizes interfaces, enabling ultrahigh initial coulombic efficiency (92.4%), superior rate capability (257.8 mAh g−1 at 10 A g−1), durable cycling, and 180.4 Wh kg−1 full-cell energy density, advancing TMD-based sodium-ion anodes.&lt;br&gt;🏷 sodium-ion battery · Ti3C2Tx MXene · MoS2 nanospheres · heterointerface · anode</description>
-<category>sodium-ion battery</category>
-<category>Ti3C2Tx MXene</category>
-<category>MoS2 nanospheres</category>
-<category>heterointerface</category>
-<category>anode</category>
 </item>
 </channel>
 </rss>
