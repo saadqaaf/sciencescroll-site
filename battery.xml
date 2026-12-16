@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 03:03:59 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 04:03:22 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Protonation-regulated assembly of cellulose nanofibers directs hierarchical carbon aerogels for durable Li-CO2 batteries</title>
+<link>https://doi.org/10.1016/j.carbon.2026.122430</link>
+<guid isPermaLink="false">10.1016/j.carbon.2026.122430</guid>
+<pubDate>Wed, 16 Dec 2026 04:03:17 GMT</pubDate>
+<description>این پژوهش با تنظیم پروتونه‌شدن نانوالیاف سلولز، ایروژل‌های کربنی سلسله‌مراتبی می‌سازد که باتری‌های Li-CO2 با دوام بالا را ممکن می‌کند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 Li-CO2 battery · carbon aerogel · cellulose nanofibers · protonation assembly · hierarchical porosity</description>
+<category>Li-CO2 battery</category>
+<category>carbon aerogel</category>
+<category>cellulose nanofibers</category>
+<category>protonation assembly</category>
+<category>hierarchical porosity</category>
+</item>
 <item>
 <title>Synergistic cation–anion regulation of hydrated V2O5 cathodes for fast, durable, and wide-temperature aqueous zinc-ion batteries</title>
 <link>https://doi.org/10.1016/j.jechem.2026.11.080</link>
@@ -1199,18 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in progr
 <category>alkali metal sulfide intercalation</category>
 <category>polysulfide electrocatalysis</category>
 <category>lithium-ion diffusion</category>
-</item>
-<item>
-<title>From Data to Design: Physics‐Informed Symbolic Regression Reveals Ionic Mobility Descriptors in Batteries</title>
-<link>https://doi.org/10.1002/advs.79179</link>
-<guid isPermaLink="false">10.1002/advs.79179</guid>
-<pubDate>Mon, 14 Dec 2026 12:03:50 GMT</pubDate>
-<description>چارچوب DISCOVER و پایگاه داده ۷۶۵ ترکیب اسپینلی، توصیف‌گر فیزیکی جهانی برای تحرک یونی بر پایه رقابت ترجیح سایت ترمودینامیکی و پارامتر موقعیت آنیون را شناسایی می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in DISCOVER, an open-source descriptor analysis framework, paired with an open-access DFT database of 765 spinel compounds. Its significance is uncovering a universal, physics-informed descriptor showing ionic migration barriers are governed by competition between thermodynamic site preference and geometric anion positional parameter, enabling interpretable, data-driven design of high-performance battery materials across oxide, sulfide, and selenide spinels.&lt;br&gt;🏷 spinel compounds · ionic mobility · symbolic regression · DFT database · migration barrier</description>
-<category>spinel compounds</category>
-<category>ionic mobility</category>
-<category>symbolic regression</category>
-<category>DFT database</category>
-<category>migration barrier</category>
 </item>
 </channel>
 </rss>
