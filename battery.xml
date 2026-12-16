@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 06:01:28 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 07:02:54 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Fast and Reversible Sodium Storage in a Copper Phthalocyanine-Based Two-Dimensional Conjugated Organic Framework at Extremely Low Temperatures</title>
+<link>https://doi.org/10.1039/d6ta08256d</link>
+<guid isPermaLink="false">10.1039/d6ta08256d</guid>
+<pubDate>Wed, 16 Dec 2026 07:02:31 GMT</pubDate>
+<description>این مقاله ذخیره‌سازی سریع و برگشت‌پذیر سدیم را در چارچوب آلی مزدوج دوبعدی مبتنی بر فتالوسیانین مس در دماهای بسیار پایین نشان می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using a copper phthalocyanine-based 2D conjugated organic framework (Cu-Pc-COF) as a SIB anode enabling fast, reversible sodium storage at extremely low temperatures. Its significance is overcoming sluggish ion transport and interfacial kinetics that limit low-temperature SIB performance, supporting practical cold-climate applications.&lt;br&gt;🏷 sodium-ion battery · Cu-Pc-COF · low-temperature storage · conjugated organic framework · charge transport</description>
+<category>sodium-ion battery</category>
+<category>Cu-Pc-COF</category>
+<category>low-temperature storage</category>
+<category>conjugated organic framework</category>
+<category>charge transport</category>
+</item>
+<item>
+<title>Molecular Regulation of PEO Crystallinity and Lithium Interphase by Monomethyl Terephthalate for Stable Solid Polymer Electrolytes</title>
+<link>https://doi.org/10.1039/d6ta08134g</link>
+<guid isPermaLink="false">10.1039/d6ta08134g</guid>
+<pubDate>Wed, 16 Dec 2026 07:02:26 GMT</pubDate>
+<description>این پژوهش با مونومتیل ترفتالات بلورینگی PEO و فاز میانی لیتیوم را تنظیم می‌کند تا الکترولیت پلیمری جامد پایدار برای باتری‌های لیتیوم-جامد حاصل شود.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using monomethyl terephthalate as a molecular regulator to simultaneously suppress PEO crystallinity and stabilize the lithium-metal interphase. Its significance is enabling solid polymer electrolytes with improved ionic transport and interfacial stability, offering a simple additive strategy for durable, high-performance solid-state lithium batteries.&lt;br&gt;🏷 solid polymer electrolyte · PEO crystallinity · lithium interphase · monomethyl terephthalate · solid-state battery</description>
+<category>solid polymer electrolyte</category>
+<category>PEO crystallinity</category>
+<category>lithium interphase</category>
+<category>monomethyl terephthalate</category>
+<category>solid-state battery</category>
+</item>
+<item>
+<title>Interfacial reconstruction of Ni-added V2O5 positive electrodes via cold sintering for enhanced charge-transfer kinetics</title>
+<link>https://doi.org/10.1039/d6ta08889a</link>
+<guid isPermaLink="false">10.1039/d6ta08889a</guid>
+<pubDate>Wed, 16 Dec 2026 07:02:16 GMT</pubDate>
+<description>این پژوهش با استفاده از زینتر سرد، بازسازی سطحی الکترودهای مثبت V2O5 دوپ‌شده با Ni را برای بهبود انتقال بار در باتری‌های لیتیوم-یون انجام می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using cold sintering to add Ni to V2O5 electrodes, reconstructing interfaces to improve interparticle contact and charge-transfer pathways. Significance: this enables rapid charge transport and enhanced electrochemical kinetics in lithium-ion battery positive electrodes, offering a low-temperature processing route to better-performing V2O5 cathodes.&lt;br&gt;🏷 V2O5 cathode · cold sintering · interfacial reconstruction · charge-transfer kinetics · lithium-ion battery</description>
+<category>V2O5 cathode</category>
+<category>cold sintering</category>
+<category>interfacial reconstruction</category>
+<category>charge-transfer kinetics</category>
+<category>lithium-ion battery</category>
+</item>
 <item>
 <title>Heat and mass transfer limitations in a cylindrical metal hydride reactor</title>
 <link>https://doi.org/10.1016/j.est.2026.126357</link>
@@ -1175,42 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in progr
 <category>ion transport</category>
 <category>high-loading cathode</category>
 <category>solid-state battery</category>
-</item>
-<item>
-<title>Designing lithium precursor chemistry for direct liquid-to-solid Li-garnet battery-electrolyte film synthesis</title>
-<link>https://doi.org/10.1039/d6ta09085k</link>
-<guid isPermaLink="false">10.1039/d6ta09085k</guid>
-<pubDate>Mon, 14 Dec 2026 15:02:07 GMT</pubDate>
-<description>این کار تأثیر شیمی پیش‌ماده لیتیم بر تشکیل فاز و تبلور فیلم‌های الکترولیت جامد Li-garnet تولیدشده از محلول را برای کنترل بهتر فرآیند تبلور بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in systematically linking lithium precursor chemistry to phase formation and crystallization in solution-processed Li-garnet solid electrolyte films. Its significance is enabling rational control over direct liquid-to-solid film synthesis, a key step toward scalable, low-cost manufacturing of solid-state battery electrolytes with tailored microstructure and phase purity.&lt;br&gt;🏷 Li-garnet electrolyte · lithium precursor · solid electrolyte film · solution processing · crystallization</description>
-<category>Li-garnet electrolyte</category>
-<category>lithium precursor</category>
-<category>solid electrolyte film</category>
-<category>solution processing</category>
-<category>crystallization</category>
-</item>
-<item>
-<title>From Shared Instabilities to Divergent Failure Modes: Degradation Mechanisms and Crystal-Form-Specific Stabilization of Polycrystalline and Single-Crystalline Ni-Rich Cathodes</title>
-<link>https://doi.org/10.1039/d6ta08059f</link>
-<guid isPermaLink="false">10.1039/d6ta08059f</guid>
-<pubDate>Mon, 14 Dec 2026 15:02:02 GMT</pubDate>
-<description>این مقاله مکانیسم‌های تخریب و راهکارهای پایدارسازی کاتدهای غنی از Ni چندبلوری و تک‌بلوری را مقایسه می‌کند و ناپایداری‌های مشترک و حالت‌های شکست واگرا را نشان می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 This study reveals that polycrystalline and single-crystal Ni-rich cathodes share initial degradation instabilities but diverge into distinct failure modes, and identifies crystal-form-specific stabilization strategies. Its significance lies in moving beyond generic degradation narratives toward tailored mitigation, guiding rational design of high-energy cathodes by matching stabilization approaches to each morphology&amp;#x27;s dominant failure pathway.&lt;br&gt;🏷 Ni-rich cathodes · single-crystal cathode · polycrystalline cathode · degradation mechanisms · cathode stabilization</description>
-<category>Ni-rich cathodes</category>
-<category>single-crystal cathode</category>
-<category>polycrystalline cathode</category>
-<category>degradation mechanisms</category>
-<category>cathode stabilization</category>
-</item>
-<item>
-<title>Synergistic Reconstruction of the Electric Double Layer and Solid Electrolyte Interphase for Durable Aqueous Zinc-Ion Batteries</title>
-<link>https://doi.org/10.1039/d6ta09318c</link>
-<guid isPermaLink="false">10.1039/d6ta09318c</guid>
-<pubDate>Mon, 14 Dec 2026 15:01:50 GMT</pubDate>
-<description>این مقاله بازسازی هم‌افزای لایه دوگانه الکتریکی و لایه بین‌فازی الکترولیت جامد را برای پایدارسازی رابط Zn/الکترولیت و بهبود دوام باتری‌های یون‌روی آبی بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in synergistically reconstructing both the electric double layer and solid electrolyte interphase to stabilize the Zn/electrolyte interface. This dual-interface engineering suppresses dendrite growth and parasitic reactions, offering a significant pathway toward durable, safe, and cost-effective aqueous zinc-ion batteries for practical energy storage.&lt;br&gt;🏷 aqueous zinc-ion battery · electric double layer · solid electrolyte interphase · Zn anode · interface reconstruction</description>
-<category>aqueous zinc-ion battery</category>
-<category>electric double layer</category>
-<category>solid electrolyte interphase</category>
-<category>Zn anode</category>
-<category>interface reconstruction</category>
 </item>
 </channel>
 </rss>
