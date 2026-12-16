@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 11:02:47 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 12:03:55 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Unlocking battery futures with chemistry-aware foundation models</title>
+<link>https://doi.org/10.1038/s43588-026-01101-x</link>
+<guid isPermaLink="false">10.1038/s43588-026-01101-x</guid>
+<pubDate>Wed, 16 Dec 2026 12:03:49 GMT</pubDate>
+<description>این چشم‌انداز نقش مدل‌های بنیادی آگاه از شیمی را در تسریع کشف مواد و توسعه باتری‌های آینده بررسی می‌کند.&lt;br&gt;Nature Computational Science | 💭 Perspective&lt;br&gt;💡 The novelty lies in proposing chemistry-aware foundation models that embed chemical priors into architectures and learn transferable multimodal representations across fragmented battery data, alongside attention-based, contrastive, and generative approaches with staged training. Its significance is enabling chemical reasoning, experiment planning, and operational decisions when coupled with digital twins and automated labs, advancing battery discovery, optimization, and diagnostics.&lt;br&gt;🏷 foundation models · battery chemistry · machine learning · materials discovery · energy storage</description>
+<category>foundation models</category>
+<category>battery chemistry</category>
+<category>machine learning</category>
+<category>materials discovery</category>
+<category>energy storage</category>
+</item>
+<item>
+<title>Atom Imparity of Bimetallic Catalysts in Electrochemical Redox Reactions for Wastewater Treatment and Energy Supply</title>
+<link>https://doi.org/10.1002/adfm.80346</link>
+<guid isPermaLink="false">10.1002/adfm.80346</guid>
+<pubDate>Wed, 16 Dec 2026 12:03:19 GMT</pubDate>
+<description>کاتالیزور CuPd با عدم تقارن اتمی، کاهش الکتروشیمیایی نیترات را به N2 هدایت کرده و در باتری Zn-NO3 توان 23 mW cm−2 تولید می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in introducing atomic-level imparity into ordered CuPd intermetallic catalysts, creating asymmetric active sites that lower the energy barrier of the rate-determining step in nitrate reduction. This enables 99% nitrate removal, 98% N2 selectivity, 100-cycle stability in real electroplating wastewater, and a Zn-NO3− battery with 23 mW cm−2 peak power, offering a general design route for high-performance electrocatalysts.&lt;br&gt;🏷 CuPd intermetallic · nitrate reduction · Zn-NO3 battery · atomic imparity · electrocatalysis</description>
+<category>CuPd intermetallic</category>
+<category>nitrate reduction</category>
+<category>Zn-NO3 battery</category>
+<category>atomic imparity</category>
+<category>electrocatalysis</category>
+</item>
+<item>
+<title>Comparative Study of High‐Temperature Electrochemical Performance and Failure Mechanisms in Sulfide‐ and Halide‐Based All‐Solid‐State Batteries</title>
+<link>https://doi.org/10.1002/adfm.80325</link>
+<guid isPermaLink="false">10.1002/adfm.80325</guid>
+<pubDate>Wed, 16 Dec 2026 12:03:11 GMT</pubDate>
+<description>عملکرد الکتروشیمیایی و مکانیسم‌های تخریب باتری‌های تمام‌جامد با الکترولیت‌های Li6PS5Cl و Li3InCl6 از 25 تا 150 درجه سانتی‌گراد مقایسه شد و LIC عملکرد بهتری نشان داد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 This study provides the first systematic comparison of sulfide (LPSC) and halide (LIC) solid electrolytes in all-solid-state batteries from 25–150°C, revealing distinct high-temperature failure mechanisms: severe LPSC–cathode side reactions versus LIC redox instability and bilayer interfacial reconstruction. It identifies LIC&amp;#x27;s superior performance at 100–150°C and suppressed M-H2-H3 phase transition, guiding electrolyte selection and interface design for high-temperature ASSBs.&lt;br&gt;🏷 all-solid-state battery · sulfide electrolyte · halide electrolyte · high-temperature performance · failure mechanisms</description>
+<category>all-solid-state battery</category>
+<category>sulfide electrolyte</category>
+<category>halide electrolyte</category>
+<category>high-temperature performance</category>
+<category>failure mechanisms</category>
+</item>
+<item>
+<title>Na Vacancies and [FeO 6 ] Pillars Synergistically Boost Sodium Storage in Iron‐Rich Nonstoichiometric Na 4‐2x Fe 3+x (PO 4 ) 2 P 2 O 7 Cathode</title>
+<link>https://doi.org/10.1002/adfm.79745</link>
+<guid isPermaLink="false">10.1002/adfm.79745</guid>
+<pubDate>Wed, 16 Dec 2026 12:02:59 GMT</pubDate>
+<description>کاتد غیراستوکیومتری غنی از آهن Na3.7Fe3.15(PO4)2P2O7/C با جایگزینی Fe در سایت Na4 و ایجاد جای خالی Na، ظرفیت نرخ بالا و پایداری چرخه‌ای طولانی در باتری یون سدیم نشان داد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in iron-rich nonstoichiometric design of Na3.7Fe3.15(PO4)2P2O7/C, where excess Fe occupies Na4 sites, inducing Na3 vacancies that reconstruct Fe-O environment, narrow band gap, lower Na+ migration barrier, and pillar the lattice. Significance: suppressed strain (4.18%→3.89% volume change), 85.9 mAh g−1 at 20C, and 80.6% retention after 7000 cycles, advancing cathode design.&lt;br&gt;🏷 sodium-ion battery · iron-rich cathode · Na vacancies · mixed phosphate · cycling stability</description>
+<category>sodium-ion battery</category>
+<category>iron-rich cathode</category>
+<category>Na vacancies</category>
+<category>mixed phosphate</category>
+<category>cycling stability</category>
+</item>
+<item>
+<title>Cooperative Ionic‐Domain Reconstruction Suppresses Space‐Charge‐Layer Formation and Unlocks Four‐Electron Iodine Chemistry</title>
+<link>https://doi.org/10.1002/adfm.80347</link>
+<guid isPermaLink="false">10.1002/adfm.80347</guid>
+<pubDate>Wed, 16 Dec 2026 12:02:54 GMT</pubDate>
+<description>بازسازی هم‌افزای دامنه یونی با BzMIm+ و کلرید، تشکیل لایه فضایی-بار را سرکوب و تبدیل چهارالکترونی ید را در باتری آبی Zn-I2 ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an anion–cation cooperative ionic-domain reconstruction strategy using BzMIm⁺ and chloride to simultaneously regulate Zn²⁺ transport and iodine redox chemistry. It suppresses space-charge-layer formation via a sulfate-rich ionic domain and enables reversible four-electron iodine conversion by isolating high-valent iodine in BzMIm[ICl₂] assemblies. Significance: ultrahigh Zn utilization with 4000-hr symmetric cells and 30,000-cycle Zn–I₂ batteries with suppressed self-discharge.&lt;br&gt;🏷 Zn-I2 battery · ionic domain · space-charge layer · four-electron iodine · electrolyte reconstruction</description>
+<category>Zn-I2 battery</category>
+<category>ionic domain</category>
+<category>space-charge layer</category>
+<category>four-electron iodine</category>
+<category>electrolyte reconstruction</category>
+</item>
 <item>
 <title>Oxygen-Free Sputtering Enables Nanofeather Metal/Oxide Architectures for On-Chip Micro-Supercapacitors</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105736</link>
@@ -1151,66 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in progr
 <category>metal-phenolic network</category>
 <category>interfacial kinetics</category>
 <category>ion transport</category>
-</item>
-<item>
-<title>Promoting Solid‐Gas LiCl/Cl 2 Interconversion by Hydroxyl‐Functionalized MOFs for Highly Reversible Lithium‐Chlorine Batteries</title>
-<link>https://doi.org/10.1002/adma.76113</link>
-<guid isPermaLink="false">10.1002/adma.76113</guid>
-<pubDate>Mon, 14 Dec 2026 17:02:49 GMT</pubDate>
-<description>کاتد Al-MIL-53-OHx با گروه‌های هیدروکسیل، تبدیل جامد-گاز LiCl/Cl2 را تسهیل کرده و باتری Li-Cl2 را با ظرفیت 4500 mAh g−1 و پایداری بیش از 800 چرخه در −20°C ممکن می‌سازد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using hydroxyl-functionalized Al-MIL-53 MOFs to direct low-crystalline LiCl nucleation and chemisorb Cl₂, enabling reversible solid-gas LiCl/Cl₂ interconversion. Significance: suppresses side reactions and Cl₂ shuttle, achieving 4500 mAh g⁻¹ at 100% depth of charge, 98% Coulombic efficiency at 20000 mA g⁻¹, and 800-cycle stability at −20°C, overcoming the DOC barrier in Li-Cl₂ batteries.&lt;br&gt;🏷 lithium-chlorine battery · Al-MIL-53-OH · LiCl/Cl2 interconversion · hydroxyl-functionalized MOF · chlorine chemisorption</description>
-<category>lithium-chlorine battery</category>
-<category>Al-MIL-53-OH</category>
-<category>LiCl/Cl2 interconversion</category>
-<category>hydroxyl-functionalized MOF</category>
-<category>chlorine chemisorption</category>
-</item>
-<item>
-<title>Delineating the Two‐Way Crossover Phenomenon in Sodium‐Ion Full Cells With Hard Carbon Anode and NFM111 Cathode</title>
-<link>https://doi.org/10.1002/adma.76129</link>
-<guid isPermaLink="false">10.1002/adma.76129</guid>
-<pubDate>Mon, 14 Dec 2026 17:02:37 GMT</pubDate>
-<description>پدیده کراس‌اور دوجهته در سلول کامل Na-ion با آند hard carbon و کاتد NFM111 نشان می‌دهد یون‌های Ni و Fe و محصولات تجزیه آند، ظرفیت و شیمی فاز میانی را تخریب می‌کنند.&lt;br&gt;Advanced Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This study provides the first quantitative, comprehensive model of two-way crossover in Na-ion full cells, showing Ni causes the largest hard-carbon capacity loss (unlike Li-ion systems) by suppressing pore-filling capacity, while anode-derived species migrate to the cathode causing cracking and active-material loss. It establishes a mechanistic framework for understanding and mitigating crossover-driven degradation in Na-ion batteries.&lt;br&gt;🏷 sodium-ion battery · crossover effect · hard carbon anode · NFM111 cathode · interphase chemistry</description>
-<category>sodium-ion battery</category>
-<category>crossover effect</category>
-<category>hard carbon anode</category>
-<category>NFM111 cathode</category>
-<category>interphase chemistry</category>
-</item>
-<item>
-<title>Suppressing Gas Evolution Through Asymmetric Solvation and Compact Interphases for Stable Calcium Metal Batteries</title>
-<link>https://doi.org/10.1002/adma.76075</link>
-<guid isPermaLink="false">10.1002/adma.76075</guid>
-<pubDate>Mon, 14 Dec 2026 17:02:27 GMT</pubDate>
-<description>الکترولیت نامتقارن M3 با افزودن PF6− تشکیل گاز و ضخامت SEI را در باتری‌های کلسیم-فلز کاهش داده و پایداری و عملکرد دمایی را بهبود می‌بخشد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in identifying a gas-associated failure pathway in Ca(TFSI)₂/DME electrolytes and using a pathway-weighted reduction fragility descriptor to select asymmetric 2-methoxyethylamine solvent, plus PF₆⁻ addition to compact the SEI. Significance: compact interphase (53.5 nm vs 284.1 nm), lower activation energy, 300 h cycling, and wide-temperature full/primary cells, revealing gas evolution and interphase continuity as overlooked design directions for Ca metal anodes.&lt;br&gt;🏷 calcium metal battery · asymmetric solvation · solid electrolyte interphase · gas evolution · electrolyte design</description>
-<category>calcium metal battery</category>
-<category>asymmetric solvation</category>
-<category>solid electrolyte interphase</category>
-<category>gas evolution</category>
-<category>electrolyte design</category>
-</item>
-<item>
-<title>Coordination reconstruction-driven spatial rearrangement of Li+ enables long-life high-voltage PVDF-based solid-state lithium metal batteries</title>
-<link>https://doi.org/10.1039/d6ee07597e</link>
-<guid isPermaLink="false">10.1039/d6ee07597e</guid>
-<pubDate>Mon, 14 Dec 2026 17:02:13 GMT</pubDate>
-<description>بازآرایی فضایی Li+ ناشی از بازسازی کوئوردیناسیون، انتقال یون و عمر باتری‌های حالت‌جامد PVDF با آند لیتیم و ولتاژ بالا را بهبود می‌بخشد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in reconstructing Li+ coordination to spatially rearrange near-neighbor Li+ within PVDF-based solid electrolytes, rather than only tuning residual-solvent coordination to boost anion participation. This enables improved ion transport, suppressing dendrites and enabling long-life, high-voltage solid-state lithium metal batteries.&lt;br&gt;🏷 PVDF solid electrolyte · Li+ coordination · solid-state battery · lithium metal anode · high-voltage cathode</description>
-<category>PVDF solid electrolyte</category>
-<category>Li+ coordination</category>
-<category>solid-state battery</category>
-<category>lithium metal anode</category>
-<category>high-voltage cathode</category>
-</item>
-<item>
-<title>Nitrate-derived oxygen vacancy-rich submicron single-crystal cathodes for enhanced structural stability</title>
-<link>https://doi.org/10.1039/d6ee06481g</link>
-<guid isPermaLink="false">10.1039/d6ee06481g</guid>
-<pubDate>Mon, 14 Dec 2026 17:02:00 GMT</pubDate>
-<description>روش پیش‌ماده نیتراتی کاتدهای تک‌بلوری فوق‌بالا-نیکل با جای‌خالی اکسیژن فراوان و اندازه زیرمیکرون می‌سازد که نفوذ یکنواخت Li-ion و پایداری ساختاری را بهبود می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a facile nitrate-precursor route that yields ultrahigh-nickel submicron single-crystal cathodes with abundant oxygen vacancies. This combination promotes uniform Li-ion diffusion and alleviates strain and mechanochemical degradation, significantly enhancing structural stability—offering a scalable design strategy for durable high-energy lithium-ion battery cathodes.&lt;br&gt;🏷 single-crystal cathode · oxygen vacancies · ultrahigh-nickel cathode · nitrate precursor · Li-ion diffusion</description>
-<category>single-crystal cathode</category>
-<category>oxygen vacancies</category>
-<category>ultrahigh-nickel cathode</category>
-<category>nitrate precursor</category>
-<category>Li-ion diffusion</category>
 </item>
 </channel>
 </rss>
