@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 07:02:54 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:02:16 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Ferrites for energy applications: recent progress, challenges, and future perspectives</title>
+<link>https://doi.org/10.1016/j.pmatsci.2026.101927</link>
+<guid isPermaLink="false">10.1016/j.pmatsci.2026.101927</guid>
+<pubDate>Wed, 16 Dec 2026 08:02:14 GMT</pubDate>
+<description>این مقاله مروری پیشرفت‌های اخیر، چالش‌ها و چشم‌اندازهای آینده فریت‌ها را برای کاربردهای انرژی مانند الکتروکاتالیز و ذخیره‌سازی انرژی بررسی می‌کند.&lt;br&gt;Progress in Materials Science | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 ferrites · energy applications · electrocatalysis · energy storage · magnetic properties</description>
+<category>ferrites</category>
+<category>energy applications</category>
+<category>electrocatalysis</category>
+<category>energy storage</category>
+<category>magnetic properties</category>
+</item>
 <item>
 <title>Reflections on the work of J. J. Thomson, who discovered electrons</title>
 <link>https://doi.org/10.1038/d41586-026-03728-2</link>
@@ -1203,18 +1215,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 iron catalysis · multiph
 <category>anion design</category>
 <category>machine learning</category>
 <category>rechargeable battery</category>
-</item>
-<item>
-<title>Reconstructing Phonon Transport in Battery Interiors: Thermally Conductive Separators, Electrodes, and Solid Electrolytes for Intrinsic Safety</title>
-<link>https://doi.org/10.1002/aenm.71952</link>
-<guid isPermaLink="false">10.1002/aenm.71952</guid>
-<pubDate>Wed, 16 Dec 2026 00:02:37 GMT</pubDate>
-<description>این مرور راهکارهای مواد برای بازسازی مسیرهای انتقال فونون در جداکننده‌ها، الکترودها و الکترولیت‌های جامد باتری را مقایسه و چالش‌های رسانایی گرمایی و یونی را بررسی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This review uniquely consolidates materials-level phonon transport reconstruction across separators, electrodes, and solid electrolytes, quantitatively benchmarking ceramic coatings, h-BN networks, carbon additives, and composite electrolytes. Its significance lies in linking thermal conductivity enhancement to thermal-runaway delay, evaluating multiscale characterization and modeling, and proposing a design framework addressing percolation–ion transport conflicts and scale-up barriers for intrinsically safe batteries.&lt;br&gt;🏷 thermal conductivity · battery separator · solid electrolyte · phonon transport · thermal runaway</description>
-<category>thermal conductivity</category>
-<category>battery separator</category>
-<category>solid electrolyte</category>
-<category>phonon transport</category>
-<category>thermal runaway</category>
 </item>
 </channel>
 </rss>
