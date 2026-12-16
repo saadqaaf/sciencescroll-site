@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 10:02:05 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 11:02:47 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Oxygen-Free Sputtering Enables Nanofeather Metal/Oxide Architectures for On-Chip Micro-Supercapacitors</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105736</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105736</guid>
+<pubDate>Wed, 16 Dec 2026 11:02:42 GMT</pubDate>
+<description>این مقاله با اسپاترینگ بدون اکسیژن ساختارهای نانوفدر فلز/اکسید را برای میکروسوپرکاپسیتورهای روی‌چیپ امکان‌پذیر می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 micro-supercapacitors · oxygen-free sputtering · nanofeather · metal/oxide · on-chip</description>
+<category>micro-supercapacitors</category>
+<category>oxygen-free sputtering</category>
+<category>nanofeather</category>
+<category>metal/oxide</category>
+<category>on-chip</category>
+</item>
 <item>
 <title>Fast and Reversible Sodium Storage in a Copper Phthalocyanine-Based Two-Dimensional Conjugated Organic Framework at Extremely Low Temperatures</title>
 <link>https://doi.org/10.1039/d6ta08256d</link>
@@ -1199,18 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in progr
 <category>ultrahigh-nickel cathode</category>
 <category>nitrate precursor</category>
 <category>Li-ion diffusion</category>
-</item>
-<item>
-<title>Trimodal particle packing preserves ion transport in high-loading solid-state cathodes</title>
-<link>https://doi.org/10.1038/s41560-026-02169-5</link>
-<guid isPermaLink="false">10.1038/s41560-026-02169-5</guid>
-<pubDate>Mon, 14 Dec 2026 15:02:24 GMT</pubDate>
-<description>این مقاله نشان می‌دهد بسته‌بندی سه‌وجهی ذرات، انتقال یون را در کاتدهای حالت جامد با بارگذاری بالا حفظ می‌کند.&lt;br&gt;Nature Energy | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using digital-twin analysis and particle-packing simulations to show that the high-loading ion-transport bottleneck stems from inefficient particle packing, then designing a trimodal packing architecture. Its significance is a solid-state cathode with 92 wt% active material that preserves continuous ion transport pathways, overcoming the trade-off between active material fraction and ion transport.&lt;br&gt;🏷 solid-state cathodes · trimodal particle packing · ion transport · high-loading cathode · solid-state battery</description>
-<category>solid-state cathodes</category>
-<category>trimodal particle packing</category>
-<category>ion transport</category>
-<category>high-loading cathode</category>
-<category>solid-state battery</category>
 </item>
 </channel>
 </rss>
