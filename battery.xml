@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 19:04:32 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 20:02:39 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Gel Polymer Electrolytes for Wide‐Temperature Lithium Batteries: Mechanisms, Challenges, and Breakthroughs</title>
+<link>https://doi.org/10.1002/smll.77240</link>
+<guid isPermaLink="false">10.1002/smll.77240</guid>
+<pubDate>Thu, 17 Dec 2026 20:02:24 GMT</pubDate>
+<description>این مرور مکانیسم‌ها، چالش‌ها و راهکارهای الکترولیت‌های پلیمری ژلی را برای باتری‌های لیتیومی در دمای گسترده بررسی می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 This review uniquely bridges liquid and solid-state designs by systematically correlating GPE structure and properties across three hierarchical levels—polymer architecture, solvation environment, and additives—to reveal multi-scale mechanisms governing ion transport and interfacial integrity. Its cross-temperature analysis critically maps trade-offs between sub-zero kinetics and high-temperature safety, offering targeted design principles for next-generation wide-temperature lithium batteries.&lt;br&gt;🏷 gel polymer electrolyte · wide-temperature · lithium battery · ion transport · interfacial engineering</description>
+<category>gel polymer electrolyte</category>
+<category>wide-temperature</category>
+<category>lithium battery</category>
+<category>ion transport</category>
+<category>interfacial engineering</category>
+</item>
+<item>
+<title>Boosting Charge Separation and Modulating Reaction Pathway via Fluorinated WO 3 /CuO for Efficient Photo‐Assisted Zinc–Air Batteries</title>
+<link>https://doi.org/10.1002/smll.76825</link>
+<guid isPermaLink="false">10.1002/smll.76825</guid>
+<pubDate>Thu, 17 Dec 2026 20:02:10 GMT</pubDate>
+<description>این پژوهش با ایجاد هتروجانکشن فلوئورینه WO3/CuO جداسازی بار و مسیر واکنش اکسیژن را در باتری‌های روی-هوا تقویت می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a fluorinated WO3/CuO p–n heterojunction that combines directional charge separation with surface fluorination-induced electronic reconstruction. This dual effect enables an additional dissociative ORR pathway alongside the associative route, accelerating kinetics. Significance: 40% IPCE, a 0.68 V charge–discharge gap in solar-assisted Zn–air batteries, offering a strategy for efficient, stable photo-assisted energy storage.&lt;br&gt;🏷 zinc-air battery · photo-assisted · WO3/CuO heterojunction · surface fluorination · oxygen reduction</description>
+<category>zinc-air battery</category>
+<category>photo-assisted</category>
+<category>WO3/CuO heterojunction</category>
+<category>surface fluorination</category>
+<category>oxygen reduction</category>
+</item>
+<item>
+<title>Unveiling Coupled Electrochemical and Mechanical Interactions in Morphologically Blended High‐Nickel Layered Oxide Cathodes</title>
+<link>https://doi.org/10.1002/smll.77215</link>
+<guid isPermaLink="false">10.1002/smll.77215</guid>
+<pubDate>Thu, 17 Dec 2026 20:02:05 GMT</pubDate>
+<description>این مطالعه تعاملات الکتروشیمیایی و مکانیکی را در کاتدهای NMC غنی از نیکل با ترکیب مورفولوژیکی تک‌بلوری و چندبلوری بررسی می‌کند.&lt;br&gt;Small | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 This study unveils emergent electrochemical and mechanical interactions in morphologically blended high-nickel NMC cathodes (3:1 single-crystalline to polycrystalline). Novelty lies in revealing how blending preserves polycrystalline particles during calendering, improves ionic transport, reduces cracking and impedance growth, and creates SOC-dependent kinetic differences that limit polarization and enhance rate capability. Significance: blending enables greater stability at higher densities, loadings, and active material contents, supporting higher volumetric energy density.&lt;br&gt;🏷 high-nickel cathode · morphological blending · single-crystalline NMC · polycrystalline NMC · lithium-ion battery</description>
+<category>high-nickel cathode</category>
+<category>morphological blending</category>
+<category>single-crystalline NMC</category>
+<category>polycrystalline NMC</category>
+<category>lithium-ion battery</category>
+</item>
 <item>
 <title>Polyols regulate colloidal electrolytes to enhance high temperature performance of aqueous zinc metal batteries</title>
 <link>https://doi.org/10.1038/s41467-026-79955-y</link>
@@ -1173,42 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis 
 <category>cellulose nanofibers</category>
 <category>protonation assembly</category>
 <category>hierarchical porosity</category>
-</item>
-<item>
-<title>Synergistic cation–anion regulation of hydrated V2O5 cathodes for fast, durable, and wide-temperature aqueous zinc-ion batteries</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.080</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.080</guid>
-<pubDate>Wed, 16 Dec 2026 03:03:57 GMT</pubDate>
-<description>این مقاله با تنظیم هم‌افزای کاتیون و آنیون در کاتد V2O5 هیدراته، باتری یون‌روی آبی با سرعت بالا، دوام زیاد و عملکرد در دمای گسترده ارائه می‌دهد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 aqueous zinc-ion battery · hydrated V2O5 cathode · cation-anion regulation · wide-temperature operation · cycling stability</description>
-<category>aqueous zinc-ion battery</category>
-<category>hydrated V2O5 cathode</category>
-<category>cation-anion regulation</category>
-<category>wide-temperature operation</category>
-<category>cycling stability</category>
-</item>
-<item>
-<title>Spatial catalyst architecture and interfacial microenvironment regulation for durable aqueous zinc-iodine batteries</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.079</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.079</guid>
-<pubDate>Wed, 16 Dec 2026 03:03:53 GMT</pubDate>
-<description>این پژوهش با تنظیم معماری فضایی کاتالیزور و ریز محیط میان‌سطحی، پایداری و دوام باتری آبی روی-ید را بهبود می‌بخشد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 zinc-iodine battery · catalyst architecture · interfacial microenvironment · aqueous battery · durability</description>
-<category>zinc-iodine battery</category>
-<category>catalyst architecture</category>
-<category>interfacial microenvironment</category>
-<category>aqueous battery</category>
-<category>durability</category>
-</item>
-<item>
-<title>Taming interfacial water and homogenizing Zn2+ flux via electrospun separator functionalization for durable aqueous zinc-ion batteries</title>
-<link>https://doi.org/10.1016/j.jechem.2026.12.002</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.12.002</guid>
-<pubDate>Wed, 16 Dec 2026 03:03:50 GMT</pubDate>
-<description>این مقاله با عامل‌دارسازی جداکننده الکتروریسی‌شده، آب میان‌سطحی را مهار و شار Zn2+ را یکنواخت می‌کند تا باتری آبی روی-یون دوام بیشتری داشته باشد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 aqueous zinc-ion battery · separator functionalization · electrospinning · interfacial water · Zn2+ flux</description>
-<category>aqueous zinc-ion battery</category>
-<category>separator functionalization</category>
-<category>electrospinning</category>
-<category>interfacial water</category>
-<category>Zn2+ flux</category>
 </item>
 </channel>
 </rss>
