@@ -5,8 +5,308 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 17:02:09 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 18:03:21 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling reactions</title>
+<link>https://doi.org/10.1038/s43588-026-01106-6</link>
+<guid isPermaLink="false">10.1038/s43588-026-01106-6</guid>
+<pubDate>Thu, 17 Dec 2026 18:03:15 GMT</pubDate>
+<description>پتانسیل بین‌اتمی یادگیری ماشین قابل انتقال برای واکنش‌های جفت‌شدن متقاطع کاتالیزشده با Pd توسعه و ارزیابی می‌شود.&lt;br&gt;Nature Computational Science | 🔬 Research Article&lt;br&gt;🏷 machine learning potential · interatomic potential · Pd catalysis · cross-coupling reactions · transferability</description>
+<category>machine learning potential</category>
+<category>interatomic potential</category>
+<category>Pd catalysis</category>
+<category>cross-coupling reactions</category>
+<category>transferability</category>
+</item>
+<item>
+<title>Intelligent structure prediction and generative design toward the AlphaFold moment for metal–organic frameworks</title>
+<link>https://doi.org/10.1038/s43588-026-01093-8</link>
+<guid isPermaLink="false">10.1038/s43588-026-01093-8</guid>
+<pubDate>Thu, 17 Dec 2026 18:03:11 GMT</pubDate>
+<description>این مقاله پیشرفت‌های پیش‌بینی هوشمند ساختار و طراحی مولد برای MOFها را مرور کرده و چشم‌انداز رسیدن به نقطه عطف AlphaFold را ترسیم می‌کند.&lt;br&gt;Nature Computational Science | ⭐ Review&lt;br&gt;🏷 metal-organic frameworks · structure prediction · generative design · machine learning · AlphaFold analogy</description>
+<category>metal-organic frameworks</category>
+<category>structure prediction</category>
+<category>generative design</category>
+<category>machine learning</category>
+<category>AlphaFold analogy</category>
+</item>
+<item>
+<title>Fluctuation engineering in cavity quantum materials</title>
+<link>https://doi.org/10.1038/s41567-026-03526-7</link>
+<guid isPermaLink="false">10.1038/s41567-026-03526-7</guid>
+<pubDate>Thu, 17 Dec 2026 18:03:08 GMT</pubDate>
+<description>این مقاله مهندسی نوسانات را در مواد کوانتومی درون کاواک بررسی می‌کند و نقش نوسانات کوانتومی را در کنترل خواص مواد روشن می‌سازد.&lt;br&gt;Nature Physics | 🔬 Research Article&lt;br&gt;🏷 cavity quantum materials · fluctuation engineering · quantum fluctuations · cavity electrodynamics · quantum materials</description>
+<category>cavity quantum materials</category>
+<category>fluctuation engineering</category>
+<category>quantum fluctuations</category>
+<category>cavity electrodynamics</category>
+<category>quantum materials</category>
+</item>
+<item>
+<title>Exceeding 25% Efficiency in Four-Terminal Perovskite/Organic Tandems through Deep-Near-Infrared Harvesting with a Ternary Organic Subcell</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03236</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03236</guid>
+<pubDate>Thu, 17 Dec 2026 18:03:04 GMT</pubDate>
+<description>افزودن پذیرنده IEICO-4F به PM6:Y6 پاسخ طیفی زیرسلول آلی را به فراتر از 900 nm گسترش داده و بازده تاندم چهارترمینالی پروسکایت/آلی را به 25.19% می‌رساند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;🏷 perovskite/organic tandem · four-terminal tandem · ternary organic subcell · near-infrared harvesting · IEICO-4F acceptor</description>
+<category>perovskite/organic tandem</category>
+<category>four-terminal tandem</category>
+<category>ternary organic subcell</category>
+<category>near-infrared harvesting</category>
+<category>IEICO-4F acceptor</category>
+</item>
+<item>
+<title>Surface Fluorination Suppresses Hydrogen Spillover on Ta 3 N 5 /Pt for Enhanced Photocatalytic Hydrogen Evolution</title>
+<link>https://doi.org/10.1002/adfm.80353</link>
+<guid isPermaLink="false">10.1002/adfm.80353</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:59 GMT</pubDate>
+<description>اصلاح سطحی با فلوئور در Ta3N5/Pt از سرریز هیدروژن جلوگیری کرده و نرخ تولید فتوکاتالیستی H2 را هشت برابر افزایش می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 Ta3N5 photocatalyst · surface fluorination · hydrogen spillover · Pt cocatalyst · photocatalytic H2 evolution</description>
+<category>Ta3N5 photocatalyst</category>
+<category>surface fluorination</category>
+<category>hydrogen spillover</category>
+<category>Pt cocatalyst</category>
+<category>photocatalytic H2 evolution</category>
+</item>
+<item>
+<title>Ion‐Solvating Membranes with Highly Delocalized Anionic Groups for High‐Performance Low‐Alkaline Water Electrolysis</title>
+<link>https://doi.org/10.1002/adfm.80315</link>
+<guid isPermaLink="false">10.1002/adfm.80315</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:56 GMT</pubDate>
+<description>این کار با پیوند گروه‌های آنیونی PFIA به‌شدت غیرمتمرکز بر پلی‌بنزیمیدازول، دفع دونان یون هیدروکسید را سرکوب کرده و غشایی با چگالی جریان ۲.۱ A cm⁻² در ۲.۰ ولت و پایداری ۱۱۰۰ ساعته ارائه می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 ion-solvating membranes · water electrolysis · Donnan exclusion · hydroxide transport · PFIA anions</description>
+<category>ion-solvating membranes</category>
+<category>water electrolysis</category>
+<category>Donnan exclusion</category>
+<category>hydroxide transport</category>
+<category>PFIA anions</category>
+</item>
+<item>
+<title>Multimode Spin Dynamics Across a Magnetic Phase Transition in Fe 5 GeTe 2</title>
+<link>https://doi.org/10.1002/adfm.80329</link>
+<guid isPermaLink="false">10.1002/adfm.80329</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:52 GMT</pubDate>
+<description>این مطالعه دینامیک مغناطیسی و ولتاژ عرضی Fe5GeTe2 را در رزونانس فرومغناطیسی بررسی کرده و نشان می‌دهد ولتاژ القایی با فرکانس RF تغییر علامت می‌دهد که ناشی از رقابت اثرات ISHE و یکسوسازی اسپین است.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 Fe5GeTe2 · spin dynamics · ferromagnetic resonance · transverse voltage · 2D magnets</description>
+<category>Fe5GeTe2</category>
+<category>spin dynamics</category>
+<category>ferromagnetic resonance</category>
+<category>transverse voltage</category>
+<category>2D magnets</category>
+</item>
+<item>
+<title>Zero‐Field Deterministic All‐Optical Writing and Annihilation of Sub‐Micron Skyrmion Bubbles</title>
+<link>https://doi.org/10.1002/adfm.80308</link>
+<guid isPermaLink="false">10.1002/adfm.80308</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:48 GMT</pubDate>
+<description>این مقاله کنترل تمام‌نوری تک‌اسکیرمیون‌های پایدار با قطر تا ۱۷۵ نانومتر را در چندلایه‌های فریمغناطیسی Co/Gd بدون میدان مغناطیسی و با پالس‌های فمتوثانیه نشان می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 skyrmion bubbles · all-optical writing · femtosecond laser · ferrimagnetic multilayers · zero-field control</description>
+<category>skyrmion bubbles</category>
+<category>all-optical writing</category>
+<category>femtosecond laser</category>
+<category>ferrimagnetic multilayers</category>
+<category>zero-field control</category>
+</item>
+<item>
+<title>Solar Fertilizer Production via Photocatalysis: A Leapfrog Strategy for Decentralized and Resource Efficient Nitrogen Fixation</title>
+<link>https://doi.org/10.1002/adfm.80352</link>
+<guid isPermaLink="false">10.1002/adfm.80352</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:45 GMT</pubDate>
+<description>این مرور به اهمیت کودهای خورشیدی، مکانیسم تولید فوتوکاتالیستی آمونیاک، اوره، نیترات و سولفات آمونیوم و طراحی راکتور برای تولید غیرمتمرکز و کارآمد کود می‌پردازد.&lt;br&gt;Advanced Functional Materials | ⭐ Review&lt;br&gt;🏷 solar fertilizers · photocatalytic nitrogen fixation · ammonia production · decentralized synthesis · photocatalysis</description>
+<category>solar fertilizers</category>
+<category>photocatalytic nitrogen fixation</category>
+<category>ammonia production</category>
+<category>decentralized synthesis</category>
+<category>photocatalysis</category>
+</item>
+<item>
+<title>Hydrophobic Excipients Modulate Nanocarrier Internal Liquid Crystalline Phase Structure to Adjust the Release Rate of Co‐Encapsulated Hydrophilic and Hydrophobic Payloads</title>
+<link>https://doi.org/10.1002/adfm.80220</link>
+<guid isPermaLink="false">10.1002/adfm.80220</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:41 GMT</pubDate>
+<description>این پژوهش با Flash NanoPrecipitation نانوحامل‌های مایع‌کریستالی برای هم‌کپسوله‌سازی پلی‌میکسین B و مواد هیدروفوب ساخته و نشان می‌دهد فاصله تکرار فاز مزومورف با سرعت رهایش دارو همبستگی دارد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 liquid crystalline nanocarriers · Flash NanoPrecipitation · co-encapsulation · SAXS · drug release</description>
+<category>liquid crystalline nanocarriers</category>
+<category>Flash NanoPrecipitation</category>
+<category>co-encapsulation</category>
+<category>SAXS</category>
+<category>drug release</category>
+</item>
+<item>
+<title>Solvent‐Regulated Protein‐Polyphenol Interactions Enable Self‐Healing and Transfer‐Printable Bioadhesive Films for Bioelectronic Interfaces</title>
+<link>https://doi.org/10.1002/adfm.80361</link>
+<guid isPermaLink="false">10.1002/adfm.80361</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:38 GMT</pubDate>
+<description>این مطالعه با تنظیم حلال، برهم‌کنش پروتئین-پلی‌فنول را برای ساخت فیلم‌های چسبنده خودترمیم‌شونده و قابل انتقال‌چاپ از ابریشم فیبروئین و تانیک اسید کنترل کرده و کارایی الکترودهای عصبی را بهبود می‌بخشد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 bioadhesive films · silk fibroin · tannic acid · bioelectronic interface · self-healing</description>
+<category>bioadhesive films</category>
+<category>silk fibroin</category>
+<category>tannic acid</category>
+<category>bioelectronic interface</category>
+<category>self-healing</category>
+</item>
+<item>
+<title>Optimizing Band Structure and Carrier Dynamics in MOFs via Redox‐Active Cation Exchange for Solar‐to‐Thermal/Electric Conversion</title>
+<link>https://doi.org/10.1002/adfm.80320</link>
+<guid isPermaLink="false">10.1002/adfm.80320</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:34 GMT</pubDate>
+<description>این مقاله با تبادل کاتیون فعال ردوکس در MOFهای آنیونی، ساختار نواری و دینامیک حامل را بهینه کرده و بازده تبدیل فوتوترمال تا ۹۵.۵٪ و عملکرد فتوولتائیک بهبودیافته برای راه‌اندازی LED تجاری را نشان می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 metal-organic frameworks · cation exchange · photothermal conversion · photovoltaic performance · charge transfer</description>
+<category>metal-organic frameworks</category>
+<category>cation exchange</category>
+<category>photothermal conversion</category>
+<category>photovoltaic performance</category>
+<category>charge transfer</category>
+</item>
+<item>
+<title>Dual‐Mode Bipolar Ommatidia: From Unit Device to Bionic Compound Eye Toward Robotic UV Arc Detection</title>
+<link>https://doi.org/10.1002/adfm.80300</link>
+<guid isPermaLink="false">10.1002/adfm.80300</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:29 GMT</pubDate>
+<description>این کار با مهندسی مسیرهای انتقال حامل در نانوسیم‌های (Al,Ga)N/GaN یک دستگاه دوحالته فوتودتکتور و سیناپسی می‌سازد و چشم مرکب بیونیک ۱۲۰ کاناله برای تشخیص قوس UV در ربات انسان‌نما نمایش می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 bionic compound eye · nanowire heterostructure · dual-mode photodetection · synaptic plasticity · UV arc detection</description>
+<category>bionic compound eye</category>
+<category>nanowire heterostructure</category>
+<category>dual-mode photodetection</category>
+<category>synaptic plasticity</category>
+<category>UV arc detection</category>
+</item>
+<item>
+<title>Engineered Spider Silk Nonwoven Membranes for Sustainable Bioseparations</title>
+<link>https://doi.org/10.1002/adfm.80366</link>
+<guid isPermaLink="false">10.1002/adfm.80366</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:26 GMT</pubDate>
+<description>این پژوهش غشاهای نانوبافته از ابریشم عنکبوت مهندسی‌شده را برای جداسازی زیستی پایدار توسعه می‌دهد که قادر به خالص‌سازی آنتی‌بادی مونوکلونال و تجزیه‌پذیری در شرایط قلیایی هستند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 spider silk · nonwoven membranes · bioseparation · Protein A · antibody purification</description>
+<category>spider silk</category>
+<category>nonwoven membranes</category>
+<category>bioseparation</category>
+<category>Protein A</category>
+<category>antibody purification</category>
+</item>
+<item>
+<title>Infiltration‐Free Plant Molecular Farming Using an Agrobacterium‐Loaded Adhesive Gel Patch</title>
+<link>https://doi.org/10.1002/adfm.80252</link>
+<guid isPermaLink="false">10.1002/adfm.80252</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:22 GMT</pubDate>
+<description>این مقاله یک ژل چسبنده حاوی Agrobacterium برای انتقال غیرتهاجمی DNA به گیاهان معرفی می‌کند که بیان GFP پایدار و عملکردی حتی در میکروگراویته شبیه‌سازی‌شده ایجاد می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 plant molecular farming · Agrobacterium gel · noninvasive delivery · GFP expression · microgravity</description>
+<category>plant molecular farming</category>
+<category>Agrobacterium gel</category>
+<category>noninvasive delivery</category>
+<category>GFP expression</category>
+<category>microgravity</category>
+</item>
+<item>
+<title>S‐Vacancy and Schottky Synergy for NIR‐Activated Triple‐Function Therapy in Rheumatoid Arthritis</title>
+<link>https://doi.org/10.1002/adfm.80334</link>
+<guid isPermaLink="false">10.1002/adfm.80334</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:18 GMT</pubDate>
+<description>هم‌افزایی جای خالی گوگرد و سد شاتکی در ZrC@ZIS M-Vs درمان سه‌گانه فعال با NIR را برای آرتریت روماتوئید ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 rheumatoid arthritis · sulfur vacancies · Schottky barrier · NIR therapy · ROS scavenging</description>
+<category>rheumatoid arthritis</category>
+<category>sulfur vacancies</category>
+<category>Schottky barrier</category>
+<category>NIR therapy</category>
+<category>ROS scavenging</category>
+</item>
+<item>
+<title>Massively Parallel Nanopore Electrokinetic Pump for High‐Throughput Exosome Separation and Enrichment</title>
+<link>https://doi.org/10.1002/adfm.80298</link>
+<guid isPermaLink="false">10.1002/adfm.80298</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:14 GMT</pubDate>
+<description>پمپ الکتروکینتیک نانوحفره‌ای موازی انبوه برای جداسازی و غنی‌سازی کارآمد اگزوزوم‌ها با خلوص بالا استفاده می‌شود.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 nanopore electrokinetic pump · exosome separation · silicon nitride nanosieve · high-throughput · enrichment</description>
+<category>nanopore electrokinetic pump</category>
+<category>exosome separation</category>
+<category>silicon nitride nanosieve</category>
+<category>high-throughput</category>
+<category>enrichment</category>
+</item>
+<item>
+<title>Giant Piezo‑Photocatalytic Activity of Incomplete‑Reaction‑Derived Narrow‑Bandgap CaBi 2 Nb 2 O 9 ‐Based Materials</title>
+<link>https://doi.org/10.1002/adfm.80367</link>
+<guid isPermaLink="false">10.1002/adfm.80367</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:11 GMT</pubDate>
+<description>سنتز واکنش ناقص CaBi2Nb2O9 با شکاف باند باریک فعالیت پیزو-فوتوکاتالیستی عظیم برای تخریب آلاینده و تولید هیدروژن ایجاد می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 piezo-photocatalysis · CaBi2Nb2O9 · narrow bandgap · hydrogen production · pollutant degradation</description>
+<category>piezo-photocatalysis</category>
+<category>CaBi2Nb2O9</category>
+<category>narrow bandgap</category>
+<category>hydrogen production</category>
+<category>pollutant degradation</category>
+</item>
+<item>
+<title>Tuning Carbon Nanotube π‐Electron Density to Steer C‐C Coupling in CO 2 Electroreduction</title>
+<link>https://doi.org/10.1002/adfm.80368</link>
+<guid isPermaLink="false">10.1002/adfm.80368</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:07 GMT</pubDate>
+<description>تنظیم چگالی الکترون π نانولوله‌های کربنی در AEM-MEA مسیر جفت‌شدن C-C را در الکتروکاهش CO2 هدایت می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 CO2 electroreduction · carbon nanotubes · π-electron density · C-C coupling · AEM-MEA</description>
+<category>CO2 electroreduction</category>
+<category>carbon nanotubes</category>
+<category>π-electron density</category>
+<category>C-C coupling</category>
+<category>AEM-MEA</category>
+</item>
+<item>
+<title>Topology‐Transforming Mechanical Metamaterials</title>
+<link>https://doi.org/10.1002/adfm.79881</link>
+<guid isPermaLink="false">10.1002/adfm.79881</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:03 GMT</pubDate>
+<description>متامواد مکانیکی تبدیل‌کننده توپولوژی با تکامل توپولوژیکی تجویز شده، تغییرشکل عرضی قابل تنظیم و جذب انرژی را ممکن می‌سازند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 mechanical metamaterials · topology transformation · transverse deformation · inverse design · energy absorption</description>
+<category>mechanical metamaterials</category>
+<category>topology transformation</category>
+<category>transverse deformation</category>
+<category>inverse design</category>
+<category>energy absorption</category>
+</item>
+<item>
+<title>Confinement‐Synthesized Subnanometric Iridium Clusters Evolve Into Ir‐IrOx Networks for Low‐Iridium PEM Water Electrolysis</title>
+<link>https://doi.org/10.1002/adfm.80362</link>
+<guid isPermaLink="false">10.1002/adfm.80362</guid>
+<pubDate>Thu, 17 Dec 2026 18:02:00 GMT</pubDate>
+<description>خوشه‌های زیرنانومتری Ir با محدودیت سنتز شده و به شبکه‌های Ir-IrOx برای الکترولیز آب PEM با بارگذاری کم Ir تبدیل می‌شوند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 PEM water electrolysis · iridium clusters · Ir-IrOx networks · oxygen evolution · low iridium loading</description>
+<category>PEM water electrolysis</category>
+<category>iridium clusters</category>
+<category>Ir-IrOx networks</category>
+<category>oxygen evolution</category>
+<category>low iridium loading</category>
+</item>
+<item>
+<title>Nanozymes for catalytic water remediation: Mechanisms, environmental applications, sustainability and scale-up challenges</title>
+<link>https://doi.org/10.1016/j.cis.2026.104131</link>
+<guid isPermaLink="false">10.1016/j.cis.2026.104131</guid>
+<pubDate>Thu, 17 Dec 2026 18:01:56 GMT</pubDate>
+<description>این مرور به مکانیسم‌ها، کاربردهای محیطی، پایداری و چالش‌های مقیاس‌پذیری نانوآنزیم‌ها برای پاکسازی آب می‌پردازد.&lt;br&gt;Advances in Colloid and Interface Science | ⭐ Review&lt;br&gt;🏷 nanozymes · water remediation · catalytic mechanisms · environmental applications · scale-up challenges</description>
+<category>nanozymes</category>
+<category>water remediation</category>
+<category>catalytic mechanisms</category>
+<category>environmental applications</category>
+<category>scale-up challenges</category>
+</item>
+<item>
+<title>Multi-organ aging signatures induced by long-term high-fat diet in male mice</title>
+<link>https://doi.org/10.1038/s43587-026-01285-x</link>
+<guid isPermaLink="false">10.1038/s43587-026-01285-x</guid>
+<pubDate>Thu, 17 Dec 2026 18:01:52 GMT</pubDate>
+<description>این مطالعه نشانه‌های پیری چندعضوی ناشی از رژیم غذایی پرچرب طولانی‌مدت را در موش‌های نر شناسایی می‌کند.&lt;br&gt;Nature Aging | 🔬 Research Article&lt;br&gt;🏷 high-fat diet · multi-organ aging · male mice · aging signatures · long-term diet</description>
+<category>high-fat diet</category>
+<category>multi-organ aging</category>
+<category>male mice</category>
+<category>aging signatures</category>
+<category>long-term diet</category>
+</item>
+<item>
+<title>Operando Raman spectroscopy reveals spatially heterogeneous and temperature-dependent carbon growth in methane pyrolysis</title>
+<link>https://doi.org/10.1016/j.chempr.2026.103367</link>
+<guid isPermaLink="false">10.1016/j.chempr.2026.103367</guid>
+<pubDate>Thu, 17 Dec 2026 18:01:48 GMT</pubDate>
+<description>طیف‌سنجی رامان عملیاتی رشد کربن ناهمگن مکانی و وابسته به دما را در پیرولیز متان آشکار می‌کند.&lt;br&gt;Chem | 🔬 Research Article&lt;br&gt;🏷 methane pyrolysis · operando Raman · carbon growth · spatial heterogeneity · temperature dependence</description>
+<category>methane pyrolysis</category>
+<category>operando Raman</category>
+<category>carbon growth</category>
+<category>spatial heterogeneity</category>
+<category>temperature dependence</category>
+</item>
+<item>
+<title>Reconciling efficiency and stability of TADF sensitizers for red hyperfluorescence</title>
+<link>https://doi.org/10.1016/j.chempr.2026.103374</link>
+<guid isPermaLink="false">10.1016/j.chempr.2026.103374</guid>
+<pubDate>Thu, 17 Dec 2026 18:01:44 GMT</pubDate>
+<description>این مقاله راهبردهایی برای هماهنگ‌سازی بازده و پایداری حساس‌کننده‌های TADF در هایپرفلورسانس قرمز ارائه می‌دهد.&lt;br&gt;Chem | 🔬 Research Article&lt;br&gt;🏷 TADF sensitizer · hyperfluorescence · red OLED · efficiency · stability</description>
+<category>TADF sensitizer</category>
+<category>hyperfluorescence</category>
+<category>red OLED</category>
+<category>efficiency</category>
+<category>stability</category>
+</item>
 <item>
 <title>Mechanoradical benzylation of polycyclic aromatic hydrocarbons</title>
 <link>https://doi.org/10.1038/s44160-026-01237-8</link>
@@ -906,313 +1206,6 @@
 <category>system optimization</category>
 <category>sustainable AI</category>
 <category>energy systems</category>
-</item>
-<item>
-<title>Residual Strain-Driven Impact Damage Assessment and Validation of RC Beams Reinforced with Self-Sensing Steel-FRP Composite Bars</title>
-<link>https://doi.org/10.1016/j.eng.2026.12.009</link>
-<guid isPermaLink="false">10.1016/j.eng.2026.12.009</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:43 GMT</pubDate>
-<description>این مقاله آسیب ضربه‌ای تیرهای بتنی مسلح با میلگردهای کامپوزیت Steel-FRP خودحس‌گر را بر اساس کرنش باقیمانده ارزیابی و اعتبارسنجی می‌کند.&lt;br&gt;Engineering | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 residual strain · impact damage · RC beams · self-sensing bars · steel-FRP</description>
-<category>residual strain</category>
-<category>impact damage</category>
-<category>RC beams</category>
-<category>self-sensing bars</category>
-<category>steel-FRP</category>
-</item>
-<item>
-<title>Metal Nanoparticle-Integrated Microneedle Patches with Antibacterial and Antioxidative Properties for Wound Management</title>
-<link>https://doi.org/10.1016/j.eng.2026.03.024</link>
-<guid isPermaLink="false">10.1016/j.eng.2026.03.024</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:40 GMT</pubDate>
-<description>پچ‌های میکروسوزنی حاوی نانوذرات فلزی با خواص ضدباکتریایی و آنتی‌اکسیدانی برای مدیریت زخم طراحی شده‌اند.&lt;br&gt;Engineering | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 microneedle patch · metal nanoparticles · antibacterial · antioxidative · wound management</description>
-<category>microneedle patch</category>
-<category>metal nanoparticles</category>
-<category>antibacterial</category>
-<category>antioxidative</category>
-<category>wound management</category>
-</item>
-<item>
-<title>Substitution-Based Analysis of Structural Novelty for Generative Models of Materials</title>
-<link>https://doi.org/10.1038/s41524-026-02417-y</link>
-<guid isPermaLink="false">10.1038/s41524-026-02417-y</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:37 GMT</pubDate>
-<description>این کار با تحلیل جایگزینی عنصری نشان می‌دهد مدل‌های مولد مواد، فراتر از جایگزینی ساده، نوآوری ساختاری بیشتری در سیستم‌های کم‌تقارن تولید می‌کنند.&lt;br&gt;npj Computational Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 generative AI · crystal structure · elemental substitution · structural novelty · materials design</description>
-<category>generative AI</category>
-<category>crystal structure</category>
-<category>elemental substitution</category>
-<category>structural novelty</category>
-<category>materials design</category>
-</item>
-<item>
-<title>Li + ‐Doping Induced Anisotropic Lattice Distortion Stabilizes (311) Facet for High‐Performance Na 4 Fe 3 (PO 4 ) 2 P 2 O 7 Cathodes</title>
-<link>https://doi.org/10.1002/smll.77167</link>
-<guid isPermaLink="false">10.1002/smll.77167</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:34 GMT</pubDate>
-<description>دوپینگ Li+ در Na4Fe3(PO4)2P2O7 با ایجاد اعوجاج شبکه‌ای آنیزوتروپیک، فاست (311) را تثبیت کرده و عملکرد و پایداری کاتد را بهبود می‌بخشد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using Li+ doping to induce anisotropic lattice distortion that selectively stabilizes the normally inactive (311) facet of NFPP, which acts as a strain-bearing interface to suppress structural degradation. This facet-engineering strategy significantly boosts rate performance (91.41 mAh/g at 20 C) and cycling stability (78.78% retention after 1000 cycles), offering a new design paradigm for high-performance polyanionic cathodes.&lt;br&gt;🏷 Na4Fe3(PO4)2P2O7 · Li+ doping · cathode · lattice distortion · (311) facet</description>
-<category>Na4Fe3(PO4)2P2O7</category>
-<category>Li+ doping</category>
-<category>cathode</category>
-<category>lattice distortion</category>
-<category>(311) facet</category>
-</item>
-<item>
-<title>Polymer‐Modified Li 6 PS 5 Cl Solid Electrolyte for Stable High‐Voltage Operation of All‐Solid‐State Batteries</title>
-<link>https://doi.org/10.1002/smll.77103</link>
-<guid isPermaLink="false">10.1002/smll.77103</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:29 GMT</pubDate>
-<description>اصلاح Li6PS5Cl با پلیمر SBS از طریق آسیاب مرطوب، پایداری باتری تمام‌جامد در ولتاژ بالا را بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Novelty: One-pot wet-milling with SBS polymer simultaneously reduces Li6PS5Cl particle size and forms an electronically insulating surface coating. Significance: This coating suppresses oxidative degradation at the cathode–electrolyte interface, enabling stable high-voltage operation—96.1% capacity retention after 100 cycles (162.8 mAh g−1) versus 88.7% for pristine Li6PS5Cl—offering a scalable, cost-effective route to high-energy-density all-solid-state batteries.&lt;br&gt;🏷 Li6PS5Cl · solid electrolyte · polymer coating · all-solid-state battery · high-voltage stability</description>
-<category>Li6PS5Cl</category>
-<category>solid electrolyte</category>
-<category>polymer coating</category>
-<category>all-solid-state battery</category>
-<category>high-voltage stability</category>
-</item>
-<item>
-<title>Synergistic Hydrogen Evolution‐Free Electrolytes Enable Stable Aqueous Zinc Metal Batteries</title>
-<link>https://doi.org/10.1002/smll.77238</link>
-<guid isPermaLink="false">10.1002/smll.77238</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:25 GMT</pubDate>
-<description>الکترولیت‌های هم‌افزای بدون آزادسازی هیدروژن با گلیسرول و سولفات آمونیوم، باتری‌های آبی روی را پایدار می‌کنند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a synergistic dual-additive electrolyte (glycerol and ammonium sulfate) that modulates Zn²⁺ solvation to raise LUMO levels and forms an interfacial water-poor layer via NH₄⁺ adsorption. This enables HER-free, dendrite-suppressed Zn anodes with over 4000 h cycling and 2-month shelf stability, significantly advancing practical aqueous zinc battery viability.&lt;br&gt;🏷 aqueous zinc battery · hydrogen evolution · electrolyte additive · solvation structure · Zn anode</description>
-<category>aqueous zinc battery</category>
-<category>hydrogen evolution</category>
-<category>electrolyte additive</category>
-<category>solvation structure</category>
-<category>Zn anode</category>
-</item>
-<item>
-<title>From Two‐Dimensional Materials in Batteries to Soft‐Gel Electrode Designs for Active Species Stabilization</title>
-<link>https://doi.org/10.1002/smll.77247</link>
-<guid isPermaLink="false">10.1002/smll.77247</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:20 GMT</pubDate>
-<description>این مرور کاربرد مواد دوبعدی در باتری‌ها و طراحی الکترودهای ژل نرم برای تثبیت گونه‌های فعال را بررسی می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 The novelty lies in bridging 2D materials for rechargeable batteries with soft-gel electrode design, extending structure-function principles to stabilize redox-active molecules. Using F127-based anthraquinone soft-gel electrodes as a case, it shows how graphene and 2D materials improve molecular immobilization, charge transport, and matrix stability. This guides design of 2D-enhanced soft electrodes with better active-material utilization and long-term cycling durability.&lt;br&gt;🏷 2D materials · soft-gel electrodes · active species stabilization · rechargeable batteries · Pluronic F127</description>
-<category>2D materials</category>
-<category>soft-gel electrodes</category>
-<category>active species stabilization</category>
-<category>rechargeable batteries</category>
-<category>Pluronic F127</category>
-</item>
-<item>
-<title>PanWSGA: A Web‐Based Platform for Rapid Reference‐Guided Pangenome Contextualization of Bacterial Genomes</title>
-<link>https://doi.org/10.1002/advs.79327</link>
-<guid isPermaLink="false">10.1002/advs.79327</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:15 GMT</pubDate>
-<description>پلتفرم وب PanWSGA برای تحلیل سریع و مرجع‌محور پانژنوم تک‌ژنوم باکتریایی با دسته‌بندی ژن‌ها ارائه شده است.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 pangenome analysis · bacterial genomes · web platform · gene classification · reference-guided</description>
-<category>pangenome analysis</category>
-<category>bacterial genomes</category>
-<category>web platform</category>
-<category>gene classification</category>
-<category>reference-guided</category>
-</item>
-<item>
-<title>Multi-responsive intelligent electronic platforms via interface engineering of MXene: Utilizing structurally robust Korean traditional paper</title>
-<link>https://doi.org/10.1016/j.jmst.2026.11.092</link>
-<guid isPermaLink="false">10.1016/j.jmst.2026.11.092</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:12 GMT</pubDate>
-<description>پلتفرم‌های الکترونیکی هوشمند چندپاسخگو با مهندسی رابط MXene و کاغذ سنتی کره‌ای ساختارمند ساخته شدند.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 MXene · electronic platform · interface engineering · Korean traditional paper · multi-responsive</description>
-<category>MXene</category>
-<category>electronic platform</category>
-<category>interface engineering</category>
-<category>Korean traditional paper</category>
-<category>multi-responsive</category>
-</item>
-<item>
-<title>Constructing In2O3/CdS S‑scheme heterojunctions with In–S-bridged interfaces and modulated O2 adsorption for enhanced photocatalytic H2O2 generation</title>
-<link>https://doi.org/10.1016/j.jmst.2026.12.012</link>
-<guid isPermaLink="false">10.1016/j.jmst.2026.12.012</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:09 GMT</pubDate>
-<description>هم‌ریختی‌های S-scheme In2O3/CdS با رابط پل In-S و جذب O2 تنظیم‌شده برای تولید فوتوکاتالیستی H2O2 ساخته شدند.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 S-scheme heterojunction · In2O3/CdS · photocatalytic H2O2 · O2 adsorption · In-S bridge</description>
-<category>S-scheme heterojunction</category>
-<category>In2O3/CdS</category>
-<category>photocatalytic H2O2</category>
-<category>O2 adsorption</category>
-<category>In-S bridge</category>
-</item>
-<item>
-<title>Nitrogen-induced temperature-dependent strength reversal in a Nb-W-based refractory alloy</title>
-<link>https://doi.org/10.1016/j.jmst.2026.12.014</link>
-<guid isPermaLink="false">10.1016/j.jmst.2026.12.014</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:06 GMT</pubDate>
-<description>نیتروژن باعث معکوس شدن وابستگی دمایی استحکام در آلیاژ دیرگداز پایه Nb-W می‌شود.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 Nb-W alloy · refractory alloy · nitrogen effect · strength reversal · temperature dependence</description>
-<category>Nb-W alloy</category>
-<category>refractory alloy</category>
-<category>nitrogen effect</category>
-<category>strength reversal</category>
-<category>temperature dependence</category>
-</item>
-<item>
-<title>Flow stress prediction of alloy steels by coupling physical descriptors and temporal attention: A deep learning framework with three-level validation</title>
-<link>https://doi.org/10.1016/j.jmst.2026.12.015</link>
-<guid isPermaLink="false">10.1016/j.jmst.2026.12.015</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:03 GMT</pubDate>
-<description>یک چارچوب یادگیری عمیق با توصیفگرهای فیزیکی و توجه زمانی برای پیش‌بینی تنش جریان فولادهای آلیاژی با اعتبارسنجی سه‌سطحی ارائه شده است.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 flow stress prediction · alloy steels · deep learning · temporal attention · physical descriptors</description>
-<category>flow stress prediction</category>
-<category>alloy steels</category>
-<category>deep learning</category>
-<category>temporal attention</category>
-<category>physical descriptors</category>
-</item>
-<item>
-<title>Nitridation-driven dynamic phase evolution in Finemet microflakes for low-frequency electromagnetic wave attenuation and corrosion resistance</title>
-<link>https://doi.org/10.1016/j.jmst.2026.11.091</link>
-<guid isPermaLink="false">10.1016/j.jmst.2026.11.091</guid>
-<pubDate>Thu, 17 Dec 2026 10:02:00 GMT</pubDate>
-<description>نیتریداسیون ریزورقه‌های Finemet تکامل فاز دینامیکی را برای تضعیف امواج الکترومغناطیسی کم‌فرکانس و مقاومت خوردگی بهبود می‌دهد.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 Finemet microflakes · nitridation · electromagnetic wave attenuation · corrosion resistance · phase evolution</description>
-<category>Finemet microflakes</category>
-<category>nitridation</category>
-<category>electromagnetic wave attenuation</category>
-<category>corrosion resistance</category>
-<category>phase evolution</category>
-</item>
-<item>
-<title>Liquid phosphorus compounds toward transparent and flame-retardant glass fiber/epoxy composites via refractive-index matching</title>
-<link>https://doi.org/10.1016/j.jmst.2026.12.013</link>
-<guid isPermaLink="false">10.1016/j.jmst.2026.12.013</guid>
-<pubDate>Thu, 17 Dec 2026 10:01:57 GMT</pubDate>
-<description>ترکیبات فسفری مایع با تطبیق ضریب شکست برای ساخت کامپوزیت‌های شیشه-اپوکسی شفاف و ضدشعله طراحی شدند.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 flame-retardant epoxy · glass fiber composite · refractive-index matching · liquid phosphorus · transparent composite</description>
-<category>flame-retardant epoxy</category>
-<category>glass fiber composite</category>
-<category>refractive-index matching</category>
-<category>liquid phosphorus</category>
-<category>transparent composite</category>
-</item>
-<item>
-<title>Taming the inactive: Performance modulation strategies of TiO2-based catalysts for energy conversion</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.089</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.089</guid>
-<pubDate>Thu, 17 Dec 2026 09:04:27 GMT</pubDate>
-<description>این مقاله مروری راهبردهای تعدیل عملکرد کاتالیزورهای TiO2 برای فعال‌سازی سایت‌های غیرفعال و بهبود تبدیل انرژی را بررسی می‌کند.&lt;br&gt;Journal of Energy Chemistry | ⭐ Review&lt;br&gt;🏷 TiO2 catalysts · energy conversion · performance modulation · inactive sites · catalyst activation</description>
-<category>TiO2 catalysts</category>
-<category>energy conversion</category>
-<category>performance modulation</category>
-<category>inactive sites</category>
-<category>catalyst activation</category>
-</item>
-<item>
-<title>Exceeding 4500 h ultra-stable quasi-solid-state sodium metal batteries via fluoride-induced in situ interfacial and phase engineering</title>
-<link>https://doi.org/10.1016/j.jechem.2026.12.007</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.12.007</guid>
-<pubDate>Thu, 17 Dec 2026 09:04:24 GMT</pubDate>
-<description>مهندسی درجای فصل مشترک و فاز با القای فلوراید، باتری‌های سدیم فلزی شبه‌جامد را با پایداری فوق‌العاده بیش از 4500 ساعت ممکن می‌سازد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 sodium metal battery · quasi-solid-state electrolyte · fluoride-induced interface · phase engineering · ultra-stable cycling</description>
-<category>sodium metal battery</category>
-<category>quasi-solid-state electrolyte</category>
-<category>fluoride-induced interface</category>
-<category>phase engineering</category>
-<category>ultra-stable cycling</category>
-</item>
-<item>
-<title>Accelerated oxygen reduction kinetics of cerium synergy sites via optimizing electron delocalization from atomic-scale phase evolution</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.090</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.090</guid>
-<pubDate>Thu, 17 Dec 2026 09:04:21 GMT</pubDate>
-<description>سایت‌های هم‌افزای سریم از طریق بهینه‌سازی جابه‌جایی الکترون ناشی از تحول فاز در مقیاس اتمی، سینتیک واکنش کاهش اکسیژن را تسریع می‌کنند.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 oxygen reduction reaction · cerium synergy sites · electron delocalization · atomic-scale phase evolution · electrocatalysis</description>
-<category>oxygen reduction reaction</category>
-<category>cerium synergy sites</category>
-<category>electron delocalization</category>
-<category>atomic-scale phase evolution</category>
-<category>electrocatalysis</category>
-</item>
-<item>
-<title>Multiscale bridged architectures enabling synergistic high thermal storage and rapid heat transport for efficient solid-state battery thermal management</title>
-<link>https://doi.org/10.1016/j.jechem.2026.12.008</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.12.008</guid>
-<pubDate>Thu, 17 Dec 2026 09:04:18 GMT</pubDate>
-<description>معماری‌های چندمقیاسی پل‌دار برای ذخیره‌سازی حرارتی هم‌افزا و انتقال سریع گرما در مدیریت حرارتی باتری‌های حالت جامد ارائه می‌شود.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 solid-state battery · thermal management · multiscale architecture · heat transport · thermal storage</description>
-<category>solid-state battery</category>
-<category>thermal management</category>
-<category>multiscale architecture</category>
-<category>heat transport</category>
-<category>thermal storage</category>
-</item>
-<item>
-<title>A Transcriptional Reporting System for Sensing Interactions of Small Molecules with Proteins</title>
-<link>https://doi.org/10.1021/jacs.6c22319</link>
-<guid isPermaLink="false">10.1021/jacs.6c22319</guid>
-<pubDate>Thu, 17 Dec 2026 09:04:13 GMT</pubDate>
-<description>سیستم TranSPIR با اتصال مولکول کوچک متصل به DNA به پروتئین هدف، رونویسی را فعال کرده و برهم‌کنش‌های مولکول کوچک-پروتئین را با سیگنال قابل تکثیر گزارش می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 transcriptional reporter · small molecule-protein interaction · TranSPIR · DNA-encoded library · molecular glues</description>
-<category>transcriptional reporter</category>
-<category>small molecule-protein interaction</category>
-<category>TranSPIR</category>
-<category>DNA-encoded library</category>
-<category>molecular glues</category>
-</item>
-<item>
-<title>Reaction-Coupled Self-Assembly Drives Polygonal Pattern Formation in Peptide Hydrogels</title>
-<link>https://doi.org/10.1021/jacs.6c20922</link>
-<guid isPermaLink="false">10.1021/jacs.6c20922</guid>
-<pubDate>Thu, 17 Dec 2026 09:04:11 GMT</pubDate>
-<description>سیستم خودآرایی پپتیدی متصل به واکنش غیرآنزیمی نشان می‌دهد که سیگنال pH ناشی از دکربوکسیلاسیون پیروات، الگوهای چندضلعی و جبهه‌های متحرک در هیدروژل ایجاد می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 peptide hydrogels · reaction-coupled self-assembly · polygonal patterns · pH signal · interfacial instability</description>
-<category>peptide hydrogels</category>
-<category>reaction-coupled self-assembly</category>
-<category>polygonal patterns</category>
-<category>pH signal</category>
-<category>interfacial instability</category>
-</item>
-<item>
-<title>Yellow/Near-Red Dual-Color Fluorescence Switching of Visible-Light-Responsive Pyrrole-Modified Aurone Flavonoids</title>
-<link>https://doi.org/10.1021/jacs.6c18134</link>
-<guid isPermaLink="false">10.1021/jacs.6c18134</guid>
-<pubDate>Thu, 17 Dec 2026 09:04:06 GMT</pubDate>
-<description>مشتقات اورون اصلاح‌شده با پیرول، سوئیچینگ فلورسانس دو‌رنگ زرد/نزدیک‌قرمز را با نور مرئی و عملکرد فوتوسوئیچینگ برجسته نشان می‌دهند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 aurone flavonoids · photoswitch · dual-color fluorescence · visible light · pyrrole modification</description>
-<category>aurone flavonoids</category>
-<category>photoswitch</category>
-<category>dual-color fluorescence</category>
-<category>visible light</category>
-<category>pyrrole modification</category>
-</item>
-<item>
-<title>Organocatalytic Enantioselective Convergent Synthesis of Dihydrophenalenes via Cycloaddition of Naphthoquinone Methides</title>
-<link>https://doi.org/10.1021/jacs.6c23593</link>
-<guid isPermaLink="false">10.1021/jacs.6c23593</guid>
-<pubDate>Thu, 17 Dec 2026 09:04:03 GMT</pubDate>
-<description>پروتکل آلی‌کاتالیستی انانتیوگزین برای ساخت دی‌هیدروفنالن‌های کایرال از طریق واکنش [4+2] نفتوکینون متیدها با الفین‌های غنی از الکترون ارائه می‌شود.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 naphthoquinone methides · organocatalysis · cycloaddition · dihydrophenalenes · enantioselective synthesis</description>
-<category>naphthoquinone methides</category>
-<category>organocatalysis</category>
-<category>cycloaddition</category>
-<category>dihydrophenalenes</category>
-<category>enantioselective synthesis</category>
-</item>
-<item>
-<title>Intramolecular-Synergy-Enabled Surface Coordination and Anion Recruitment Stabilize High-Voltage LiCoO2 Lithium-Ion Batteries</title>
-<link>https://doi.org/10.1021/jacs.6c17236</link>
-<guid isPermaLink="false">10.1021/jacs.6c17236</guid>
-<pubDate>Thu, 17 Dec 2026 09:04:00 GMT</pubDate>
-<description>افزودنی BATCE با هم‌افزایی درون‌مولکولی بور–سیانو، انحلال Co و از دست رفتن اکسیژن را مهار و پایداری LiCoO2 در ولتاژ بالا را در باتری‌های لیتیوم-یونی بهبود می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a single-molecule additive (BATCE) combining boron and cyano groups for intramolecular synergy: cyano groups coordinate to Co to suppress dissolution and oxygen loss, while boron moieties align uniformly and bind PF6–, forming a homogeneous anion-derived CEI. This dual function stabilizes high-voltage LCO, enabling Ah-level 4.5 V pouch cells to cycle over 2000 times at 25 °C and 500 times at 45 °C.&lt;br&gt;🏷 LiCoO2 · electrolyte additive · high-voltage cathode · CEI · lithium-ion battery</description>
-<category>LiCoO2</category>
-<category>electrolyte additive</category>
-<category>high-voltage cathode</category>
-<category>CEI</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>Beyond Debye–Hückel: Quantifying Electrolyte Energetics in Concentrated Regimes</title>
-<link>https://doi.org/10.1021/jacs.6c22765</link>
-<guid isPermaLink="false">10.1021/jacs.6c22765</guid>
-<pubDate>Thu, 17 Dec 2026 09:03:56 GMT</pubDate>
-<description>پروتکل محاسباتی مبتنی بر دینامیک مولکولی، انرژی‌های آزاد یون‌ها در الکترولیت‌های غلیظ را فراتر از نظریه Debye–Hückel و با تطابق با جابه‌جایی‌های پتانسیل تجربی تعیین می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is an explicit MD-based protocol calculating total ion free energies across all concentration regimes, combining Coulombic, van der Waals, and entropic terms. Its significance is accurately reproducing experimental electrode potential shifts where Debye–Hückel theory fails, establishing a rigorous in-silico physicochemical framework alternative to the century-old continuum mean-field approach for concentrated electrolytes.&lt;br&gt;🏷 electrolyte energetics · molecular dynamics · ion correlations · concentrated electrolytes · free energy</description>
-<category>electrolyte energetics</category>
-<category>molecular dynamics</category>
-<category>ion correlations</category>
-<category>concentrated electrolytes</category>
-<category>free energy</category>
-</item>
-<item>
-<title>Killing Two Birds with One Stone: Supramolecular Assembly Synergistically Enhances 1O2 Generation and NIR-II Luminescence in Yb3+ Complexes</title>
-<link>https://doi.org/10.1021/jacs.6c11797</link>
-<guid isPermaLink="false">10.1021/jacs.6c11797</guid>
-<pubDate>Thu, 17 Dec 2026 09:03:51 GMT</pubDate>
-<description>کمپلکس سه‌تایی Yb3+ با خودآرایی سوپرمولکولی، تولید 1O2 و تابش NIR-II را به‌طور هم‌افزا تقویت می‌کند و مبادله حالت برانگیخته را حل می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Yb3+ complex · singlet oxygen · NIR-II luminescence · supramolecular assembly · phototheranostics</description>
-<category>Yb3+ complex</category>
-<category>singlet oxygen</category>
-<category>NIR-II luminescence</category>
-<category>supramolecular assembly</category>
-<category>phototheranostics</category>
 </item>
 </channel>
 </rss>
