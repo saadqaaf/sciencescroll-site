@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 20:02:39 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:02:38 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Coupled electro-thermal battery emulator for power systems testing</title>
+<link>https://doi.org/10.1016/j.est.2026.126315</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126315</guid>
+<pubDate>Thu, 17 Dec 2026 21:02:36 GMT</pubDate>
+<description>این مقاله یک شبیه‌ساز باتری الکترو-حرارتی جفت‌شده را برای آزمون سیستم‌های قدرت ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 battery emulator · electro-thermal coupling · power systems testing · battery energy storage · emulation</description>
+<category>battery emulator</category>
+<category>electro-thermal coupling</category>
+<category>power systems testing</category>
+<category>battery energy storage</category>
+<category>emulation</category>
+</item>
+<item>
+<title>A bilevel optimization framework for optimal investment timing and operation of battery energy storage systems in distribution networks</title>
+<link>https://doi.org/10.1016/j.est.2026.126132</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126132</guid>
+<pubDate>Thu, 17 Dec 2026 21:02:32 GMT</pubDate>
+<description>این مقاله یک چارچوب بهینه‌سازی دوسطحی برای زمان‌بندی بهینه سرمایه‌گذاری و بهره‌برداری از سیستم‌های ذخیره‌سازی انرژی باتری در شبکه‌های توزیع ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 battery energy storage · bilevel optimization · investment timing · distribution networks · operation optimization</description>
+<category>battery energy storage</category>
+<category>bilevel optimization</category>
+<category>investment timing</category>
+<category>distribution networks</category>
+<category>operation optimization</category>
+</item>
+<item>
+<title>Biomass-derived carbon microspheres for high-performance symmetric supercapacitors</title>
+<link>https://doi.org/10.1016/j.est.2026.126439</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126439</guid>
+<pubDate>Thu, 17 Dec 2026 21:02:28 GMT</pubDate>
+<description>این مقاله میکروسفرهای کربنی مشتق از زیست‌توده را برای ابرخازن‌های متقارن با عملکرد بالا بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 biomass-derived carbon · carbon microspheres · symmetric supercapacitors · supercapacitor · energy storage</description>
+<category>biomass-derived carbon</category>
+<category>carbon microspheres</category>
+<category>symmetric supercapacitors</category>
+<category>supercapacitor</category>
+<category>energy storage</category>
+</item>
+<item>
+<title>Capacity estimation of retired Lithium-ion batteries from partial discharge segments via multi-view generative representation learning</title>
+<link>https://doi.org/10.1016/j.est.2026.126328</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126328</guid>
+<pubDate>Thu, 17 Dec 2026 21:02:24 GMT</pubDate>
+<description>این مقاله ظرفیت باتری‌های لیتیوم-یون بازنشسته را از بخش‌های تخلیه جزئی با یادگیری بازنمایی مولد چندنمایی تخمین می‌زند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 retired lithium-ion batteries · capacity estimation · partial discharge segments · generative representation learning · multi-view learning</description>
+<category>retired lithium-ion batteries</category>
+<category>capacity estimation</category>
+<category>partial discharge segments</category>
+<category>generative representation learning</category>
+<category>multi-view learning</category>
+</item>
+<item>
+<title>P-doped NiSe2/CoSe2 arrays enable adsorption–catalysis for high-loading lithium–sulfur batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.126368</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126368</guid>
+<pubDate>Thu, 17 Dec 2026 21:02:19 GMT</pubDate>
+<description>آرایه‌های P-doped NiSe2/CoSe2 با جذب-کاتالیز برای باتری‌های لیتیوم-سولفور با بارگذاری بالا امکان‌پذیر می‌شوند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-sulfur battery · P-doped NiSe2/CoSe2 · adsorption-catalysis · high-loading cathode · polysulfide conversion</description>
+<category>lithium-sulfur battery</category>
+<category>P-doped NiSe2/CoSe2</category>
+<category>adsorption-catalysis</category>
+<category>high-loading cathode</category>
+<category>polysulfide conversion</category>
+</item>
 <item>
 <title>Gel Polymer Electrolytes for Wide‐Temperature Lithium Batteries: Mechanisms, Challenges, and Breakthroughs</title>
 <link>https://doi.org/10.1002/smll.77240</link>
@@ -1149,66 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis 
 <category>NH2-MIL-125(Ti)</category>
 <category>MOF adsorbent</category>
 <category>energy storage</category>
-</item>
-<item>
-<title>Machine learning-enhanced mechanistic understanding of dual transition metal MXenes for high-performance battery energy storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126354</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126354</guid>
-<pubDate>Wed, 16 Dec 2026 05:02:13 GMT</pubDate>
-<description>این پژوهش با یادگیری ماشین، درک مکانیستی MXeneهای دو فلز واسطه را برای ذخیره‌سازی انرژی باتری با عملکرد بالا تقویت می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MXene · machine learning · transition metal · battery energy storage · mechanistic understanding</description>
-<category>MXene</category>
-<category>machine learning</category>
-<category>transition metal</category>
-<category>battery energy storage</category>
-<category>mechanistic understanding</category>
-</item>
-<item>
-<title>From brittleness to manufacturability: Overcoming mechanical and processing challenges in sulfide solid-electrolyte membranes</title>
-<link>https://doi.org/10.1016/j.est.2026.126236</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126236</guid>
-<pubDate>Wed, 16 Dec 2026 05:02:09 GMT</pubDate>
-<description>این مقاله مروری چالش‌های مکانیکی و فرآوری غشاهای الکترولیت جامد سولفیدی را برای گذار از شکنندگی به قابلیت ساخت بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 sulfide solid electrolyte · solid-electrolyte membrane · mechanical brittleness · manufacturability · processing challenges</description>
-<category>sulfide solid electrolyte</category>
-<category>solid-electrolyte membrane</category>
-<category>mechanical brittleness</category>
-<category>manufacturability</category>
-<category>processing challenges</category>
-</item>
-<item>
-<title>Optimizing thermal transport in aggregated ethylene glycol-based nanofluid flow over an infinite vertical plate: A Laplace transform and statistical approach for battery thermal management</title>
-<link>https://doi.org/10.1016/j.est.2026.126096</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126096</guid>
-<pubDate>Wed, 16 Dec 2026 05:01:58 GMT</pubDate>
-<description>این پژوهش انتقال حرارت جریان نانوسیال اتیلن گلیکول تجمعی روی صفحه عمودی را با تبدیل لاپلاس و تحلیل آماری برای مدیریت حرارتی باتری بهینه می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 nanofluid · ethylene glycol · Laplace transform · battery thermal management · statistical analysis</description>
-<category>nanofluid</category>
-<category>ethylene glycol</category>
-<category>Laplace transform</category>
-<category>battery thermal management</category>
-<category>statistical analysis</category>
-</item>
-<item>
-<title>Coordination-regulated 5p states of indium single-atom catalysts for bifunctional oxygen electrocatalysis in lithium–oxygen batteries: A first-principles study</title>
-<link>https://doi.org/10.1016/j.est.2026.126241</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126241</guid>
-<pubDate>Wed, 16 Dec 2026 05:01:50 GMT</pubDate>
-<description>این مطالعه با محاسبات اصول اولیه، تنظیم هماهنگی حالت‌های 5p کاتالیزورهای تک‌اتمی ایندیم را برای الکتروکاتالیز دوکاره اکسیژن در باتری‌های لیتیوم-اکسیژن بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 indium single-atom · oxygen electrocatalysis · lithium-oxygen battery · first-principles · 5p states</description>
-<category>indium single-atom</category>
-<category>oxygen electrocatalysis</category>
-<category>lithium-oxygen battery</category>
-<category>first-principles</category>
-<category>5p states</category>
-</item>
-<item>
-<title>Protonation-regulated assembly of cellulose nanofibers directs hierarchical carbon aerogels for durable Li-CO2 batteries</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122430</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122430</guid>
-<pubDate>Wed, 16 Dec 2026 04:03:17 GMT</pubDate>
-<description>این پژوهش با تنظیم پروتونه‌شدن نانوالیاف سلولز، ایروژل‌های کربنی سلسله‌مراتبی می‌سازد که باتری‌های Li-CO2 با دوام بالا را ممکن می‌کند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 Li-CO2 battery · carbon aerogel · cellulose nanofibers · protonation assembly · hierarchical porosity</description>
-<category>Li-CO2 battery</category>
-<category>carbon aerogel</category>
-<category>cellulose nanofibers</category>
-<category>protonation assembly</category>
-<category>hierarchical porosity</category>
 </item>
 </channel>
 </rss>
