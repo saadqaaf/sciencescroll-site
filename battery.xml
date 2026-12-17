@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 23:06:08 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:05:27 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Scalable Production of Coal-Derived Hard Carbon Enabled by Semi-Coke Pore Architecture Engineering via CO2 Activation</title>
+<link>https://doi.org/10.1016/j.carbon.2026.122433</link>
+<guid isPermaLink="false">10.1016/j.carbon.2026.122433</guid>
+<pubDate>Thu, 17 Dec 2026 00:05:25 GMT</pubDate>
+<description>این مقاله تولید مقیاس‌پذیر کربن سخت مشتق از زغال را با مهندسی ساختار حفره نیم‌کک از طریق فعال‌سازی CO2 برای کاربرد ذخیره‌سازی انرژی ارائه می‌کند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 coal-derived hard carbon · CO2 activation · semi-coke · pore architecture · sodium-ion battery</description>
+<category>coal-derived hard carbon</category>
+<category>CO2 activation</category>
+<category>semi-coke</category>
+<category>pore architecture</category>
+<category>sodium-ion battery</category>
+</item>
+<item>
+<title>Pore-exchange kinetics as a missing descriptor of ion transport in hierarchical supercapacitor electrodes</title>
+<link>https://doi.org/10.1016/j.carbon.2026.122434</link>
+<guid isPermaLink="false">10.1016/j.carbon.2026.122434</guid>
+<pubDate>Thu, 17 Dec 2026 00:05:15 GMT</pubDate>
+<description>این پژوهش سینتیک تبادل منفذی را به‌عنوان توصیفگر مفقود انتقال یون در الکترودهای سلسله‌مراتبی ابرخازن بررسی می‌کند.&lt;br&gt;Carbon | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 supercapacitor electrode · ion transport · pore-exchange kinetics · hierarchical porosity · descriptor</description>
+<category>supercapacitor electrode</category>
+<category>ion transport</category>
+<category>pore-exchange kinetics</category>
+<category>hierarchical porosity</category>
+<category>descriptor</category>
+</item>
 <item>
 <title>Microwave-Assisted Vacancy Synthesis Enhancing the Anionic Redox Activity in Li-Rich Cathodes</title>
 <link>https://doi.org/10.1021/jacs.6c13354</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a che
 <category>solvation kinetics</category>
 <category>interphase engineering</category>
 <category>pouch cell</category>
-</item>
-<item>
-<title>A-site multi-component perovskite electrodes enabling reversible energy conversion and selective CO2 electrocatalytic hydrogenation to methane</title>
-<link>https://doi.org/10.1039/d6ee06971a</link>
-<guid isPermaLink="false">10.1039/d6ee06971a</guid>
-<pubDate>Tue, 15 Dec 2026 13:02:43 GMT</pubDate>
-<description>این مقاله الکترودهای پروسکایتی چندجزئی A-site را برای سلول‌های سرامیکی پروتونی برگشت‌پذیر توسعه می‌دهد که تبدیل انرژی و هیدروژناسیون انتخابی CO2 به متان را ممکن می‌سازد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engineering A-site multi-component perovskite electrodes for reversible protonic ceramic electrochemical cells, enabling both energy storage and selective CO2 electroreduction to methane. Significance: this dual-function platform couples intermittent renewable power storage with high-value carbon-neutral fuel synthesis, advancing grid-scale energy management and sustainable CO2 utilization through tunable electrocatalysis.&lt;br&gt;🏷 protonic ceramic cell · perovskite electrode · CO2 hydrogenation · methane · reversible energy conversion</description>
-<category>protonic ceramic cell</category>
-<category>perovskite electrode</category>
-<category>CO2 hydrogenation</category>
-<category>methane</category>
-<category>reversible energy conversion</category>
-</item>
-<item>
-<title>Solvation-to-Interface Observables for Sodium Metal Reversibility</title>
-<link>https://doi.org/10.1039/d6ee08371d</link>
-<guid isPermaLink="false">10.1039/d6ee08371d</guid>
-<pubDate>Tue, 15 Dec 2026 13:02:33 GMT</pubDate>
-<description>این مقاله با بررسی ارتباط ساختار حلال‌پوشی و پدیده‌های سطح مشترک، عوامل مؤثر بر برگشت‌پذیری آند فلز سدیم در باتری‌های بدون آند را تحلیل می‌کند.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in linking solvation structure to interface observables as mechanistic descriptors of Na metal reversibility, rather than relying on bulk electrolyte class alone. Its significance is providing a transferable framework to explain why ether electrolytes outperform carbonates and to guide electrolyte design for anode-free Na metal batteries, where eliminating excess Na makes interfacial stability and Coulombic efficiency decisive for cycle life.&lt;br&gt;🏷 sodium metal battery · anode-free · ether electrolyte · solvation structure · interface reversibility</description>
-<category>sodium metal battery</category>
-<category>anode-free</category>
-<category>ether electrolyte</category>
-<category>solvation structure</category>
-<category>interface reversibility</category>
 </item>
 </channel>
 </rss>
