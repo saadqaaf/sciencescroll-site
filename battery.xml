@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 02:01:40 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:04:51 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Origins of Micro-Short Circuits and Capacity Decay in Ag/C-Based Anode-Free All-Solid-State Batteries</title>
+<link>https://doi.org/10.1039/d6ta07876a</link>
+<guid isPermaLink="false">10.1039/d6ta07876a</guid>
+<pubDate>Thu, 17 Dec 2026 03:02:31 GMT</pubDate>
+<description>این مطالعه منشأ اتصال‌کوتاه‌های میکرو و افت ظرفیت را در باتری‌های تمام‌جامد بدون آند با لایه میانی Ag/C بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in elucidating how micro-short circuits and capacity decay originate in anode-free ASSBs using nanosized Ag/C interlayers, where limited cyclable Li inventory heightens sensitivity. Significance: revealing these degradation mechanisms guides interlayer design and operating protocols, enabling higher cell-level energy density while improving cycle life and safety in practical anode-free solid-state batteries.&lt;br&gt;🏷 anode-free ASSB · Ag/C interlayer · micro-short circuits · capacity decay · solid-state battery</description>
+<category>anode-free ASSB</category>
+<category>Ag/C interlayer</category>
+<category>micro-short circuits</category>
+<category>capacity decay</category>
+<category>solid-state battery</category>
+</item>
 <item>
 <title>Redox active materials across battery operation and recycling: From electrolyte shuttles to energy storage and resource recovery</title>
 <link>https://doi.org/10.1016/j.est.2026.126291</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a che
 <category>anion regulation</category>
 <category>molecular polarity</category>
 <category>aqueous zinc battery</category>
-</item>
-<item>
-<title>Unifying Iodine and Zn 2+ ‐Coupled Redox via Redox‐Active Molecular Co‐Host Strategy for High‐Loading Aqueous Zinc–Iodine Batteries</title>
-<link>https://doi.org/10.1002/adfm.80302</link>
-<guid isPermaLink="false">10.1002/adfm.80302</guid>
-<pubDate>Tue, 15 Dec 2026 16:02:23 GMT</pubDate>
-<description>این پژوهش با استفاده از 1,5-naphthalenediamine و کربن فعال به عنوان میزبان مشترک، تبدیل ید و ذخیره‌سازی هم‌زمان Zn2+ را در باتری‌های آبی روی-ید تقویت کرده و ظرفیت و پایداری چرخه‌ای بالا حاصل می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using redox-active 1,5-naphthalenediamine with activated carbon as a co-host for iodine, enabling Zn2+-coupled dual-effect redox beyond iodine conversion while suppressing polyiodide shuttling via σ-π and σ-n interactions. Significance: high specific capacity (347.9 mAh/g), energy density (296.78 Wh/kg), and 99.24% capacity retention over 3000 cycles at high iodine loading, advancing practical AZIBs.&lt;br&gt;🏷 zinc-iodine battery · redox-active co-host · 1,5-naphthalenediamine · polyiodide shuttling · Zn2+ storage</description>
-<category>zinc-iodine battery</category>
-<category>redox-active co-host</category>
-<category>1,5-naphthalenediamine</category>
-<category>polyiodide shuttling</category>
-<category>Zn2+ storage</category>
 </item>
 </channel>
 </rss>
