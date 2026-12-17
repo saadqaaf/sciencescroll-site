@@ -5,8 +5,140 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:02:59 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 14:02:25 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>muSim: a goal-driven framework for elucidating the neural control of movement through musculoskeletal modeling</title>
+<link>https://doi.org/10.1038/s41592-026-03395-1</link>
+<guid isPermaLink="false">10.1038/s41592-026-03395-1</guid>
+<pubDate>Thu, 17 Dec 2026 14:02:23 GMT</pubDate>
+<description>این مقاله چارچوب muSim را برای روشن‌سازی کنترل عصبی حرکت از طریق مدل‌سازی اسکلتی-عضلانی معرفی می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 musculoskeletal modeling · motor control · neural control · movement simulation · goal-driven framework</description>
+<category>musculoskeletal modeling</category>
+<category>motor control</category>
+<category>neural control</category>
+<category>movement simulation</category>
+<category>goal-driven framework</category>
+</item>
+<item>
+<title>Long-read RNA sequencing comes of age</title>
+<link>https://doi.org/10.1038/s41592-026-03352-y</link>
+<guid isPermaLink="false">10.1038/s41592-026-03352-y</guid>
+<pubDate>Thu, 17 Dec 2026 14:02:19 GMT</pubDate>
+<description>این مقاله چشم‌اندازی درباره بلوغ و کاربردهای توالی‌یابی RNA با خوانش بلند ارائه می‌دهد.&lt;br&gt;Nature Methods | 💭 Perspective&lt;br&gt;🏷 long-read RNA sequencing · transcriptomics · RNA isoforms · sequencing technology · genomics</description>
+<category>long-read RNA sequencing</category>
+<category>transcriptomics</category>
+<category>RNA isoforms</category>
+<category>sequencing technology</category>
+<category>genomics</category>
+</item>
+<item>
+<title>TomoSegNet: augmented membrane segmentation for cryo-electron tomography by simulating the cellular context</title>
+<link>https://doi.org/10.1038/s41592-026-03409-y</link>
+<guid isPermaLink="false">10.1038/s41592-026-03409-y</guid>
+<pubDate>Thu, 17 Dec 2026 14:02:16 GMT</pubDate>
+<description>این مقاله TomoSegNet را برای بخش‌بندی غشا در توموگرافی الکترون کرایو با شبیه‌سازی زمینه سلولی معرفی می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 cryo-electron tomography · membrane segmentation · TomoSegNet · cellular context simulation · deep learning</description>
+<category>cryo-electron tomography</category>
+<category>membrane segmentation</category>
+<category>TomoSegNet</category>
+<category>cellular context simulation</category>
+<category>deep learning</category>
+</item>
+<item>
+<title>Diploid donor-specific assembly enhances somatic structural variant detection in cancer genomes</title>
+<link>https://doi.org/10.1038/s41592-026-03373-7</link>
+<guid isPermaLink="false">10.1038/s41592-026-03373-7</guid>
+<pubDate>Thu, 17 Dec 2026 14:02:13 GMT</pubDate>
+<description>این مقاله نشان می‌دهد اسمبلی دیپلوئید اختصاصی اهداکننده تشخیص واریانت‌های ساختاری سوماتیک در ژنوم‌های سرطان را بهبود می‌بخشد.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 diploid donor-specific assembly · structural variants · cancer genomes · somatic variants · genome assembly</description>
+<category>diploid donor-specific assembly</category>
+<category>structural variants</category>
+<category>cancer genomes</category>
+<category>somatic variants</category>
+<category>genome assembly</category>
+</item>
+<item>
+<title>LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing</title>
+<link>https://doi.org/10.1038/s41592-026-03353-x</link>
+<guid isPermaLink="false">10.1038/s41592-026-03353-x</guid>
+<pubDate>Thu, 17 Dec 2026 14:02:10 GMT</pubDate>
+<description>این مقاله مجموعه داده مرجع LongBench را برای ارزیابی توالی‌یابی RNA با خوانش بلند در سطح توده و تک‌سلول معرفی می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 long-read RNA sequencing · benchmarking dataset · single-cell RNA-seq · bulk RNA-seq · transcriptomics</description>
+<category>long-read RNA sequencing</category>
+<category>benchmarking dataset</category>
+<category>single-cell RNA-seq</category>
+<category>bulk RNA-seq</category>
+<category>transcriptomics</category>
+</item>
+<item>
+<title>Construction of an efficient electrode with ionomer binding sites for stable water electrolysis</title>
+<link>https://doi.org/10.1038/s41565-026-02343-6</link>
+<guid isPermaLink="false">10.1038/s41565-026-02343-6</guid>
+<pubDate>Thu, 17 Dec 2026 14:02:07 GMT</pubDate>
+<description>این مقاله الکترودی کارآمد با جایگاه‌های اتصال یونومر برای الکترولیز پایدار آب می‌سازد.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article&lt;br&gt;🏷 water electrolysis · ionomer binding sites · electrode · electrocatalysis · stability</description>
+<category>water electrolysis</category>
+<category>ionomer binding sites</category>
+<category>electrode</category>
+<category>electrocatalysis</category>
+<category>stability</category>
+</item>
+<item>
+<title>Molecularly imprinted nanopores for multiplexed sensing, controlled release and in-edge computing</title>
+<link>https://doi.org/10.1038/s41565-026-02363-2</link>
+<guid isPermaLink="false">10.1038/s41565-026-02363-2</guid>
+<pubDate>Thu, 17 Dec 2026 14:02:04 GMT</pubDate>
+<description>این مقاله نانوحفره‌های جامد اصلاح‌شده با پلیمرهای مولکولی چاپی را برای حسگری چندگانه، رهایش کنترل‌شده و محاسبات لبه‌ای معرفی می‌کند.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 molecularly imprinted polymers · solid-state nanopores · multiplexed sensing · controlled release · in-edge computing</description>
+<category>molecularly imprinted polymers</category>
+<category>solid-state nanopores</category>
+<category>multiplexed sensing</category>
+<category>controlled release</category>
+<category>in-edge computing</category>
+</item>
+<item>
+<title>Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors</title>
+<link>https://doi.org/10.1038/s41563-026-02828-8</link>
+<guid isPermaLink="false">10.1038/s41563-026-02828-8</guid>
+<pubDate>Thu, 17 Dec 2026 14:02:00 GMT</pubDate>
+<description>این مقاله یک ارگانوهیدروژل قابل پردازش در خلأ برای الکترونیک طلای کشسان با ضریب گیج نزدیک به صفر معرفی می‌کند.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;🏷 organohydrogel · vacuum processing · stretchable gold electronics · near-zero gauge factor · strain-insensitive conductors</description>
+<category>organohydrogel</category>
+<category>vacuum processing</category>
+<category>stretchable gold electronics</category>
+<category>near-zero gauge factor</category>
+<category>strain-insensitive conductors</category>
+</item>
+<item>
+<title>Scaling polymer photocatalysts</title>
+<link>https://doi.org/10.1038/s41563-026-02844-8</link>
+<guid isPermaLink="false">10.1038/s41563-026-02844-8</guid>
+<pubDate>Thu, 17 Dec 2026 14:01:57 GMT</pubDate>
+<description>این مقاله به مقیاس‌پذیری فتوکاتالیست‌های پلیمری و چالش‌های توسعه آن‌ها برای کاربردهای فتوکاتالیستی می‌پردازد.&lt;br&gt;Nature Materials | 💭 Perspective&lt;br&gt;🏷 polymer photocatalysts · scaling · photocatalysis · polymer semiconductors · solar fuels</description>
+<category>polymer photocatalysts</category>
+<category>scaling</category>
+<category>photocatalysis</category>
+<category>polymer semiconductors</category>
+<category>solar fuels</category>
+</item>
+<item>
+<title>Towards greener and more sustainable toys: perspectives on product design, material circularity, chemical exposure and safety</title>
+<link>https://doi.org/10.1039/d6cs00952b</link>
+<guid isPermaLink="false">10.1039/d6cs00952b</guid>
+<pubDate>Thu, 17 Dec 2026 14:01:54 GMT</pubDate>
+<description>این مقاله دیدگاه‌هایی درباره طراحی محصول، چرخش مواد، مواجهه شیمیایی و ایمنی برای ساخت اسباب‌بازی‌های سبزتر و پایدارتر ارائه می‌دهد.&lt;br&gt;Chemical Society Reviews | 💭 Perspective | 🔓 Open Access&lt;br&gt;🏷 sustainable toys · circular design · chemical safety · child protection · material circularity</description>
+<category>sustainable toys</category>
+<category>circular design</category>
+<category>chemical safety</category>
+<category>child protection</category>
+<category>material circularity</category>
+</item>
+<item>
+<title>Magnetism and superconductivity in 3D nanostructures grown by focused electron and ion beams</title>
+<link>https://doi.org/10.1038/s42254-026-01014-8</link>
+<guid isPermaLink="false">10.1038/s42254-026-01014-8</guid>
+<pubDate>Thu, 17 Dec 2026 14:01:51 GMT</pubDate>
+<description>این مقاله به بررسی مغناطیس و ابررسانایی در نانوساختارهای سه‌بعدی رشد یافته با پرتوهای الکترون و یون متمرکز می‌پردازد.&lt;br&gt;Nature Reviews Physics | ⭐ Review&lt;br&gt;🏷 focused electron beam · focused ion beam · 3D nanostructures · superconductivity · magnetism</description>
+<category>focused electron beam</category>
+<category>focused ion beam</category>
+<category>3D nanostructures</category>
+<category>superconductivity</category>
+<category>magnetism</category>
+</item>
 <item>
 <title>An automated robotic platform for wafer-scale two-dimensional material integration</title>
 <link>https://doi.org/10.1038/s41928-026-01747-5</link>
@@ -1082,138 +1214,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 ammonia decomposition · 
 <category>sigmatropic rearrangement</category>
 <category>asymmetric synthesis</category>
 <category>traceless reagent</category>
-</item>
-<item>
-<title>Navigating multimodal phototherapy: infection-immunity-spatiotemporal coordinated regulation of osteogenesis</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.039</link>
-<guid isPermaLink="false">10.1016/j.scib.2026.12.039</guid>
-<pubDate>Thu, 17 Dec 2026 07:01:53 GMT</pubDate>
-<description>این مقاله مروری، تنظیم هماهنگ عفونت، ایمنی و زمان-مکان را در فتوتراپی چندحالته برای استئوژنز بررسی می‌کند.&lt;br&gt;Science Bulletin | ⭐ Review&lt;br&gt;🏷 multimodal phototherapy · infection-immunity regulation · osteogenesis · spatiotemporal control · bone regeneration</description>
-<category>multimodal phototherapy</category>
-<category>infection-immunity regulation</category>
-<category>osteogenesis</category>
-<category>spatiotemporal control</category>
-<category>bone regeneration</category>
-</item>
-<item>
-<title>4D-printed shape morphing theragrippers enabled by jammed microgel ink for colon-specific chemomechanical drug delivery</title>
-<link>https://doi.org/10.1007/s42114-026-02229-0</link>
-<guid isPermaLink="false">10.1007/s42114-026-02229-0</guid>
-<pubDate>Thu, 17 Dec 2026 07:01:50 GMT</pubDate>
-<description>این مقاله با استفاده از جوهر میکروژل جمد شده، تِرَگریپرهای تغییرشکل‌دهنده 4D-printed را برای دارورسانی شیمیومکانیکی اختصاصی به کولون توسعه می‌دهد.&lt;br&gt;Advanced Composites and Hybrid Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 4D printing · shape morphing · microgel ink · theragripper · colon drug delivery</description>
-<category>4D printing</category>
-<category>shape morphing</category>
-<category>microgel ink</category>
-<category>theragripper</category>
-<category>colon drug delivery</category>
-</item>
-<item>
-<title>Systematic review and methods map for understanding complex food systems</title>
-<link>https://doi.org/10.1038/s43016-026-01463-5</link>
-<guid isPermaLink="false">10.1038/s43016-026-01463-5</guid>
-<pubDate>Thu, 17 Dec 2026 06:01:33 GMT</pubDate>
-<description>این مقاله با مرور نظام‌مند و ترسیم نقشه روش‌ها، رویکردهای مطالعه سیستم‌های غذایی پیچیده را بررسی و دسته‌بندی می‌کند.&lt;br&gt;Nature Food | ⭐ Review&lt;br&gt;🏷 food systems · systematic review · methods map · complex systems · food research</description>
-<category>food systems</category>
-<category>systematic review</category>
-<category>methods map</category>
-<category>complex systems</category>
-<category>food research</category>
-</item>
-<item>
-<title>A comprehensive review on heterometallic metal-organic frameworks for integrated CO2 capture and conversion: from fundamental insights to practical applications</title>
-<link>https://doi.org/10.1016/j.ccr.2026.218918</link>
-<guid isPermaLink="false">10.1016/j.ccr.2026.218918</guid>
-<pubDate>Thu, 17 Dec 2026 06:01:30 GMT</pubDate>
-<description>این مقاله مروری جامع، چارچوب‌های فلز-آلی ناهم‌فلزی را برای جذب و تبدیل یکپارچه CO2 از بینش‌های بنیادی تا کاربردهای عملی بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 heterometallic MOFs · CO2 capture · CO2 conversion · integrated capture-conversion · metal-organic frameworks</description>
-<category>heterometallic MOFs</category>
-<category>CO2 capture</category>
-<category>CO2 conversion</category>
-<category>integrated capture-conversion</category>
-<category>metal-organic frameworks</category>
-</item>
-<item>
-<title>Structural and material design of flexible aqueous zinc-based batteries for wearable and bio-integrated applications</title>
-<link>https://doi.org/10.1016/j.mser.2026.101349</link>
-<guid isPermaLink="false">10.1016/j.mser.2026.101349</guid>
-<pubDate>Thu, 17 Dec 2026 05:01:55 GMT</pubDate>
-<description>این مقاله طراحی ساختاری و مادی باتری‌های آبی روی‌پایه انعطاف‌پذیر را برای کاربردهای پوشیدنی و زیست‌یکپارچه مرور می‌کند.&lt;br&gt;Materials Science and Engineering: R: Reports | ⭐ Review&lt;br&gt;🏷 aqueous zinc batteries · flexible batteries · wearable electronics · bio-integrated devices · structural design</description>
-<category>aqueous zinc batteries</category>
-<category>flexible batteries</category>
-<category>wearable electronics</category>
-<category>bio-integrated devices</category>
-<category>structural design</category>
-</item>
-<item>
-<title>Ten years of soft robotics growth</title>
-<link>https://doi.org/10.1126/scirobotics.ael7360</link>
-<guid isPermaLink="false">10.1126/scirobotics.ael7360</guid>
-<pubDate>Thu, 17 Dec 2026 05:01:51 GMT</pubDate>
-<description>این مقاله رشد سریع رباتیک نرم در دهه گذشته را بررسی می‌کند و نقش مواد در دسترس و نمونه‌سازی سریع را در تعامل با اجسام و محیط‌های نامنظم برجسته می‌سازد.&lt;br&gt;Science Robotics | ⭐ Review&lt;br&gt;🏷 soft robotics · rapid prototyping · hardware accessibility · robot materials · unstructured environments</description>
-<category>soft robotics</category>
-<category>rapid prototyping</category>
-<category>hardware accessibility</category>
-<category>robot materials</category>
-<category>unstructured environments</category>
-</item>
-<item>
-<title>Ten years of advances in field robotics</title>
-<link>https://doi.org/10.1126/scirobotics.aem4746</link>
-<guid isPermaLink="false">10.1126/scirobotics.aem4746</guid>
-<pubDate>Thu, 17 Dec 2026 05:01:48 GMT</pubDate>
-<description>این مقاله پیشرفت‌های ده سال اخیر رباتیک میدانی را در ناوبری، یادگیری ماشین، سیستم‌های چندرباتی و محموله‌های هوشمند برای کاربردهای اکتشافی و پاسخ به بحران مرور می‌کند.&lt;br&gt;Science Robotics | ⭐ Review&lt;br&gt;🏷 field robotics · navigation · multirobot systems · smart payloads · rapid manufacturing</description>
-<category>field robotics</category>
-<category>navigation</category>
-<category>multirobot systems</category>
-<category>smart payloads</category>
-<category>rapid manufacturing</category>
-</item>
-<item>
-<title>Neglected carbon leakage across global metal recycling supply chains</title>
-<link>https://doi.org/10.1038/s41586-026-11371-0</link>
-<guid isPermaLink="false">10.1038/s41586-026-11371-0</guid>
-<pubDate>Thu, 17 Dec 2026 03:04:48 GMT</pubDate>
-<description>این مقاله نشت کربن پنهان در زنجیره‌های جهانی بازیافت فلزات را کمّی‌سازی کرده و کاهش ۶۲ تا ۶۴ درصدی آن تا سال ۲۰۳۵ را پیش‌بینی می‌کند.&lt;br&gt;Nature | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 carbon leakage · metal recycling · global supply chains · CO2 emissions · decarbonization</description>
-<category>carbon leakage</category>
-<category>metal recycling</category>
-<category>global supply chains</category>
-<category>CO2 emissions</category>
-<category>decarbonization</category>
-</item>
-<item>
-<title>FOS binding sites shape evolution of human activity-dependent gene programs</title>
-<link>https://doi.org/10.1038/s41586-026-11432-4</link>
-<guid isPermaLink="false">10.1038/s41586-026-11432-4</guid>
-<pubDate>Thu, 17 Dec 2026 03:04:45 GMT</pubDate>
-<description>این مقاله نشان می‌دهد جایگاه‌های اتصال FOS تکامل برنامه‌های ژنی وابسته به فعالیت در انسان را شکل می‌دهند.&lt;br&gt;Nature | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 FOS binding sites · activity-dependent genes · gene programs · transcription regulation · human evolution</description>
-<category>FOS binding sites</category>
-<category>activity-dependent genes</category>
-<category>gene programs</category>
-<category>transcription regulation</category>
-<category>human evolution</category>
-</item>
-<item>
-<title>Ecological determinants of disease and immunity in myelodysplastic syndromes</title>
-<link>https://doi.org/10.1038/s41586-026-11430-6</link>
-<guid isPermaLink="false">10.1038/s41586-026-11430-6</guid>
-<pubDate>Thu, 17 Dec 2026 03:04:41 GMT</pubDate>
-<description>این مقاله عوامل بوم‌شناختی مؤثر بر بیماری و ایمنی در سندرم‌های میلودیسپلاستیک را بررسی می‌کند.&lt;br&gt;Nature | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 myelodysplastic syndromes · disease ecology · immunity · bone marrow · ecological determinants</description>
-<category>myelodysplastic syndromes</category>
-<category>disease ecology</category>
-<category>immunity</category>
-<category>bone marrow</category>
-<category>ecological determinants</category>
-</item>
-<item>
-<title>Conformational ensemble prediction for multidomain proteins and complexes</title>
-<link>https://doi.org/10.1038/s41586-026-11440-4</link>
-<guid isPermaLink="false">10.1038/s41586-026-11440-4</guid>
-<pubDate>Thu, 17 Dec 2026 03:04:38 GMT</pubDate>
-<description>این مقاله روشی برای پیش‌بینی مجموعه‌های کانفورماسیونی پروتئین‌های چنددامنه‌ای و کمپلکس‌های آن‌ها ارائه می‌دهد.&lt;br&gt;Nature | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 multidomain proteins · conformational ensemble · protein complexes · structure prediction · molecular modeling</description>
-<category>multidomain proteins</category>
-<category>conformational ensemble</category>
-<category>protein complexes</category>
-<category>structure prediction</category>
-<category>molecular modeling</category>
 </item>
 </channel>
 </rss>
