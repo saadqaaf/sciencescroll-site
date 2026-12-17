@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 09:04:29 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:02:45 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Li + ‐Doping Induced Anisotropic Lattice Distortion Stabilizes (311) Facet for High‐Performance Na 4 Fe 3 (PO 4 ) 2 P 2 O 7 Cathodes</title>
+<link>https://doi.org/10.1002/smll.77167</link>
+<guid isPermaLink="false">10.1002/smll.77167</guid>
+<pubDate>Thu, 17 Dec 2026 10:02:34 GMT</pubDate>
+<description>دوپینگ Li+ در Na4Fe3(PO4)2P2O7 با ایجاد اعوجاج شبکه‌ای آنیزوتروپیک، فاست (311) را تثبیت کرده و عملکرد و پایداری کاتد را بهبود می‌بخشد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using Li+ doping to induce anisotropic lattice distortion that selectively stabilizes the normally inactive (311) facet of NFPP, which acts as a strain-bearing interface to suppress structural degradation. This facet-engineering strategy significantly boosts rate performance (91.41 mAh/g at 20 C) and cycling stability (78.78% retention after 1000 cycles), offering a new design paradigm for high-performance polyanionic cathodes.&lt;br&gt;🏷 Na4Fe3(PO4)2P2O7 · Li+ doping · cathode · lattice distortion · (311) facet</description>
+<category>Na4Fe3(PO4)2P2O7</category>
+<category>Li+ doping</category>
+<category>cathode</category>
+<category>lattice distortion</category>
+<category>(311) facet</category>
+</item>
+<item>
+<title>Polymer‐Modified Li 6 PS 5 Cl Solid Electrolyte for Stable High‐Voltage Operation of All‐Solid‐State Batteries</title>
+<link>https://doi.org/10.1002/smll.77103</link>
+<guid isPermaLink="false">10.1002/smll.77103</guid>
+<pubDate>Thu, 17 Dec 2026 10:02:29 GMT</pubDate>
+<description>اصلاح Li6PS5Cl با پلیمر SBS از طریق آسیاب مرطوب، پایداری باتری تمام‌جامد در ولتاژ بالا را بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Novelty: One-pot wet-milling with SBS polymer simultaneously reduces Li6PS5Cl particle size and forms an electronically insulating surface coating. Significance: This coating suppresses oxidative degradation at the cathode–electrolyte interface, enabling stable high-voltage operation—96.1% capacity retention after 100 cycles (162.8 mAh g−1) versus 88.7% for pristine Li6PS5Cl—offering a scalable, cost-effective route to high-energy-density all-solid-state batteries.&lt;br&gt;🏷 Li6PS5Cl · solid electrolyte · polymer coating · all-solid-state battery · high-voltage stability</description>
+<category>Li6PS5Cl</category>
+<category>solid electrolyte</category>
+<category>polymer coating</category>
+<category>all-solid-state battery</category>
+<category>high-voltage stability</category>
+</item>
+<item>
+<title>Synergistic Hydrogen Evolution‐Free Electrolytes Enable Stable Aqueous Zinc Metal Batteries</title>
+<link>https://doi.org/10.1002/smll.77238</link>
+<guid isPermaLink="false">10.1002/smll.77238</guid>
+<pubDate>Thu, 17 Dec 2026 10:02:25 GMT</pubDate>
+<description>الکترولیت‌های هم‌افزای بدون آزادسازی هیدروژن با گلیسرول و سولفات آمونیوم، باتری‌های آبی روی را پایدار می‌کنند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a synergistic dual-additive electrolyte (glycerol and ammonium sulfate) that modulates Zn²⁺ solvation to raise LUMO levels and forms an interfacial water-poor layer via NH₄⁺ adsorption. This enables HER-free, dendrite-suppressed Zn anodes with over 4000 h cycling and 2-month shelf stability, significantly advancing practical aqueous zinc battery viability.&lt;br&gt;🏷 aqueous zinc battery · hydrogen evolution · electrolyte additive · solvation structure · Zn anode</description>
+<category>aqueous zinc battery</category>
+<category>hydrogen evolution</category>
+<category>electrolyte additive</category>
+<category>solvation structure</category>
+<category>Zn anode</category>
+</item>
+<item>
+<title>From Two‐Dimensional Materials in Batteries to Soft‐Gel Electrode Designs for Active Species Stabilization</title>
+<link>https://doi.org/10.1002/smll.77247</link>
+<guid isPermaLink="false">10.1002/smll.77247</guid>
+<pubDate>Thu, 17 Dec 2026 10:02:20 GMT</pubDate>
+<description>این مرور کاربرد مواد دوبعدی در باتری‌ها و طراحی الکترودهای ژل نرم برای تثبیت گونه‌های فعال را بررسی می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 The novelty lies in bridging 2D materials for rechargeable batteries with soft-gel electrode design, extending structure-function principles to stabilize redox-active molecules. Using F127-based anthraquinone soft-gel electrodes as a case, it shows how graphene and 2D materials improve molecular immobilization, charge transport, and matrix stability. This guides design of 2D-enhanced soft electrodes with better active-material utilization and long-term cycling durability.&lt;br&gt;🏷 2D materials · soft-gel electrodes · active species stabilization · rechargeable batteries · Pluronic F127</description>
+<category>2D materials</category>
+<category>soft-gel electrodes</category>
+<category>active species stabilization</category>
+<category>rechargeable batteries</category>
+<category>Pluronic F127</category>
+</item>
 <item>
 <title>Exceeding 4500 h ultra-stable quasi-solid-state sodium metal batteries via fluoride-induced in situ interfacial and phase engineering</title>
 <link>https://doi.org/10.1016/j.jechem.2026.12.007</link>
@@ -1163,54 +1211,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>mechanistic insights</category>
 <category>performance control</category>
 <category>lithium-ion batteries</category>
-</item>
-<item>
-<title>Design Strategies and Applications of High‐Temperature‐Resistant Electrolytes in Solid‐State Lithium Batteries</title>
-<link>https://doi.org/10.1002/smll.77057</link>
-<guid isPermaLink="false">10.1002/smll.77057</guid>
-<pubDate>Tue, 15 Dec 2026 18:02:49 GMT</pubDate>
-<description>این مرور، رفتارهای تخریب الکترولیت‌های جامد پلیمری، معدنی و کامپوزیتی در دمای 80°C و بالاتر را تحلیل کرده و راهبردهای ساخت الکترولیت‌های مقاوم به حرارت برای باتری‌های لیتیوم تمام‌جامد را جمع‌بندی می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 This review uniquely focuses on solid-state electrolytes operating at 80°C and above, a threshold rarely addressed systematically. It analyzes high-temperature failure behaviors across polymer, inorganic, and composite systems, and consolidates construction strategies including structural regulation, interfacial modification, and composite design. Its significance lies in guiding the design and application of heat-resistant electrolytes for safe, continuous power supply in complex thermal environments.&lt;br&gt;🏷 high-temperature electrolyte · solid-state lithium battery · interfacial stability · composite electrolyte · thermal runaway</description>
-<category>high-temperature electrolyte</category>
-<category>solid-state lithium battery</category>
-<category>interfacial stability</category>
-<category>composite electrolyte</category>
-<category>thermal runaway</category>
-</item>
-<item>
-<title>Compositionally Engineered Low‐Cost Sulfide Electrolytes With Enhanced Moisture and Interfacial Stability for Long‐Life All‐Solid‐State Lithium Batteries</title>
-<link>https://doi.org/10.1002/smll.77147</link>
-<guid isPermaLink="false">10.1002/smll.77147</guid>
-<pubDate>Tue, 15 Dec 2026 18:02:44 GMT</pubDate>
-<description>این پژوهش الکترولیت جامد سولفیدی کم‌هزینه Li4.4PS2.5O1.8Cl0.8 را با مهندسی ترکیب بهینه می‌کند که پایداری رطوبتی و بین‌سطحی را بهبود داده و سلول NCM811/Li-In را تا 900 چرخه پایدار نگه می‌دارد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in replacing expensive Li₂S with low-cost precursors and using phase-analysis-guided compositional optimization to create O-LPSOC (Li₄.₄PS₂.₅O₁.₈Cl₀.₈), raising the main-phase fraction from 60.4% to 78.3%. Significance: 82.4% lower raw-material cost, suppressed H₂S release, improved moisture and oxidative stability, higher critical current density, and 95.6% capacity retention after 900 cycles, enabling long-life all-solid-state batteries.&lt;br&gt;🏷 sulfide electrolyte · all-solid-state battery · moisture stability · low-cost precursor · NCM811</description>
-<category>sulfide electrolyte</category>
-<category>all-solid-state battery</category>
-<category>moisture stability</category>
-<category>low-cost precursor</category>
-<category>NCM811</category>
-</item>
-<item>
-<title>Covalently Anchored Cu‐Bi Bimetallic Interphase on Acid‐Etched Zinc Powder Framework for High‐Utilization Ah‑Level Pouch Cells</title>
-<link>https://doi.org/10.1002/smll.77073</link>
-<guid isPermaLink="false">10.1002/smll.77073</guid>
-<pubDate>Tue, 15 Dec 2026 18:02:22 GMT</pubDate>
-<description>این کار یک لایه میانی کووالانسی Cu-Bi را روی چارچوب پودر روی حکاکی‌شده با اسید ایجاد می‌کند که آبکاری بدون دندریت و پایداری چرخه‌ای در پوچ‌سل‌های Ah-level آبی روی را بهبود می‌بخشد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in covalently anchoring a Cu-Bi bimetallic interphase onto acid-etched zinc powder via M─O─M linkages, preventing delamination under deep cycling. This heterometallic synergy regulates Zn²⁺ deposition for dendrite-free plating. Significance: enables high-utilization (~82.7% DOD), Ah-level (1.8 Ah) pouch cells with 160-cycle stability, plus kilogram-scale, pilot-validated manufacturing—advancing practical aqueous zinc battery deployment.&lt;br&gt;🏷 zinc powder anode · Cu-Bi interphase · aqueous zinc battery · pouch cell · dendrite suppression</description>
-<category>zinc powder anode</category>
-<category>Cu-Bi interphase</category>
-<category>aqueous zinc battery</category>
-<category>pouch cell</category>
-<category>dendrite suppression</category>
-</item>
-<item>
-<title>Oxygen‐Vacancy Enrichment Coupled with Interfacial Electron Redistribution in Ni/CeO x Heterointerfaces for Durable Room‐Temperature Na‐S Batteries</title>
-<link>https://doi.org/10.1002/smll.77179</link>
-<guid isPermaLink="false">10.1002/smll.77179</guid>
-<pubDate>Tue, 15 Dec 2026 18:01:57 GMT</pubDate>
-<description>میزبان Ni/CeOx-NCNFs با غنی‌سازی جای‌خالی اکسیژن و بازتوزیع الکترون بین‌سطحی، شاتلینگ پلی‌سولفید سدیم را مهار کرده و باتری Na-S دمای اتاق را پایدار می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupling oxygen-vacancy enrichment with interfacial electron redistribution at Ni/CeOx heterointerfaces, where Ni both donates electrons to CeOx and generates oxygen vacancies that anchor sodium polysulfides. This capture-conversion balance enables durable RT Na-S batteries with high capacity, rate capability, and stability under high sulfur loading, establishing a design principle for efficient metal-sulfur catalysts.&lt;br&gt;🏷 Na-S battery · oxygen vacancies · Ni/CeOx heterointerface · polysulfide anchoring · carbon nanofibers</description>
-<category>Na-S battery</category>
-<category>oxygen vacancies</category>
-<category>Ni/CeOx heterointerface</category>
-<category>polysulfide anchoring</category>
-<category>carbon nanofibers</category>
 </item>
 </channel>
 </rss>
