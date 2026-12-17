@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 07:02:01 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 08:02:22 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Internal Thermal Gradients in Solid-State Batteries for Electric Vertical Take-Off and Landing Aircraft</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02764</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02764</guid>
+<pubDate>Thu, 17 Dec 2026 08:02:14 GMT</pubDate>
+<description>این پژوهش نشان می‌دهد گرادیان‌های حرارتی داخلی ناشی از پروفایل‌های توان دینامیکی، توزیع دما و تکامل بین‌سطحی را در باتری‌های حالت جامد برای هواپیماهای eVTOL تنظیم و بازگشت‌پذیری لیتیم را بهبود می‌بخشد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in showing that mission-derived dynamic power profiles create internal thermal gradients that regulate interfacial evolution in solid-state batteries. Significance: these gradients homogenize reaction flux, promote interfacial recovery, accelerate self-diffusion and creep for lithium replenishment at low pressure, and reduce cumulative heat, strain, and cracking—establishing thermal gradients as a design paradigm reducing reliance on external stack pressure for aviation-grade SSBs.&lt;br&gt;🏷 solid-state batteries · thermal gradients · eVTOL aircraft · interfacial stability · lithium stripping</description>
+<category>solid-state batteries</category>
+<category>thermal gradients</category>
+<category>eVTOL aircraft</category>
+<category>interfacial stability</category>
+<category>lithium stripping</category>
+</item>
 <item>
 <title>Structural and material design of flexible aqueous zinc-based batteries for wearable and bio-integrated applications</title>
 <link>https://doi.org/10.1016/j.mser.2026.101349</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a che
 <category>bismuth topological insulator</category>
 <category>dendrite-free</category>
 <category>lithium alloy</category>
-</item>
-<item>
-<title>Interfacial Optimization of Proton Transport and Water Reactivity via Donor–Acceptor Intermolecular Interactions Toward Highly Reversible Zn Metal Anodes</title>
-<link>https://doi.org/10.1002/adfm.80294</link>
-<guid isPermaLink="false">10.1002/adfm.80294</guid>
-<pubDate>Tue, 15 Dec 2026 16:02:48 GMT</pubDate>
-<description>برهم‌کنش‌های دهنده-پذیرنده بین ملامین و اسید نفتالندی‌سولفونیک، انتقال پروتون و فعالیت آب را در سطح روی تنظیم کرد و پایداری بیش از ۵۰۰۰ ساعت را ممکن ساخت.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using melamine/1,5-naphthalenedisulfonic acid donor–acceptor pairs to reconstruct the hydrogen-bond network, disrupting continuous proton-transfer pathways and suppressing hydrogen evolution while regulating Zn2+ solvation and forming an organic–inorganic hybrid interphase. This enables highly reversible Zn anodes with over 5000 h symmetric-cell stability, offering a molecular-level paradigm for stable aqueous metal batteries.&lt;br&gt;🏷 zinc metal anode · donor-acceptor interaction · proton transport · hydrogen evolution · aqueous electrolyte</description>
-<category>zinc metal anode</category>
-<category>donor-acceptor interaction</category>
-<category>proton transport</category>
-<category>hydrogen evolution</category>
-<category>aqueous electrolyte</category>
 </item>
 </channel>
 </rss>
