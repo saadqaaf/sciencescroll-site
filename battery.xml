@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 18:03:21 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:04:32 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Polyols regulate colloidal electrolytes to enhance high temperature performance of aqueous zinc metal batteries</title>
+<link>https://doi.org/10.1038/s41467-026-79955-y</link>
+<guid isPermaLink="false">10.1038/s41467-026-79955-y</guid>
+<pubDate>Thu, 17 Dec 2026 19:04:11 GMT</pubDate>
+<description>این مطالعه نشان می‌دهد افزودن polyols به الکترولیت کلوئیدی، عملکرد دمای بالای باتری‌های آبی فلز روی را بهبود می‌بخشد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Introducing polyols (sorbitol) into colloidal electrolytes with fumed silica resolves suspension instability and irreversible silica adsorption on Zn anodes, enabling uniform deposition and faster Zn-ion transport via electroosmotic flow. This yields high-temperature performance (104.9% capacity retention after 130 cycles at 60 °C) using industrial separators, demonstrating practical potential for aqueous zinc metal batteries.&lt;br&gt;🏷 aqueous zinc battery · colloidal electrolyte · polyols · high-temperature performance · zinc metal anode</description>
+<category>aqueous zinc battery</category>
+<category>colloidal electrolyte</category>
+<category>polyols</category>
+<category>high-temperature performance</category>
+<category>zinc metal anode</category>
+</item>
+<item>
+<title>Fundamental Principles of Metal-Based Interfacial Engineering in Anode-Free Sodium Batteries</title>
+<link>https://doi.org/10.1016/j.nanoen.2026.112718</link>
+<guid isPermaLink="false">10.1016/j.nanoen.2026.112718</guid>
+<pubDate>Thu, 17 Dec 2026 19:02:36 GMT</pubDate>
+<description>این مقاله مروری اصول بنیادی مهندسی سطحی مبتنی بر فلز را در باتری‌های سدیمی بدون آند برای بهبود پایداری و عملکرد الکتروشیمیایی بررسی می‌کند.&lt;br&gt;Nano Energy | ⭐ Review&lt;br&gt;🏷 anode-free sodium batteries · interfacial engineering · metal anodes · sodium deposition · solid electrolyte interphase</description>
+<category>anode-free sodium batteries</category>
+<category>interfacial engineering</category>
+<category>metal anodes</category>
+<category>sodium deposition</category>
+<category>solid electrolyte interphase</category>
+</item>
 <item>
 <title>Covalent Adaptable Networks: Emerging materials for electrochemical energy storage</title>
 <link>https://doi.org/10.1016/j.mattod.2026.103600</link>
@@ -1185,32 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis 
 <category>electrospinning</category>
 <category>interfacial water</category>
 <category>Zn2+ flux</category>
-</item>
-<item>
-<title>All-Solid-State Na-Ion Battery with Anionic Redox Chemistry</title>
-<link>https://doi.org/10.1021/jacs.6c22829</link>
-<guid isPermaLink="false">10.1021/jacs.6c22829</guid>
-<pubDate>Wed, 16 Dec 2026 03:03:40 GMT</pubDate>
-<description>این مطالعه با دوپینگ Mg2+ در کاتد P2-Na5/6[Li1/6Mg1/6Mn2/3]O2، ردوکس آنیونی را در باتری تمام‌جامد سدیم-یون مبتنی بر PEO فعال کرده و پایداری و چگالی انرژی را بهبود می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using Mg2+ doping to lower the oxygen-redox potential in a P2-type Na-ion cathode, resolving the conflict between high anionic redox potential and PEO&amp;#x27;s low decomposition voltage. This enables stable anionic redox in a PEO-based all-solid-state battery, achieving 230 Wh kg–1 and 63.2% retention after 100 cycles—a pathway to high-energy-density solid-state batteries.&lt;br&gt;🏷 all-solid-state battery · anionic redox · sodium-ion battery · PEO electrolyte · Mg doping</description>
-<category>all-solid-state battery</category>
-<category>anionic redox</category>
-<category>sodium-ion battery</category>
-<category>PEO electrolyte</category>
-<category>Mg doping</category>
-</item>
-<item>
-<title>Chemical Control of Topotactic and Multistep Pathways to Sodium Layered Oxides</title>
-<link>https://doi.org/10.1021/jacs.6c19069</link>
-<guid isPermaLink="false">10.1021/jacs.6c19069</guid>
-<pubDate>Wed, 16 Dec 2026 03:03:30 GMT</pubDate>
-<description>این مقاله نشان می‌دهد سازگاری شیمی پیش‌ماده با منبع سدیم، مسیر کلسیناسیون و تشکیل کاتدهای لایه‌ای اکسید سدیم O3 را کنترل می‌کند و Na2CO3 مسیر مطلوب‌تری فراهم می‌آورد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in linking precursor–sodium source compatibility to calcination pathways, showing phase-pure oxyhydroxides enable topotactic-like sodiation with NaOH, while Na2CO3 delays Na incorporation and rescues mixed-phase precursors. Significance: this establishes precursor–sodium source pairing as a key design factor for scalable, structure-preserving synthesis of sodium layered oxide cathodes.&lt;br&gt;🏷 sodium layered oxide · calcination pathway · precursor chemistry · topotactic transformation · sodium-ion cathode</description>
-<category>sodium layered oxide</category>
-<category>calcination pathway</category>
-<category>precursor chemistry</category>
-<category>topotactic transformation</category>
-<category>sodium-ion cathode</category>
 </item>
 </channel>
 </rss>
