@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 14:02:25 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 15:02:47 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Localized Twin‐Boundary Defect Engineering Stabilizes Oxygen Redox in Manganese Layered Oxides by Suppressing Jahn–Teller Lattice Instability</title>
+<link>https://doi.org/10.1002/adma.76151</link>
+<guid isPermaLink="false">10.1002/adma.76151</guid>
+<pubDate>Thu, 17 Dec 2026 15:02:42 GMT</pubDate>
+<description>مهندسی مرزدوگانه موضعی در Na0.67Mg0.03Mn0.94B0.06O2 تنش شبکه و اعوجاج Jahn-Teller را کاهش داده و پایداری ردوکس اکسیژن و ظرفیت 192 mAh g−1 با حفظ 90% پس از 1000 چرخه را فراهم می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelty: Localized twin-boundary defect engineering via Mg/B modification creates P2-dominant Na₀.₆₇Mg₀.₀₃Mn₀.₉₄B₀.₀₆O₂ with three-layer reconstructed twin domains (Y3) that accommodate strain and suppress Jahn–Teller distortion. Significance: This stabilizes oxygen redox and lattice reversibility (0.024% residual volume change), enabling 192 mAh g⁻¹ and 90% retention over 1000 cycles at 5 C—a new design route for durable manganese layered oxide cathodes.&lt;br&gt;🏷 manganese layered oxide · twin boundaries · oxygen redox · Jahn-Teller distortion · sodium-ion battery</description>
+<category>manganese layered oxide</category>
+<category>twin boundaries</category>
+<category>oxygen redox</category>
+<category>Jahn-Teller distortion</category>
+<category>sodium-ion battery</category>
+</item>
+<item>
+<title>From Passive Frameworks to Interfacial Integration: An Amphiphilic Binder for High‐Voltage LiCoO 2 Cathodes in Lithium‐Ion Batteries</title>
+<link>https://doi.org/10.1002/adma.76150</link>
+<guid isPermaLink="false">10.1002/adma.76150</guid>
+<pubDate>Thu, 17 Dec 2026 15:02:27 GMT</pubDate>
+<description>بایندر آمفی‌فیل PPy با پیوند هیدروژنی و π–π، پراکندگی و پایداری الکترود LiCoO2 را در ولتاژ ۴.۶ ولت بهبود داده و سلول کیسه‌ای ۱.۲ آمپرساعت با حفظ ظرفیت ۷۹.۴٪ پس از ۱۰۰۰ چرخه ارائه می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an amphiphilic PPy binder grafted onto PAA that integrates LCO and Super P via dual interfacial interactions—hydrogen bonding and π–π stacking—shifting binder design from passive frameworks to active interfacial integration. Significance: it enables uniform electrode distribution, robust CEI formation, suppressed side reactions and cracking, stable 4.6 V LCO operation, and 79.4% retention over 1000 cycles in a 1.2 Ah pouch cell.&lt;br&gt;🏷 LiCoO2 cathode · amphiphilic binder · high-voltage lithium-ion battery · interfacial integration · pouch cell</description>
+<category>LiCoO2 cathode</category>
+<category>amphiphilic binder</category>
+<category>high-voltage lithium-ion battery</category>
+<category>interfacial integration</category>
+<category>pouch cell</category>
+</item>
 <item>
 <title>Spatially Differentiated Functions within a Janus Elastic Interlayer for Stabilizing the Reactive LATP/Lithium Metal Interface</title>
 <link>https://doi.org/10.1039/d6ta09286a</link>
@@ -1187,30 +1211,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>anion design</category>
 <category>machine learning</category>
 <category>rechargeable battery</category>
-</item>
-<item>
-<title>Reconstructing Phonon Transport in Battery Interiors: Thermally Conductive Separators, Electrodes, and Solid Electrolytes for Intrinsic Safety</title>
-<link>https://doi.org/10.1002/aenm.71952</link>
-<guid isPermaLink="false">10.1002/aenm.71952</guid>
-<pubDate>Wed, 16 Dec 2026 00:02:37 GMT</pubDate>
-<description>این مرور راهکارهای مواد برای بازسازی مسیرهای انتقال فونون در جداکننده‌ها، الکترودها و الکترولیت‌های جامد باتری را مقایسه و چالش‌های رسانایی گرمایی و یونی را بررسی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This review uniquely consolidates materials-level phonon transport reconstruction across separators, electrodes, and solid electrolytes, quantitatively benchmarking ceramic coatings, h-BN networks, carbon additives, and composite electrolytes. Its significance lies in linking thermal conductivity enhancement to thermal-runaway delay, evaluating multiscale characterization and modeling, and proposing a design framework addressing percolation–ion transport conflicts and scale-up barriers for intrinsically safe batteries.&lt;br&gt;🏷 thermal conductivity · battery separator · solid electrolyte · phonon transport · thermal runaway</description>
-<category>thermal conductivity</category>
-<category>battery separator</category>
-<category>solid electrolyte</category>
-<category>phonon transport</category>
-<category>thermal runaway</category>
-</item>
-<item>
-<title>Covalently Crosslinked MOF‐Based Polymer Electrolytes via In Situ Polymerization for High‐Performance Lithium Metal Batteries</title>
-<link>https://doi.org/10.1002/aenm.71948</link>
-<guid isPermaLink="false">10.1002/aenm.71948</guid>
-<pubDate>Wed, 16 Dec 2026 00:02:29 GMT</pubDate>
-<description>الکترولیت پلیمری کامپوزیتی با MOF کووالانسی شبکه‌ای درجا، رسانایی یونی 0.75 mS cm−1 و عدد انتقال 0.68 را فراهم و چرخه‌پذیری باتری‌های لیتیوم-فلزی را بهبود می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combining physical pre-anchoring with in situ covalent crosslinking: vinyl-functionalized MOFs act as molecular-level crosslinkers copolymerized with fluorinated monomers, forming a homogeneous 3D interpenetrating network that suppresses filler agglomeration and improves phase compatibility. This yields high ionic conductivity (0.75 mS cm⁻¹) and Li⁺ transference number (0.68), enabling long-cycling, high-loading, and abuse-tolerant pouch cells (354.9 Wh kg⁻¹).&lt;br&gt;🏷 MOF polymer electrolyte · in situ polymerization · covalent crosslinking · lithium metal battery · ion conductivity</description>
-<category>MOF polymer electrolyte</category>
-<category>in situ polymerization</category>
-<category>covalent crosslinking</category>
-<category>lithium metal battery</category>
-<category>ion conductivity</category>
 </item>
 </channel>
 </rss>
