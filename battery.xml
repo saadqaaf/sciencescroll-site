@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 15:02:47 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:02:42 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Covalent Adaptable Networks: Emerging materials for electrochemical energy storage</title>
+<link>https://doi.org/10.1016/j.mattod.2026.103600</link>
+<guid isPermaLink="false">10.1016/j.mattod.2026.103600</guid>
+<pubDate>Thu, 17 Dec 2026 16:02:32 GMT</pubDate>
+<description>این مقاله مروری، شبکه‌های کووالانسی تطبیق‌پذیر را به‌عنوان مواد نوظهور برای ذخیره‌سازی انرژی الکتروشیمیایی بررسی می‌کند.&lt;br&gt;Materials Today | ⭐ Review&lt;br&gt;🏷 covalent adaptable networks · electrochemical energy storage · dynamic covalent bonds · polymer electrolytes · recyclability</description>
+<category>covalent adaptable networks</category>
+<category>electrochemical energy storage</category>
+<category>dynamic covalent bonds</category>
+<category>polymer electrolytes</category>
+<category>recyclability</category>
+</item>
+<item>
+<title>Regulation of Anion‐Dominated Calendar Aging and Pitting Stripping for Highly Stable Zn Anode</title>
+<link>https://doi.org/10.1002/cey2.70379</link>
+<guid isPermaLink="false">10.1002/cey2.70379</guid>
+<pubDate>Thu, 17 Dec 2026 16:02:23 GMT</pubDate>
+<description>افزودنی [BMIM]OTF با تنظیم ساختار سلویشن و فصل مشترک، پیری تقویمی و پیتینگ روی آند Zn را مهار و عمر باتری آبی Zn را افزایش می‌دهد.&lt;br&gt;Carbon Energy | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in revealing that SO₄²⁻ anion-governed calendar aging and pitting stripping dominate Zn anode degradation, and using [BMIM]OTF additive to synergistically regulate solvation structure and interfacial chemistry. Significance: enables 2800 h Zn//Zn cycling, 99.37% Coulombic efficiency, and 5000-cycle full-cell stability, advancing practical high-reversibility aqueous Zn metal batteries.&lt;br&gt;🏷 Zn anode · aqueous Zn battery · electrolyte additive · calendar aging · pitting stripping</description>
+<category>Zn anode</category>
+<category>aqueous Zn battery</category>
+<category>electrolyte additive</category>
+<category>calendar aging</category>
+<category>pitting stripping</category>
+</item>
+<item>
+<title>Nitroxide Radical Polymers With Rigid Poly( p ‐Phenylene Ethynylene) Backbones for Organic Radical Batteries: Effect of Backbone Rigidity on Active‐Site Accessibility</title>
+<link>https://doi.org/10.1002/cey2.70377</link>
+<guid isPermaLink="false">10.1002/cey2.70377</guid>
+<pubDate>Thu, 17 Dec 2026 16:02:18 GMT</pubDate>
+<description>پلیمر رادیکالی PPE-TEMPO با ستون فقرات صلب، دسترسی به سایت‌های فعال را نسبت به PTMA انعطاف‌پذیر بهبود و عملکرد کاتد باتری آلی را ارتقا می‌دهد.&lt;br&gt;Carbon Energy | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in synthesizing PPE-TEMPO, a radical polymer with a rigid poly(p-phenylene ethynylene) backbone and TEMPO pendants, contrasting it with flexible PTMA. Its significance is showing that backbone rigidity improves active-site accessibility, yielding higher electrochemical activity and better energy storage at high mass loading, offering a design principle for organic battery electrodes.&lt;br&gt;🏷 organic radical battery · nitroxide polymer · PPE backbone · TEMPO · active-site accessibility</description>
+<category>organic radical battery</category>
+<category>nitroxide polymer</category>
+<category>PPE backbone</category>
+<category>TEMPO</category>
+<category>active-site accessibility</category>
+</item>
+<item>
+<title>Non‐planar Ionic Additives for Regulating Anode Interfacial Chemistry toward Stable Lithium Metal Batteries</title>
+<link>https://doi.org/10.1002/aenm.71996</link>
+<guid isPermaLink="false">10.1002/aenm.71996</guid>
+<pubDate>Thu, 17 Dec 2026 16:02:13 GMT</pubDate>
+<description>افزودنی یونی غیرمسطح FPB با تقسیم کار فضایی کاتیون/آنیون در فصل مشترک آند، پایداری باتری Li||NCM811 و Li||Li را به‌طور چشمگیری افزایش می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using 3D non-planar ionic additives (FPB) for spatial division of labor at the anode interface: bulky cations accumulate in the outer Helmholtz layer to regulate Li+ flux, while small BF4− anions enter the inner layer to form an inorganic-rich SEI. Significance: enables 1500 h Li||Li cycling and stable NCM811 full cells under harsh conditions, offering a general molecular design strategy for high-performance LMBs.&lt;br&gt;🏷 lithium metal battery · ionic additive · solid electrolyte interphase · Helmholtz layer · Li+ flux</description>
+<category>lithium metal battery</category>
+<category>ionic additive</category>
+<category>solid electrolyte interphase</category>
+<category>Helmholtz layer</category>
+<category>Li+ flux</category>
+</item>
 <item>
 <title>Localized Twin‐Boundary Defect Engineering Stabilizes Oxygen Redox in Manganese Layered Oxides by Suppressing Jahn–Teller Lattice Instability</title>
 <link>https://doi.org/10.1002/adma.76151</link>
@@ -1163,54 +1211,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>precursor chemistry</category>
 <category>topotactic transformation</category>
 <category>sodium-ion cathode</category>
-</item>
-<item>
-<title>Meta-state electrolytes breaking thermodynamic solubility limits via nonequilibrium kinetic pathways for stable lithium metal batteries</title>
-<link>https://doi.org/10.1093/nsr/nwag775</link>
-<guid isPermaLink="false">10.1093/nsr/nwag775</guid>
-<pubDate>Wed, 16 Dec 2026 03:01:54 GMT</pubDate>
-<description>این مقاله الکترولیت‌های فراترمودینامیکی را با مسیرهای سینتیکی غیرتعادلی برای عبور از حد انحلال‌پذیری و پایداری باتری‌های لیتیم-فلزی معرفی می‌کند.&lt;br&gt;National Science Review | 🔬 Research Article&lt;br&gt;🏷 lithium metal battery · meta-state electrolyte · solubility limit · nonequilibrium kinetics · electrolyte design</description>
-<category>lithium metal battery</category>
-<category>meta-state electrolyte</category>
-<category>solubility limit</category>
-<category>nonequilibrium kinetics</category>
-<category>electrolyte design</category>
-</item>
-<item>
-<title>Anion-Immobilized Functional Dielectric Framework as a Li+ Coordination-Structure Converter for Stable Solid-State Lithium Metal Batteries</title>
-<link>https://doi.org/10.1021/acsenergylett.6c02501</link>
-<guid isPermaLink="false">10.1021/acsenergylett.6c02501</guid>
-<pubDate>Wed, 16 Dec 2026 02:01:48 GMT</pubDate>
-<description>چارچوب دی‌الکتریک عاملی با پلی‌اتیلن‌ایمین در ماتریس PVDF-TrFE آنیون‌ها را تثبیت کرده و ساختار کوئوردیناسیون Li+ را تغییر می‌دهد تا دندریت‌ها را سرکوب و باتری لیتیم فلزی حالت جامد را پایدار کند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an electrospun functional dielectric framework (amino-rich polyethyleneimine in P(VDF-TrFE)) that both immobilizes anions via −NH2 electrostatic interactions and acts as a Li+-coordination converter, weakening Li+–DMF binding to enrich anion aggregates and stabilize the SEI. Significance: it breaks the conductivity–immobilization trade-off, raising Li+ transference to 0.53 and enabling 6900 h Li||Li cycling and stable high-loading NCM811 cells.&lt;br&gt;🏷 solid-state lithium battery · dielectric framework · anion immobilization · Li+ coordination · dendrite suppression</description>
-<category>solid-state lithium battery</category>
-<category>dielectric framework</category>
-<category>anion immobilization</category>
-<category>Li+ coordination</category>
-<category>dendrite suppression</category>
-</item>
-<item>
-<title>The “Pre‐Dendrite Formation Stage” During Zinc Electrodeposition: Coupling of Concentration Polarization and Nucleation Kinetics</title>
-<link>https://doi.org/10.1002/cey2.70389</link>
-<guid isPermaLink="false">10.1002/cey2.70389</guid>
-<pubDate>Wed, 16 Dec 2026 00:02:54 GMT</pubDate>
-<description>این مرور مرحله پیش از تشکیل دندریت در آند روی را با تمرکز بر قطبش غلظتی و سینتیک هسته‌زنی بررسی کرده و مفهوم «مرحله پیش‌دندریتی» را برای مهار دندریت معرفی می‌کند.&lt;br&gt;Carbon Energy | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 The novelty lies in introducing the &amp;quot;pre-dendrite formation stage&amp;quot; concept, reframing dendrite research from growth to origin by coupling interfacial concentration polarization with nucleation kinetics. Its significance is providing a theoretical and experimental framework showing that controlling events before dendrite appearance—not the growth itself—is key to suppressing dendrites, guiding metal anode design and long-life aqueous zinc-ion batteries.&lt;br&gt;🏷 zinc-ion batteries · zinc dendrites · concentration polarization · nucleation kinetics · pre-dendrite stage</description>
-<category>zinc-ion batteries</category>
-<category>zinc dendrites</category>
-<category>concentration polarization</category>
-<category>nucleation kinetics</category>
-<category>pre-dendrite stage</category>
-</item>
-<item>
-<title>Strategic Salt Combination in Electrolytes for Rechargeable Batteries</title>
-<link>https://doi.org/10.1002/aenm.71961</link>
-<guid isPermaLink="false">10.1002/aenm.71961</guid>
-<pubDate>Wed, 16 Dec 2026 00:02:41 GMT</pubDate>
-<description>این مقاله چارچوبی مفهومی برای جفت‌سازی راهبردی نمک‌ها در الکترولیت‌های مخلوط ارائه می‌دهد و نقش تمایز عملکردی آنیون‌ها، طراحی نمک و یادگیری ماشین را در باتری‌های قابل شارژ بررسی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 The novelty lies in establishing a unifying conceptual framework based on anion modular functional differentiation for rational salt pairing, revealing bidirectional interaction between electrolyte formulation and novel salt design, and integrating machine learning for accelerated discovery. Significance: enables predictable optimization of blended-salt electrolytes, resolves thermodynamic/kinetic bottlenecks across battery chemistries, and offers strategic perspectives for rational design and industrial translation in next-generation energy storage.&lt;br&gt;🏷 blended-salt electrolyte · solvation structure · anion design · machine learning · rechargeable battery</description>
-<category>blended-salt electrolyte</category>
-<category>solvation structure</category>
-<category>anion design</category>
-<category>machine learning</category>
-<category>rechargeable battery</category>
 </item>
 </channel>
 </rss>
