@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 12:01:33 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:02:59 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Spatially Differentiated Functions within a Janus Elastic Interlayer for Stabilizing the Reactive LATP/Lithium Metal Interface</title>
+<link>https://doi.org/10.1039/d6ta09286a</link>
+<guid isPermaLink="false">10.1039/d6ta09286a</guid>
+<pubDate>Thu, 17 Dec 2026 13:02:16 GMT</pubDate>
+<description>یک لایه میانی الاستیک Janus با عملکردهای فضایی متفاوت، رابط LATP/لیتیم فلزی را با محدودکردن کاهش LATP، حفظ تماس و تنظیم شار Li+ پایدار می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a Janus elastic interlayer with spatially differentiated functions—electron-blocking, contact-maintaining, and Li+-flux-regulating—to stabilize the reactive LATP/Li interface, overcoming the trade-offs of chemically uniform interlayers. Its significance is enabling solid-state batteries that pair high-voltage LATP electrolytes with lithium metal anodes, suppressing interfacial reduction while preserving low resistance and uniform lithium deposition.&lt;br&gt;🏷 LATP electrolyte · lithium metal interface · Janus interlayer · elastic interlayer · Li+ flux regulation</description>
+<category>LATP electrolyte</category>
+<category>lithium metal interface</category>
+<category>Janus interlayer</category>
+<category>elastic interlayer</category>
+<category>Li+ flux regulation</category>
+</item>
+<item>
+<title>Elucidating the role of a boron-based surface protective layer in enhancing the capacity retention of Mn-based disordered rocksalt cathodes</title>
+<link>https://doi.org/10.1039/d6ta07640h</link>
+<guid isPermaLink="false">10.1039/d6ta07640h</guid>
+<pubDate>Thu, 17 Dec 2026 13:02:08 GMT</pubDate>
+<description>اصلاح سطحی با بور در کاتدهای LMTOF disordered rocksalt با سرکوب واکنش‌های بین‌سطحی، کاهش پلاریزاسیون و حفظ برگشت‌پذیری ردوکس Mn، پایداری چرخه را بهبود می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in demonstrating that a boron-based surface protective layer stabilizes LMTOF disordered rocksalt cathodes through a dual mechanism: suppressing interfacial reactions and preserving Mn redox reversibility. Its significance is providing a practical surface-engineering strategy to improve capacity retention in Mn-based DRX cathodes, addressing their key cycling-stability limitation.&lt;br&gt;🏷 disordered rocksalt cathode · boron surface layer · Mn redox · capacity retention · interfacial reactions</description>
+<category>disordered rocksalt cathode</category>
+<category>boron surface layer</category>
+<category>Mn redox</category>
+<category>capacity retention</category>
+<category>interfacial reactions</category>
+</item>
 <item>
 <title>Synergistic hierarchical pore structural and catalytic design of Co/CoOx-embedded N-doped carbon-CNT hosts for high-performance lithium-sulfur batteries</title>
 <link>https://doi.org/10.1016/j.est.2026.126362</link>
@@ -1187,30 +1211,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>covalent crosslinking</category>
 <category>lithium metal battery</category>
 <category>ion conductivity</category>
-</item>
-<item>
-<title>Synergistic Anode Stabilization and Polysulfides Conversion Acceleration via Dual‐Functional Organic Mediator Enabling Dendrite‐Free and Durable Sodium−Sulfur Batteries</title>
-<link>https://doi.org/10.1002/aenm.71954</link>
-<guid isPermaLink="false">10.1002/aenm.71954</guid>
-<pubDate>Wed, 16 Dec 2026 00:02:22 GMT</pubDate>
-<description>افزودنی ATCI در الکترولیت باتری سدیم-سولفور، سینتیک تبدیل پلی‌سولفیدها را تسریع و رشد دندریت سدیم را مهار می‌کند و پایداری چرخه را بهبود می‌بخشد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using acetylthiocholine iodide (ATCI) as a dual-functional electrolyte additive: its ATC+ cation tunes Na+ solvation and builds an F-rich interface to suppress dendrites, while I−/I3− redox mediation accelerates polysulfide conversion and blocks shuttling. Significance: enabling dendrite-free, durable RT Na–S batteries with 402 mAh g−1 at 1 C after 500 cycles and ~0.086% decay per cycle.&lt;br&gt;🏷 sodium-sulfur battery · electrolyte additive · acetylthiocholine iodide · polysulfide conversion · dendrite suppression</description>
-<category>sodium-sulfur battery</category>
-<category>electrolyte additive</category>
-<category>acetylthiocholine iodide</category>
-<category>polysulfide conversion</category>
-<category>dendrite suppression</category>
-</item>
-<item>
-<title>Decoupling Charge and Discharge Fading for Optimized Battery Design</title>
-<link>https://doi.org/10.1002/aenm.71968</link>
-<guid isPermaLink="false">10.1002/aenm.71968</guid>
-<pubDate>Wed, 16 Dec 2026 00:02:14 GMT</pubDate>
-<description>این مقاله چارچوبی تشخیصی برای تفکیک افت ظرفیت به حالت‌های شارژ، دشارژ و مختلط در باتری‌های لیتیوم-یون با ردیابی استوکیومتری لیتیوم ارائه می‌دهد.&lt;br&gt;Advanced Energy Materials | 💭 Perspective&lt;br&gt;💡 The novelty lies in a diagnostic framework that decouples capacity fading into charge, discharge, and mixed modes by tracking electrode lithium stoichiometry at end of charge and discharge, overcoming the limits of single-metric CR and CE. Its significance: resolving when fading occurs enables mechanistic attribution, guides targeted mitigation, evaluates whether strategies act on the intended half-cycle, and extends to solid-state and Na-ion batteries.&lt;br&gt;🏷 capacity fading · charge-discharge decoupling · lithium stoichiometry · degradation mechanism · diagnostic framework</description>
-<category>capacity fading</category>
-<category>charge-discharge decoupling</category>
-<category>lithium stoichiometry</category>
-<category>degradation mechanism</category>
-<category>diagnostic framework</category>
 </item>
 </channel>
 </rss>
