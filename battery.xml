@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 04:01:43 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:01:57 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Structural and material design of flexible aqueous zinc-based batteries for wearable and bio-integrated applications</title>
+<link>https://doi.org/10.1016/j.mser.2026.101349</link>
+<guid isPermaLink="false">10.1016/j.mser.2026.101349</guid>
+<pubDate>Thu, 17 Dec 2026 05:01:55 GMT</pubDate>
+<description>این مقاله طراحی ساختاری و مادی باتری‌های آبی روی‌پایه انعطاف‌پذیر را برای کاربردهای پوشیدنی و زیست‌یکپارچه مرور می‌کند.&lt;br&gt;Materials Science and Engineering: R: Reports | ⭐ Review&lt;br&gt;🏷 aqueous zinc batteries · flexible batteries · wearable electronics · bio-integrated devices · structural design</description>
+<category>aqueous zinc batteries</category>
+<category>flexible batteries</category>
+<category>wearable electronics</category>
+<category>bio-integrated devices</category>
+<category>structural design</category>
+</item>
 <item>
 <title>Origins of Micro-Short Circuits and Capacity Decay in Ag/C-Based Anode-Free All-Solid-State Batteries</title>
 <link>https://doi.org/10.1039/d6ta07876a</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a che
 <category>proton transport</category>
 <category>hydrogen evolution</category>
 <category>aqueous electrolyte</category>
-</item>
-<item>
-<title>Polarity Driven Molecular Design for Anion Regulation Within the Inner Helmholtz Plane Toward Highly Reversible Zinc Anodes</title>
-<link>https://doi.org/10.1002/adfm.80276</link>
-<guid isPermaLink="false">10.1002/adfm.80276</guid>
-<pubDate>Tue, 15 Dec 2026 16:02:43 GMT</pubDate>
-<description>طراحی مولکولی مبتنی بر قطبیت، دفع یون سولفات را در صفحه هلمهولتز داخلی تقویت کرد و آند روی را برای بیش از ۳۳۰۰ ساعت پایدار نگه داشت.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a polarity-driven molecular design strategy that uses high-polarity additives to strengthen adsorption on the Zn anode and repel SO₄²⁻ within the inner Helmholtz plane, creating an anion-poor microenvironment. This fundamentally shields Zn from corrosion, enabling ultra-long cycling (3300 h), 99.7% Coulombic efficiency, and stable full and pouch cells—offering a universal route to reversible Zn anodes.&lt;br&gt;🏷 zinc anode · inner Helmholtz plane · anion regulation · molecular polarity · aqueous zinc battery</description>
-<category>zinc anode</category>
-<category>inner Helmholtz plane</category>
-<category>anion regulation</category>
-<category>molecular polarity</category>
-<category>aqueous zinc battery</category>
 </item>
 </channel>
 </rss>
