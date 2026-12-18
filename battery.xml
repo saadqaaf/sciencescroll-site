@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 10:01:50 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 11:02:36 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Decoupling Ionic Conductivity and Toughness in Zwitterionic Hydrogels for Swiftionic Durable Flexible Batteries</title>
+<link>https://doi.org/10.1002/adma.76165</link>
+<guid isPermaLink="false">10.1002/adma.76165</guid>
+<pubDate>Fri, 18 Dec 2026 11:02:08 GMT</pubDate>
+<description>هیدروژل زویتریونی شاخه‌دار با طراحی مولکولی، رسانایی یونی و چقرمگی را در باتری‌های انعطاف‌پذیر Zn-I2 بهبود می‌بخشد و پایداری چرخه‌ای و عملکرد در دمای پایین را افزایش می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a branched zwitterionic hydrogel (PNS) with quaternary ammonium and sulfonate groups that decouples ionic conductivity from toughness: ordered zwitterionic hydration layers enable fast ion transport (28.6 mS cm⁻¹), while dipole–dipole interlocking forms a dynamic secondary network boosting elasticity 310% and toughness 570%. Significance: Zn|PNS|I₂ cells last 3000 cycles (fivefold improvement), fibrous batteries survive 10,000 bends and work at −40°C, advancing wearable energy storage.&lt;br&gt;🏷 zwitterionic hydrogel · flexible battery · ionic conductivity · mechanical toughness · Zn-I2 battery</description>
+<category>zwitterionic hydrogel</category>
+<category>flexible battery</category>
+<category>ionic conductivity</category>
+<category>mechanical toughness</category>
+<category>Zn-I2 battery</category>
+</item>
+<item>
+<title>Dynamic Design of Room‐Temperature Sodium‐Sulfur Batteries: Reversible State‐Responsive Adaptation and Programmed In Situ Conditioning</title>
+<link>https://doi.org/10.1002/adma.76148</link>
+<guid isPermaLink="false">10.1002/adma.76148</guid>
+<pubDate>Fri, 18 Dec 2026 11:01:57 GMT</pubDate>
+<description>این مرور طراحی‌های دینامیکی باتری‌های سدیم-سولفور دمای اتاق را به دو کلاس سازگاری برگشت‌پذیر و شرطی‌سازی درجا طبقه‌بندی و با طراحی استاتیک مقایسه می‌کند.&lt;br&gt;Advanced Materials | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review uniquely classifies dynamic RT Na-S battery designs into reversible state-responsive adaptation (Class I) and programmed in situ conditioning (Class II), distinguishing both from static approaches across 85 systems. It establishes aligning response windows with limiting conversion steps and balancing sodium/electrolyte consumption as coupled design objectives for high-loading, lean-electrolyte cells, advancing reversible sulfur utilization and low inventory loss.&lt;br&gt;🏷 sodium-sulfur battery · polysulfide shuttle · dynamic design · in situ conditioning · electrolyte solvation</description>
+<category>sodium-sulfur battery</category>
+<category>polysulfide shuttle</category>
+<category>dynamic design</category>
+<category>in situ conditioning</category>
+<category>electrolyte solvation</category>
+</item>
+<item>
+<title>A Review of Materials, Architectures, and Failure Mechanisms on Dynamic Stability of Conductive Networks in Silicon Anodes</title>
+<link>https://doi.org/10.1002/adma.76175</link>
+<guid isPermaLink="false">10.1002/adma.76175</guid>
+<pubDate>Fri, 18 Dec 2026 11:01:51 GMT</pubDate>
+<description>این مرور مکانیزم‌های شکست و انتقال الکترون در شبکه‌های رسانای آندهای سیلیکونی باتری لیتیوم-یون را بررسی و معماری‌های پایدار دینامیکی را مقایسه می‌کند.&lt;br&gt;Advanced Materials | ⭐ Review&lt;br&gt;💡 This review uniquely consolidates failure mechanisms and electron-transport processes of conductive networks in Si anodes, spanning interfacial transfer and bulk conduction. It systematically evaluates carbon, conductive polymers, metals, and MXenes, and classifies architectures into encapsulation, percolation, and multifunctional integrated types. By comparing mechanisms and identifying gaps in characterization, predictive design, and scalable manufacturing, it guides development of dynamically stable conductive networks for practical Si-based anodes.&lt;br&gt;🏷 silicon anode · conductive network · dynamic stability · lithium-ion battery · SEI disruption</description>
+<category>silicon anode</category>
+<category>conductive network</category>
+<category>dynamic stability</category>
+<category>lithium-ion battery</category>
+<category>SEI disruption</category>
+</item>
+<item>
+<title>A Task‐Chained Framework for Artificial Intelligence‐Driven Electrolyte Discovery</title>
+<link>https://doi.org/10.1002/adma.76093</link>
+<guid isPermaLink="false">10.1002/adma.76093</guid>
+<pubDate>Fri, 18 Dec 2026 11:01:41 GMT</pubDate>
+<description>این مرور یک چارچوب تصمیم‌گیری زنجیره‌ای وظیفه‌محور برای کشف الکترولیت با هوش مصنوعی ارائه می‌دهد و موانع داده و بهینه‌سازی را بررسی می‌کند.&lt;br&gt;Advanced Materials | ⭐ Review&lt;br&gt;💡 The novelty lies in reframing AI-driven electrolyte discovery as a task-chained decision workflow rather than isolated problems, organizing advances by their roles across representation, prediction, generation, screening, optimization, and validation. Its significance is highlighting integration barriers—fragmented data, limited transferability, disconnected workflows, and the computational-experimental gap—and proposing adaptive, uncertainty-aware frameworks for more reliable, interpretable, scalable electrolyte discovery.&lt;br&gt;🏷 electrolyte discovery · artificial intelligence · task-chained framework · generative design · automated experimentation</description>
+<category>electrolyte discovery</category>
+<category>artificial intelligence</category>
+<category>task-chained framework</category>
+<category>generative design</category>
+<category>automated experimentation</category>
+</item>
 <item>
 <title>Cosolvent-relay electrolytes for all-climate high-voltage lithium metal batteries</title>
 <link>https://doi.org/10.1016/j.esci.2026.100691</link>
@@ -1161,54 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis 
 <category>soft-pack device</category>
 <category>in situ construction</category>
 <category>high energy density</category>
-</item>
-<item>
-<title>Reaction trajectories in aqueous zinc batteries: Linking mechanisms, evidence, and practical design</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.087</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.087</guid>
-<pubDate>Wed, 16 Dec 2026 13:08:31 GMT</pubDate>
-<description>این مقاله مسیرهای واکنش در باتری‌های آبی روی را مرور می‌کند و مکانیسم‌ها، شواهد و اصول طراحی عملی را به هم مرتبط می‌سازد.&lt;br&gt;Journal of Energy Chemistry | ⭐ Review&lt;br&gt;🏷 aqueous zinc batteries · reaction mechanisms · Zn anode · electrolyte design · practical design</description>
-<category>aqueous zinc batteries</category>
-<category>reaction mechanisms</category>
-<category>Zn anode</category>
-<category>electrolyte design</category>
-<category>practical design</category>
-</item>
-<item>
-<title>AlPO4 coating induced NaF-rich cathode electrolyte interface with robust interphase for wide-temperature Na4Fe3(PO4)2P2O7 cathodes</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.084</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.084</guid>
-<pubDate>Wed, 16 Dec 2026 13:08:26 GMT</pubDate>
-<description>پوشش AlPO4 روی کاتد Na4Fe3(PO4)2P2O7 یک لایه CEI غنی از NaF با فاز میانی پایدار ایجاد می‌کند و عملکرد دمای گسترده باتری سدیم-یون را بهبود می‌بخشد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 Na4Fe3(PO4)2P2O7 cathode · AlPO4 coating · NaF-rich CEI · wide-temperature · sodium-ion battery</description>
-<category>Na4Fe3(PO4)2P2O7 cathode</category>
-<category>AlPO4 coating</category>
-<category>NaF-rich CEI</category>
-<category>wide-temperature</category>
-<category>sodium-ion battery</category>
-</item>
-<item>
-<title>Fire-safe polymer electrolytes for sodium solid-state batteries: from material structure design to flame-retardant engineering</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.085</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.085</guid>
-<pubDate>Wed, 16 Dec 2026 13:08:22 GMT</pubDate>
-<description>این مقاله مروری، طراحی ساختار مواد و مهندسی ضدشعله الکترولیت‌های پلیمری ایمن در برابر آتش برای باتری‌های حالت جامد سدیمی را بررسی می‌کند.&lt;br&gt;Journal of Energy Chemistry | ⭐ Review&lt;br&gt;🏷 polymer electrolyte · sodium solid-state battery · flame retardant · fire safety · structure design</description>
-<category>polymer electrolyte</category>
-<category>sodium solid-state battery</category>
-<category>flame retardant</category>
-<category>fire safety</category>
-<category>structure design</category>
-</item>
-<item>
-<title>Suppressing detrimental Li+ electrochemical participation via amino-acid-regulated solvation and interfaces in aqueous Li/Na hybrid-ion batteries</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.082</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.082</guid>
-<pubDate>Wed, 16 Dec 2026 13:08:10 GMT</pubDate>
-<description>تنظیم سولواسیون و فصل مشترک با اسید آمینه، مشارکت الکتروشیمیایی مضر Li+ را در باتری‌های هیبریدی آبی Li/Na سرکوب می‌کند.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 aqueous hybrid battery · Li/Na hybrid-ion · solvation regulation · amino acid · interface</description>
-<category>aqueous hybrid battery</category>
-<category>Li/Na hybrid-ion</category>
-<category>solvation regulation</category>
-<category>amino acid</category>
-<category>interface</category>
 </item>
 </channel>
 </rss>
