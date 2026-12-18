@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 14:03:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 15:05:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>High-rate single-crystal Ni-rich positive electrodes via uniform lithium distribution for lithium-ion batteries</title>
+<link>https://doi.org/10.1038/s41467-026-80682-7</link>
+<guid isPermaLink="false">10.1038/s41467-026-80682-7</guid>
+<pubDate>Fri, 18 Dec 2026 15:03:52 GMT</pubDate>
+<description>این پژوهش با هم‌دپینگ Mg در حجم و W/Mo در سطح، توزیع یکنواخت Li و پایداری ساختاری را در کاتدهای تک‌کریستالی غنی از Ni برای باتری‌های لیتیوم-یون بهبود می‌بخشد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a dual-functional co-doping strategy: bulk Mg doping creates a cation-ordered superlattice, while surface W/Mo co-doping forms an interface-reinforced buffer layer. This homogenizes Li-ion flux, mitigates stress, and suppresses degradation in single-crystal Ni-rich (&amp;gt;0.9) electrodes. Significance: enables high-rate capability (175.9 mAh g⁻¹ at 5 C), 88.4% retention after 400 cycles, and stable 4.5 V and wide-temperature operation.&lt;br&gt;🏷 single-crystal Ni-rich cathode · lithium-ion battery · co-doping · lithium distribution · rate capability</description>
+<category>single-crystal Ni-rich cathode</category>
+<category>lithium-ion battery</category>
+<category>co-doping</category>
+<category>lithium distribution</category>
+<category>rate capability</category>
+</item>
+<item>
+<title>A Stress‐Dissipating Interface Layer With Dynamic Disulfide Bonds for Stable Zinc Anodes Under High Utilization</title>
+<link>https://doi.org/10.1002/anie.2971489</link>
+<guid isPermaLink="false">10.1002/anie.2971489</guid>
+<pubDate>Fri, 18 Dec 2026 15:02:05 GMT</pubDate>
+<description>یک لایه SEI خودتنظیم با پیوندهای دی‌سولفیدی پویا بر روی آند Zn ساخته شد که تنش را dissipate کرده و پایداری آند را در DoD بالا بهبود می‌بخشد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an in situ self-adaptive SEI using dynamic disulfide bonds from DTT additive, which dissipates stress via sacrificial S–S cleavage during plating and self-heals upon stripping. This enables stable Zn anodes at 70% DoD (350 h) and full cells with low N/P ratio (2.8), offering new design insights for high-utilization aqueous zinc-ion batteries.&lt;br&gt;🏷 zinc anode · solid electrolyte interphase · disulfide bonds · stress dissipation · aqueous zinc-ion battery</description>
+<category>zinc anode</category>
+<category>solid electrolyte interphase</category>
+<category>disulfide bonds</category>
+<category>stress dissipation</category>
+<category>aqueous zinc-ion battery</category>
+</item>
+<item>
+<title>“Zero-strain” behavior and mechanism of lithium-rich disordered rock salt Li3.05V2O5 fibers within a full-temperature range</title>
+<link>https://doi.org/10.1016/j.nanoen.2026.112722</link>
+<guid isPermaLink="false">10.1016/j.nanoen.2026.112722</guid>
+<pubDate>Fri, 18 Dec 2026 15:01:57 GMT</pubDate>
+<description>رفتار «کرنش صفر» و مکانیسم الیاف Li3.05V2O5 نمک سنگی بی‌نظم غنی از لیتیوم در محدوده دمایی کامل بررسی شده است.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 lithium-rich disordered rock salt · Li3.05V2O5 fibers · zero-strain · full-temperature range · cathode</description>
+<category>lithium-rich disordered rock salt</category>
+<category>Li3.05V2O5 fibers</category>
+<category>zero-strain</category>
+<category>full-temperature range</category>
+<category>cathode</category>
+</item>
 <item>
 <title>Interfacial Sulfur Films on Conductive Polar Hosts With Strong Interfacial Interactions for Fast‐Kinetics All‐Solid‐State Li‐S Batteries</title>
 <link>https://doi.org/10.1002/adfm.80235</link>
@@ -1173,42 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis 
 <category>Li-ion battery</category>
 <category>structural stability</category>
 <category>lattice distortion</category>
-</item>
-<item>
-<title>How the oil crisis is reshaping the electric-vehicle transition</title>
-<link>https://doi.org/10.1038/d41586-026-04032-9</link>
-<guid isPermaLink="false">10.1038/d41586-026-04032-9</guid>
-<pubDate>Wed, 16 Dec 2026 17:03:24 GMT</pubDate>
-<description>این مقاله بررسی می‌کند که بحران نفت چگونه گذار به خودروهای برقی و تقاضای باتری را بازشکل‌دهی می‌کند.&lt;br&gt;Nature | 💭 Perspective&lt;br&gt;💡 The novelty lies in framing the EV transition as politically and industrially contingent rather than technologically determined, highlighting that current policy and industry choices—not innovation alone—will set its pace, cost, and benefits. Its significance is showing that the oil crisis is a pivotal juncture where decisions made now lock in long-term outcomes for electrification.&lt;br&gt;🏷 electric vehicles · oil crisis · energy transition · battery demand · transport electrification</description>
-<category>electric vehicles</category>
-<category>oil crisis</category>
-<category>energy transition</category>
-<category>battery demand</category>
-<category>transport electrification</category>
-</item>
-<item>
-<title>High-Voltage Fluorinated Carboxylate Ester-Based Electrolyte for Wide-Temperature-Range Lithium-Metal Batteries</title>
-<link>https://doi.org/10.1039/d6ta08775b</link>
-<guid isPermaLink="false">10.1039/d6ta08775b</guid>
-<pubDate>Wed, 16 Dec 2026 17:02:28 GMT</pubDate>
-<description>یک الکترولیت استر کربوکسیلات فلوئوردار دو نمکی برای باتری‌های لیتیم-فلز با عملکرد در محدوده دمایی گسترده و ولتاژ بالا طراحی و ارزیابی شد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 Novelty: a dual-salt (0.5 M LiDFOB/0.5 M LiBF4) fluorinated carboxylate ester electrolyte for lithium-metal batteries. Significance: it enables wide-temperature-range operation with high safety, addressing the key electrolyte challenge of simultaneously achieving broad temperature tolerance and safety in lithium-metal batteries.&lt;br&gt;🏷 fluorinated carboxylate electrolyte · lithium-metal battery · wide temperature range · dual-salt electrolyte · high-voltage electrolyte</description>
-<category>fluorinated carboxylate electrolyte</category>
-<category>lithium-metal battery</category>
-<category>wide temperature range</category>
-<category>dual-salt electrolyte</category>
-<category>high-voltage electrolyte</category>
-</item>
-<item>
-<title>Tailoring Al-doped bimetallic MOFs: Structural modification and enhanced energy storage for supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126402</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126402</guid>
-<pubDate>Wed, 16 Dec 2026 15:02:34 GMT</pubDate>
-<description>اصلاح ساختاری MOFهای دومتالیک دوپ‌شده با Al، ذخیره‌سازی انرژی را برای ابرخازن‌ها بهبود می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Al-doped MOF · bimetallic MOF · supercapacitor · structural modification · energy storage</description>
-<category>Al-doped MOF</category>
-<category>bimetallic MOF</category>
-<category>supercapacitor</category>
-<category>structural modification</category>
-<category>energy storage</category>
 </item>
 </channel>
 </rss>
