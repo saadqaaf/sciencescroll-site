@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 11:02:36 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:01:59 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Navigating Chemical Space for Redox Comediators: A Data‐Driven Approach towards High‐Rate Lithium‐Sulfur Batteries</title>
+<link>https://doi.org/10.1002/aenm.71864</link>
+<guid isPermaLink="false">10.1002/aenm.71864</guid>
+<pubDate>Fri, 18 Dec 2026 12:01:51 GMT</pubDate>
+<description>این مقاله با چارچوب داده‌محور و توصیف‌گرهای مولکولی، هم‌کاتالیزورهای ردوکس را برای باتری‌های لیتیوم-سولفور پیش‌بینی و غربالگری کرده و چگالی انرژی ۴۵۴ Wh kg⁻¹ را در پاکت‌سل ۳ آمپرساعتی گزارش می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 Novelty: A staged dual-path data-driven framework links microscopic molecular descriptors with macroscopic cell-state features to predict coRM performance (9.96% error), identifying C–Ch–Li bond shift and van der Waals volume as key descriptors, then screens 3225 dichalcogenides. Significance: Enables rational coRM discovery, yielding diethyldiselenide and methylfurfuryl disulfide that deliver 454 Wh kg−1 in a 3-Ah pouch cell.&lt;br&gt;🏷 lithium-sulfur battery · redox comediators · data-driven discovery · molecular descriptors · rate capability</description>
+<category>lithium-sulfur battery</category>
+<category>redox comediators</category>
+<category>data-driven discovery</category>
+<category>molecular descriptors</category>
+<category>rate capability</category>
+</item>
 <item>
 <title>Decoupling Ionic Conductivity and Toughness in Zwitterionic Hydrogels for Swiftionic Durable Flexible Batteries</title>
 <link>https://doi.org/10.1002/adma.76165</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis 
 <category>phase separation</category>
 <category>ion transport</category>
 <category>pore architecture</category>
-</item>
-<item>
-<title>In situ construction of MXene/Zn polyphthalocyanine heterostructures for high-energy soft-pack Zn-ion supercapacitors</title>
-<link>https://doi.org/10.1016/j.jechem.2026.12.004</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.12.004</guid>
-<pubDate>Wed, 16 Dec 2026 13:08:38 GMT</pubDate>
-<description>ساخت درجای ناهم‌ساختار MXene/Zn polyphthalocyanine برای ابرخازن‌های یون‌روی بسته‌نرم با انرژی بالا، عملکرد الکتروشیمیایی را بهبود می‌بخشد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 MXene/ZnPc heterostructure · Zn-ion supercapacitor · soft-pack device · in situ construction · high energy density</description>
-<category>MXene/ZnPc heterostructure</category>
-<category>Zn-ion supercapacitor</category>
-<category>soft-pack device</category>
-<category>in situ construction</category>
-<category>high energy density</category>
 </item>
 </channel>
 </rss>
