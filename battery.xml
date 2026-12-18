@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 05:04:40 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 06:02:36 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Grain refinement via composition optimization and stepwise sintering enables high‑efficiency energy storage in NaNbO3‑based ceramics</title>
+<link>https://doi.org/10.1016/j.jmst.2026.12.017</link>
+<guid isPermaLink="false">10.1016/j.jmst.2026.12.017</guid>
+<pubDate>Fri, 18 Dec 2026 06:02:03 GMT</pubDate>
+<description>ریزکردن دانه با بهینه‌سازی ترکیب و تف‌جوشی پله‌ای، ذخیره انرژی کارآمد در سرامیک‌های مبتنی بر NaNbO3 را ممکن می‌سازد.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 NaNbO3 ceramics · energy storage · grain refinement · composition optimization · stepwise sintering</description>
+<category>NaNbO3 ceramics</category>
+<category>energy storage</category>
+<category>grain refinement</category>
+<category>composition optimization</category>
+<category>stepwise sintering</category>
+</item>
 <item>
 <title>Molecular Bridge Design of Coupling Zn2+ Solvation and Interfacial Electron Transfer for Extreme-Temperature Zinc Batteries</title>
 <link>https://doi.org/10.1016/j.nanoen.2026.112720</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis 
 <category>halide electrolyte</category>
 <category>high-temperature performance</category>
 <category>failure mechanisms</category>
-</item>
-<item>
-<title>Na Vacancies and [FeO 6 ] Pillars Synergistically Boost Sodium Storage in Iron‐Rich Nonstoichiometric Na 4‐2x Fe 3+x (PO 4 ) 2 P 2 O 7 Cathode</title>
-<link>https://doi.org/10.1002/adfm.79745</link>
-<guid isPermaLink="false">10.1002/adfm.79745</guid>
-<pubDate>Wed, 16 Dec 2026 12:02:59 GMT</pubDate>
-<description>کاتد غیراستوکیومتری غنی از آهن Na3.7Fe3.15(PO4)2P2O7/C با جایگزینی Fe در سایت Na4 و ایجاد جای خالی Na، ظرفیت نرخ بالا و پایداری چرخه‌ای طولانی در باتری یون سدیم نشان داد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in iron-rich nonstoichiometric design of Na3.7Fe3.15(PO4)2P2O7/C, where excess Fe occupies Na4 sites, inducing Na3 vacancies that reconstruct Fe-O environment, narrow band gap, lower Na+ migration barrier, and pillar the lattice. Significance: suppressed strain (4.18%→3.89% volume change), 85.9 mAh g−1 at 20C, and 80.6% retention after 7000 cycles, advancing cathode design.&lt;br&gt;🏷 sodium-ion battery · iron-rich cathode · Na vacancies · mixed phosphate · cycling stability</description>
-<category>sodium-ion battery</category>
-<category>iron-rich cathode</category>
-<category>Na vacancies</category>
-<category>mixed phosphate</category>
-<category>cycling stability</category>
 </item>
 </channel>
 </rss>
