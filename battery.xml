@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 09:02:19 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 10:01:50 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cosolvent-relay electrolytes for all-climate high-voltage lithium metal batteries</title>
+<link>https://doi.org/10.1016/j.esci.2026.100691</link>
+<guid isPermaLink="false">10.1016/j.esci.2026.100691</guid>
+<pubDate>Fri, 18 Dec 2026 10:01:48 GMT</pubDate>
+<description>این مقاله الکترولیت‌های cosolvent-relay را برای باتری‌های لیتیم-فلز ولتاژ بالا در همه اقلیم‌ها معرفی می‌کند و عملکرد پایدار در دماهای مختلف را نشان می‌دهد.&lt;br&gt;eScience | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 lithium metal battery · cosolvent-relay electrolyte · high-voltage · all-climate · solvation structure</description>
+<category>lithium metal battery</category>
+<category>cosolvent-relay electrolyte</category>
+<category>high-voltage</category>
+<category>all-climate</category>
+<category>solvation structure</category>
+</item>
 <item>
 <title>Reaction-Specific Complementary Catalysis by Fe3C Nanoparticles and Zn Single Atoms for Efficient Sulfur Redox in Li–S Batteries</title>
 <link>https://doi.org/10.1039/d6ta09055a</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis 
 <category>solvation regulation</category>
 <category>amino acid</category>
 <category>interface</category>
-</item>
-<item>
-<title>Accelerating lithium storage kinetics of silicon anodes viareticular porous shell-shell structure and fast ion-conducting solid electrolyte interphase</title>
-<link>https://doi.org/10.1016/j.jechem.2026.12.005</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.12.005</guid>
-<pubDate>Wed, 16 Dec 2026 13:08:02 GMT</pubDate>
-<description>ساختار پوسته-پوسته متخلخل شبکه‌ای و SEI رسانای یون، سینتیک ذخیره‌سازی لیتیوم در آندهای سیلیکونی را تسریع می‌کند.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 silicon anode · lithium storage · porous shell · solid electrolyte interphase · ion conduction</description>
-<category>silicon anode</category>
-<category>lithium storage</category>
-<category>porous shell</category>
-<category>solid electrolyte interphase</category>
-<category>ion conduction</category>
 </item>
 </channel>
 </rss>
