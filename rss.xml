@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 19:03:07 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:01:05 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Lectures on holographic correlators and analytic bootstrap</title>
+<link>https://doi.org/10.1016/j.physrep.2026.12.001</link>
+<guid isPermaLink="false">10.1016/j.physrep.2026.12.001</guid>
+<pubDate>Fri, 18 Dec 2026 21:01:03 GMT</pubDate>
+<description>این مقاله به صورت درس‌نامه‌ای به همبسته‌سازهای هولوگرافیک و بوت‌استرپ تحلیلی در نظریه میدان همدیس می‌پردازد و مبانی و روش‌های آن را مرور می‌کند.&lt;br&gt;Physics Reports | ⭐ Review&lt;br&gt;🏷 holographic correlators · analytic bootstrap · AdS/CFT · conformal field theory · lecture notes</description>
+<category>holographic correlators</category>
+<category>analytic bootstrap</category>
+<category>AdS/CFT</category>
+<category>conformal field theory</category>
+<category>lecture notes</category>
+</item>
+<item>
+<title>Iron-based Electrocatalysts for Oxygen Reduction in PEM Fuel Cells: Progress, Challenges, and Emerging Directions</title>
+<link>https://doi.org/10.1007/s41918-026-00302-2</link>
+<guid isPermaLink="false">10.1007/s41918-026-00302-2</guid>
+<pubDate>Fri, 18 Dec 2026 20:01:36 GMT</pubDate>
+<description>این مقاله پیشرفت‌ها، چالش‌ها و جهت‌گیری‌های نوین کاتالیزورهای الکتروکاتالیستی مبتنی بر آهن برای واکنش کاهش اکسیژن در پیل‌های سوختی PEM را مرور می‌کند.&lt;br&gt;Electrochemical Energy Reviews | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 iron electrocatalysts · oxygen reduction · PEM fuel cells · non-precious metals · catalyst durability</description>
+<category>iron electrocatalysts</category>
+<category>oxygen reduction</category>
+<category>PEM fuel cells</category>
+<category>non-precious metals</category>
+<category>catalyst durability</category>
+</item>
 <item>
 <title>How single-atom catalysis took shape</title>
 <link>https://doi.org/10.1038/s41929-026-01649-x</link>
@@ -1189,30 +1213,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 Sono-PROTAC · protein de
 <category>domain wall</category>
 <category>piezoelectric force microscopy</category>
 <category>ferroelectric</category>
-</item>
-<item>
-<title>Charge Relays across Single-Atom Sites Mediate Interfacial Carrier Transfer for Selective Oxygen Reduction to H2O2</title>
-<link>https://doi.org/10.1021/acsnano.6c21771</link>
-<guid isPermaLink="false">10.1021/acsnano.6c21771</guid>
-<pubDate>Fri, 18 Dec 2026 15:02:15 GMT</pubDate>
-<description>جایگاه‌های تک‌اتمی Pd و Cd به‌عنوان رله‌های بار، انتقال حامل‌های بین‌سطحی را در CdS/TiO2 واسطه‌گری کرده و احیای انتخابی O2 به H2O2 را تقویت می‌کنند.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;🏷 single-atom sites · charge relay · oxygen reduction · H2O2 production · interfacial carrier transfer</description>
-<category>single-atom sites</category>
-<category>charge relay</category>
-<category>oxygen reduction</category>
-<category>H2O2 production</category>
-<category>interfacial carrier transfer</category>
-</item>
-<item>
-<title>An Integrated Low‐Overpotential Bioelectrochemical System for NADH and ATP Co‐Regeneration Enables Tandem Enzymatic Synthesis</title>
-<link>https://doi.org/10.1002/anie.4142604</link>
-<guid isPermaLink="false">10.1002/anie.4142604</guid>
-<pubDate>Fri, 18 Dec 2026 15:02:11 GMT</pubDate>
-<description>یک سامانه bioelectrochemical یکپارچه برای بازتولید هم‌زمان NADH و ATP توسعه یافت که تثبیت CO2 را در آبشارهای آنزیمی tandem ممکن می‌سازد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;🏷 NADH regeneration · ATP regeneration · bioelectrochemical system · CO2 fixation · enzymatic synthesis</description>
-<category>NADH regeneration</category>
-<category>ATP regeneration</category>
-<category>bioelectrochemical system</category>
-<category>CO2 fixation</category>
-<category>enzymatic synthesis</category>
 </item>
 </channel>
 </rss>
