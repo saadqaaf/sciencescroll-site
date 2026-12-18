@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 18:01:35 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 19:03:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Synthesis of Sn/hard carbon composites by carbothermal reduction of organotin compounds for sodium-ion battery anodes</title>
+<link>https://doi.org/10.1039/d6ta07782j</link>
+<guid isPermaLink="false">10.1039/d6ta07782j</guid>
+<pubDate>Fri, 18 Dec 2026 19:01:44 GMT</pubDate>
+<description>ساختار پیش‌ماده آلی‌قلع اندازه نانوذرات Sn در کربن سخت مشتق از pDCPD را کنترل می‌کند و ظرفیت حجمی بالا و چرخه‌پذیری پایدار برای آند باتری سدیم‌یون فراهم می‌آورد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using organotin precursor structure to control Sn nanoparticle size within pDCPD-derived hard carbon via carbothermal reduction. This enables uniform Sn dispersion, mitigating pulverization and enhancing sodium-ion storage. Significance: a scalable, structure-directed route to Sn/hard carbon anodes achieving high volumetric capacity and stable cycling, advancing practical sodium-ion battery anode design.&lt;br&gt;🏷 sodium-ion battery · hard carbon · Sn nanoparticles · carbothermal reduction · anode</description>
+<category>sodium-ion battery</category>
+<category>hard carbon</category>
+<category>Sn nanoparticles</category>
+<category>carbothermal reduction</category>
+<category>anode</category>
+</item>
 <item>
 <title>Sulfur-decorated hierarchical porous carbon derived from resorcinol-thiophenecarboxaldehyde for aqueous capacitors: Insights into the advanced performance and energy storage mechanism</title>
 <link>https://doi.org/10.1016/j.est.2026.126412</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis 
 <category>machine learning</category>
 <category>dual-mode model</category>
 <category>battery degradation</category>
-</item>
-<item>
-<title>Coupled Solvation and Interphase Engineering for Dendrite-free Zn Anodes</title>
-<link>https://doi.org/10.34133/energymatadv.0676</link>
-<guid isPermaLink="false">10.34133/energymatadv.0676</guid>
-<pubDate>Wed, 16 Dec 2026 23:03:42 GMT</pubDate>
-<description>این مقاله با مهندسی هم‌زمان سولواتاسیون و فاز بین‌سطحی، آندهای روی بدون دندریت برای باتری‌های آبی روی ارائه می‌دهد.&lt;br&gt;Energy Material Advances | 🔬 Research Article&lt;br&gt;🏷 Zn anode · solvation engineering · interphase engineering · dendrite-free · aqueous zinc battery</description>
-<category>Zn anode</category>
-<category>solvation engineering</category>
-<category>interphase engineering</category>
-<category>dendrite-free</category>
-<category>aqueous zinc battery</category>
 </item>
 </channel>
 </rss>
