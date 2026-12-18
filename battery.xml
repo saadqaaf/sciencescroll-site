@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 12:01:59 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 13:01:50 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Structurally Compatible Surface-to-Bulk Gradient Architecture for Stabilizing Ultrahigh-Nickel Layered Oxide Cathodes</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105740</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105740</guid>
+<pubDate>Fri, 18 Dec 2026 13:01:48 GMT</pubDate>
+<description>این پژوهش یک معماری گرادیانی سطح تا حجم با سازگاری ساختاری برای پایدارسازی کاتدهای اکسید لایه‌ای فوق‌بالانیکل ارائه می‌دهد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 ultrahigh-nickel cathode · layered oxide · gradient architecture · surface-to-bulk · cathode stabilization</description>
+<category>ultrahigh-nickel cathode</category>
+<category>layered oxide</category>
+<category>gradient architecture</category>
+<category>surface-to-bulk</category>
+<category>cathode stabilization</category>
+</item>
 <item>
 <title>Navigating Chemical Space for Redox Comediators: A Data‐Driven Approach towards High‐Rate Lithium‐Sulfur Batteries</title>
 <link>https://doi.org/10.1002/aenm.71864</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis 
 <category>hydrogen-bond network</category>
 <category>stachyose</category>
 <category>electrolyte regulation</category>
-</item>
-<item>
-<title>Electric‐Field‐Forced Ion‐Transport‐Induced Phase Separation (EFIPS): Membranes for Separation and Zinc‐Ion Battery Separators</title>
-<link>https://doi.org/10.1002/advs.79197</link>
-<guid isPermaLink="false">10.1002/advs.79197</guid>
-<pubDate>Wed, 16 Dec 2026 14:04:41 GMT</pubDate>
-<description>روش EFIPS با جداسازی فازی القاشده توسط انتقال یون، غشاهای پلیمری با کانال‌های عمودی و تراوایی بالا می‌سازد که به‌عنوان جداکننده باتری روی-یون، چرخه‌پذیری ۲۰۰۰ ساعته Zn//Zn و ۵۰۰۰۰ چرخه Zn//MnO2 را ممکن می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is an electric-field-forced ion-transport-induced phase separation (EFIPS) with ethanol pretreatment that tailors membrane pore geometry, connectivity, and surface properties. Significance: field-guided pores overcome the permeability-selectivity trade-off (960 L m⁻² h⁻¹ bar⁻¹ at 12 nm), and vertically aligned channels give Zn²⁺ transference of 0.76, enabling 2000 h Zn//Zn cycling and 50,000 cycles in Zn//MnO₂ cells.&lt;br&gt;🏷 EFIPS membrane · zinc-ion battery separator · phase separation · ion transport · pore architecture</description>
-<category>EFIPS membrane</category>
-<category>zinc-ion battery separator</category>
-<category>phase separation</category>
-<category>ion transport</category>
-<category>pore architecture</category>
 </item>
 </channel>
 </rss>
