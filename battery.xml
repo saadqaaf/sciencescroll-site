@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 15:05:11 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:03:17 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Decoupling Proton and Vanadium Ion Transport via Rigid Microporosity‐Microphase Separation Synergy in High‐Performance Flow Battery Membranes</title>
+<link>https://doi.org/10.1002/smll.77242</link>
+<guid isPermaLink="false">10.1002/smll.77242</guid>
+<pubDate>Fri, 18 Dec 2026 16:03:02 GMT</pubDate>
+<description>غشای تبادل پروتون با ریزتخلخل سخت و جدایی میکروفاز، انتقال H+ را از نفوذ یون وانادیم جدا کرده و باتری جریان وانادیمی با توان و پایداری بالا ارائه می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in decoupling proton transport from vanadium-ion crossover by synergistically combining rigid intrinsic microporosity with ionic microphase separation in ether-free branched PEMs. Significance: the membrane achieves ultralow VO2+ permeability (1.84×10−8 cm2 min−1) and high selectivity (2.51×106 S min cm−3), enabling 429.2 mW cm−2 peak power and stable 1000-cycle VRFB operation, overcoming the conductivity-selectivity trade-off.&lt;br&gt;🏷 vanadium redox flow battery · proton exchange membrane · microporosity · microphase separation · ion selectivity</description>
+<category>vanadium redox flow battery</category>
+<category>proton exchange membrane</category>
+<category>microporosity</category>
+<category>microphase separation</category>
+<category>ion selectivity</category>
+</item>
+<item>
+<title>π‐Backdonation‐Mediated d–p Coupling Accelerates Oxygen Reduction on Fe/Ga Dual Single‐Atom Catalysts</title>
+<link>https://doi.org/10.1002/smll.77227</link>
+<guid isPermaLink="false">10.1002/smll.77227</guid>
+<pubDate>Fri, 18 Dec 2026 16:02:27 GMT</pubDate>
+<description>کاتالیست دو تک‌اتمی FeGa–NC با ساختار الکترونی نامتقارن، بازپس‌دهی الکترون به اوربیتال π* اکسیژن را تقویت کرده و فعالیت ORR قلیایی و عملکرد باتری روی-هوا را بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in designing FeGa–NC dual single-atom catalysts with adjacent Ga and Fe sites, creating an asymmetric electronic structure that enhances Fe-to-O₂ π* backdonation via d–p coupling. This overcomes Fe–N₄ limitations, enabling efficient O–O activation and intermediate conversion. Significance: superior alkaline ORR activity (E₁/₂ = 0.89 V) and good zinc–air battery performance, validating asymmetric dual-atom engineering as a strategy for advanced ORR catalysts.&lt;br&gt;🏷 dual single-atom catalyst · oxygen reduction reaction · FeGa-NC · d-p coupling · zinc-air battery</description>
+<category>dual single-atom catalyst</category>
+<category>oxygen reduction reaction</category>
+<category>FeGa-NC</category>
+<category>d-p coupling</category>
+<category>zinc-air battery</category>
+</item>
+<item>
+<title>Organic Semiconductor–Templated 1T‐Rich MoS 2 Heterostructures Enable Architected, Robust Interfaces for Micro‐Supercapacitors</title>
+<link>https://doi.org/10.1002/smll.77224</link>
+<guid isPermaLink="false">10.1002/smll.77224</guid>
+<pubDate>Fri, 18 Dec 2026 16:02:19 GMT</pubDate>
+<description>قالب‌گیری با پلیمر PFNBr در سنتز هیدروترمال یک‌مرحله‌ای، هتروساختار پایدار و غنی از 1T-MoS2 با ظرفیت ویژه بالا و پایداری چرخه‌ای عالی برای میکروابرخازن‌های چاپی فراهم می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using PFNBr conjugated polymer as a one-step hydrothermal template to stabilize metastable 1T-rich MoS₂, creating expanded interlayer spacing and robust organic–inorganic interfaces. This yields 367 F g⁻¹ capacitance, 91% retention over 10,000 cycles, and printable hydrogels for 3D micro-supercapacitors—enabling scalable architectures for bioelectronic and algal biophotovoltaic energy storage.&lt;br&gt;🏷 1T-MoS2 · PFNBr template · heterostructure · micro-supercapacitor · printable hydrogel</description>
+<category>1T-MoS2</category>
+<category>PFNBr template</category>
+<category>heterostructure</category>
+<category>micro-supercapacitor</category>
+<category>printable hydrogel</category>
+</item>
 <item>
 <title>High-rate single-crystal Ni-rich positive electrodes via uniform lithium distribution for lithium-ion batteries</title>
 <link>https://doi.org/10.1038/s41467-026-80682-7</link>
@@ -1173,42 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First synthesis 
 <category>separator interlayer</category>
 <category>electronic partitioning</category>
 <category>dendrite-free deposition</category>
-</item>
-<item>
-<title>Adaptive Air Electrode for Protonic Ceramic Cells Enabled by Multi‐Cation‐Regulated Defect Chemistry</title>
-<link>https://doi.org/10.1002/adma.76149</link>
-<guid isPermaLink="false">10.1002/adma.76149</guid>
-<pubDate>Wed, 16 Dec 2026 19:02:28 GMT</pubDate>
-<description>این مقاله الکترود هوای تطبیقی مبتنی بر اکسید چندکاتیونی را برای سلول‌های سرامیکی پروتونی معرفی می‌کند که چگالی توان ۱.۶۹ وات بر سانتی‌مترمربع و پایداری ۸۰۰ ساعته در حالت الکترولیز دارد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a multi-cation engineered oxide air electrode that regulates surface defect chemistry and reaction states, creating a locally diversified, softened metal–oxygen bonding environment. This enhances oxygen lability, active oxygen species, and water/hydration kinetics. Significance: the electrode resists oxygen/steam fluctuations, enables reversible recovery after gas interruption, and delivers 1.69 W cm⁻² fuel-cell power and 2.87 A cm⁻² electrolysis at 650°C with 550–800 h stability.&lt;br&gt;🏷 protonic ceramic cells · air electrode · defect chemistry · multi-cation oxide · reversible operation</description>
-<category>protonic ceramic cells</category>
-<category>air electrode</category>
-<category>defect chemistry</category>
-<category>multi-cation oxide</category>
-<category>reversible operation</category>
-</item>
-<item>
-<title>Pump probe measurement of thermal properties for battery electrolytes</title>
-<link>https://doi.org/10.1016/j.joule.2026.102787</link>
-<guid isPermaLink="false">10.1016/j.joule.2026.102787</guid>
-<pubDate>Wed, 16 Dec 2026 18:02:24 GMT</pubDate>
-<description>اندازه‌گیری پمپ-پروب خواص حرارتی الکترولیت‌های باتری را برای درک بهتر رفتار گرمایی آن‌ها فراهم می‌کند.&lt;br&gt;Joule | 🔬 Research Article&lt;br&gt;🏷 pump-probe measurement · thermal properties · battery electrolytes · thermal conductivity · electrolyte characterization</description>
-<category>pump-probe measurement</category>
-<category>thermal properties</category>
-<category>battery electrolytes</category>
-<category>thermal conductivity</category>
-<category>electrolyte characterization</category>
-</item>
-<item>
-<title>High-entropy high-nickel layered oxides as cathode materials for high-energy Li-ion batteries</title>
-<link>https://doi.org/10.1039/d6cs00822d</link>
-<guid isPermaLink="false">10.1039/d6cs00822d</guid>
-<pubDate>Wed, 16 Dec 2026 18:01:58 GMT</pubDate>
-<description>چهار اثر آنتروپی بالا به‌طور هم‌افزا کاتدهای اکسید نیکل بالا را برای باتری‌های لیتیوم-یون با کارایی بالا فعال می‌کنند.&lt;br&gt;Chemical Society Reviews | ⭐ Review&lt;br&gt;💡 The novelty lies in leveraging four high-entropy effects—structural stability, sluggish diffusion, lattice distortion, and cocktail effect—synergistically in high-nickel layered oxide cathodes. This approach addresses the instability and degradation of high-nickel materials, enabling high-performance cathodes for high-energy Li-ion batteries, thus advancing next-generation energy storage.&lt;br&gt;🏷 high-entropy oxides · high-nickel cathode · Li-ion battery · structural stability · lattice distortion</description>
-<category>high-entropy oxides</category>
-<category>high-nickel cathode</category>
-<category>Li-ion battery</category>
-<category>structural stability</category>
-<category>lattice distortion</category>
 </item>
 </channel>
 </rss>
