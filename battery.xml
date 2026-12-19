@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 21:01:13 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 22:02:53 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Recent Advances in Layered Oxide Cathodes for Sodium‐Ion Batteries: Challenges, Structural Degradation, and Interfacial Engineering</title>
+<link>https://doi.org/10.1002/smll.77219</link>
+<guid isPermaLink="false">10.1002/smll.77219</guid>
+<pubDate>Sat, 19 Dec 2026 22:02:13 GMT</pubDate>
+<description>این مرور پیشرفت‌های کاتدهای اکسید لایه‌ای برای باتری‌های سدیم-یون را از نظر ساختار، تخریب و مهندسی سطح و رابط بررسی می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 This review consolidates recent progress on layered oxide cathodes (O3, P2, P3, O2) for sodium-ion batteries, linking crystal structure and sodium storage mechanisms to performance. Its significance lies in systematically analyzing degradation causes—structural instability, moisture sensitivity, irreversible phase transitions—and evaluating remedies such as doping, cation ordering, surface treatment, and heterostructures, offering guidance for commercial, stable, energy-efficient cathodes.&lt;br&gt;🏷 sodium-ion battery · layered oxide cathode · structural degradation · interfacial engineering · doping</description>
+<category>sodium-ion battery</category>
+<category>layered oxide cathode</category>
+<category>structural degradation</category>
+<category>interfacial engineering</category>
+<category>doping</category>
+</item>
+<item>
+<title>Phase Change Unit‐Integrated Janus Composite Film Enabling Multilevel Energy Conversion for All‐Weather Battery Thermal Management</title>
+<link>https://doi.org/10.1002/smll.77269</link>
+<guid isPermaLink="false">10.1002/smll.77269</guid>
+<pubDate>Sat, 19 Dec 2026 22:02:08 GMT</pubDate>
+<description>فیلم کامپوزیت Janus یکپارچه با واحد تغییر فاز، دمای سطح باتری را 3.5 درجه کاهش و ظرفیت تخلیه را در دمای پایین به 97.86 درصد بازیابی می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a CNFs-stabilized n-docosane Pickering emulsion with MXene-modulated interfacial wettability enabling efficient PDA polymerization, integrated into a Janus film with spatially decoupled passive/active thermal regulation. Significance: high enthalpy (209.24 J/g), thermal conductivity (0.64 W/m·K), multilevel energy conversion, flexibility, 3.5°C battery cooling, and 97.86% capacity retention at low temperature—advancing all-weather battery thermal management.&lt;br&gt;🏷 phase change material · Janus composite film · battery thermal management · MXene · Pickering emulsion</description>
+<category>phase change material</category>
+<category>Janus composite film</category>
+<category>battery thermal management</category>
+<category>MXene</category>
+<category>Pickering emulsion</category>
+</item>
+<item>
+<title>Selective Regulation of Free Amine Enables Oxidative‐Stable Electrolytes for High‐Efficiency Magnesium Metal Batteries</title>
+<link>https://doi.org/10.1002/smll.77330</link>
+<guid isPermaLink="false">10.1002/smll.77330</guid>
+<pubDate>Sat, 19 Dec 2026 22:01:39 GMT</pubDate>
+<description>افزودن 2-FBN به الکترولیت آمینی با تنظیم انتخابی MPA آزاد، پایداری اکسایشی و بازدهی باتری منیزیمی را با تشکیل SEI غنی از MgF2 بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using 2-fluorobenzyl cyanide to selectively bind free MPA, lowering its HOMO to suppress oxidation without disrupting Mg²⁺ solvation, while reconstructing the double layer to form a MgF₂-rich SEI. This dual-interface regulation enables 2300 h symmetric cycling, ~95% CE, and stable Mg||Mo₆S₈ full cells, reconciling amine kinetics with oxidative stability.&lt;br&gt;🏷 magnesium metal battery · amine electrolyte · 2-fluorobenzyl cyanide · solid electrolyte interphase · oxidative stability</description>
+<category>magnesium metal battery</category>
+<category>amine electrolyte</category>
+<category>2-fluorobenzyl cyanide</category>
+<category>solid electrolyte interphase</category>
+<category>oxidative stability</category>
+</item>
 <item>
 <title>Bridging the sim-to-real gap in P2D parameter identification by learning similarities and differences between samples</title>
 <link>https://doi.org/10.1016/j.etran.2026.100669</link>
@@ -1170,42 +1206,6 @@
 <category>molecular design</category>
 <category>safer energy storage</category>
 <category>zinc-ion battery</category>
-</item>
-<item>
-<title>Aging-aware reinforcement learning-optimized hybrid maximum power point tracking-Droop control for cost-effective battery storage and dynamic stability in microgrids</title>
-<link>https://doi.org/10.1016/j.est.2026.126323</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126323</guid>
-<pubDate>Thu, 17 Dec 2026 11:02:10 GMT</pubDate>
-<description>این مقاله کنترل ترکیبی MPPT-Droop بهینه‌شده با یادگیری تقویتی آگاه از پیرشدگی را برای ذخیره‌سازی باتری مقرون‌به‌صرفه و پایداری دینامیکی میکروگرید ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 battery storage · reinforcement learning · microgrid · droop control · maximum power point tracking</description>
-<category>battery storage</category>
-<category>reinforcement learning</category>
-<category>microgrid</category>
-<category>droop control</category>
-<category>maximum power point tracking</category>
-</item>
-<item>
-<title>Coupled bulk and interfacial chemistry stabilizes Na4MnCr(PO4)3 cathode for high-performance sodium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126380</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126380</guid>
-<pubDate>Thu, 17 Dec 2026 11:02:02 GMT</pubDate>
-<description>این پژوهش با کوپل شیمی توده و رابط، کاتد Na4MnCr(PO4)3 را برای باتری‌های سدیم-یون پرفورمنس بالا تثبیت می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 sodium-ion battery · Na4MnCr(PO4)3 · cathode · bulk chemistry · interfacial chemistry</description>
-<category>sodium-ion battery</category>
-<category>Na4MnCr(PO4)3</category>
-<category>cathode</category>
-<category>bulk chemistry</category>
-<category>interfacial chemistry</category>
-</item>
-<item>
-<title>Electrochemical insights into Au-decorated NiO as an efficient electrode material for high-performance asymmetric supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.125864</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125864</guid>
-<pubDate>Thu, 17 Dec 2026 11:01:58 GMT</pubDate>
-<description>این مقاله بینش‌های الکتروشیمیایی NiO تزئین‌شده با Au را به‌عنوان ماده الکترودی کارآمد برای ابرخازن‌های نامتقارن بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 asymmetric supercapacitor · Au-decorated NiO · electrode material · electrochemical insights · high performance</description>
-<category>asymmetric supercapacitor</category>
-<category>Au-decorated NiO</category>
-<category>electrode material</category>
-<category>electrochemical insights</category>
-<category>high performance</category>
 </item>
 </channel>
 </rss>
