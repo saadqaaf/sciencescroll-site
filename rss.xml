@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 09:01:30 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:01:22 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Hit or miss: open problems in generative structure-based drug design</title>
+<link>https://doi.org/10.1038/s43588-026-01104-8</link>
+<guid isPermaLink="false">10.1038/s43588-026-01104-8</guid>
+<pubDate>Sat, 19 Dec 2026 10:01:20 GMT</pubDate>
+<description>این مقاله مسائل باز در طراحی داروی مبتنی بر ساختار با روش‌های مولد را بررسی می‌کند و چالش‌های کلیدی این حوزه را شناسایی می‌کند.&lt;br&gt;Nature Computational Science | 💭 Perspective&lt;br&gt;🏷 generative drug design · structure-based design · molecular generation · drug discovery · open problems</description>
+<category>generative drug design</category>
+<category>structure-based design</category>
+<category>molecular generation</category>
+<category>drug discovery</category>
+<category>open problems</category>
+</item>
+<item>
+<title>Towards engineering and understanding biomolecular systems</title>
+<link>https://doi.org/10.1038/s43588-026-01116-4</link>
+<guid isPermaLink="false">10.1038/s43588-026-01116-4</guid>
+<pubDate>Sat, 19 Dec 2026 10:01:17 GMT</pubDate>
+<description>این مقاله چشم‌اندازی برای مهندسی و درک سیستم‌های زیست‌مولکولی ارائه می‌دهد و بر طراحی و کنترل رفتار مولکول‌های زیستی تمرکز دارد.&lt;br&gt;Nature Computational Science | 💭 Perspective&lt;br&gt;🏷 biomolecular systems · protein engineering · molecular design · biophysics · synthetic biology</description>
+<category>biomolecular systems</category>
+<category>protein engineering</category>
+<category>molecular design</category>
+<category>biophysics</category>
+<category>synthetic biology</category>
+</item>
+<item>
+<title>Interfacial phenomena and confinement-induced phase behavior in shale nanopores: implications for CO2-enhanced oil recovery and geological storage</title>
+<link>https://doi.org/10.1016/j.cis.2026.104134</link>
+<guid isPermaLink="false">10.1016/j.cis.2026.104134</guid>
+<pubDate>Sat, 19 Dec 2026 10:01:14 GMT</pubDate>
+<description>این مقاله پدیده‌های بین‌سطحی و رفتار فازی محدودشده در نانوحفره‌های شیل را بررسی می‌کند و پیامدهای آن برای ازدیاد برداشت نفت با CO2 و ذخیره‌سازی زمین‌شناسی را تحلیل می‌کند.&lt;br&gt;Advances in Colloid and Interface Science | ⭐ Review&lt;br&gt;🏷 shale nanopores · CO2 storage · enhanced oil recovery · interfacial phenomena · phase behavior</description>
+<category>shale nanopores</category>
+<category>CO2 storage</category>
+<category>enhanced oil recovery</category>
+<category>interfacial phenomena</category>
+<category>phase behavior</category>
+</item>
 <item>
 <title>Cooperative regulation of Fe–N4 electronic structure and interfacial solvation for efficient oxygen reduction</title>
 <link>https://doi.org/10.1016/j.apcatb.2026.127953</link>
@@ -1174,42 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 ferroptosis inhibitors ·
 <category>selective hydrogenation</category>
 <category>zigzag connectivity</category>
 <category>reactive hydrogen</category>
-</item>
-<item>
-<title>Machine learning the two-electron reduced density matrix in molecules and condensed phases</title>
-<link>https://doi.org/10.1038/s41467-026-79833-7</link>
-<guid isPermaLink="false">10.1038/s41467-026-79833-7</guid>
-<pubDate>Sat, 19 Dec 2026 01:02:45 GMT</pubDate>
-<description>این مقاله با یادگیری ماشین، ماتریس چگالی کاهش‌یافته دوالکترونی را در مولکول‌ها و فازهای چگال پیش‌بینی می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 two-electron reduced density matrix · machine learning · molecules · condensed phases · electronic structure</description>
-<category>two-electron reduced density matrix</category>
-<category>machine learning</category>
-<category>molecules</category>
-<category>condensed phases</category>
-<category>electronic structure</category>
-</item>
-<item>
-<title>Volcanic sulphur forcing of marine phosphorus cycling and redox dynamics during Earth’s middle age</title>
-<link>https://doi.org/10.1038/s41467-026-80622-5</link>
-<guid isPermaLink="false">10.1038/s41467-026-80622-5</guid>
-<pubDate>Sat, 19 Dec 2026 01:02:42 GMT</pubDate>
-<description>داده‌های ایزوتوپ جیوه و فسفر در رسوبات 1.26 میلیارد ساله نشان می‌دهد فوران‌های LIP با افزایش بازیافت فسفر و دفن کربن، اکسیژن‌رسانی اقیانوس را تقویت کرده‌اند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Large Igneous Province · phosphorus cycling · marine redox · mercury isotopes · Precambrian oxygenation</description>
-<category>Large Igneous Province</category>
-<category>phosphorus cycling</category>
-<category>marine redox</category>
-<category>mercury isotopes</category>
-<category>Precambrian oxygenation</category>
-</item>
-<item>
-<title>Compressive Fourier-domain intensity coupling enables near-millimeter deep imaging in the intact mouse brain in vivo</title>
-<link>https://doi.org/10.1038/s41467-026-80091-w</link>
-<guid isPermaLink="false">10.1038/s41467-026-80091-w</guid>
-<pubDate>Sat, 19 Dec 2026 01:02:39 GMT</pubDate>
-<description>روش C-FOCUS با ترکیب مدولاسیون شدت فوریه و حسگری فشرده، تصویربرداری دو فوتونی با وضوح بالا در عمق بیش از 900 میکرومتر در مغز موش زنده را ممکن می‌سازد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 two-photon microscopy · scattering correction · compressive sensing · deep brain imaging · Fourier modulation</description>
-<category>two-photon microscopy</category>
-<category>scattering correction</category>
-<category>compressive sensing</category>
-<category>deep brain imaging</category>
-<category>Fourier modulation</category>
 </item>
 </channel>
 </rss>
