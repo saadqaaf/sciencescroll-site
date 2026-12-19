@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 10:01:22 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:03:17 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Regulating the Cation Concentration Gradient in Separators for High‐Performance Aqueous Zinc‐Ion Batteries</title>
+<link>https://doi.org/10.1002/anie-26-25126</link>
+<guid isPermaLink="false">10.1002/anie-26-25126</guid>
+<pubDate>Sat, 19 Dec 2026 11:02:02 GMT</pubDate>
+<description>این کار با اصلاح درجای جداکننده و ایجاد گرادیان غلظت کاتیون، رسوب یکنواخت Zn و عمر چرخه‌ای 1510 ساعته را در باتری‌های یون‌روی آبی محقق می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in an in situ phase-transition strategy that creates porous, electrolyte-rich interfacial layers on both sides of a commercial separator, where Zn(OTf)₂ induces PVDF-HFP β-phase transition and uniform pores. This regulates the cation concentration gradient, mitigates polarization, and enables uniform Zn deposition. Significance: 99.4% Coulombic efficiency, 1,510 h Zn||Zn cycling, and 7,500-cycle Zn||I₂ pouch cells with 85.6% retention.&lt;br&gt;🏷 aqueous zinc-ion batteries · separator modification · cation concentration gradient · Zn deposition · PVDF-HFP</description>
+<category>aqueous zinc-ion batteries</category>
+<category>separator modification</category>
+<category>cation concentration gradient</category>
+<category>Zn deposition</category>
+<category>PVDF-HFP</category>
+</item>
+<item>
+<title>Synergistic Electrolyte Self‐Purifying and Li + Desolvation Regulation via a Permselective MOF‐Tethered‐Polyacrylamide Separator</title>
+<link>https://doi.org/10.1002/anie-26-24591</link>
+<guid isPermaLink="false">10.1002/anie-26-24591</guid>
+<pubDate>Sat, 19 Dec 2026 11:01:50 GMT</pubDate>
+<description>این پژوهش یک جداکننده MOF-پلی‌آکریل‌آمید کووالانسی طراحی می‌کند که با خودپالایی الکترولیت و تنظیم دسولواتاسیون Li+، پایداری باتری‌های لیتیومی پرانرژی را بهبود می‌بخشد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a covalently integrated MOF-polyacrylamide separator (c-MPN) that bridges inter-crystalline gaps, enabling dual-site electrolyte self-purification (amide traps H₂O, MOF nitrogen sequesters HF) plus partial Li⁺ desolvation with a 0.83 transference number. Significance: it redefines separators from passive barriers to active chemical regulators, retaining 80.2% capacity after 200 cycles under 1000 ppm H₂O and 91.4% after 100 cycles under 1000 ppm HF.&lt;br&gt;🏷 MOF-polyacrylamide separator · electrolyte self-purification · Li+ desolvation · lithium batteries · permselective transport</description>
+<category>MOF-polyacrylamide separator</category>
+<category>electrolyte self-purification</category>
+<category>Li+ desolvation</category>
+<category>lithium batteries</category>
+<category>permselective transport</category>
+</item>
 <item>
 <title>Metal Halide Perovskites: From Material Design to Electrochemical Energy Conversion and Storage</title>
 <link>https://doi.org/10.1039/d6ta07245c</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>anode-free battery</category>
 <category>NASICON electrolyte</category>
 <category>dendrite suppression</category>
-</item>
-<item>
-<title>Internal Thermal Gradients in Solid-State Batteries for Electric Vertical Take-Off and Landing Aircraft</title>
-<link>https://doi.org/10.1021/acsenergylett.6c02764</link>
-<guid isPermaLink="false">10.1021/acsenergylett.6c02764</guid>
-<pubDate>Thu, 17 Dec 2026 08:02:14 GMT</pubDate>
-<description>این پژوهش نشان می‌دهد گرادیان‌های حرارتی داخلی ناشی از پروفایل‌های توان دینامیکی، توزیع دما و تکامل بین‌سطحی را در باتری‌های حالت جامد برای هواپیماهای eVTOL تنظیم و بازگشت‌پذیری لیتیم را بهبود می‌بخشد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in showing that mission-derived dynamic power profiles create internal thermal gradients that regulate interfacial evolution in solid-state batteries. Significance: these gradients homogenize reaction flux, promote interfacial recovery, accelerate self-diffusion and creep for lithium replenishment at low pressure, and reduce cumulative heat, strain, and cracking—establishing thermal gradients as a design paradigm reducing reliance on external stack pressure for aviation-grade SSBs.&lt;br&gt;🏷 solid-state batteries · thermal gradients · eVTOL aircraft · interfacial stability · lithium stripping</description>
-<category>solid-state batteries</category>
-<category>thermal gradients</category>
-<category>eVTOL aircraft</category>
-<category>interfacial stability</category>
-<category>lithium stripping</category>
-</item>
-<item>
-<title>Structural and material design of flexible aqueous zinc-based batteries for wearable and bio-integrated applications</title>
-<link>https://doi.org/10.1016/j.mser.2026.101349</link>
-<guid isPermaLink="false">10.1016/j.mser.2026.101349</guid>
-<pubDate>Thu, 17 Dec 2026 05:01:55 GMT</pubDate>
-<description>این مقاله طراحی ساختاری و مادی باتری‌های آبی روی‌پایه انعطاف‌پذیر را برای کاربردهای پوشیدنی و زیست‌یکپارچه مرور می‌کند.&lt;br&gt;Materials Science and Engineering: R: Reports | ⭐ Review&lt;br&gt;🏷 aqueous zinc batteries · flexible batteries · wearable electronics · bio-integrated devices · structural design</description>
-<category>aqueous zinc batteries</category>
-<category>flexible batteries</category>
-<category>wearable electronics</category>
-<category>bio-integrated devices</category>
-<category>structural design</category>
 </item>
 </channel>
 </rss>
