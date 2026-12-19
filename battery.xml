@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 11:03:17 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:02:01 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Electrochemical‐Kinetics‐Regulated CoNi‐LDH With H‐Vacancy Related Local Environments for Coupled H + and NH 4 + Storage</title>
+<link>https://doi.org/10.1002/smll.77270</link>
+<guid isPermaLink="false">10.1002/smll.77270</guid>
+<pubDate>Sat, 19 Dec 2026 12:01:52 GMT</pubDate>
+<description>این پژوهش با الکترودپوزیشن سریع CV، نقص‌های مرتبط با هیدروژن را در CoNi-LDH تنظیم کرده و ذخیره‌سازی هم‌زمان H+ و NH4+ را در باتری آبی آمونیوم-یونی بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using ultrafast cyclic voltammetric electrodeposition to tune H-vacancy-related local environments in CoNi-LDH, enabling coupled H+ and NH4+ storage. This yields high capacity (273 mAh g−1) and excellent rate performance. The significance is a feasible defect-engineering strategy for high-performance layered electrodes in aqueous ammonium-ion batteries.&lt;br&gt;🏷 ammonium-ion battery · CoNi-LDH · H-vacancy · electrodeposition · H+/NH4+ storage</description>
+<category>ammonium-ion battery</category>
+<category>CoNi-LDH</category>
+<category>H-vacancy</category>
+<category>electrodeposition</category>
+<category>H+/NH4+ storage</category>
+</item>
+<item>
+<title>Spin‐Polarization‐Modulated Electronic Structure Enables Enhanced Charge Storage in Co 1‐x Gd x S 1.097</title>
+<link>https://doi.org/10.1002/smll.77171</link>
+<guid isPermaLink="false">10.1002/smll.77171</guid>
+<pubDate>Sat, 19 Dec 2026 12:01:43 GMT</pubDate>
+<description>این پژوهش نشان می‌دهد دوپینگ Gd در Co1-xGdxS1.097 با تقویت قطبش اسپینی و هیبریداسیون Gd-4f/S-3p، ظرفیت و پایداری الکتروشیمیایی ذخیره‌سازی بار را بهبود می‌بخشد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in linking Gd-doping-induced spin polarization to enhanced charge storage in Co₁₋ₓGdₓS₁.₀₉₇, using DFT and in situ magneto-electrochemistry to reveal spin-split states, Co-Gd superexchange, and Gd-4f/S-3p hybridization that accelerate charge transfer. Significance: clarifies rare-earth doping mechanisms, enabling rational design of high-performance energy storage materials (1981.6 F g⁻¹, 92% retention after 10,000 cycles).&lt;br&gt;🏷 Gd-doped CoS · supercapacitor · spin polarization · DFT · charge storage</description>
+<category>Gd-doped CoS</category>
+<category>supercapacitor</category>
+<category>spin polarization</category>
+<category>DFT</category>
+<category>charge storage</category>
+</item>
 <item>
 <title>Regulating the Cation Concentration Gradient in Separators for High‐Performance Aqueous Zinc‐Ion Batteries</title>
 <link>https://doi.org/10.1002/anie-26-25126</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>poly(2,3-diaminophenazine)</category>
 <category>anion size</category>
 <category>dual-site redox</category>
-</item>
-<item>
-<title>Reconfigurable Anion Sublattice Enabled by Heteronuclear Chalcogen Bond Engineering for Reversible Magnesium Storage</title>
-<link>https://doi.org/10.1002/anie-26-23559</link>
-<guid isPermaLink="false">10.1002/anie-26-23559</guid>
-<pubDate>Thu, 17 Dec 2026 09:02:39 GMT</pubDate>
-<description>این کار با مهندسی پیوند ناهم‌هسته S–Se در کاتد کالکوژنیدی، بازسازی برگشت‌پذیر زیرشبکه آنیونی را ممکن و ذخیره‌سازی منیزیم را با ظرفیت بالا و پایداری طولانی بهبود می‌دهد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in heteronuclear S–Se bond engineering that creates a mixed S–Se/S–S dimer network, weakening S₂²⁻ covalent bonds and enabling cooperative, reversible multi-chalcogen bond reconstruction instead of irreversible S–S cleavage. This suppresses deep conversion to MgS, favoring reversible MgS₁₋ₓSeₓ formation. Significance: establishes reversible anionic sublattice reconstruction as a design principle for conversion-type chalcogenide cathodes, delivering 321 mAh g⁻¹ and 79.6% retention over 3000 cycles.&lt;br&gt;🏷 magnesium battery · chalcogenide cathode · heteronuclear bond engineering · anion sublattice · reversible conversion</description>
-<category>magnesium battery</category>
-<category>chalcogenide cathode</category>
-<category>heteronuclear bond engineering</category>
-<category>anion sublattice</category>
-<category>reversible conversion</category>
-</item>
-<item>
-<title>3D Grain‐Boundary Passivation Layer Suppressing Dendrite Penetration for Anode‐Free Solid‐State Sodium Batteries</title>
-<link>https://doi.org/10.1002/anie.3424244</link>
-<guid isPermaLink="false">10.1002/anie.3424244</guid>
-<pubDate>Thu, 17 Dec 2026 09:02:31 GMT</pubDate>
-<description>این مقاله با نفوذ مذاب SbF3 یک لایه غیرفعال‌سازی مرز دانه سه‌بعدی روی الکترولیت NASICON می‌سازد که رشد دندریت را سرکوب و باتری سدیم تمام‌جامد بدون آند را پایدار می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a vacuum-triggered melt infiltration strategy creating a 3D grain-boundary passivation interphase (NaF/Na₃Sb) on NASICON electrolytes, separating ion conduction, nucleation, and electron blocking. Significance: enables 12.0 mA cm⁻² critical current density, 6000 h cycling, and anode-free cells with 60% retention at high loading, advancing high-rate, long-cycle solid-state sodium batteries.&lt;br&gt;🏷 solid-state sodium battery · grain boundary passivation · anode-free battery · NASICON electrolyte · dendrite suppression</description>
-<category>solid-state sodium battery</category>
-<category>grain boundary passivation</category>
-<category>anode-free battery</category>
-<category>NASICON electrolyte</category>
-<category>dendrite suppression</category>
 </item>
 </channel>
 </rss>
