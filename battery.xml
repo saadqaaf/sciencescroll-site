@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 20:01:38 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 21:01:13 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Bridging the sim-to-real gap in P2D parameter identification by learning similarities and differences between samples</title>
+<link>https://doi.org/10.1016/j.etran.2026.100669</link>
+<guid isPermaLink="false">10.1016/j.etran.2026.100669</guid>
+<pubDate>Sat, 19 Dec 2026 21:01:07 GMT</pubDate>
+<description>این مقاله با یادگیری شباهت‌ها و تفاوت‌های میان نمونه‌ها، شکاف شبیه‌سازی تا واقعیت را در شناسایی پارامترهای مدل P2D باتری کاهش می‌دهد.&lt;br&gt;eTransportation | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 P2D model · parameter identification · sim-to-real gap · similarity learning · battery modeling</description>
+<category>P2D model</category>
+<category>parameter identification</category>
+<category>sim-to-real gap</category>
+<category>similarity learning</category>
+<category>battery modeling</category>
+</item>
 <item>
 <title>Layer Arrangement Engineering of High-Loading Composite Cathodes for All-Solid-State Lithium-Sulfur Batteries</title>
 <link>https://doi.org/10.1039/d6ta09141e</link>
@@ -1194,18 +1206,6 @@
 <category>electrode material</category>
 <category>electrochemical insights</category>
 <category>high performance</category>
-</item>
-<item>
-<title>An interface-stabilizing cyclic borate ester additive for high-voltage lithium metal batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126364</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126364</guid>
-<pubDate>Thu, 17 Dec 2026 11:01:54 GMT</pubDate>
-<description>این پژوهش یک افزودنی استر بورات حلقوی تثبیت‌کننده رابط برای باتری‌های لیتیوم-فلز ولتاژ بالا معرفی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium metal battery · borate ester · additive · high voltage · interface stabilization</description>
-<category>lithium metal battery</category>
-<category>borate ester</category>
-<category>additive</category>
-<category>high voltage</category>
-<category>interface stabilization</category>
 </item>
 </channel>
 </rss>
