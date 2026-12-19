@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 04:01:20 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 05:01:20 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Metal Halide Perovskites: From Material Design to Electrochemical Energy Conversion and Storage</title>
+<link>https://doi.org/10.1039/d6ta07245c</link>
+<guid isPermaLink="false">10.1039/d6ta07245c</guid>
+<pubDate>Sat, 19 Dec 2026 05:01:11 GMT</pubDate>
+<description>این مقاله مروری به طراحی مواد پروسکایت‌های هالید فلزی و کاربرد آن‌ها در تبدیل و ذخیره‌سازی الکتروشیمیایی انرژی می‌پردازد.&lt;br&gt;Journal of Materials Chemistry A | ⭐ Review&lt;br&gt;💡 The novelty lies in framing MHPs as a versatile electrochemical platform, leveraging soft ionic lattices, tunable compositions, and rich cation-anion redox chemistry for energy conversion and storage. Significance: this perspective bridges material design with electrochemical applications, offering design principles and highlighting opportunities beyond conventional uses, thereby guiding future MHP-based energy technologies.&lt;br&gt;🏷 metal halide perovskites · electrochemical energy storage · energy conversion · redox chemistry · ionic lattices</description>
+<category>metal halide perovskites</category>
+<category>electrochemical energy storage</category>
+<category>energy conversion</category>
+<category>redox chemistry</category>
+<category>ionic lattices</category>
+</item>
 <item>
 <title>Distributed coordinated control for hybrid energy storage in electric vehicle integrated direct current microgrid super uninterruptible power system</title>
 <link>https://doi.org/10.1016/j.est.2026.126317</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>wearable electronics</category>
 <category>bio-integrated devices</category>
 <category>structural design</category>
-</item>
-<item>
-<title>Origins of Micro-Short Circuits and Capacity Decay in Ag/C-Based Anode-Free All-Solid-State Batteries</title>
-<link>https://doi.org/10.1039/d6ta07876a</link>
-<guid isPermaLink="false">10.1039/d6ta07876a</guid>
-<pubDate>Thu, 17 Dec 2026 03:02:31 GMT</pubDate>
-<description>این مطالعه منشأ اتصال‌کوتاه‌های میکرو و افت ظرفیت را در باتری‌های تمام‌جامد بدون آند با لایه میانی Ag/C بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in elucidating how micro-short circuits and capacity decay originate in anode-free ASSBs using nanosized Ag/C interlayers, where limited cyclable Li inventory heightens sensitivity. Significance: revealing these degradation mechanisms guides interlayer design and operating protocols, enabling higher cell-level energy density while improving cycle life and safety in practical anode-free solid-state batteries.&lt;br&gt;🏷 anode-free ASSB · Ag/C interlayer · micro-short circuits · capacity decay · solid-state battery</description>
-<category>anode-free ASSB</category>
-<category>Ag/C interlayer</category>
-<category>micro-short circuits</category>
-<category>capacity decay</category>
-<category>solid-state battery</category>
 </item>
 </channel>
 </rss>
