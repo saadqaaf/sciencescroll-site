@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 01:04:23 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 02:04:59 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Protecting Solid‐State Polymer Batteries From Thermal Impact by Smartly Braking Their Li + Transport Kinetics</title>
+<link>https://doi.org/10.1002/smll.77217</link>
+<guid isPermaLink="false">10.1002/smll.77217</guid>
+<pubDate>Sat, 19 Dec 2026 02:04:47 GMT</pubDate>
+<description>این کار الکترولیت پلیمری جامد پاسخ‌دهنده به دما طراحی می‌کند که در ۱۱۰ درجه سانتی‌گراد با پلیمریزاسیون TXE انتقال Li+ را کند کرده و باتری جامد با کاتد NCM811 را از آسیب حرارتی محافظت می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a thermo-responsive solid polymer electrolyte that autonomously brakes Li+ transport at 110°C via in-situ polymerization of 1,3,5-trioxane, strengthening Li+–polar group interactions and reducing segmental mobility. This smart self-protection halts battery operation before thermal runaway, offering a significant safety strategy for high-energy-density solid-state batteries with Ni-rich cathodes.&lt;br&gt;🏷 solid polymer electrolyte · solid-state battery · thermal safety · Li+ transport · thermo-responsive</description>
+<category>solid polymer electrolyte</category>
+<category>solid-state battery</category>
+<category>thermal safety</category>
+<category>Li+ transport</category>
+<category>thermo-responsive</category>
+</item>
+<item>
+<title>Regulating host–ion interactions through interfacial phosphate anchoring for highly reversible NH4+ storage</title>
+<link>https://doi.org/10.1016/j.jmst.2026.11.098</link>
+<guid isPermaLink="false">10.1016/j.jmst.2026.11.098</guid>
+<pubDate>Sat, 19 Dec 2026 02:02:16 GMT</pubDate>
+<description>تنظیم برهم‌کنش میزبان-یون از طریق لنگراندازی فسفات در سطح، ذخیره‌سازی NH4+ با برگشت‌پذیری بالا را ممکن کرد.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 NH4+ storage · phosphate anchoring · host-ion interaction · reversibility · interfacial regulation</description>
+<category>NH4+ storage</category>
+<category>phosphate anchoring</category>
+<category>host-ion interaction</category>
+<category>reversibility</category>
+<category>interfacial regulation</category>
+</item>
 <item>
 <title>Spin-level mismatch-driven interfacial charge rearrangement in 1T/2H-MoS2 homojunction enabling efficient π back-donation toward lithium polysulfides for sulfur redox kinetics</title>
 <link>https://doi.org/10.1016/j.jechem.2026.12.009</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The no
 <category>Co/Mn redox</category>
 <category>trimetallic material</category>
 <category>zinc-metal-free</category>
-</item>
-<item>
-<title>Reconstructing reaction spaces through porosity engineering for high-utilization Li–CO₂ battery cathodes</title>
-<link>https://doi.org/10.1016/j.est.2026.126305</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126305</guid>
-<pubDate>Thu, 17 Dec 2026 01:01:49 GMT</pubDate>
-<description>این مقاله با مهندسی تخلخل، فضاهای واکنش کاتدهای باتری Li–CO₂ را برای دستیابی به بهره‌برداری بالا بازسازی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Li–CO₂ battery · porosity engineering · reaction space reconstruction · cathode utilization · cathode design</description>
-<category>Li–CO₂ battery</category>
-<category>porosity engineering</category>
-<category>reaction space reconstruction</category>
-<category>cathode utilization</category>
-<category>cathode design</category>
-</item>
-<item>
-<title>Alkali-treated polyvinylidene fluoride nanofiber separators: Dual interfacial regulation towards dendrite suppression and improved electrochemical performance for aqueous zinc-manganese dioxide batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126349</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126349</guid>
-<pubDate>Thu, 17 Dec 2026 01:01:46 GMT</pubDate>
-<description>این مقاله جداکننده‌های نانوالیاف PVDF قلیایی‌شده را برای سرکوب دندریت و بهبود عملکرد الکتروشیمیایی باتری‌های آبی روی-دی‌اکسید منگنز تنظیم می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 PVDF nanofiber separator · alkali treatment · zinc-manganese dioxide battery · dendrite suppression · interfacial regulation</description>
-<category>PVDF nanofiber separator</category>
-<category>alkali treatment</category>
-<category>zinc-manganese dioxide battery</category>
-<category>dendrite suppression</category>
-<category>interfacial regulation</category>
 </item>
 </channel>
 </rss>
