@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 14:01:08 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:01:23 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Layer Arrangement Engineering of High-Loading Composite Cathodes for All-Solid-State Lithium-Sulfur Batteries</title>
+<link>https://doi.org/10.1039/d6ta09141e</link>
+<guid isPermaLink="false">10.1039/d6ta09141e</guid>
+<pubDate>Sat, 19 Dec 2026 15:01:21 GMT</pubDate>
+<description>این مقاله با بررسی نسبت کربن به الکترولیت جامد و چیدمان لایه‌ای، معماری کاتد کامپوزیت با بارگذاری بالای گوگرد را برای باتری‌های لیتیوم-گوگرد تمام‌جامد بهینه می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engineering layer arrangements of composite cathodes with varied carbon-to-solid-electrolyte ratios to optimize thick, high-loading sulfur cathodes. Significance: this architecture strategy addresses charge-transport and interfacial limitations in all-solid-state lithium-sulfur batteries, enabling sustained electrochemical performance at high sulfur loading and advancing practical, high-energy-density solid-state cells.&lt;br&gt;🏷 all-solid-state Li-S battery · composite cathode · layer arrangement · high sulfur loading · carbon-electrolyte ratio</description>
+<category>all-solid-state Li-S battery</category>
+<category>composite cathode</category>
+<category>layer arrangement</category>
+<category>high sulfur loading</category>
+<category>carbon-electrolyte ratio</category>
+</item>
+<item>
+<title>Perovskite-pyrochlore heterostructuring enables exceptional high-field cycling stability in lead-free relaxor ferroelectrics †</title>
+<link>https://doi.org/10.1039/d6ta08754j</link>
+<guid isPermaLink="false">10.1039/d6ta08754j</guid>
+<pubDate>Sat, 19 Dec 2026 15:01:17 GMT</pubDate>
+<description>این مقاله با ایجاد ناهم‌ساختار پرووسکیت-پیروکلر در فروالکتریک ریلکسور بدون سرب، پایداری چرخه‌ای در میدان بالا و عملکرد ذخیره‌سازی انرژی را بهبود می‌بخشد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;🏷 lead-free relaxor ferroelectric · perovskite-pyrochlore heterostructure · dielectric capacitor · energy storage · high-field cycling stability</description>
+<category>lead-free relaxor ferroelectric</category>
+<category>perovskite-pyrochlore heterostructure</category>
+<category>dielectric capacitor</category>
+<category>energy storage</category>
+<category>high-field cycling stability</category>
+</item>
 <item>
 <title>Strategic business model for the integration of battery energy storage systems in the sub-transmission system of Delhi</title>
 <link>https://doi.org/10.1016/j.est.2026.126376</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 allylamines · iron catal
 <category>cortical hierarchy</category>
 <category>long-range connectivity</category>
 <category>computational model</category>
-</item>
-<item>
-<title>Observation of a family of all-charm tetraquarks</title>
-<link>https://doi.org/10.1126/sciadv.aeg0297</link>
-<guid isPermaLink="false">10.1126/sciadv.aeg0297</guid>
-<pubDate>Sat, 19 Dec 2026 02:03:29 GMT</pubDate>
-<description>تحلیل داده‌های برخورد پروتون-پروتون در CMS سه ساختار X(6600)، X(6900) و X(7100) را به‌عنوان تتراکوارک‌های تمام-چرم با برانگیختگی شعاعی و تداخل مشترک تأیید می‌کند.&lt;br&gt;Science Advances | 🔬 Research Article&lt;br&gt;🏷 all-charm tetraquark · J/psi J/psi · CMS detector · radial excitations · interference</description>
-<category>all-charm tetraquark</category>
-<category>J/psi J/psi</category>
-<category>CMS detector</category>
-<category>radial excitations</category>
-<category>interference</category>
-</item>
-<item>
-<title>Confined Ni-Al nanodomains from medium-entropy oxides enable solar-driven methane dry reforming</title>
-<link>https://doi.org/10.1126/sciadv.aek0601</link>
-<guid isPermaLink="false">10.1126/sciadv.aek0601</guid>
-<pubDate>Sat, 19 Dec 2026 02:03:25 GMT</pubDate>
-<description>این مطالعه اکسید میان‌آنتروپی Ni-Ce-Zr-Al را برای بازسازی فوتوترمال و تشکیل نانودومین‌های محدود Ni-Al به کار می‌برد که reforming خشک متان خورشیدی پایدار و کارآمد را ممکن می‌سازد.&lt;br&gt;Science Advances | 🔬 Research Article&lt;br&gt;🏷 methane dry reforming · medium-entropy oxide · Ni-Al nanodomains · photothermal catalysis · syngas</description>
-<category>methane dry reforming</category>
-<category>medium-entropy oxide</category>
-<category>Ni-Al nanodomains</category>
-<category>photothermal catalysis</category>
-<category>syngas</category>
 </item>
 </channel>
 </rss>

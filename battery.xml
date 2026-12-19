@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 14:01:09 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:01:23 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Layer Arrangement Engineering of High-Loading Composite Cathodes for All-Solid-State Lithium-Sulfur Batteries</title>
+<link>https://doi.org/10.1039/d6ta09141e</link>
+<guid isPermaLink="false">10.1039/d6ta09141e</guid>
+<pubDate>Sat, 19 Dec 2026 15:01:21 GMT</pubDate>
+<description>این مقاله با بررسی نسبت کربن به الکترولیت جامد و چیدمان لایه‌ای، معماری کاتد کامپوزیت با بارگذاری بالای گوگرد را برای باتری‌های لیتیوم-گوگرد تمام‌جامد بهینه می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engineering layer arrangements of composite cathodes with varied carbon-to-solid-electrolyte ratios to optimize thick, high-loading sulfur cathodes. Significance: this architecture strategy addresses charge-transport and interfacial limitations in all-solid-state lithium-sulfur batteries, enabling sustained electrochemical performance at high sulfur loading and advancing practical, high-energy-density solid-state cells.&lt;br&gt;🏷 all-solid-state Li-S battery · composite cathode · layer arrangement · high sulfur loading · carbon-electrolyte ratio</description>
+<category>all-solid-state Li-S battery</category>
+<category>composite cathode</category>
+<category>layer arrangement</category>
+<category>high sulfur loading</category>
+<category>carbon-electrolyte ratio</category>
+</item>
 <item>
 <title>Strategic business model for the integration of battery energy storage systems in the sub-transmission system of Delhi</title>
 <link>https://doi.org/10.1016/j.est.2026.126376</link>
@@ -1194,18 +1206,6 @@
 <category>additive</category>
 <category>high voltage</category>
 <category>interface stabilization</category>
-</item>
-<item>
-<title>Experimental study on external fire suppression performance of lithium-ion battery fires in confined spaces</title>
-<link>https://doi.org/10.1016/j.est.2026.126377</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126377</guid>
-<pubDate>Thu, 17 Dec 2026 11:01:50 GMT</pubDate>
-<description>این مطالعه تجربی عملکرد سرکوب آتش خارجی باتری‌های لیتیوم-یون در فضاهای محدود را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · fire suppression · confined space · battery fire · external fire</description>
-<category>lithium-ion battery</category>
-<category>fire suppression</category>
-<category>confined space</category>
-<category>battery fire</category>
-<category>external fire</category>
 </item>
 </channel>
 </rss>
