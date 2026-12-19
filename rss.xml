@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 17:01:26 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:01:19 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Challenge‐driven progress in scalable solution processing of perovskite for commercialization of perovskite/silicon tandem solar cells</title>
+<link>https://doi.org/10.1002/inf2.70209</link>
+<guid isPermaLink="false">10.1002/inf2.70209</guid>
+<pubDate>Sat, 19 Dec 2026 18:01:15 GMT</pubDate>
+<description>این مقاله مروری چالش‌های مقیاس‌پذیرسازی روش‌های محلولی مانند blade-coating و slot-die coating را برای تجاری‌سازی سلول‌های خورشیدی تاندم PVSK/Si بررسی و چارچوبی تحلیلی برای حل آن‌ها ارائه می‌کند.&lt;br&gt;InfoMat | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 perovskite/silicon tandem · scalable solution processing · blade-coating · slot-die coating · wide-bandgap perovskite</description>
+<category>perovskite/silicon tandem</category>
+<category>scalable solution processing</category>
+<category>blade-coating</category>
+<category>slot-die coating</category>
+<category>wide-bandgap perovskite</category>
+</item>
 <item>
 <title>Supercurrent confined to edges in bulk-conducting SnTe(111) films</title>
 <link>https://doi.org/10.1038/s41563-026-02824-y</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 allylamines · iron catal
 <category>photochemistry</category>
 <category>PAH formation</category>
 <category>acoustic levitation</category>
-</item>
-<item>
-<title>Viscous mechanical cytometry reveals calcium-dependent fate divergence in glioblastoma cells</title>
-<link>https://doi.org/10.1126/sciadv.aei6521</link>
-<guid isPermaLink="false">10.1126/sciadv.aei6521</guid>
-<pubDate>Sat, 19 Dec 2026 02:03:48 GMT</pubDate>
-<description>سیتومتری مکانیکی چسبناک نشان می‌دهد که تنش فشاری در سلول‌های گلیوبلاستوما باعث هجوم کلسیم وابسته به PIEZO1 و واگرایی سرنوشت سلولی به سمت تهاجم یا آپوپتوز می‌شود.&lt;br&gt;Science Advances | 🔬 Research Article&lt;br&gt;🏷 glioblastoma · mechanical cytometry · PIEZO1 · calcium signaling · cell fate</description>
-<category>glioblastoma</category>
-<category>mechanical cytometry</category>
-<category>PIEZO1</category>
-<category>calcium signaling</category>
-<category>cell fate</category>
 </item>
 </channel>
 </rss>
