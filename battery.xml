@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 06:01:20 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 07:03:54 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure</title>
+<link>https://doi.org/10.1038/s41467-026-81238-5</link>
+<guid isPermaLink="false">10.1038/s41467-026-81238-5</guid>
+<pubDate>Sun, 20 Dec 2026 07:03:42 GMT</pubDate>
+<description>این پژوهش با طراحی هم‌افزای الکترولیت و الکترود منفی، باتری‌های تمام‌جامد لیتیم-فلزی بدون دندریت را در فشار انباشتگی پایین ممکن می‌سازد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in co-designing iodine-coated sulfide electrolyte particles with an iodine–indium-modified lithium electrode, where iodine acts as a sacrificial agent against dendrites at grain boundaries while the modified electrode enables uniform deposition and a stable LiI-rich interphase. Significance: 2500 cycles at 2 C with 70.1% retention under only 2.5 MPa, advancing practical low-pressure all-solid-state batteries.&lt;br&gt;🏷 all-solid-state battery · lithium metal anode · dendrite-free · low stack pressure · electrolyte-electrode design</description>
+<category>all-solid-state battery</category>
+<category>lithium metal anode</category>
+<category>dendrite-free</category>
+<category>low stack pressure</category>
+<category>electrolyte-electrode design</category>
+</item>
 <item>
 <title>Dynamic electrochemical interfaces in high-energy rechargeable batteries: From solvation and coordination chemistry to predictive thermal safety assessment</title>
 <link>https://doi.org/10.1016/j.ccr.2026.218930</link>
@@ -1194,18 +1206,6 @@
 <category>multi-fidelity optimization</category>
 <category>charging dispatch</category>
 <category>battery capacity</category>
-</item>
-<item>
-<title>Defect engineering and redox modulation of interlayer-modified MXene with HKUST-1 for high performance flexible all-solid-state supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126160</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126160</guid>
-<pubDate>Thu, 17 Dec 2026 11:02:18 GMT</pubDate>
-<description>این پژوهش با مهندسی نقص و تنظیم ردوکس MXene اصلاح‌شده بین‌لایه‌ای با HKUST-1، ابرخازن تمام‌جامد انعطاف‌پذیر پرفورمنس بالا می‌سازد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MXene · HKUST-1 · defect engineering · all-solid-state supercapacitor · redox modulation</description>
-<category>MXene</category>
-<category>HKUST-1</category>
-<category>defect engineering</category>
-<category>all-solid-state supercapacitor</category>
-<category>redox modulation</category>
 </item>
 </channel>
 </rss>
