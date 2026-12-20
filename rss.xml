@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 11:01:19 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:01:31 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Personalized genome references help identify hidden somatic structural variants</title>
+<link>https://doi.org/10.1038/s41592-026-03379-1</link>
+<guid isPermaLink="false">10.1038/s41592-026-03379-1</guid>
+<pubDate>Sun, 20 Dec 2026 12:01:29 GMT</pubDate>
+<description>این مقاله نشان می‌دهد که استفاده از ژنوم مرجع شخصی‌سازی‌شده به شناسایی واریانت‌های ساختاری سوماتیک پنهان که با مرجع استاندارد قابل تشخیص نیستند کمک می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 personalized genome · structural variants · somatic mutations · reference genome · variant detection</description>
+<category>personalized genome</category>
+<category>structural variants</category>
+<category>somatic mutations</category>
+<category>reference genome</category>
+<category>variant detection</category>
+</item>
 <item>
 <title>Resilience-oriented energy management of microgrids with degradation-aware energy storage under extreme events</title>
 <link>https://doi.org/10.1016/j.est.2026.126350</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 native
 <category>materials</category>
 <category>polaritons</category>
 <category>cavity</category>
-</item>
-<item>
-<title>Photocatalytic cancer therapy (PCCT): definition, mechanism, and design strategies</title>
-<link>https://doi.org/10.1039/d6cs00156d</link>
-<guid isPermaLink="false">10.1039/d6cs00156d</guid>
-<pubDate>Sat, 19 Dec 2026 16:01:41 GMT</pubDate>
-<description>این مقاله درمان فوتوکاتالیستی سرطان (PCCT) را تعریف می‌کند و مکانیسم اختلال در هموستاز ردوکس سلولی از طریق تبدیل فوتوکاتالیستی biomolecules در ریز محیط تومور و راهبردهای طراحی آن را بررسی می‌کند.&lt;br&gt;Chemical Society Reviews | ⭐ Review&lt;br&gt;🏷 photocatalytic cancer therapy · redox homeostasis · tumor microenvironment · photocatalysis · design strategies</description>
-<category>photocatalytic cancer therapy</category>
-<category>redox homeostasis</category>
-<category>tumor microenvironment</category>
-<category>photocatalysis</category>
-<category>design strategies</category>
 </item>
 </channel>
 </rss>
