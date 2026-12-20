@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 16:01:44 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 17:03:43 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.</title>
+<link>https://doi.org/10.1038/s41467-026-81329-3</link>
+<guid isPermaLink="false">10.1038/s41467-026-81329-3</guid>
+<pubDate>Sun, 20 Dec 2026 17:03:06 GMT</pubDate>
+<description>مهندسی ایزومرهای موقعیتی در پلی‌ایمیدها، ذخیره‌سازی انرژی خازنی در دمای بالا تا 250 °C را بهبود می‌بخشد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using diamine positional-isomer engineering (para, meta, ortho) to tune polyimide conformation, segmental mobility, and electronic coupling. The ortho-linked isomer shows suppressed leakage and highest resistivity, enabling 5.12 J cm⁻³ and &amp;gt;96% efficiency over 10⁵ cycles at 250 °C and 300 MV m⁻¹. This establishes a molecular design strategy for high-temperature capacitive dielectrics.&lt;br&gt;🏷 polyimide · capacitive energy storage · positional isomer · high temperature · dielectric polymer</description>
+<category>polyimide</category>
+<category>capacitive energy storage</category>
+<category>positional isomer</category>
+<category>high temperature</category>
+<category>dielectric polymer</category>
+</item>
 <item>
 <title>Multifunctional electrolyte additives for lithium–sulfur batteries: From adsorption and catalysis to flame retardancy and interfacial stabilization</title>
 <link>https://doi.org/10.1016/j.ccr.2026.218927</link>
@@ -1194,18 +1206,6 @@
 <category>Janus interlayer</category>
 <category>elastic interlayer</category>
 <category>Li+ flux regulation</category>
-</item>
-<item>
-<title>Elucidating the role of a boron-based surface protective layer in enhancing the capacity retention of Mn-based disordered rocksalt cathodes</title>
-<link>https://doi.org/10.1039/d6ta07640h</link>
-<guid isPermaLink="false">10.1039/d6ta07640h</guid>
-<pubDate>Thu, 17 Dec 2026 13:02:08 GMT</pubDate>
-<description>اصلاح سطحی با بور در کاتدهای LMTOF disordered rocksalt با سرکوب واکنش‌های بین‌سطحی، کاهش پلاریزاسیون و حفظ برگشت‌پذیری ردوکس Mn، پایداری چرخه را بهبود می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in demonstrating that a boron-based surface protective layer stabilizes LMTOF disordered rocksalt cathodes through a dual mechanism: suppressing interfacial reactions and preserving Mn redox reversibility. Its significance is providing a practical surface-engineering strategy to improve capacity retention in Mn-based DRX cathodes, addressing their key cycling-stability limitation.&lt;br&gt;🏷 disordered rocksalt cathode · boron surface layer · Mn redox · capacity retention · interfacial reactions</description>
-<category>disordered rocksalt cathode</category>
-<category>boron surface layer</category>
-<category>Mn redox</category>
-<category>capacity retention</category>
-<category>interfacial reactions</category>
 </item>
 </channel>
 </rss>
