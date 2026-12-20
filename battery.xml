@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 08:01:49 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 09:01:50 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Resilience-oriented energy management of microgrids with degradation-aware energy storage under extreme events</title>
+<link>https://doi.org/10.1016/j.est.2026.126350</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126350</guid>
+<pubDate>Sun, 20 Dec 2026 09:01:48 GMT</pubDate>
+<description>این مقاله مدیریت انرژی تاب‌آور در ریزشبکه‌ها با ذخیره‌سازی انرژی آگاه از تخریب را در شرایط رویدادهای شدید بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 microgrid resilience · energy management · degradation-aware storage · extreme events · energy storage</description>
+<category>microgrid resilience</category>
+<category>energy management</category>
+<category>degradation-aware storage</category>
+<category>extreme events</category>
+<category>energy storage</category>
+</item>
+<item>
+<title>Steered charging current-based state of charge balancing technique for modular battery pack</title>
+<link>https://doi.org/10.1016/j.est.2026.126361</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126361</guid>
+<pubDate>Sun, 20 Dec 2026 09:01:44 GMT</pubDate>
+<description>این مقاله یک روش متعادل‌سازی شارژ مبتنی بر جریان شارژ هدایت‌شده برای پک‌های باتری ماژولار ارائه می‌کند و کارایی آن را نشان می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state of charge balancing · modular battery pack · steered charging current · battery management · cell balancing</description>
+<category>state of charge balancing</category>
+<category>modular battery pack</category>
+<category>steered charging current</category>
+<category>battery management</category>
+<category>cell balancing</category>
+</item>
+<item>
+<title>Competing control of electronic percolation, surface area accessibility, and ionic transport in carbon black cement-based supercapacitors</title>
+<link>https://doi.org/10.1016/j.est.2026.126408</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126408</guid>
+<pubDate>Sun, 20 Dec 2026 09:01:40 GMT</pubDate>
+<description>این پژوهش برهم‌کنش پرکولاسیون الکترونی، دسترسی به سطح و انتقال یونی را در ابرخازن‌های سیمانی حاوی کربن‌بلک بررسی و کنترل رقابتی آن‌ها را نشان می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 carbon black cement · supercapacitor · electronic percolation · ionic transport · surface area accessibility</description>
+<category>carbon black cement</category>
+<category>supercapacitor</category>
+<category>electronic percolation</category>
+<category>ionic transport</category>
+<category>surface area accessibility</category>
+</item>
 <item>
 <title>Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure</title>
 <link>https://doi.org/10.1038/s41467-026-81238-5</link>
@@ -1170,42 +1206,6 @@
 <category>N-doped carbon</category>
 <category>carbon nanotubes</category>
 <category>hierarchical pores</category>
-</item>
-<item>
-<title>Optimal planning of off-grid renewable electric vehicle charging stations based on demand side management and smart charging</title>
-<link>https://doi.org/10.1016/j.est.2026.125753</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125753</guid>
-<pubDate>Thu, 17 Dec 2026 11:02:30 GMT</pubDate>
-<description>برنامه‌ریزی بهینه ایستگاه‌های شارژ خودروی برقی خارج از شبکه با مدیریت سمت تقاضا و شارژ هوشمند را ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 off-grid charging · renewable energy · demand side management · smart charging · optimal planning</description>
-<category>off-grid charging</category>
-<category>renewable energy</category>
-<category>demand side management</category>
-<category>smart charging</category>
-<category>optimal planning</category>
-</item>
-<item>
-<title>Dynamically evolving NdH3/NdH2.4 nanoscale gateways triggering hydrogen spillover for efficient Mg-based hydrogen storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126340</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126340</guid>
-<pubDate>Thu, 17 Dec 2026 11:02:26 GMT</pubDate>
-<description>درجۀ نانومقیاس NdH3/NdH2.4 با تکامل دینامیکی، سرریز هیدروژن را برای ذخیره‌سازی هیدروژن مبتنی بر Mg کارآمد می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Mg-based hydrogen storage · NdH3/NdH2.4 · hydrogen spillover · nanoscale gateways · dehydrogenation</description>
-<category>Mg-based hydrogen storage</category>
-<category>NdH3/NdH2.4</category>
-<category>hydrogen spillover</category>
-<category>nanoscale gateways</category>
-<category>dehydrogenation</category>
-</item>
-<item>
-<title>Multi-fidelity surrogate accelerated coordinated dispatch for electric vehicle battery charging and swapping stations with battery capacity regulation</title>
-<link>https://doi.org/10.1016/j.est.2026.126101</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126101</guid>
-<pubDate>Thu, 17 Dec 2026 11:02:22 GMT</pubDate>
-<description>روش بهینه‌سازی چنددقتی برای هماهنگی ایستگاه‌های شارژ و تعویض باتری خودروهای برقی با تنظیم ظرفیت باتری ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 electric vehicle · battery swapping · multi-fidelity optimization · charging dispatch · battery capacity</description>
-<category>electric vehicle</category>
-<category>battery swapping</category>
-<category>multi-fidelity optimization</category>
-<category>charging dispatch</category>
-<category>battery capacity</category>
 </item>
 </channel>
 </rss>
