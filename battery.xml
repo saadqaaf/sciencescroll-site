@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 17:03:43 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 18:02:16 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Hydrogen‐Bonded Organic Frameworks for Rechargeable Batteries: From Molecular Design to Energy‐Storage Functions</title>
+<link>https://doi.org/10.1002/smll.77235</link>
+<guid isPermaLink="false">10.1002/smll.77235</guid>
+<pubDate>Sun, 20 Dec 2026 18:02:03 GMT</pubDate>
+<description>این مرور، طراحی مولکولی و کارکردهای HOFها در باتری‌های قابل شارژ Li، Na، K و Zn را از منظر مهندسی سوپرمولکولی، انتقال یون و پایداری فصل مشترک بررسی می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 This review uniquely frames HOFs for rechargeable batteries through a supramolecular engineering–transport–interface lens, exposing the intrinsic stability–function trade-off caused by dynamic hydrogen bonding. It systematically links molecular design to framework robustness, ion/electron transport, and interfacial stability across Li-, Na-, K-, and Zn-based systems, and critically assesses reproducibility, scalability, and cost barriers, offering guidance for practical HOF-based battery integration.&lt;br&gt;🏷 hydrogen-bonded organic frameworks · rechargeable batteries · ion transport · solid electrolytes · supramolecular engineering</description>
+<category>hydrogen-bonded organic frameworks</category>
+<category>rechargeable batteries</category>
+<category>ion transport</category>
+<category>solid electrolytes</category>
+<category>supramolecular engineering</category>
+</item>
 <item>
 <title>Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.</title>
 <link>https://doi.org/10.1038/s41467-026-81329-3</link>
@@ -1194,18 +1206,6 @@
 <category>high-voltage lithium-ion battery</category>
 <category>interfacial integration</category>
 <category>pouch cell</category>
-</item>
-<item>
-<title>Spatially Differentiated Functions within a Janus Elastic Interlayer for Stabilizing the Reactive LATP/Lithium Metal Interface</title>
-<link>https://doi.org/10.1039/d6ta09286a</link>
-<guid isPermaLink="false">10.1039/d6ta09286a</guid>
-<pubDate>Thu, 17 Dec 2026 13:02:16 GMT</pubDate>
-<description>یک لایه میانی الاستیک Janus با عملکردهای فضایی متفاوت، رابط LATP/لیتیم فلزی را با محدودکردن کاهش LATP، حفظ تماس و تنظیم شار Li+ پایدار می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a Janus elastic interlayer with spatially differentiated functions—electron-blocking, contact-maintaining, and Li+-flux-regulating—to stabilize the reactive LATP/Li interface, overcoming the trade-offs of chemically uniform interlayers. Its significance is enabling solid-state batteries that pair high-voltage LATP electrolytes with lithium metal anodes, suppressing interfacial reduction while preserving low resistance and uniform lithium deposition.&lt;br&gt;🏷 LATP electrolyte · lithium metal interface · Janus interlayer · elastic interlayer · Li+ flux regulation</description>
-<category>LATP electrolyte</category>
-<category>lithium metal interface</category>
-<category>Janus interlayer</category>
-<category>elastic interlayer</category>
-<category>Li+ flux regulation</category>
 </item>
 </channel>
 </rss>
