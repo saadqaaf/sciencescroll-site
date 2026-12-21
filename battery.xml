@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 20:01:39 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 21:01:42 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Ligand-Exchange-Driven Heterophase Solid Electrolyte for Fast-Charging and Ultra-Stable All-Solid-State Batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105742</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105742</guid>
+<pubDate>Mon, 21 Dec 2026 21:01:37 GMT</pubDate>
+<description>این مقاله یک الکترولیت جامد ناهمگن مبتنی بر تبادل لیگاند برای باتری‌های تمام‌جامد با شارژ سریع و پایداری فوق‌العاده ارائه می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 solid electrolyte · all-solid-state battery · ligand exchange · heterophase · fast charging</description>
+<category>solid electrolyte</category>
+<category>all-solid-state battery</category>
+<category>ligand exchange</category>
+<category>heterophase</category>
+<category>fast charging</category>
+</item>
 <item>
 <title>Dynamically Reconstituted Tandem Catalysts for Synergistic Polysulfide Regulation in Room‐Temperature Sodium‐Sulfur Batteries</title>
 <link>https://doi.org/10.1002/cey2.70362</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>heat recovery</category>
 <category>feasibility analysis</category>
 <category>cross-seasonal energy storage</category>
-</item>
-<item>
-<title>A dynamic simulation-based simplified method for estimating battery storage capacity in residential photovoltaic systems</title>
-<link>https://doi.org/10.1016/j.est.2026.126383</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126383</guid>
-<pubDate>Fri, 18 Dec 2026 07:01:51 GMT</pubDate>
-<description>این مقاله یک روش ساده‌شده مبتنی بر شبیه‌سازی دینامیکی برای تخمین ظرفیت ذخیره‌سازی باتری در سیستم‌های فتوولتائیک مسکونی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 battery storage capacity · residential photovoltaic · dynamic simulation · simplified method · capacity estimation</description>
-<category>battery storage capacity</category>
-<category>residential photovoltaic</category>
-<category>dynamic simulation</category>
-<category>simplified method</category>
-<category>capacity estimation</category>
 </item>
 </channel>
 </rss>
