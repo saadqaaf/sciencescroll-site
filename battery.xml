@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 03:02:02 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 04:02:01 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Sweat–Activated Yarn Batteries with Electrodeposition–Based Zn Anode Reconstruction for Textile Electronics</title>
+<link>https://doi.org/10.1002/advs.79303</link>
+<guid isPermaLink="false">10.1002/advs.79303</guid>
+<pubDate>Mon, 21 Dec 2026 04:01:24 GMT</pubDate>
+<description>باتری نخ‌مانند فعال‌شونده با عرق با آند Zn قابل بازسازی از طریق الکترودپوزیشن برای الکترونیک پوشیدنی معرفی شده و عملکرد پایدار پس از خمش و شستشو نشان داده است.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a reconstructable sweat-activated yarn battery using a core-sheath architecture, where the Zn anode can be electrodeposited without disassembling the device. This enables repeated rebuilding of depleted batteries directly in yarn or woven textile form. Significance: it overcomes the disposable limitation of sweat-activated batteries, offering durable, flexible, wearable power for textile electronics.&lt;br&gt;🏷 yarn battery · Zn anode · electrodeposition · wearable electronics · sweat activation</description>
+<category>yarn battery</category>
+<category>Zn anode</category>
+<category>electrodeposition</category>
+<category>wearable electronics</category>
+<category>sweat activation</category>
+</item>
 <item>
 <title>Kinetic diagnostic framework for early-life screening of Li-ion batteries prone to Li-plating-induced deterioration in health</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105744</link>
@@ -1194,18 +1206,6 @@
 <category>solid electrolyte interphase</category>
 <category>Helmholtz layer</category>
 <category>Li+ flux</category>
-</item>
-<item>
-<title>Localized Twin‐Boundary Defect Engineering Stabilizes Oxygen Redox in Manganese Layered Oxides by Suppressing Jahn–Teller Lattice Instability</title>
-<link>https://doi.org/10.1002/adma.76151</link>
-<guid isPermaLink="false">10.1002/adma.76151</guid>
-<pubDate>Thu, 17 Dec 2026 15:02:42 GMT</pubDate>
-<description>مهندسی مرزدوگانه موضعی در Na0.67Mg0.03Mn0.94B0.06O2 تنش شبکه و اعوجاج Jahn-Teller را کاهش داده و پایداری ردوکس اکسیژن و ظرفیت 192 mAh g−1 با حفظ 90% پس از 1000 چرخه را فراهم می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelty: Localized twin-boundary defect engineering via Mg/B modification creates P2-dominant Na₀.₆₇Mg₀.₀₃Mn₀.₉₄B₀.₀₆O₂ with three-layer reconstructed twin domains (Y3) that accommodate strain and suppress Jahn–Teller distortion. Significance: This stabilizes oxygen redox and lattice reversibility (0.024% residual volume change), enabling 192 mAh g⁻¹ and 90% retention over 1000 cycles at 5 C—a new design route for durable manganese layered oxide cathodes.&lt;br&gt;🏷 manganese layered oxide · twin boundaries · oxygen redox · Jahn-Teller distortion · sodium-ion battery</description>
-<category>manganese layered oxide</category>
-<category>twin boundaries</category>
-<category>oxygen redox</category>
-<category>Jahn-Teller distortion</category>
-<category>sodium-ion battery</category>
 </item>
 </channel>
 </rss>
