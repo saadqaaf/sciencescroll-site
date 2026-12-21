@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 16:01:43 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 17:03:01 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Interlayer Fe-ion engineering of natural montmorillonite for selective nitrate-to-ammonia electrocatalysis</title>
+<link>https://doi.org/10.1039/d6ta09741c</link>
+<guid isPermaLink="false">10.1039/d6ta09741c</guid>
+<pubDate>Mon, 21 Dec 2026 17:02:09 GMT</pubDate>
+<description>مونتموریلونیت طبیعی با تبادل یون Fe در لایه‌های بین‌لایه‌ای به الکتروکاتالیست انتخابی نیترات به آمونیاک تبدیل و در باتری Zn-NO3 برای تولید هم‌زمان آمونیاک و توان به‌کار گرفته می‌شود.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using interlayer Fe-ion exchange engineering to convert natural montmorillonite into a selective nitrate-to-ammonia electrocatalyst, a low-cost clay-based approach rarely explored for this reaction. Its significance is dual: enabling efficient ambient ammonia electrosynthesis from nitrate waste while integrating the catalyst into a Zn–NO₃⁻ battery for simultaneous ammonia production and power generation.&lt;br&gt;🏷 montmorillonite · Fe-ion exchange · nitrate-to-ammonia · electrocatalysis · Zn-NO3 battery</description>
+<category>montmorillonite</category>
+<category>Fe-ion exchange</category>
+<category>nitrate-to-ammonia</category>
+<category>electrocatalysis</category>
+<category>Zn-NO3 battery</category>
+</item>
 <item>
 <title>Flexible electrical energy storage structure with built-in liquid metal charging/discharging module for wearable electronics and soft robotics</title>
 <link>https://doi.org/10.1016/j.est.2026.126379</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>operating principles</category>
 <category>performance optimization</category>
 <category>sustainability</category>
-</item>
-<item>
-<title>Na4Fe3(PO4)2P2O7 Cathode Materials: A Promising Polyanionic Cathode for Low-Cost and Long-Life Sodium-Ion Batteries</title>
-<link>https://doi.org/10.1016/j.nanoen.2026.112719</link>
-<guid isPermaLink="false">10.1016/j.nanoen.2026.112719</guid>
-<pubDate>Fri, 18 Dec 2026 05:02:16 GMT</pubDate>
-<description>این مقاله مروری، کاتد پلی‌آنیونی Na4Fe3(PO4)2P2O7 را به‌عنوان گزینه‌ای امیدبخش برای باتری‌های سدیم-یونی کم‌هزینه و طولانی‌عمر معرفی می‌کند.&lt;br&gt;Nano Energy | ⭐ Review&lt;br&gt;🏷 Na4Fe3(PO4)2P2O7 · polyanionic cathode · sodium-ion battery · low-cost cathode · long-life</description>
-<category>Na4Fe3(PO4)2P2O7</category>
-<category>polyanionic cathode</category>
-<category>sodium-ion battery</category>
-<category>low-cost cathode</category>
-<category>long-life</category>
 </item>
 </channel>
 </rss>
