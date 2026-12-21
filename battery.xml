@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 13:06:45 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 14:05:33 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Bidirectional Interfacial Stabilization via Cathodic Chemical Microenvironment and Anodic Interfacial Multi‐Physical Fields Regulation for Durable Six‐Electron Zinc‐Iodine Batteries</title>
+<link>https://doi.org/10.1002/smll.76417</link>
+<guid isPermaLink="false">10.1002/smll.76417</guid>
+<pubDate>Mon, 21 Dec 2026 14:05:03 GMT</pubDate>
+<description>با تنظیم ریز محیط شیمیایی کاتد و میدان‌های چندفیزیکی آند، انتقال شش‌الکترونی پایدار و سرکوب دندریت روی در باتری‌های زینک-یدین با پایداری چرخه‌ای بالا محقق می‌شود.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a &amp;quot;divide-and-conquer&amp;quot; electrolyte strategy using 3-chloropropylamine hydrochloride to bidirectionally stabilize interfaces: cathodically via chemical microenvironment control enabling durable six-electron iodine redox, and anodically via multi-physical field regulation suppressing Zn dendrites. Significance: Ah-level pouch cells (1.52 Ah) demonstrate a rational design paradigm for high-energy, long-life multi-electron batteries.&lt;br&gt;🏷 zinc-iodine battery · six-electron transfer · interfacial stabilization · electrolyte additive · Zn dendrites</description>
+<category>zinc-iodine battery</category>
+<category>six-electron transfer</category>
+<category>interfacial stabilization</category>
+<category>electrolyte additive</category>
+<category>Zn dendrites</category>
+</item>
+<item>
+<title>Tailoring Hard Carbon Chemistry via Pre‐Carbonization‐Driven Defect/Carbonyl Evolution for Na‐Ion Storage</title>
+<link>https://doi.org/10.1002/smll.77374</link>
+<guid isPermaLink="false">10.1002/smll.77374</guid>
+<pubDate>Mon, 21 Dec 2026 14:04:55 GMT</pubDate>
+<description>دمای پیش‌کربن‌سازی ساختار حفره‌ها، عیوب و گروه‌های کربونیلی کربن سخت را تنظیم می‌کند و کربن سخت HC-600 با کمترین OCV اولیه، بازده کولمبی اولیه 96.8٪ را در باتری یون سدیم نشان می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Novelty: Pre-carbonization temperature is shown to govern coupled defect, carbonyl, and closed-pore evolution in hard carbon, with a weighted adsorption descriptor (vacancies plus carbonyls) explaining initial OCV ordering. Significance: Closed-pore parameters alone cannot explain initial Na-ion storage; the work links microstructure to the empirical OCV–ICE correlation, achieving 96.8% ICE and guiding rational hard carbon design for Na-ion batteries.&lt;br&gt;🏷 hard carbon anode · sodium-ion battery · pre-carbonization · closed pores · initial Coulombic efficiency</description>
+<category>hard carbon anode</category>
+<category>sodium-ion battery</category>
+<category>pre-carbonization</category>
+<category>closed pores</category>
+<category>initial Coulombic efficiency</category>
+</item>
 <item>
 <title>Superlattice Disordering and Spin-State Regulation Enables Mitigation of Transition Metal Migration for Voltage-Stable Layered Lithium-Rich Oxide Cathodes</title>
 <link>https://doi.org/10.1021/jacs.6c20135</link>
@@ -1183,30 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>molecular regulation</category>
 <category>zinc battery</category>
 <category>reversibility</category>
-</item>
-<item>
-<title>Ensemble automated machine learning for accurate prediction of ionic conductivity in solid-state electrolytes</title>
-<link>https://doi.org/10.1016/j.mser.2026.101366</link>
-<guid isPermaLink="false">10.1016/j.mser.2026.101366</guid>
-<pubDate>Fri, 18 Dec 2026 01:01:55 GMT</pubDate>
-<description>این مقاله با یادگیری ماشین خودکار گروهی، رسانایی یونی الکترولیت‌های حالت جامد را با دقت بالا پیش‌بینی می‌کند.&lt;br&gt;Materials Science and Engineering: R: Reports | ⭐ Review&lt;br&gt;🏷 solid-state electrolyte · ionic conductivity · automated machine learning · ensemble learning · materials prediction</description>
-<category>solid-state electrolyte</category>
-<category>ionic conductivity</category>
-<category>automated machine learning</category>
-<category>ensemble learning</category>
-<category>materials prediction</category>
-</item>
-<item>
-<title>Eating battery noodles for in-body power</title>
-<link>https://doi.org/10.1126/science.aec8672</link>
-<guid isPermaLink="false">10.1126/science.aec8672</guid>
-<pubDate>Thu, 17 Dec 2026 23:03:48 GMT</pubDate>
-<description>این پژوهش یک پارادایم «خوردن برای تأمین توان» با نودل‌های باتری معرفی می‌کند که پس از بلع، دستگاه‌های درون‌بدنی را هدف‌گیری کرده و بیش از ۱۱ میلی‌وات‌ساعت در روز توان پایدار تأمین می‌کنند.&lt;br&gt;Science | 🔬 Research Article&lt;br&gt;💡 The novelty is an &amp;quot;eat-to-power&amp;quot; paradigm using ingestible battery noodles that magnetically target and power in-body devices through the gastrointestinal tract, then degrade after depletion. Significance: this relay-style approach decouples device lifetime from implantation-confined dimensions, cutting system volume up to 90%, enabling transgastrointestinal implantation, and supporting incision-free, sustainable power for next-generation biomedical devices.&lt;br&gt;🏷 battery noodles · in-body power · biomedical devices · gastrointestinal power · degradable battery</description>
-<category>battery noodles</category>
-<category>in-body power</category>
-<category>biomedical devices</category>
-<category>gastrointestinal power</category>
-<category>degradable battery</category>
 </item>
 </channel>
 </rss>
