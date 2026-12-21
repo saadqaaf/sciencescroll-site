@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 19:01:47 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 20:01:39 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tumor-associated intracellular bacteria: from biological evidence to precision nanotherapeutic strategies</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218933</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218933</guid>
+<pubDate>Mon, 21 Dec 2026 20:01:37 GMT</pubDate>
+<description>این مرور، شواهد زیستی باکتری‌های داخل‌سلولی مرتبط با تومور و راهبردهای نانوپزشکی دقیق برای هدف‌گیری و درمان آن‌ها را بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 intracellular bacteria · tumor microbiome · nanomedicine · precision therapy · cancer treatment</description>
+<category>intracellular bacteria</category>
+<category>tumor microbiome</category>
+<category>nanomedicine</category>
+<category>precision therapy</category>
+<category>cancer treatment</category>
+</item>
+<item>
+<title>Learning parallel decoding for real-time quantum error correction</title>
+<link>https://doi.org/10.1038/s42256-026-01337-2</link>
+<guid isPermaLink="false">10.1038/s42256-026-01337-2</guid>
+<pubDate>Mon, 21 Dec 2026 20:01:34 GMT</pubDate>
+<description>این مقاله روشی مبتنی بر یادگیری برای رمزگشایی موازی و بلادرنگ کدهای تصحیح خطای کوانتومی ارائه می‌کند تا تأخیر رمزگشایی کاهش یابد.&lt;br&gt;Nature Machine Intelligence | 🔬 Research Article&lt;br&gt;🏷 quantum error correction · parallel decoding · real-time decoding · machine learning · fault tolerance</description>
+<category>quantum error correction</category>
+<category>parallel decoding</category>
+<category>real-time decoding</category>
+<category>machine learning</category>
+<category>fault tolerance</category>
+</item>
+<item>
+<title>A forward look on AI foundation models in computational fluid dynamics</title>
+<link>https://doi.org/10.1038/s42256-026-01342-5</link>
+<guid isPermaLink="false">10.1038/s42256-026-01342-5</guid>
+<pubDate>Mon, 21 Dec 2026 20:01:31 GMT</pubDate>
+<description>این مقاله چشم‌اندازی درباره کاربرد مدل‌های بنیادی هوش مصنوعی در دینامیک سیالات محاسباتی و چالش‌ها و فرصت‌های آن ارائه می‌دهد.&lt;br&gt;Nature Machine Intelligence | 💭 Perspective&lt;br&gt;🏷 foundation models · computational fluid dynamics · AI · turbulence modeling · scientific computing</description>
+<category>foundation models</category>
+<category>computational fluid dynamics</category>
+<category>AI</category>
+<category>turbulence modeling</category>
+<category>scientific computing</category>
+</item>
+<item>
+<title>Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models</title>
+<link>https://doi.org/10.1038/s42256-026-01361-2</link>
+<guid isPermaLink="false">10.1038/s42256-026-01361-2</guid>
+<pubDate>Mon, 21 Dec 2026 20:01:28 GMT</pubDate>
+<description>این مقاله یک سطح انرژی آزاد مشتق‌پذیر را به‌عنوان رویکردی تغییراتی برای مشاهده مستقیم رویدادهای نادر با مدل‌های یادگیری عمیق مولد معرفی می‌کند.&lt;br&gt;Nature Machine Intelligence | 🔬 Research Article&lt;br&gt;🏷 free-energy surface · rare events · generative deep learning · variational approach · differentiable modeling</description>
+<category>free-energy surface</category>
+<category>rare events</category>
+<category>generative deep learning</category>
+<category>variational approach</category>
+<category>differentiable modeling</category>
+</item>
+<item>
+<title>Dynamically Reconstituted Tandem Catalysts for Synergistic Polysulfide Regulation in Room‐Temperature Sodium‐Sulfur Batteries</title>
+<link>https://doi.org/10.1002/cey2.70362</link>
+<guid isPermaLink="false">10.1002/cey2.70362</guid>
+<pubDate>Mon, 21 Dec 2026 20:01:25 GMT</pubDate>
+<description>کاتالیست‌های تاندم بازسازی‌شونده Co/CoS2 در باتری سدیم-گوگرد دمای اتاق، شاتل پلی‌سولفید سدیم را تنظیم و ظرفیت و پایداری چرخه‌ای را بهبود می‌دهند.&lt;br&gt;Carbon Energy | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in dynamically reconstituted Co/CoS₂ tandem catalysts formed during battery operation, enabling complementary polysulfide regulation: Co anchors long-chain NaPSs while CoS₂ converts short-chain species. This tandem catalysis delivers high reversible capacity (958.2 mAh g⁻¹), ultralow decay (0.048%/cycle over 1000 cycles), and promising pouch-cell performance, offering a new strategy for stable RT Na-S batteries.&lt;br&gt;🏷 sodium-sulfur battery · tandem catalysis · Co/CoS2 · polysulfide shuttle · dynamic reconstruction</description>
+<category>sodium-sulfur battery</category>
+<category>tandem catalysis</category>
+<category>Co/CoS2</category>
+<category>polysulfide shuttle</category>
+<category>dynamic reconstruction</category>
+</item>
 <item>
 <title>Praseodymium Reconfigures Orbital Coupling Between Anthraquinone and Molecular Oxygen for Hydrogen Peroxide Photosynthesis</title>
 <link>https://doi.org/10.1002/adma.75984</link>
@@ -1146,66 +1206,6 @@
 <category>oxime hydrogenation</category>
 <category>intrinsic descriptor</category>
 <category>CrN4</category>
-</item>
-<item>
-<title>Higher Triplet State‐Involved Organic Sonosensitizers for High‐Accuracy Sonodynamic Therapy</title>
-<link>https://doi.org/10.1002/advs.79361</link>
-<guid isPermaLink="false">10.1002/advs.79361</guid>
-<pubDate>Mon, 21 Dec 2026 14:03:12 GMT</pubDate>
-<description>این مطالعه مشتقات سیانواستیلبن D–A را برای دسترسی به حالت‌های تریپلت بالاتر طراحی کرد و کارایی تولید ROS و درمان سونودینامیک را بهبود بخشید.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 sonodynamic therapy · organic sonosensitizer · triplet excitons · cyanostilbene derivatives · reactive oxygen species</description>
-<category>sonodynamic therapy</category>
-<category>organic sonosensitizer</category>
-<category>triplet excitons</category>
-<category>cyanostilbene derivatives</category>
-<category>reactive oxygen species</category>
-</item>
-<item>
-<title>Tissue‐Specific and Haplotype‐Resolved Enhancer Landscape Uncovered by Cross One‐Body All‐Tissues H3K27ac Assays in Pigs</title>
-<link>https://doi.org/10.1002/advs.79348</link>
-<guid isPermaLink="false">10.1002/advs.79348</guid>
-<pubDate>Mon, 21 Dec 2026 14:03:09 GMT</pubDate>
-<description>این پژوهش نقشه جامع و هاپلوتیپ‌محور H3K27ac را در ۵۸ بافت خوک ترسیم کرد و تقویت‌کننده‌های اختصاصی بافت و واریانت‌های مرتبط با صفات را شناسایی نمود.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 H3K27ac enhancer map · pig genome · haplotype-resolved regulation · tissue-specific enhancers · GWAS</description>
-<category>H3K27ac enhancer map</category>
-<category>pig genome</category>
-<category>haplotype-resolved regulation</category>
-<category>tissue-specific enhancers</category>
-<category>GWAS</category>
-</item>
-<item>
-<title>Co‐Assembled Sorafenib/Rosiglitazone Nanoparticles Enable Dual Targeting of Angiogenesis and Inflammation in Diabetic Retinopathy</title>
-<link>https://doi.org/10.1002/advs.79008</link>
-<guid isPermaLink="false">10.1002/advs.79008</guid>
-<pubDate>Mon, 21 Dec 2026 14:03:04 GMT</pubDate>
-<description>نانوذرات خودآرای sorafenib/rosiglitazone با هدف‌گیری هم‌زمان VEGFR2 و COX-2، رگ‌زایی و التهاب شبکیه را در مدل‌های دیابتی کاهش می‌دهند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 diabetic retinopathy · sorafenib/rosiglitazone nanoparticles · anti-angiogenesis · anti-inflammation · co-assembly</description>
-<category>diabetic retinopathy</category>
-<category>sorafenib/rosiglitazone nanoparticles</category>
-<category>anti-angiogenesis</category>
-<category>anti-inflammation</category>
-<category>co-assembly</category>
-</item>
-<item>
-<title>Study Provenance and Evaluation Sensitivity in Single‐Cell Foundation Model Benchmarks</title>
-<link>https://doi.org/10.1002/advs.79375</link>
-<guid isPermaLink="false">10.1002/advs.79375</guid>
-<pubDate>Mon, 21 Dec 2026 14:03:01 GMT</pubDate>
-<description>این مطالعه نشان می‌دهد نتایج بنچمارک مدل‌های بنیادی تک‌سلولی به منشأ داده و تنظیمات ارزیابی وابسته است و مدل‌ها همیشه از خط پایه بیان بهتر عمل نمی‌کنند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 single-cell foundation models · benchmark provenance · data leakage · evaluation sensitivity · expression baseline</description>
-<category>single-cell foundation models</category>
-<category>benchmark provenance</category>
-<category>data leakage</category>
-<category>evaluation sensitivity</category>
-<category>expression baseline</category>
-</item>
-<item>
-<title>3D‐Printable Adhesive and Interface‐Healable Hydrogels for Functional Interfaces</title>
-<link>https://doi.org/10.1002/advs.79318</link>
-<guid isPermaLink="false">10.1002/advs.79318</guid>
-<pubDate>Mon, 21 Dec 2026 14:02:57 GMT</pubDate>
-<description>هیدروژل چسبنده و قابل چاپ سه‌بعدی با DLP ساخته شده که در محیط مرطوب می‌چسبد، با UV ترمیم می‌شود و با LiCl و پودر فلزی الگوهای رسانای فضایی ایجاد می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 adhesive hydrogel · DLP 3D printing · interface healing · conductive patterns · flexible electronics</description>
-<category>adhesive hydrogel</category>
-<category>DLP 3D printing</category>
-<category>interface healing</category>
-<category>conductive patterns</category>
-<category>flexible electronics</category>
 </item>
 </channel>
 </rss>
