@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 14:05:33 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 15:03:14 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Flexible electrical energy storage structure with built-in liquid metal charging/discharging module for wearable electronics and soft robotics</title>
+<link>https://doi.org/10.1016/j.est.2026.126379</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126379</guid>
+<pubDate>Mon, 21 Dec 2026 15:03:12 GMT</pubDate>
+<description>این مقاله یک ساختار ذخیره‌سازی انرژی الکتریکی انعطاف‌پذیر با ماژول شارژ/دشارژ فلز مایع داخلی برای الکترونیک پوشیدنی و رباتیک نرم ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 flexible energy storage · liquid metal · charging/discharging module · wearable electronics · soft robotics</description>
+<category>flexible energy storage</category>
+<category>liquid metal</category>
+<category>charging/discharging module</category>
+<category>wearable electronics</category>
+<category>soft robotics</category>
+</item>
 <item>
 <title>Bidirectional Interfacial Stabilization via Cathodic Chemical Microenvironment and Anodic Interfacial Multi‐Physical Fields Regulation for Durable Six‐Electron Zinc‐Iodine Batteries</title>
 <link>https://doi.org/10.1002/smll.76417</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>sodium-ion battery</category>
 <category>low-cost cathode</category>
 <category>long-life</category>
-</item>
-<item>
-<title>Stabilizing Interfacial Kinetics through Spatially Selective Molecular Regulation for Highly Reversible Zinc Deposition</title>
-<link>https://doi.org/10.1016/j.nanoen.2026.112726</link>
-<guid isPermaLink="false">10.1016/j.nanoen.2026.112726</guid>
-<pubDate>Fri, 18 Dec 2026 05:02:12 GMT</pubDate>
-<description>این مقاله با تنظیم مولکولی انتخابی در سطح مشترک، سینتیک الکتروشیمیایی را تثبیت کرده و رسوب‌پذیری برگشت‌پذیر روی را در باتری‌های روی بهبود می‌دهد.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 zinc deposition · interfacial kinetics · molecular regulation · zinc battery · reversibility</description>
-<category>zinc deposition</category>
-<category>interfacial kinetics</category>
-<category>molecular regulation</category>
-<category>zinc battery</category>
-<category>reversibility</category>
 </item>
 </channel>
 </rss>
