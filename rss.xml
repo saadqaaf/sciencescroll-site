@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 11:02:16 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 12:02:18 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Setting cell snapshots in motion</title>
+<link>https://doi.org/10.1038/s43588-026-01110-w</link>
+<guid isPermaLink="false">10.1038/s43588-026-01110-w</guid>
+<pubDate>Mon, 21 Dec 2026 12:02:16 GMT</pubDate>
+<description>این مقاله دیدگاهی درباره تبدیل تصاویر لحظه‌ای سلول‌ها به دینامیک زمانی و استنباط وضعیت و رفتار سلولی ارائه می‌کند.&lt;br&gt;Nature Computational Science | 💭 Perspective&lt;br&gt;🏷 cell snapshots · cell dynamics · live imaging · cell state · temporal inference</description>
+<category>cell snapshots</category>
+<category>cell dynamics</category>
+<category>live imaging</category>
+<category>cell state</category>
+<category>temporal inference</category>
+</item>
+<item>
+<title>Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP</title>
+<link>https://doi.org/10.1038/s43588-026-01102-w</link>
+<guid isPermaLink="false">10.1038/s43588-026-01102-w</guid>
+<pubDate>Mon, 21 Dec 2026 12:02:12 GMT</pubDate>
+<description>این مقاله با استفاده از یادگیری تقویتی چندعاملی و چارچوب CellTRIP مدل‌های سلولی مجازی برای استنباط دینامیک و برهم‌کنش‌های سلولی ارائه می‌کند.&lt;br&gt;Nature Computational Science | 🔬 Research Article&lt;br&gt;🏷 multi-agent reinforcement learning · virtual cell model · cell dynamics · cell interactions · CellTRIP</description>
+<category>multi-agent reinforcement learning</category>
+<category>virtual cell model</category>
+<category>cell dynamics</category>
+<category>cell interactions</category>
+<category>CellTRIP</category>
+</item>
+<item>
+<title>A eukaryotic-like phospholipid transfer protein conserved in Asgard archaea</title>
+<link>https://doi.org/10.1038/s41564-026-02554-6</link>
+<guid isPermaLink="false">10.1038/s41564-026-02554-6</guid>
+<pubDate>Mon, 21 Dec 2026 12:02:09 GMT</pubDate>
+<description>این مطالعه پروتئین انتقال فسفولیپید شبه‌یوکاریوتی StarAsg1 را در Asgard archaea شناسایی می‌کند که می‌تواند فسفولیپیدها را بین غشاها منتقل کند و نشان می‌دهد انتقال لیپید ممکن است پیش از eukaryogenesis تکامل یافته باشد.&lt;br&gt;Nature Microbiology | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Asgard archaea · phospholipid transfer · START domain · StarAsg1 · eukaryogenesis</description>
+<category>Asgard archaea</category>
+<category>phospholipid transfer</category>
+<category>START domain</category>
+<category>StarAsg1</category>
+<category>eukaryogenesis</category>
+</item>
+<item>
+<title>A fungal lipase contributes to antifungal drug tolerance via lipid remodelling in a plant pathogen</title>
+<link>https://doi.org/10.1038/s41564-026-02556-4</link>
+<guid isPermaLink="false">10.1038/s41564-026-02556-4</guid>
+<pubDate>Mon, 21 Dec 2026 12:02:05 GMT</pubDate>
+<description>این مقاله نقش یک لیپاز قارچی را در تحمل داروی ضدقارچ از طریق بازآرایی لیپیدی در یک پاتوژن گیاهی بررسی می‌کند.&lt;br&gt;Nature Microbiology | 🔬 Research Article&lt;br&gt;🏷 fungal lipase · antifungal tolerance · lipid remodelling · plant pathogen · drug resistance</description>
+<category>fungal lipase</category>
+<category>antifungal tolerance</category>
+<category>lipid remodelling</category>
+<category>plant pathogen</category>
+<category>drug resistance</category>
+</item>
+<item>
+<title>Non-canonical cytokinesis is driven by nematic-flow-mediated mechanical uncoupling and adhesion-based invagination</title>
+<link>https://doi.org/10.1038/s41556-026-02116-2</link>
+<guid isPermaLink="false">10.1038/s41556-026-02116-2</guid>
+<pubDate>Mon, 21 Dec 2026 12:02:02 GMT</pubDate>
+<description>این پژوهش نشان می‌دهد شکافت مرoblastیک در جنین zebrafish از دو مرحله تشکیل می‌شود: انقباض کابل actomyosin و سپس فرورفتگی غشا با واسطه cadherin که به ناپایداری نماتیک فعال وابسته است.&lt;br&gt;Nature Cell Biology | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 meroblastic cleavage · zebrafish embryo · actomyosin cable · nematic instability · cadherin adhesion</description>
+<category>meroblastic cleavage</category>
+<category>zebrafish embryo</category>
+<category>actomyosin cable</category>
+<category>nematic instability</category>
+<category>cadherin adhesion</category>
+</item>
 <item>
 <title>An emergent shield for seawater electrolysis</title>
 <link>https://doi.org/10.1038/s44160-026-01239-6</link>
@@ -1146,66 +1206,6 @@
 <category>fluorinated compounds</category>
 <category>synthetic methods</category>
 <category>reaction pathways</category>
-</item>
-<item>
-<title>Molecular packing and local coordination in hydrogen-bonded organic frameworks for selective photocatalysis</title>
-<link>https://doi.org/10.1016/j.ccr.2026.218919</link>
-<guid isPermaLink="false">10.1016/j.ccr.2026.218919</guid>
-<pubDate>Sun, 20 Dec 2026 14:01:34 GMT</pubDate>
-<description>این مقاله چگونگی تأثیر چیدمان مولکولی و هماهنگی موضعی در چارچوب‌های آلی پیوند هیدروژنی بر گزینش‌پذیری واکنش‌های فتوکاتالیستی را بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 hydrogen-bonded organic frameworks · molecular packing · local coordination · selective photocatalysis · photocatalytic mechanism</description>
-<category>hydrogen-bonded organic frameworks</category>
-<category>molecular packing</category>
-<category>local coordination</category>
-<category>selective photocatalysis</category>
-<category>photocatalytic mechanism</category>
-</item>
-<item>
-<title>Personalized genome references help identify hidden somatic structural variants</title>
-<link>https://doi.org/10.1038/s41592-026-03379-1</link>
-<guid isPermaLink="false">10.1038/s41592-026-03379-1</guid>
-<pubDate>Sun, 20 Dec 2026 12:01:29 GMT</pubDate>
-<description>این مقاله نشان می‌دهد که استفاده از ژنوم مرجع شخصی‌سازی‌شده به شناسایی واریانت‌های ساختاری سوماتیک پنهان که با مرجع استاندارد قابل تشخیص نیستند کمک می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 personalized genome · structural variants · somatic mutations · reference genome · variant detection</description>
-<category>personalized genome</category>
-<category>structural variants</category>
-<category>somatic mutations</category>
-<category>reference genome</category>
-<category>variant detection</category>
-</item>
-<item>
-<title>Resilience-oriented energy management of microgrids with degradation-aware energy storage under extreme events</title>
-<link>https://doi.org/10.1016/j.est.2026.126350</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126350</guid>
-<pubDate>Sun, 20 Dec 2026 09:01:48 GMT</pubDate>
-<description>این مقاله مدیریت انرژی تاب‌آور در ریزشبکه‌ها با ذخیره‌سازی انرژی آگاه از تخریب را در شرایط رویدادهای شدید بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 microgrid resilience · energy management · degradation-aware storage · extreme events · energy storage</description>
-<category>microgrid resilience</category>
-<category>energy management</category>
-<category>degradation-aware storage</category>
-<category>extreme events</category>
-<category>energy storage</category>
-</item>
-<item>
-<title>Steered charging current-based state of charge balancing technique for modular battery pack</title>
-<link>https://doi.org/10.1016/j.est.2026.126361</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126361</guid>
-<pubDate>Sun, 20 Dec 2026 09:01:44 GMT</pubDate>
-<description>این مقاله یک روش متعادل‌سازی شارژ مبتنی بر جریان شارژ هدایت‌شده برای پک‌های باتری ماژولار ارائه می‌کند و کارایی آن را نشان می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state of charge balancing · modular battery pack · steered charging current · battery management · cell balancing</description>
-<category>state of charge balancing</category>
-<category>modular battery pack</category>
-<category>steered charging current</category>
-<category>battery management</category>
-<category>cell balancing</category>
-</item>
-<item>
-<title>Competing control of electronic percolation, surface area accessibility, and ionic transport in carbon black cement-based supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126408</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126408</guid>
-<pubDate>Sun, 20 Dec 2026 09:01:40 GMT</pubDate>
-<description>این پژوهش برهم‌کنش پرکولاسیون الکترونی، دسترسی به سطح و انتقال یونی را در ابرخازن‌های سیمانی حاوی کربن‌بلک بررسی و کنترل رقابتی آن‌ها را نشان می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 carbon black cement · supercapacitor · electronic percolation · ionic transport · surface area accessibility</description>
-<category>carbon black cement</category>
-<category>supercapacitor</category>
-<category>electronic percolation</category>
-<category>ionic transport</category>
-<category>surface area accessibility</category>
 </item>
 </channel>
 </rss>
