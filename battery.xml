@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 17:03:01 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 18:02:56 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Unlocking rechargeable fluorinated carbon</title>
+<link>https://doi.org/10.1038/s41563-026-02791-4</link>
+<guid isPermaLink="false">10.1038/s41563-026-02791-4</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:07 GMT</pubDate>
+<description>این مقاله چشم‌اندازی برای آزادسازی پتانسیل کربن فلوئوردار به‌عنوان کاتد قابل شارژ در باتری‌ها ارائه می‌دهد.&lt;br&gt;Nature Materials | 💭 Perspective&lt;br&gt;💡 The novelty lies in using a solid halide catholyte to generate interhalogen species in situ, weakening C–F bonds and enabling LiF oxidation. This unlocks reversible fluorine conversion in fluorinated graphite cathodes, turning normally non-rechargeable fluorinated carbon into a rechargeable battery chemistry—a significant advance for high-energy-density lithium batteries.&lt;br&gt;🏷 fluorinated carbon · rechargeable battery · cathode · fluorine chemistry · energy storage</description>
+<category>fluorinated carbon</category>
+<category>rechargeable battery</category>
+<category>cathode</category>
+<category>fluorine chemistry</category>
+<category>energy storage</category>
+</item>
+<item>
+<title>Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries</title>
+<link>https://doi.org/10.1038/s41563-026-02814-0</link>
+<guid isPermaLink="false">10.1038/s41563-026-02814-0</guid>
+<pubDate>Mon, 21 Dec 2026 18:01:59 GMT</pubDate>
+<description>این مقاله شیمی فلوئور برگشت‌پذیر را در کاتد گرافیتی برای باتری‌های تمام‌جامد لیتیم-فلز نشان می‌دهد.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;💡 The novelty is using Br and I redox mediators in a halide catholyte to form interhalogen IBrF2 within graphite, lowering C–F binding energy from 6.3 to 0.1 eV and LiF oxidation voltage to 4.1 V. This enables reversible fluorine intercalation/deintercalation in all-solid-state Li||CF1.1 batteries, achieving 99.6% initial Coulombic efficiency, 840 Wh kg−1, and 75% capacity retention over 1,000 cycles.&lt;br&gt;🏷 fluorine chemistry · graphitic cathode · all-solid-state battery · lithium metal battery · reversible cathode</description>
+<category>fluorine chemistry</category>
+<category>graphitic cathode</category>
+<category>all-solid-state battery</category>
+<category>lithium metal battery</category>
+<category>reversible cathode</category>
+</item>
 <item>
 <title>Interlayer Fe-ion engineering of natural montmorillonite for selective nitrate-to-ammonia electrocatalysis</title>
 <link>https://doi.org/10.1039/d6ta09741c</link>
@@ -1183,30 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>grain refinement</category>
 <category>composition optimization</category>
 <category>stepwise sintering</category>
-</item>
-<item>
-<title>Molecular Bridge Design of Coupling Zn2+ Solvation and Interfacial Electron Transfer for Extreme-Temperature Zinc Batteries</title>
-<link>https://doi.org/10.1016/j.nanoen.2026.112720</link>
-<guid isPermaLink="false">10.1016/j.nanoen.2026.112720</guid>
-<pubDate>Fri, 18 Dec 2026 05:02:25 GMT</pubDate>
-<description>این پژوهش با طراحی پل مولکولی، حلال‌پوشی Zn2+ و انتقال الکترون در سطح مشترک را جفت کرده و باتری‌های روی در دماهای حدی را بهبود می‌دهد.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 molecular bridge · Zn2+ solvation · electron transfer · zinc battery · extreme temperature</description>
-<category>molecular bridge</category>
-<category>Zn2+ solvation</category>
-<category>electron transfer</category>
-<category>zinc battery</category>
-<category>extreme temperature</category>
-</item>
-<item>
-<title>Photo-assisted Rechargeable Lithium-based Batteries: Operating Principles, Performance Optimization and Sustainability</title>
-<link>https://doi.org/10.1016/j.nanoen.2026.112721</link>
-<guid isPermaLink="false">10.1016/j.nanoen.2026.112721</guid>
-<pubDate>Fri, 18 Dec 2026 05:02:20 GMT</pubDate>
-<description>این مقاله مروری اصول عملکرد، بهینه‌سازی عملکرد و پایداری باتری‌های لیتیومی قابل شارژ با کمک نور را بررسی می‌کند.&lt;br&gt;Nano Energy | ⭐ Review&lt;br&gt;🏷 photo-assisted battery · lithium battery · operating principles · performance optimization · sustainability</description>
-<category>photo-assisted battery</category>
-<category>lithium battery</category>
-<category>operating principles</category>
-<category>performance optimization</category>
-<category>sustainability</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,224 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 17:03:01 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 18:02:56 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An agentic AI spatial molecular foundation model of the brain</title>
+<link>https://doi.org/10.1038/s41592-026-03322-4</link>
+<guid isPermaLink="false">10.1038/s41592-026-03322-4</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:52 GMT</pubDate>
+<description>این مقاله یک مدل بنیادی فضایی-مولکولی مبتنی بر هوش مصنوعی عامل‌محور برای مغز معرفی می‌کند.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 spatial molecular model · agentic AI · brain · foundation model · spatial omics</description>
+<category>spatial molecular model</category>
+<category>agentic AI</category>
+<category>brain</category>
+<category>foundation model</category>
+<category>spatial omics</category>
+</item>
+<item>
+<title>Precise calcium-to-spike inference using biophysical generative models</title>
+<link>https://doi.org/10.1038/s41592-026-03381-7</link>
+<guid isPermaLink="false">10.1038/s41592-026-03381-7</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:48 GMT</pubDate>
+<description>C-SPIKES یک چارچوب استنتاج مبتنی بر مدل بیوفیزیکی برای استنتاج دقیق اسپایک از سیگنال کلسیم ارائه می‌دهد که دقت زمان‌بندی و تشخیص را بهبود می‌بخشد.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 spike inference · calcium imaging · biophysical model · GCaMP · Bayesian inference</description>
+<category>spike inference</category>
+<category>calcium imaging</category>
+<category>biophysical model</category>
+<category>GCaMP</category>
+<category>Bayesian inference</category>
+</item>
+<item>
+<title>A rather atypical postdoc: co-developing an electron microscope tailored to cryo-EM</title>
+<link>https://doi.org/10.1038/s41592-026-03407-0</link>
+<guid isPermaLink="false">10.1038/s41592-026-03407-0</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:44 GMT</pubDate>
+<description>این مقاله دیدگاهی تجربه یک پسادکترا را در هم‌توسعه‌دهی یک میکروسکوپ الکترونی اختصاصی برای cryo-EM روایت می‌کند.&lt;br&gt;Nature Methods | 💭 Perspective&lt;br&gt;🏷 cryo-EM · electron microscope · postdoc · instrument development · career</description>
+<category>cryo-EM</category>
+<category>electron microscope</category>
+<category>postdoc</category>
+<category>instrument development</category>
+<category>career</category>
+</item>
+<item>
+<title>Modern genetic near-infrared probes powering deep multimodal imaging and multiplexed biosensing</title>
+<link>https://doi.org/10.1038/s41592-026-03316-2</link>
+<guid isPermaLink="false">10.1038/s41592-026-03316-2</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:40 GMT</pubDate>
+<description>این مقاله مروری به بررسی پروب‌های ژنتیکی مادون قرمز نزدیک برای تصویربرداری چندوجهی عمیق و زیست‌حسگری چندگانه می‌پردازد.&lt;br&gt;Nature Methods | ⭐ Review&lt;br&gt;🏷 near-infrared probes · multimodal imaging · multiplexed biosensing · genetic probes · deep imaging</description>
+<category>near-infrared probes</category>
+<category>multimodal imaging</category>
+<category>multiplexed biosensing</category>
+<category>genetic probes</category>
+<category>deep imaging</category>
+</item>
+<item>
+<title>Boltz-1: democratizing biomolecular interaction modeling</title>
+<link>https://doi.org/10.1038/s41592-026-03389-z</link>
+<guid isPermaLink="false">10.1038/s41592-026-03389-z</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:35 GMT</pubDate>
+<description>Boltz-1 یک مدل یادگیری عمیق متن‌باز برای پیش‌بینی ساختار سه‌بعدی کمپلکس‌های بیومولکولی است که دقت آن به AlphaFold3 نزدیک می‌شود.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 biomolecular complexes · structure prediction · deep learning · open-source · Boltz-1</description>
+<category>biomolecular complexes</category>
+<category>structure prediction</category>
+<category>deep learning</category>
+<category>open-source</category>
+<category>Boltz-1</category>
+</item>
+<item>
+<title>Template-based RNA structure prediction advanced through a blind code competition</title>
+<link>https://doi.org/10.1038/s41592-026-03293-6</link>
+<guid isPermaLink="false">10.1038/s41592-026-03293-6</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:32 GMT</pubDate>
+<description>این مقاله یک مسابقه کد Kaggle برای پیش‌بینی ساختار سه‌بعدی RNA برگزار می‌کند و نشان می‌دهد مدل‌سازی مبتنی بر قالب بدون یادگیری عمیق عملکرد بالایی دارد.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 RNA structure · template modeling · Kaggle competition · 3D prediction · RNAPro</description>
+<category>RNA structure</category>
+<category>template modeling</category>
+<category>Kaggle competition</category>
+<category>3D prediction</category>
+<category>RNAPro</category>
+</item>
+<item>
+<title>Accurate and fast segmentation of filaments and membranes in micrographs and tomograms with TARDIS-EM</title>
+<link>https://doi.org/10.1038/s41592-026-03390-6</link>
+<guid isPermaLink="false">10.1038/s41592-026-03390-6</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:28 GMT</pubDate>
+<description>TARDIS-EM یک چارچوب یادگیری عمیق مبتنی بر ترنسفورمر برای بخش‌بندی دقیق غشاها و رشته‌ها در میکروگراف‌ها و توموگرام‌های الکترونی ارائه می‌دهد.&lt;br&gt;Nature Methods | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 electron tomography · instance segmentation · transformer · membranes · filaments</description>
+<category>electron tomography</category>
+<category>instance segmentation</category>
+<category>transformer</category>
+<category>membranes</category>
+<category>filaments</category>
+</item>
+<item>
+<title>Systematic evaluation of super-resolution methods in spatial transcriptomics</title>
+<link>https://doi.org/10.1038/s41592-026-03396-0</link>
+<guid isPermaLink="false">10.1038/s41592-026-03396-0</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:25 GMT</pubDate>
+<description>این مقاله روش‌های ابرتفکیک را در ترنسکریپتومیکس فضایی به‌صورت سیستماتیک ارزیابی می‌کند و عملکرد آن‌ها را در تحلیل بیان ژن مقایسه می‌نماید.&lt;br&gt;Nature Methods | 🔬 Research Article&lt;br&gt;🏷 spatial transcriptomics · super-resolution · benchmarking · image analysis · gene expression</description>
+<category>spatial transcriptomics</category>
+<category>super-resolution</category>
+<category>benchmarking</category>
+<category>image analysis</category>
+<category>gene expression</category>
+</item>
+<item>
+<title>Coherent control in the extreme ultraviolet</title>
+<link>https://doi.org/10.1038/s41566-026-02076-x</link>
+<guid isPermaLink="false">10.1038/s41566-026-02076-x</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:21 GMT</pubDate>
+<description>این مقاله کنترل همدوس در ناحیه فرابنفش شدید را بررسی می‌کند.&lt;br&gt;Nature Photonics | 🔬 Research Article&lt;br&gt;🏷 coherent control · extreme ultraviolet · attosecond physics · quantum control · light-matter interaction</description>
+<category>coherent control</category>
+<category>extreme ultraviolet</category>
+<category>attosecond physics</category>
+<category>quantum control</category>
+<category>light-matter interaction</category>
+</item>
+<item>
+<title>Demonstration of a laser-driven nano-size Gamma Flash</title>
+<link>https://doi.org/10.1038/s41566-026-02057-0</link>
+<guid isPermaLink="false">10.1038/s41566-026-02057-0</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:18 GMT</pubDate>
+<description>این مقاله یک Gamma Flash نانومقیاس لیزری را با درخشندگی فوق‌العاده و کاربرد در فیزیک هسته‌ای و همجوشی لختی نشان می‌دهد.&lt;br&gt;Nature Photonics | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Gamma Flash · laser-driven gamma · inverse Compton scattering · nuclear physics · inertial fusion</description>
+<category>Gamma Flash</category>
+<category>laser-driven gamma</category>
+<category>inverse Compton scattering</category>
+<category>nuclear physics</category>
+<category>inertial fusion</category>
+</item>
+<item>
+<title>Label-free optical differentiation of single diffusing amino acids at picomolar concentrations</title>
+<link>https://doi.org/10.1038/s41565-026-02364-1</link>
+<guid isPermaLink="false">10.1038/s41565-026-02364-1</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:14 GMT</pubDate>
+<description>این مقاله روشی نوری و بدون برچسب برای تمایز تک اسیدهای آمینه در حال انتشار در غلظت‌های پیکومولار ارائه می‌دهد.&lt;br&gt;Nature Nanotechnology | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 label-free optics · single amino acids · diffusing molecules · picomolar detection · optical differentiation</description>
+<category>label-free optics</category>
+<category>single amino acids</category>
+<category>diffusing molecules</category>
+<category>picomolar detection</category>
+<category>optical differentiation</category>
+</item>
+<item>
+<title>Mapping mechanics of collagen fibres</title>
+<link>https://doi.org/10.1038/s41563-026-02843-9</link>
+<guid isPermaLink="false">10.1038/s41563-026-02843-9</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:10 GMT</pubDate>
+<description>این مقاله مکانیک الیاف کلاژن را نقشه‌برداری می‌کند.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;🏷 collagen fibres · mechanics · mapping · extracellular matrix · biomechanics</description>
+<category>collagen fibres</category>
+<category>mechanics</category>
+<category>mapping</category>
+<category>extracellular matrix</category>
+<category>biomechanics</category>
+</item>
+<item>
+<title>Unlocking rechargeable fluorinated carbon</title>
+<link>https://doi.org/10.1038/s41563-026-02791-4</link>
+<guid isPermaLink="false">10.1038/s41563-026-02791-4</guid>
+<pubDate>Mon, 21 Dec 2026 18:02:07 GMT</pubDate>
+<description>این مقاله چشم‌اندازی برای آزادسازی پتانسیل کربن فلوئوردار به‌عنوان کاتد قابل شارژ در باتری‌ها ارائه می‌دهد.&lt;br&gt;Nature Materials | 💭 Perspective&lt;br&gt;💡 The novelty lies in using a solid halide catholyte to generate interhalogen species in situ, weakening C–F bonds and enabling LiF oxidation. This unlocks reversible fluorine conversion in fluorinated graphite cathodes, turning normally non-rechargeable fluorinated carbon into a rechargeable battery chemistry—a significant advance for high-energy-density lithium batteries.&lt;br&gt;🏷 fluorinated carbon · rechargeable battery · cathode · fluorine chemistry · energy storage</description>
+<category>fluorinated carbon</category>
+<category>rechargeable battery</category>
+<category>cathode</category>
+<category>fluorine chemistry</category>
+<category>energy storage</category>
+</item>
+<item>
+<title>Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries</title>
+<link>https://doi.org/10.1038/s41563-026-02814-0</link>
+<guid isPermaLink="false">10.1038/s41563-026-02814-0</guid>
+<pubDate>Mon, 21 Dec 2026 18:01:59 GMT</pubDate>
+<description>این مقاله شیمی فلوئور برگشت‌پذیر را در کاتد گرافیتی برای باتری‌های تمام‌جامد لیتیم-فلز نشان می‌دهد.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;💡 The novelty is using Br and I redox mediators in a halide catholyte to form interhalogen IBrF2 within graphite, lowering C–F binding energy from 6.3 to 0.1 eV and LiF oxidation voltage to 4.1 V. This enables reversible fluorine intercalation/deintercalation in all-solid-state Li||CF1.1 batteries, achieving 99.6% initial Coulombic efficiency, 840 Wh kg−1, and 75% capacity retention over 1,000 cycles.&lt;br&gt;🏷 fluorine chemistry · graphitic cathode · all-solid-state battery · lithium metal battery · reversible cathode</description>
+<category>fluorine chemistry</category>
+<category>graphitic cathode</category>
+<category>all-solid-state battery</category>
+<category>lithium metal battery</category>
+<category>reversible cathode</category>
+</item>
+<item>
+<title>A recent review on how biocatalysis improves the efficiency of natural product and drug synthesis</title>
+<link>https://doi.org/10.1039/d6cs00638h</link>
+<guid isPermaLink="false">10.1039/d6cs00638h</guid>
+<pubDate>Mon, 21 Dec 2026 18:01:52 GMT</pubDate>
+<description>این مرور اخیر نشان می‌دهد که biocatalysis با ترکیب واکنش‌پذیری شیمیایی و گزینش‌پذیری آنزیمی، کارایی سنتز محصولات طبیعی و داروها را بهبود می‌بخشد.&lt;br&gt;Chemical Society Reviews | ⭐ Review&lt;br&gt;🏷 biocatalysis · natural product synthesis · drug synthesis · enzymes · organic synthesis</description>
+<category>biocatalysis</category>
+<category>natural product synthesis</category>
+<category>drug synthesis</category>
+<category>enzymes</category>
+<category>organic synthesis</category>
+</item>
+<item>
+<title>Scalable quantum computing with microwave–optical links</title>
+<link>https://doi.org/10.1038/s42254-026-01017-5</link>
+<guid isPermaLink="false">10.1038/s42254-026-01017-5</guid>
+<pubDate>Mon, 21 Dec 2026 18:01:49 GMT</pubDate>
+<description>این مقاله پیوندهای مایکروویو-نوری را برای رایانش کوانتومی مقیاس‌پذیر بررسی می‌کند.&lt;br&gt;Nature Reviews Physics | ⭐ Review&lt;br&gt;🏷 quantum computing · microwave-optical links · scalability · quantum networks · transduction</description>
+<category>quantum computing</category>
+<category>microwave-optical links</category>
+<category>scalability</category>
+<category>quantum networks</category>
+<category>transduction</category>
+</item>
+<item>
+<title>Reimagining competition, incentives and collaboration for environmentally responsible science</title>
+<link>https://doi.org/10.1038/s42254-026-01016-6</link>
+<guid isPermaLink="false">10.1038/s42254-026-01016-6</guid>
+<pubDate>Mon, 21 Dec 2026 18:01:45 GMT</pubDate>
+<description>این مقاله دیدگاهی درباره بازاندیشی در رقابت، انگیزه‌ها و همکاری برای علم مسئولانه از نظر زیست‌محیطی ارائه می‌دهد.&lt;br&gt;Nature Reviews Physics | 💭 Perspective&lt;br&gt;🏷 environmental responsibility · scientific competition · research incentives · collaboration · science policy</description>
+<category>environmental responsibility</category>
+<category>scientific competition</category>
+<category>research incentives</category>
+<category>collaboration</category>
+<category>science policy</category>
+</item>
+<item>
+<title>Nanomaterial–based photothermal and photodynamic therapies in cancer: mechanistic foundations, design principles and paths to translation</title>
+<link>https://doi.org/10.1016/j.pmatsci.2026.101929</link>
+<guid isPermaLink="false">10.1016/j.pmatsci.2026.101929</guid>
+<pubDate>Mon, 21 Dec 2026 18:01:42 GMT</pubDate>
+<description>این مقاله مبانی مکانیستی، اصول طراحی و مسیرهای ترجمه درمان‌های فوتوترمال و فوتودینامیک مبتنی بر نانومواد در سرطان را مرور می‌کند.&lt;br&gt;Progress in Materials Science | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 photothermal therapy · photodynamic therapy · nanomaterials · cancer treatment · translation</description>
+<category>photothermal therapy</category>
+<category>photodynamic therapy</category>
+<category>nanomaterials</category>
+<category>cancer treatment</category>
+<category>translation</category>
+</item>
 <item>
 <title>A fully integrated memristor compute-in-memory for parallel retrieval augmentation in large language models</title>
 <link>https://doi.org/10.1038/s41928-026-01763-5</link>
@@ -990,234 +1206,6 @@
 <category>oxygen evolution reaction</category>
 <category>IrRuWOx catalyst</category>
 <category>lattice oxygen mechanism</category>
-</item>
-<item>
-<title>Bulk Transcriptomic Foundation Modeling for Predictive Transfer and Gene‐Level Interpretation</title>
-<link>https://doi.org/10.1002/advs.79354</link>
-<guid isPermaLink="false">10.1002/advs.79354</guid>
-<pubDate>Mon, 21 Dec 2026 14:02:40 GMT</pubDate>
-<description>مدل بنیادی Pandora با پیش‌آموزش روی نزدیک به یک میلیون ترانسکریپتوم انسانی، بازنمایی‌های قابل انتقال و خوانش‌های سطح ژن را برای تفسیر زیستی و پیش‌بینی فراهم می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 transcriptomic foundation model · bulk RNA-seq · self-supervised learning · gene-level interpretation · predictive transfer</description>
-<category>transcriptomic foundation model</category>
-<category>bulk RNA-seq</category>
-<category>self-supervised learning</category>
-<category>gene-level interpretation</category>
-<category>predictive transfer</category>
-</item>
-<item>
-<title>Optically/Magnetically Controllable Small‐Scale Soft Actuators with Tunable Stiffness for Adaptive Robotic Systems</title>
-<link>https://doi.org/10.1002/advs.79379</link>
-<guid isPermaLink="false">10.1002/advs.79379</guid>
-<pubDate>Mon, 21 Dec 2026 14:02:37 GMT</pubDate>
-<description>این کار یک محرک نرم سه‌لایه با سختی قابل تنظیم و کنترل نوری/مغناطیسی می‌سازد که با چرخه نرم‌شدن-شکل‌دهی-سخت‌شدن، بارهای سنگین و اجسام ظریف را جابه‌جا می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 soft actuators · tunable stiffness · photothermal graphene oxide · magnetic elastomer · small-scale robotics</description>
-<category>soft actuators</category>
-<category>tunable stiffness</category>
-<category>photothermal graphene oxide</category>
-<category>magnetic elastomer</category>
-<category>small-scale robotics</category>
-</item>
-<item>
-<title>Engineering High‐Fidelity Base Editors via RNA‐DNA Hybrid Antibody</title>
-<link>https://doi.org/10.1002/advs.79290</link>
-<guid isPermaLink="false">10.1002/advs.79290</guid>
-<pubDate>Mon, 21 Dec 2026 14:02:33 GMT</pubDate>
-<description>این پژوهش با اتصال دامنه اتصال RNA-DNA هیبرید به ویرایشگرهای باز، دسترسی R-loop را تعدیل کرده و دقت ویرایش را با کاهش ویرایش ناخواسته و جهش‌های جانبی افزایش می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 base editors · R-loop modulation · RNA-DNA hybrid antibody · off-target editing · genome editing fidelity</description>
-<category>base editors</category>
-<category>R-loop modulation</category>
-<category>RNA-DNA hybrid antibody</category>
-<category>off-target editing</category>
-<category>genome editing fidelity</category>
-</item>
-<item>
-<title>Chemical–Bio Catalysis for the Synthesis of Organic Products</title>
-<link>https://doi.org/10.1021/jacs.6c19784</link>
-<guid isPermaLink="false">10.1021/jacs.6c19784</guid>
-<pubDate>Mon, 21 Dec 2026 13:06:43 GMT</pubDate>
-<description>این چشم‌انداز دو حالت کوپلینگ کاتالیز شیمیایی-زیستی را مقایسه کرده و اصول طراحی، مزایا و محدودیت‌های آن‌ها را برای سنتز محصولات آلی بررسی می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 💭 Perspective&lt;br&gt;🏷 chemical-bio catalysis · in situ integration · spatially decoupled conversion · platform molecules · system-level codesign</description>
-<category>chemical-bio catalysis</category>
-<category>in situ integration</category>
-<category>spatially decoupled conversion</category>
-<category>platform molecules</category>
-<category>system-level codesign</category>
-</item>
-<item>
-<title>5-Fold-Symmetry-Directed Assembly of Giant Molybdenum Red Clusters with Hollow Architectures and High Proton Conductivity</title>
-<link>https://doi.org/10.1021/jacs.6c12996</link>
-<guid isPermaLink="false">10.1021/jacs.6c12996</guid>
-<pubDate>Mon, 21 Dec 2026 13:06:39 GMT</pubDate>
-<description>این کار با واحدهای متقارن پنج‌گانه، خوشه‌های غول‌پیکر توخالی {Mo120} و {Mo125} را ساخته و رسانایی پروتونی بالایی برای آن‌ها گزارش می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 polyoxomolybdates · 5-fold symmetry · hollow clusters · proton conductivity · molybdenum red clusters</description>
-<category>polyoxomolybdates</category>
-<category>5-fold symmetry</category>
-<category>hollow clusters</category>
-<category>proton conductivity</category>
-<category>molybdenum red clusters</category>
-</item>
-<item>
-<title>Relay Catalysis on Zeolite-Confined Rh1In5 Clusters Enables the Direct Synthesis of Methylamines from CO2, H2, and NH3</title>
-<link>https://doi.org/10.1021/jacs.6c20393</link>
-<guid isPermaLink="false">10.1021/jacs.6c20393</guid>
-<pubDate>Mon, 21 Dec 2026 13:06:34 GMT</pubDate>
-<description>کاتالیزور RhIn@S-1 با کاتالیز ریلی، سنتز مستقیم متیل‌آمین‌ها از CO2، H2 و NH3 را با بازده 40% و گزینش‌پذیری 80% ممکن می‌سازد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 methylamine synthesis · CO2 hydrogenation · relay catalysis · RhIn clusters · zeolite confinement</description>
-<category>methylamine synthesis</category>
-<category>CO2 hydrogenation</category>
-<category>relay catalysis</category>
-<category>RhIn clusters</category>
-<category>zeolite confinement</category>
-</item>
-<item>
-<title>Design Rules for Ultraviolet-C-Stable Organic Photovoltaic Active Layers: Predictive Modeling Points to Non-Fused Ring Electron Acceptors</title>
-<link>https://doi.org/10.1021/jacs.6c21430</link>
-<guid isPermaLink="false">10.1021/jacs.6c21430</guid>
-<pubDate>Mon, 21 Dec 2026 13:06:31 GMT</pubDate>
-<description>این مطالعه با مدل‌سازی پیش‌بینانه، قواعد طراحی لایه‌های فعال OPV پایدار در برابر UVC را استخراج کرده و گیرنده‌های الکترونی غیرفیوزی را به عنوان گزینه پایدار معرفی می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 organic photovoltaics · UVC stability · non-fused ring acceptors · predictive modeling · active layer degradation</description>
-<category>organic photovoltaics</category>
-<category>UVC stability</category>
-<category>non-fused ring acceptors</category>
-<category>predictive modeling</category>
-<category>active layer degradation</category>
-</item>
-<item>
-<title>Enantioselective Synthesis of β-CF3-Stereogenic Tertiary Anilines via C–H Alkylation Catalyzed by Axially Chiral Iridium Porphyrins</title>
-<link>https://doi.org/10.1021/jacs.6c24237</link>
-<guid isPermaLink="false">10.1021/jacs.6c24237</guid>
-<pubDate>Mon, 21 Dec 2026 13:06:25 GMT</pubDate>
-<description>این پژوهش با کاتالیزور پورفیرین-ایریدیم کایرال، آلکیلاسیون انتخابی C-H آنیلین‌های نوع سوم را برای سنتز آمین‌های β-CF3 استریوژنیک با بازده و انانتیوسلکتیویتی بالا انجام می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 C-H alkylation · chiral iridium porphyrin · CF3-stereogenic amines · enantioselective synthesis · carbene transfer</description>
-<category>C-H alkylation</category>
-<category>chiral iridium porphyrin</category>
-<category>CF3-stereogenic amines</category>
-<category>enantioselective synthesis</category>
-<category>carbene transfer</category>
-</item>
-<item>
-<title>Understanding Catalyst–Support Interactions in TiO2-Supported Ir Oxide Oxygen Evolution Reaction Catalysts</title>
-<link>https://doi.org/10.1021/jacs.6c07471</link>
-<guid isPermaLink="false">10.1021/jacs.6c07471</guid>
-<pubDate>Mon, 21 Dec 2026 13:06:20 GMT</pubDate>
-<description>این مطالعه برهم‌کنش کاتالیزور-حامل در Ir/TiO2 را بررسی کرده و نشان می‌دهد که TiO2 فعالیت و پایداری خوردگی OER را از طریق مدل نوار الکترونی بهبود می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Ir-TiO2 catalyst · oxygen evolution reaction · catalyst-support interaction · PEM water electrolyzer · X-ray spectroscopy</description>
-<category>Ir-TiO2 catalyst</category>
-<category>oxygen evolution reaction</category>
-<category>catalyst-support interaction</category>
-<category>PEM water electrolyzer</category>
-<category>X-ray spectroscopy</category>
-</item>
-<item>
-<title>Superlattice Disordering and Spin-State Regulation Enables Mitigation of Transition Metal Migration for Voltage-Stable Layered Lithium-Rich Oxide Cathodes</title>
-<link>https://doi.org/10.1021/jacs.6c20135</link>
-<guid isPermaLink="false">10.1021/jacs.6c20135</guid>
-<pubDate>Mon, 21 Dec 2026 13:06:17 GMT</pubDate>
-<description>این کار با تنظیم اسپین Mn3+ و اختلال در ابرشبکه LiMn6، مهاجرت فلزات واسطه را کاهش داده و کاتد لیتیوم-غنی با افت ولتاژ کم و ظرفیت پایدار ارائه می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-regulating Mn3+ spin state (high-spin to low-spin) and disrupting LiMn6 superlattice order to suppress Jahn–Teller distortion. Significance: this mitigates transition-metal migration, enabling a voltage-stable layered lithium-rich cathode with only 0.17 mV/cycle decay over 500 cycles, high capacity retention, and excellent rate capability—advancing high-energy Mn-based batteries.&lt;br&gt;🏷 lithium-rich oxide cathode · spin-state regulation · superlattice disordering · transition metal migration · voltage decay</description>
-<category>lithium-rich oxide cathode</category>
-<category>spin-state regulation</category>
-<category>superlattice disordering</category>
-<category>transition metal migration</category>
-<category>voltage decay</category>
-</item>
-<item>
-<title>Water-Stable Peptide-Based Microspheres from Droplet Precursors</title>
-<link>https://doi.org/10.1021/jacs.6c17208</link>
-<guid isPermaLink="false">10.1021/jacs.6c17208</guid>
-<pubDate>Mon, 21 Dec 2026 13:06:09 GMT</pubDate>
-<description>این پژوهش با کنترل کانفورماسیون و حلال، قطرات پپتیدی را به میکروسفرهای پایدار تبدیل می‌کند که قابلیت بارگیری رنگ و تجزیه وابسته به pH دارند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 peptide microspheres · liquid-liquid phase separation · dehydrophenylalanine · dye partitioning · pH-responsive disassembly</description>
-<category>peptide microspheres</category>
-<category>liquid-liquid phase separation</category>
-<category>dehydrophenylalanine</category>
-<category>dye partitioning</category>
-<category>pH-responsive disassembly</category>
-</item>
-<item>
-<title>Edge-Sharing Pt(IV)-Cu(II) Oxide Configuration-Induced Antiplanar Adsorption for Selective Electrooxidation of Aromatic Alcohols</title>
-<link>https://doi.org/10.1021/jacs.6c24061</link>
-<guid isPermaLink="false">10.1021/jacs.6c24061</guid>
-<pubDate>Mon, 21 Dec 2026 13:06:06 GMT</pubDate>
-<description>این مقاله اکسید دوتایی Tri-PtCuO3 با آرایش اکتاهدرال لبه‌مشترک را برای اکسیداسیون انتخابی الکل‌های آروماتیک با جذب آنتی‌پلانار و جلوگیری از اکسیداسیون بیش‌ازحد آلدهید معرفی می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 Pt(IV)-Cu(II) oxide · benzyl alcohol oxidation · electrocatalysis · antiplanar adsorption · selective electrooxidation</description>
-<category>Pt(IV)-Cu(II) oxide</category>
-<category>benzyl alcohol oxidation</category>
-<category>electrocatalysis</category>
-<category>antiplanar adsorption</category>
-<category>selective electrooxidation</category>
-</item>
-<item>
-<title>Rovibrational Dynamics in Strongly Coupled Gas-Phase Methane</title>
-<link>https://doi.org/10.1021/jacs.6c22075</link>
-<guid isPermaLink="false">10.1021/jacs.6c22075</guid>
-<pubDate>Mon, 21 Dec 2026 13:06:02 GMT</pubDate>
-<description>این پژوهش طیف‌بینی غیرخطی گذارهای ارتعاشی-چرخشی متان در حفره نوری را بررسی و دینامیک برخوردی و انتقالی مولکول‌های داخل حفره را استخراج می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 gas-phase polaritons · rovibrational dynamics · methane · cavity spectroscopy · strong coupling</description>
-<category>gas-phase polaritons</category>
-<category>rovibrational dynamics</category>
-<category>methane</category>
-<category>cavity spectroscopy</category>
-<category>strong coupling</category>
-</item>
-<item>
-<title>Excited-State Bond Activation Enables NO Release from a Persistent N-Heterocyclic Carbene Nitric Oxide Radical</title>
-<link>https://doi.org/10.1021/jacs.6c13326</link>
-<guid isPermaLink="false">10.1021/jacs.6c13326</guid>
-<pubDate>Mon, 21 Dec 2026 13:05:58 GMT</pubDate>
-<description>این مقاله یک رادیکال پایدار NHC-NO را معرفی می‌کند که با نور 456 نانومتر NO آزاد می‌کند و مکانیسم فعال‌سازی پیوند در حالت برانگیخته را روشن می‌سازد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 NHC-NO radical · nitric oxide release · excited-state activation · photochemistry · persistent radical</description>
-<category>NHC-NO radical</category>
-<category>nitric oxide release</category>
-<category>excited-state activation</category>
-<category>photochemistry</category>
-<category>persistent radical</category>
-</item>
-<item>
-<title>In Vitro Assembly of Structurally Intact Semisynthetic [Fe]-Hydrogenase</title>
-<link>https://doi.org/10.1021/jacs.6c18212</link>
-<guid isPermaLink="false">10.1021/jacs.6c18212</guid>
-<pubDate>Mon, 21 Dec 2026 13:05:55 GMT</pubDate>
-<description>این کار مسیر عملی برای تولید کوfactor FeGP سالم و مونتاژ آزمایشگاهی [Fe]-هیدروژناز نیمه‌مصنوعی با فعالیت کاتالیستی در سطح بومی ایجاد می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 Fe-hydrogenase · FeGP cofactor · semisynthetic enzyme · O-guanylylation · hydride transfer</description>
-<category>Fe-hydrogenase</category>
-<category>FeGP cofactor</category>
-<category>semisynthetic enzyme</category>
-<category>O-guanylylation</category>
-<category>hydride transfer</category>
-</item>
-<item>
-<title>A zoning scheme for multiple environmental needs in a changing climate</title>
-<link>https://doi.org/10.1038/s41467-026-81346-2</link>
-<guid isPermaLink="false">10.1038/s41467-026-81346-2</guid>
-<pubDate>Mon, 21 Dec 2026 13:05:51 GMT</pubDate>
-<description>این مقاله یک طرح پهنه‌بندی برای نیازهای زیست‌محیطی متعدد در اقلیم در حال تغییر ارائه می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 zoning scheme · environmental needs · climate change · spatial planning · multiple needs</description>
-<category>zoning scheme</category>
-<category>environmental needs</category>
-<category>climate change</category>
-<category>spatial planning</category>
-<category>multiple needs</category>
-</item>
-<item>
-<title>Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries</title>
-<link>https://doi.org/10.1038/s41467-026-81318-6</link>
-<guid isPermaLink="false">10.1038/s41467-026-81318-6</guid>
-<pubDate>Mon, 21 Dec 2026 13:05:48 GMT</pubDate>
-<description>این پژوهش طراحی الکترولیت هم‌حل‌کننده بدون افزودنی هالوژنی را برای باتری‌های آبی Zn||I2 با انتقال شش‌الکترونی ارائه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a halide-additive-free cosolvent strategy using N-methylformamide in ZnSO4 electrolyte, reshaping the solvation complex to lower interfacial energy barriers and accelerate I–/I2/IO3− cascade kinetics. Significance: enables high reversibility and fast six-electron conversion, achieving 708.9 mAh g−1 at 10 A g−1, 361.1 mAh g−1 at 50 A g−1, and 10,500-cycle life, advancing safe high-energy multi-electron aqueous batteries.&lt;br&gt;🏷 aqueous Zn-I2 battery · cosolvent electrolyte · six-electron transfer · halogen-additive-free · electrolyte design</description>
-<category>aqueous Zn-I2 battery</category>
-<category>cosolvent electrolyte</category>
-<category>six-electron transfer</category>
-<category>halogen-additive-free</category>
-<category>electrolyte design</category>
-</item>
-<item>
-<title>Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury</title>
-<link>https://doi.org/10.1038/s41467-026-81310-0</link>
-<guid isPermaLink="false">10.1038/s41467-026-81310-0</guid>
-<pubDate>Mon, 21 Dec 2026 13:05:42 GMT</pubDate>
-<description>این مقاله یک کونژوگه ژلاتینه ماکروفاژ-نانوذره را برای انتقال سیتوزولی miRNA و بازسازی ریزمحیط در آسیب ایسکمی-رپرفیوژن میوکارد معرفی می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 macrophage-nanoparticle conjugate · miRNA delivery · myocardial ischemia-reperfusion · microenvironment remodeling · cytosolic delivery</description>
-<category>macrophage-nanoparticle conjugate</category>
-<category>miRNA delivery</category>
-<category>myocardial ischemia-reperfusion</category>
-<category>microenvironment remodeling</category>
-<category>cytosolic delivery</category>
 </item>
 </channel>
 </rss>
