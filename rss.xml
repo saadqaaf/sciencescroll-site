@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 00:01:23 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 01:01:59 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Kinetic diagnostic framework for early-life screening of Li-ion batteries prone to Li-plating-induced deterioration in health</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105744</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105744</guid>
+<pubDate>Mon, 21 Dec 2026 01:01:57 GMT</pubDate>
+<description>این مقاله یک چارچوب تشخیصی سینتیکی برای غربالگری اولیه باتری‌های Li-ion مستعد تخریب ناشی از رسوب Li ارائه می‌دهد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Li-ion batteries · Li plating · early-life screening · kinetic diagnostics · battery health</description>
+<category>Li-ion batteries</category>
+<category>Li plating</category>
+<category>early-life screening</category>
+<category>kinetic diagnostics</category>
+<category>battery health</category>
+</item>
+<item>
+<title>GPU-MetaD: a GPU-accelerated metadynamics framework with machine learning potentials</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.044</link>
+<guid isPermaLink="false">10.1016/j.scib.2026.12.044</guid>
+<pubDate>Mon, 21 Dec 2026 01:01:53 GMT</pubDate>
+<description>این مقاله چارچوب GPU-MetaD را برای متادینامیک شتاب‌یافته با GPU و پتانسیل‌های یادگیری ماشین معرفی می‌کند که محاسبات انرژی آزاد را کارآمدتر می‌سازد.&lt;br&gt;Science Bulletin | 🔬 Research Article&lt;br&gt;🏷 GPU acceleration · metadynamics · machine learning potentials · molecular dynamics · free energy</description>
+<category>GPU acceleration</category>
+<category>metadynamics</category>
+<category>machine learning potentials</category>
+<category>molecular dynamics</category>
+<category>free energy</category>
+</item>
+<item>
+<title>Exceptional early-spring westerlies in tropical North Pacific a catalyst for a likely extreme 2026 El Niño</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.046</link>
+<guid isPermaLink="false">10.1016/j.scib.2026.12.046</guid>
+<pubDate>Mon, 21 Dec 2026 01:01:50 GMT</pubDate>
+<description>این پژوهش بادهای غربی غیرمعمول اوایل بهار در شمال اقیانوس آرام استوایی را به عنوان کاتالیزوری برای ال‌نینوی شدید احتمالی در سال ۲۰۲۶ شناسایی می‌کند.&lt;br&gt;Science Bulletin | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 early-spring westerlies · tropical North Pacific · El Niño · extreme event · climate prediction</description>
+<category>early-spring westerlies</category>
+<category>tropical North Pacific</category>
+<category>El Niño</category>
+<category>extreme event</category>
+<category>climate prediction</category>
+</item>
+<item>
+<title>From local optimization towards reusable knowledge in AI-guided nanomaterial synthesis</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.048</link>
+<guid isPermaLink="false">10.1016/j.scib.2026.12.048</guid>
+<pubDate>Mon, 21 Dec 2026 01:01:46 GMT</pubDate>
+<description>این مقاله از بهینه‌سازی محلی به سمت دانش قابل استفاده مجدد در سنتز نانومواد با راهنمایی هوش مصنوعی حرکت می‌کند و چارچوبی برای اشتراک دانش ارائه می‌دهد.&lt;br&gt;Science Bulletin | 💭 Perspective&lt;br&gt;🏷 nanomaterial synthesis · AI-guided synthesis · reusable knowledge · local optimization · machine learning</description>
+<category>nanomaterial synthesis</category>
+<category>AI-guided synthesis</category>
+<category>reusable knowledge</category>
+<category>local optimization</category>
+<category>machine learning</category>
+</item>
+<item>
+<title>A climate-ready framework for China’s city health checks</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.047</link>
+<guid isPermaLink="false">10.1016/j.scib.2026.12.047</guid>
+<pubDate>Mon, 21 Dec 2026 01:01:43 GMT</pubDate>
+<description>این مقاله چارچوبی آماده برای اقلیم جهت بررسی‌های سلامت شهری در چین ارائه می‌دهد تا تاب‌آوری شهرها در برابر تغییرات اقلیمی تقویت شود.&lt;br&gt;Science Bulletin | 💭 Perspective&lt;br&gt;🏷 climate health · city health checks · China · adaptation framework · urban resilience</description>
+<category>climate health</category>
+<category>city health checks</category>
+<category>China</category>
+<category>adaptation framework</category>
+<category>urban resilience</category>
+</item>
 <item>
 <title>Machine Learning‐Assisted Self‐Powered Droplet Chemosensor for Robust Chemical Analysis</title>
 <link>https://doi.org/10.1002/smll.77259</link>
@@ -1148,66 +1208,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 native
 <category>mechanochromism</category>
 <category>reversibility</category>
 <category>scalable synthesis</category>
-</item>
-<item>
-<title>Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology</title>
-<link>https://doi.org/10.1038/s41467-026-81268-z</link>
-<guid isPermaLink="false">10.1038/s41467-026-81268-z</guid>
-<pubDate>Sun, 20 Dec 2026 07:01:57 GMT</pubDate>
-<description>این پژوهش نشان می‌دهد که تری‌فلورید نیتروژن به‌عنوان گاز واکنشی مؤثر و گسترده برای ژئوکرونولوژی درجای واپاشی بتا عمل می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 nitrogen trifluoride · reaction gas · beta-decay geochronology · in situ dating · noble gas</description>
-<category>nitrogen trifluoride</category>
-<category>reaction gas</category>
-<category>beta-decay geochronology</category>
-<category>in situ dating</category>
-<category>noble gas</category>
-</item>
-<item>
-<title>Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images</title>
-<link>https://doi.org/10.1038/s41467-026-80959-x</link>
-<guid isPermaLink="false">10.1038/s41467-026-80959-x</guid>
-<pubDate>Sun, 20 Dec 2026 07:01:53 GMT</pubDate>
-<description>این مطالعه یک چارچوب یادگیری عمیق برای پیش‌بینی کارسینوم سلول کلیوی ناشی از کمبود فومارات هیدراتاز از تصاویر کامل اسلاید ارائه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 deep learning · fumarate hydratase · renal cell carcinoma · whole slide images · histopathology</description>
-<category>deep learning</category>
-<category>fumarate hydratase</category>
-<category>renal cell carcinoma</category>
-<category>whole slide images</category>
-<category>histopathology</category>
-</item>
-<item>
-<title>Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication</title>
-<link>https://doi.org/10.1038/s41467-026-80874-1</link>
-<guid isPermaLink="false">10.1038/s41467-026-80874-1</guid>
-<pubDate>Sun, 20 Dec 2026 07:01:50 GMT</pubDate>
-<description>این پژوهش نشان می‌دهد که تکثیر ژنی دوگانه-جبرانی امکان تکامل هدایت‌شده پروتئین‌های چندمری را فراهم می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 directed evolution · multimeric proteins · gene duplication · dual compensation · protein engineering</description>
-<category>directed evolution</category>
-<category>multimeric proteins</category>
-<category>gene duplication</category>
-<category>dual compensation</category>
-<category>protein engineering</category>
-</item>
-<item>
-<title>Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage</title>
-<link>https://doi.org/10.1038/s41467-026-79585-4</link>
-<guid isPermaLink="false">10.1038/s41467-026-79585-4</guid>
-<pubDate>Sun, 20 Dec 2026 07:01:46 GMT</pubDate>
-<description>ساختار کریو-EM ویتلوژنین هتروتترامری بومی از Bombyx mori یک نانوکپسول گلیکوزیله و حامل بار را آشکار می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 vitellogenin · cryo-EM · Bombyx mori · nanocage · glycosylation</description>
-<category>vitellogenin</category>
-<category>cryo-EM</category>
-<category>Bombyx mori</category>
-<category>nanocage</category>
-<category>glycosylation</category>
-</item>
-<item>
-<title>Contrasting effects of maternal natural killer cell receptor genotypes on preeclampsia risk in Ugandan women</title>
-<link>https://doi.org/10.1038/s41467-026-80490-z</link>
-<guid isPermaLink="false">10.1038/s41467-026-80490-z</guid>
-<pubDate>Sun, 20 Dec 2026 07:01:42 GMT</pubDate>
-<description>این مطالعه مورد-شاهدی در زنان اوگاندا نشان می‌دهد که آلل‌های خاص KIR مهاری خطر پره‌اکلامپسیا را افزایش می‌دهند، در حالی که تعداد KIRهای فعال‌کننده با محافظت در برابر آن همبستگی مثبت دارد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 preeclampsia · KIR-HLA · natural killer cells · Ugandan women · genetic association</description>
-<category>preeclampsia</category>
-<category>KIR-HLA</category>
-<category>natural killer cells</category>
-<category>Ugandan women</category>
-<category>genetic association</category>
 </item>
 </channel>
 </rss>

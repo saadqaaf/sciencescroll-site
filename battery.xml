@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 00:01:23 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 01:01:59 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Kinetic diagnostic framework for early-life screening of Li-ion batteries prone to Li-plating-induced deterioration in health</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105744</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105744</guid>
+<pubDate>Mon, 21 Dec 2026 01:01:57 GMT</pubDate>
+<description>این مقاله یک چارچوب تشخیصی سینتیکی برای غربالگری اولیه باتری‌های Li-ion مستعد تخریب ناشی از رسوب Li ارائه می‌دهد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Li-ion batteries · Li plating · early-life screening · kinetic diagnostics · battery health</description>
+<category>Li-ion batteries</category>
+<category>Li plating</category>
+<category>early-life screening</category>
+<category>kinetic diagnostics</category>
+<category>battery health</category>
+</item>
 <item>
 <title>Hydrogen‐Bonded Organic Frameworks for Rechargeable Batteries: From Molecular Design to Energy‐Storage Functions</title>
 <link>https://doi.org/10.1002/smll.77235</link>
@@ -1194,18 +1206,6 @@
 <category>oxygen redox</category>
 <category>Jahn-Teller distortion</category>
 <category>sodium-ion battery</category>
-</item>
-<item>
-<title>From Passive Frameworks to Interfacial Integration: An Amphiphilic Binder for High‐Voltage LiCoO 2 Cathodes in Lithium‐Ion Batteries</title>
-<link>https://doi.org/10.1002/adma.76150</link>
-<guid isPermaLink="false">10.1002/adma.76150</guid>
-<pubDate>Thu, 17 Dec 2026 15:02:27 GMT</pubDate>
-<description>بایندر آمفی‌فیل PPy با پیوند هیدروژنی و π–π، پراکندگی و پایداری الکترود LiCoO2 را در ولتاژ ۴.۶ ولت بهبود داده و سلول کیسه‌ای ۱.۲ آمپرساعت با حفظ ظرفیت ۷۹.۴٪ پس از ۱۰۰۰ چرخه ارائه می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an amphiphilic PPy binder grafted onto PAA that integrates LCO and Super P via dual interfacial interactions—hydrogen bonding and π–π stacking—shifting binder design from passive frameworks to active interfacial integration. Significance: it enables uniform electrode distribution, robust CEI formation, suppressed side reactions and cracking, stable 4.6 V LCO operation, and 79.4% retention over 1000 cycles in a 1.2 Ah pouch cell.&lt;br&gt;🏷 LiCoO2 cathode · amphiphilic binder · high-voltage lithium-ion battery · interfacial integration · pouch cell</description>
-<category>LiCoO2 cathode</category>
-<category>amphiphilic binder</category>
-<category>high-voltage lithium-ion battery</category>
-<category>interfacial integration</category>
-<category>pouch cell</category>
 </item>
 </channel>
 </rss>
