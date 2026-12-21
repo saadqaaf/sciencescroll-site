@@ -5,8 +5,45 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 12:02:18 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:06:45 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Superlattice Disordering and Spin-State Regulation Enables Mitigation of Transition Metal Migration for Voltage-Stable Layered Lithium-Rich Oxide Cathodes</title>
+<link>https://doi.org/10.1021/jacs.6c20135</link>
+<guid isPermaLink="false">10.1021/jacs.6c20135</guid>
+<pubDate>Mon, 21 Dec 2026 13:06:17 GMT</pubDate>
+<description>این کار با تنظیم اسپین Mn3+ و اختلال در ابرشبکه LiMn6، مهاجرت فلزات واسطه را کاهش داده و کاتد لیتیوم-غنی با افت ولتاژ کم و ظرفیت پایدار ارائه می‌دهد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-regulating Mn3+ spin state (high-spin to low-spin) and disrupting LiMn6 superlattice order to suppress Jahn–Teller distortion. Significance: this mitigates transition-metal migration, enabling a voltage-stable layered lithium-rich cathode with only 0.17 mV/cycle decay over 500 cycles, high capacity retention, and excellent rate capability—advancing high-energy Mn-based batteries.&lt;br&gt;🏷 lithium-rich oxide cathode · spin-state regulation · superlattice disordering · transition metal migration · voltage decay</description>
+<category>lithium-rich oxide cathode</category>
+<category>spin-state regulation</category>
+<category>superlattice disordering</category>
+<category>transition metal migration</category>
+<category>voltage decay</category>
+</item>
+<item>
+<title>Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries</title>
+<link>https://doi.org/10.1038/s41467-026-81318-6</link>
+<guid isPermaLink="false">10.1038/s41467-026-81318-6</guid>
+<pubDate>Mon, 21 Dec 2026 13:05:48 GMT</pubDate>
+<description>این پژوهش طراحی الکترولیت هم‌حل‌کننده بدون افزودنی هالوژنی را برای باتری‌های آبی Zn||I2 با انتقال شش‌الکترونی ارائه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a halide-additive-free cosolvent strategy using N-methylformamide in ZnSO4 electrolyte, reshaping the solvation complex to lower interfacial energy barriers and accelerate I–/I2/IO3− cascade kinetics. Significance: enables high reversibility and fast six-electron conversion, achieving 708.9 mAh g−1 at 10 A g−1, 361.1 mAh g−1 at 50 A g−1, and 10,500-cycle life, advancing safe high-energy multi-electron aqueous batteries.&lt;br&gt;🏷 aqueous Zn-I2 battery · cosolvent electrolyte · six-electron transfer · halogen-additive-free · electrolyte design</description>
+<category>aqueous Zn-I2 battery</category>
+<category>cosolvent electrolyte</category>
+<category>six-electron transfer</category>
+<category>halogen-additive-free</category>
+<category>electrolyte design</category>
+</item>
+<item>
+<title>Bridging electrolyte and solid electrolyte interphase design principles to enhance lithium-mediated electrochemical ammonia synthesis</title>
+<link>https://doi.org/10.1038/s41467-026-80020-x</link>
+<guid isPermaLink="false">10.1038/s41467-026-80020-x</guid>
+<pubDate>Mon, 21 Dec 2026 13:03:47 GMT</pubDate>
+<description>این مقاله اصول طراحی الکترولیت و لایه بین‌فازی الکترولیت جامد را برای بهبود سنتز الکتروشیمیایی آمونیاک با واسطه لیتیوم به هم مرتبط می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in showing that weaker Li+ solvation and ethanol-induced SEI transformation (e.g., dissolving Li2S) govern reactant transport and Li corrosion, enabling &amp;gt;90% ammonia Faradaic efficiency in diverse electrolytes like DMTMSA and diglyme. Significance: this bridges electrolyte and SEI design principles, overcoming the ether-only limitation and enabling low-carbon ammonia synthesis across broader electrolyte classes.&lt;br&gt;🏷 lithium-mediated ammonia synthesis · solid electrolyte interphase · electrolyte design · electrochemical synthesis · SEI</description>
+<category>lithium-mediated ammonia synthesis</category>
+<category>solid electrolyte interphase</category>
+<category>electrolyte design</category>
+<category>electrochemical synthesis</category>
+<category>SEI</category>
+</item>
 <item>
 <title>Mechanistic Insights into NaCl as an efficient and Cost-Effective Presodiation Agent for Dual-Carbon Sodium-Ion Capacitors</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105746</link>
@@ -1170,42 +1207,6 @@
 <category>biomedical devices</category>
 <category>gastrointestinal power</category>
 <category>degradable battery</category>
-</item>
-<item>
-<title>Operando Investigations for the Zn 2+ Storage Mechanism in Zr-Substituted Layered Na 2 Mn 3 O 7 Cathode</title>
-<link>https://doi.org/10.1039/d6ta06317a</link>
-<guid isPermaLink="false">10.1039/d6ta06317a</guid>
-<pubDate>Thu, 17 Dec 2026 23:01:54 GMT</pubDate>
-<description>این پژوهش مکانیسم ذخیره‌سازی Zn2+ را در کاتد لایه‌ای Zr-جانشین‌شده Na2Mn3O7 برای باتری‌های آبی Zn-یون با روش‌های operando بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using operando investigations to elucidate the Zn2+ storage mechanism in Zr-substituted layered Na2Mn3O7, addressing underexplored interfacial chemistry. Significance: Zr substitution mitigates Mn dissolution, enabling a cost-effective, stable cathode for aqueous Zn-ion batteries and advancing mechanistic understanding of layered manganese oxide cathodes.&lt;br&gt;🏷 Zn-ion battery · Zr-substituted Na2Mn3O7 · layered manganese oxide · operando characterization · Zn2+ storage mechanism</description>
-<category>Zn-ion battery</category>
-<category>Zr-substituted Na2Mn3O7</category>
-<category>layered manganese oxide</category>
-<category>operando characterization</category>
-<category>Zn2+ storage mechanism</category>
-</item>
-<item>
-<title>Electrode Materials for Aqueous Ammonium-Ion Energy Storage: Recent Advances and Performance Enhancement Strategies</title>
-<link>https://doi.org/10.1039/d6ta08856b</link>
-<guid isPermaLink="false">10.1039/d6ta08856b</guid>
-<pubDate>Thu, 17 Dec 2026 23:01:49 GMT</pubDate>
-<description>این مقاله مروری، پیشرفت‌های اخیر مواد الکترودی برای ذخیره‌سازی انرژی آبی آمونیوم-یون و راهکارهای بهبود عملکرد آن‌ها را بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | ⭐ Review&lt;br&gt;💡 This review consolidates recent advances in electrode materials for aqueous ammonium-ion energy storage, a sustainable alternative to metal-ion batteries enabled by NH4+&amp;#x27;s abundance, low cost, and hydrogen-bonding chemistry. Its novelty lies in systematically linking material design to performance enhancement strategies, offering guidance for developing high-performance NH4+ storage devices.&lt;br&gt;🏷 aqueous ammonium-ion battery · electrode materials · energy storage · hydrogen bonding · performance enhancement</description>
-<category>aqueous ammonium-ion battery</category>
-<category>electrode materials</category>
-<category>energy storage</category>
-<category>hydrogen bonding</category>
-<category>performance enhancement</category>
-</item>
-<item>
-<title>Coupled electro-thermal battery emulator for power systems testing</title>
-<link>https://doi.org/10.1016/j.est.2026.126315</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126315</guid>
-<pubDate>Thu, 17 Dec 2026 21:02:36 GMT</pubDate>
-<description>این مقاله یک شبیه‌ساز باتری الکترو-حرارتی جفت‌شده را برای آزمون سیستم‌های قدرت ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 battery emulator · electro-thermal coupling · power systems testing · battery energy storage · emulation</description>
-<category>battery emulator</category>
-<category>electro-thermal coupling</category>
-<category>power systems testing</category>
-<category>battery energy storage</category>
-<category>emulation</category>
 </item>
 </channel>
 </rss>
