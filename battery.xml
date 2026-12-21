@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 07:02:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 08:01:58 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Ordered Mesoporous Carbon for Sodium-Ion Batteries: Addressing the Challenges of High-Rate Capability and Long-Cycle Life</title>
+<link>https://doi.org/10.1007/s40820-026-02366-7</link>
+<guid isPermaLink="false">10.1007/s40820-026-02366-7</guid>
+<pubDate>Mon, 21 Dec 2026 08:01:56 GMT</pubDate>
+<description>این مرور به کاربرد کربن‌های مزوپور منظم به‌عنوان آند باتری‌های سدیم‌یون می‌پردازد و نقش ساختار مزوپوری در بهبود نرخ و پایداری چرخه را بررسی می‌کند.&lt;br&gt;Nano-Micro Letters | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review uniquely systematizes how ordered mesoporous carbon architecture enables high-rate capability and long-cycle life in sodium-ion battery anodes, linking pore structure to ion transport, active sites, and volume accommodation. It clarifies structure–performance relationships, highlights unresolved trade-offs (tap density vs. energy density, scalable synthesis), and proposes hierarchical pores, heteroatom doping, and process optimization as design guidance.&lt;br&gt;🏷 sodium-ion battery · ordered mesoporous carbon · anode · rate capability · cycling stability</description>
+<category>sodium-ion battery</category>
+<category>ordered mesoporous carbon</category>
+<category>anode</category>
+<category>rate capability</category>
+<category>cycling stability</category>
+</item>
 <item>
 <title>Shape-regularized short-pulse reconstruction of low-temperature lithium-ion battery impedance spectra</title>
 <link>https://doi.org/10.1016/j.est.2026.126384</link>
@@ -1194,18 +1206,6 @@
 <category>metal anodes</category>
 <category>sodium deposition</category>
 <category>solid electrolyte interphase</category>
-</item>
-<item>
-<title>Covalent Adaptable Networks: Emerging materials for electrochemical energy storage</title>
-<link>https://doi.org/10.1016/j.mattod.2026.103600</link>
-<guid isPermaLink="false">10.1016/j.mattod.2026.103600</guid>
-<pubDate>Thu, 17 Dec 2026 16:02:32 GMT</pubDate>
-<description>این مقاله مروری، شبکه‌های کووالانسی تطبیق‌پذیر را به‌عنوان مواد نوظهور برای ذخیره‌سازی انرژی الکتروشیمیایی بررسی می‌کند.&lt;br&gt;Materials Today | ⭐ Review&lt;br&gt;🏷 covalent adaptable networks · electrochemical energy storage · dynamic covalent bonds · polymer electrolytes · recyclability</description>
-<category>covalent adaptable networks</category>
-<category>electrochemical energy storage</category>
-<category>dynamic covalent bonds</category>
-<category>polymer electrolytes</category>
-<category>recyclability</category>
 </item>
 </channel>
 </rss>
