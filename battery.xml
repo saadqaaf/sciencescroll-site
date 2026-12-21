@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 21:01:42 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:02:47 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Using Lithium–Silver Alloys to Suppress Contact Loss at the Lithium Metal–Solid Electrolyte Interface in Solid State Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c01820</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c01820</guid>
+<pubDate>Mon, 21 Dec 2026 22:02:45 GMT</pubDate>
+<description>آلیاژهای Li-Ag با افزایش نفوذ لیتیم و فاز غنی از Ag، تشکیل حفره و از دست رفتن تماس در فصل مشترک Li|LLZTO را سرکوب می‌کنند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in systematically demonstrating that Ag additions to Li anodes suppress void formation at the Li|garnet SE interface under low stack pressure (20 °C, &amp;lt;0.1 MPa), raising the runaway stripping current from 0.5 to 0.8–1.2 mA/cm². Significance: cryo-PFIB/SEM and 7Li PFG-NMR reveal that faster Li diffusion in LixAg alloys plus an Ag-rich interfacial phase mitigate contact loss, enabling dendrite-resistant solid-state batteries.&lt;br&gt;🏷 lithium metal anode · solid electrolyte · Li-Ag alloy · interfacial contact loss · cryo-PFIB/SEM</description>
+<category>lithium metal anode</category>
+<category>solid electrolyte</category>
+<category>Li-Ag alloy</category>
+<category>interfacial contact loss</category>
+<category>cryo-PFIB/SEM</category>
+</item>
+<item>
+<title>What Anode Potential Does Not Tell Us: Operando Three-Electrode 7Li NMR Reveals Lithium Plating in Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02977</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02977</guid>
+<pubDate>Mon, 21 Dec 2026 22:02:40 GMT</pubDate>
+<description>طیف‌سنجی operando 7Li NMR همراه با سلول سه‌الکترودی، گونه‌های لیتیم و پلاتینگ برگشت‌پذیر را در شارژ سریع باتری آشکار می‌کند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 First to combine operando 7Li NMR with three-electrode analysis to observe lithium plating during fast charge. A new 3E cartridge cell for parallel-plate resonators adds an experimental dimension, correlating NMR-detected lithium species with anode potential. Results validate the GM-patented 3E method, quantify reversible plating, and support battery management system development.&lt;br&gt;🏷 lithium plating · operando NMR · three-electrode cell · fast charging · battery management</description>
+<category>lithium plating</category>
+<category>operando NMR</category>
+<category>three-electrode cell</category>
+<category>fast charging</category>
+<category>battery management</category>
+</item>
+<item>
+<title>Resolving Polysulfide Dynamics in Lithium-Sulfur Pouch Cells Using Integrated Fiber-Optic Evanescent Wave Sensors</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02572</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02572</guid>
+<pubDate>Mon, 21 Dec 2026 22:02:36 GMT</pubDate>
+<description>حسگرهای فیبر نوری موج‌گسترده در سلول‌های کیسه‌ای Li-S، دینامیک موضعی پلی‌سولفیدها را به‌صورت operando و کمی ردیابی می‌کنند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in integrating coreless fiber-optic evanescent-wave sensors into lithium–sulfur pouch cells for real-time operando monitoring of local polysulfide dynamics, calibrated via UV–Vis and PCA/PCR with HPLC validation. Its significance is resolving transient, non-monotonic local concentration changes under lean-electrolyte conditions, revealing a dynamic balance between polysulfide generation and consumption and establishing FOEWS as a practical operando diagnostic.&lt;br&gt;🏷 lithium-sulfur battery · polysulfide dynamics · fiber-optic sensor · operando monitoring · pouch cell</description>
+<category>lithium-sulfur battery</category>
+<category>polysulfide dynamics</category>
+<category>fiber-optic sensor</category>
+<category>operando monitoring</category>
+<category>pouch cell</category>
+</item>
 <item>
 <title>Ligand-Exchange-Driven Heterophase Solid Electrolyte for Fast-Charging and Ultra-Stable All-Solid-State Batteries</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105742</link>
@@ -1171,42 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>flexible supercapacitor</category>
 <category>symmetric supercapacitor</category>
 <category>ternary nanocomposite</category>
-</item>
-<item>
-<title>Doping and composition of NASICON-type Na₃Zr₂Si₂PO₁₂ solid electrolytes: Mechanisms, transport, grain boundaries, interfaces, and design principles for solid-state sodium batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126306</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126306</guid>
-<pubDate>Fri, 18 Dec 2026 07:02:06 GMT</pubDate>
-<description>این مقاله مروری مکانیسم‌ها، انتقال یون، مرزهای دانه، رابط‌ها و اصول طراحی الکترولیت‌های جامد NASICON نوع Na3Zr2Si2PO12 دوپ‌شده برای باتری‌های سدیم حالت جامد را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 NASICON solid electrolyte · Na3Zr2Si2PO12 · doping · grain boundaries · solid-state sodium battery</description>
-<category>NASICON solid electrolyte</category>
-<category>Na3Zr2Si2PO12</category>
-<category>doping</category>
-<category>grain boundaries</category>
-<category>solid-state sodium battery</category>
-</item>
-<item>
-<title>From solvation shell to interfacial microenvironment: Molecular regulation of the Zn/electrolyte interface for reversible zinc metal anodes</title>
-<link>https://doi.org/10.1016/j.est.2026.126411</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126411</guid>
-<pubDate>Fri, 18 Dec 2026 07:02:02 GMT</pubDate>
-<description>این مقاله مروری به تنظیم مولکولی رابط Zn/الکترولیت از پوسته حل‌شونده تا ریز محیط سطحی برای آندهای فلزی روی برگشت‌پذیر می‌پردازد.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 zinc metal anode · solvation shell · electrolyte interface · molecular regulation · reversible zinc</description>
-<category>zinc metal anode</category>
-<category>solvation shell</category>
-<category>electrolyte interface</category>
-<category>molecular regulation</category>
-<category>reversible zinc</category>
-</item>
-<item>
-<title>Feasibility analysis of a system for year-round heat recovery and efficient cooling in data centers based on cross-seasonal soil energy storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126337</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126337</guid>
-<pubDate>Fri, 18 Dec 2026 07:01:58 GMT</pubDate>
-<description>این مقاله امکان‌سنجی یک سیستم بازیابی حرارت در طول سال و خنک‌سازی کارآمد در مراکز داده مبتنی بر ذخیره‌سازی انرژی خاکی بین‌فصلی را تحلیل می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 seasonal soil storage · data center cooling · heat recovery · feasibility analysis · cross-seasonal energy storage</description>
-<category>seasonal soil storage</category>
-<category>data center cooling</category>
-<category>heat recovery</category>
-<category>feasibility analysis</category>
-<category>cross-seasonal energy storage</category>
 </item>
 </channel>
 </rss>
