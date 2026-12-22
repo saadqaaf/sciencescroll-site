@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 06:02:16 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 07:02:49 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Harnessing dipole interactions in imine-based COF-modified PP separators for stable potassium metal batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105750</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105750</guid>
+<pubDate>Tue, 22 Dec 2026 07:02:47 GMT</pubDate>
+<description>این مقاله با بهره‌گیری از برهم‌کنش‌های دوقطبی در جداکننده PP اصلاح‌شده با COF ایمینی، پایداری باتری‌های فلزی پتاسیم را بهبود می‌بخشد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 imine-based COF · PP separator · potassium metal batteries · dipole interactions · separator modification</description>
+<category>imine-based COF</category>
+<category>PP separator</category>
+<category>potassium metal batteries</category>
+<category>dipole interactions</category>
+<category>separator modification</category>
+</item>
 <item>
 <title>Eroding trust: The systemic threat of storage degradation to power grid resilience</title>
 <link>https://doi.org/10.1016/j.xinn.2026.101702</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>microporosity</category>
 <category>microphase separation</category>
 <category>ion selectivity</category>
-</item>
-<item>
-<title>π‐Backdonation‐Mediated d–p Coupling Accelerates Oxygen Reduction on Fe/Ga Dual Single‐Atom Catalysts</title>
-<link>https://doi.org/10.1002/smll.77227</link>
-<guid isPermaLink="false">10.1002/smll.77227</guid>
-<pubDate>Fri, 18 Dec 2026 16:02:27 GMT</pubDate>
-<description>کاتالیست دو تک‌اتمی FeGa–NC با ساختار الکترونی نامتقارن، بازپس‌دهی الکترون به اوربیتال π* اکسیژن را تقویت کرده و فعالیت ORR قلیایی و عملکرد باتری روی-هوا را بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in designing FeGa–NC dual single-atom catalysts with adjacent Ga and Fe sites, creating an asymmetric electronic structure that enhances Fe-to-O₂ π* backdonation via d–p coupling. This overcomes Fe–N₄ limitations, enabling efficient O–O activation and intermediate conversion. Significance: superior alkaline ORR activity (E₁/₂ = 0.89 V) and good zinc–air battery performance, validating asymmetric dual-atom engineering as a strategy for advanced ORR catalysts.&lt;br&gt;🏷 dual single-atom catalyst · oxygen reduction reaction · FeGa-NC · d-p coupling · zinc-air battery</description>
-<category>dual single-atom catalyst</category>
-<category>oxygen reduction reaction</category>
-<category>FeGa-NC</category>
-<category>d-p coupling</category>
-<category>zinc-air battery</category>
 </item>
 </channel>
 </rss>
