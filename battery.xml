@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 12:01:17 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 13:03:42 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Superior high-temperature energy storage performance in flexible dielectric films enabled by micro-doping with biomass-based polymer</title>
+<link>https://doi.org/10.1039/d6ta08656j</link>
+<guid isPermaLink="false">10.1039/d6ta08656j</guid>
+<pubDate>Tue, 22 Dec 2026 13:03:26 GMT</pubDate>
+<description>این مقاله با ریزآلایش فیلم‌های دی‌الکتریک پلیمری با پلیمر زیست‌توده‌ای، عملکرد ذخیره‌سازی انرژی در دمای بالا را بهبود می‌بخشد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in micro-doping flexible dielectric films with a biomass-based polymer to overcome high-temperature energy storage degradation. This approach offers a sustainable, bio-derived route to suppress elevated-temperature performance loss in polymer film capacitors, enabling superior energy storage at high temperatures and expanding their applicability in harsh-environment electrostatic energy storage devices.&lt;br&gt;🏷 polymer film capacitor · high-temperature dielectric · biomass polymer · micro-doping · energy storage</description>
+<category>polymer film capacitor</category>
+<category>high-temperature dielectric</category>
+<category>biomass polymer</category>
+<category>micro-doping</category>
+<category>energy storage</category>
+</item>
+<item>
+<title>Understanding the effects of moisture-exposed precursors on the electrochemical performance of argyrodite Li 6 PS 5 Cl solid electrolytes for all-solid-state lithium batteries</title>
+<link>https://doi.org/10.1039/d6ta08910k</link>
+<guid isPermaLink="false">10.1039/d6ta08910k</guid>
+<pubDate>Tue, 22 Dec 2026 13:03:18 GMT</pubDate>
+<description>اثر پیش‌ماده‌های در معرض رطوبت بر عملکرد الکتروشیمیایی الکترولیت جامد آرژیرودیت Li6PS5Cl در باتری‌های لیتیومی تمام‌جامد بررسی می‌شود.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in systematically linking moisture-exposed precursors to resulting electrochemical performance, rather than only documenting LPSCl hydrolysis. Significance: clarifies how precursor moisture degrades ionic conductivity and battery performance, informing scalable, moisture-controlled manufacturing of argyrodite solid electrolytes for all-solid-state lithium batteries.&lt;br&gt;🏷 solid electrolyte · Li6PS5Cl · moisture sensitivity · all-solid-state battery · hydrolysis</description>
+<category>solid electrolyte</category>
+<category>Li6PS5Cl</category>
+<category>moisture sensitivity</category>
+<category>all-solid-state battery</category>
+<category>hydrolysis</category>
+</item>
+<item>
+<title>High-solubility asymmetric viologen for ultra-stable aqueous organic redox flow batteries</title>
+<link>https://doi.org/10.1039/d6ta07408a</link>
+<guid isPermaLink="false">10.1039/d6ta07408a</guid>
+<pubDate>Tue, 22 Dec 2026 13:03:09 GMT</pubDate>
+<description>ویولوژن نامتقارن (DHPAPy)Cl3 با حلالیت و پایداری بالا در باتری جریان ردوکس آبی همراه با TEMPO ظرفیت 35.52 Ah/L و حفظ ظرفیت 99.99% در هر چرخه دارد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty is an asymmetric viologen, (DHPAPy)Cl3, achieving both high solubility and excellent stability. Its significance lies in pairing with a TEMPO-based posolyte to deliver an ultra-stable aqueous organic redox flow battery with 35.52 Ah L−1 capacity and 99.99% per-cycle capacity retention, advancing practical high-energy, long-life aqueous flow batteries.&lt;br&gt;🏷 redox flow battery · viologen · aqueous electrolyte · high solubility · cycling stability</description>
+<category>redox flow battery</category>
+<category>viologen</category>
+<category>aqueous electrolyte</category>
+<category>high solubility</category>
+<category>cycling stability</category>
+</item>
+<item>
+<title>Linking formulation and manufacturing to architecture and performance in silicon-containing electrodes</title>
+<link>https://doi.org/10.1039/d6ta09195d</link>
+<guid isPermaLink="false">10.1039/d6ta09195d</guid>
+<pubDate>Tue, 22 Dec 2026 13:03:04 GMT</pubDate>
+<description>این چشم‌انداز چارچوبی برای ارتباط مستقیم فرمولاسیون دوغاب و ساخت با معماری و عملکرد آندهای حاوی سیلیکون ارائه می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 💭 Perspective&lt;br&gt;💡 The novelty lies in directly linking slurry formulation and manufacturing to electrode architecture and performance for silicon-containing anodes, rather than treating these as separate concerns. Its significance is providing a unified framework that guides rational design, enabling targeted optimization of processing to achieve desired architecture and improved electrochemical performance in silicon anodes.&lt;br&gt;🏷 silicon anode · slurry formulation · electrode manufacturing · electrode architecture · battery performance</description>
+<category>silicon anode</category>
+<category>slurry formulation</category>
+<category>electrode manufacturing</category>
+<category>electrode architecture</category>
+<category>battery performance</category>
+</item>
 <item>
 <title>Integrating statistical optimization and data-driven geometry design in laser-fabricated rGO/cobalt oxide electrodes for supercapacitors</title>
 <link>https://doi.org/10.1016/j.est.2026.126338</link>
@@ -1161,54 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>electrode synthesis</category>
 <category>electrochemical performance</category>
 <category>nanocomposite structure</category>
-</item>
-<item>
-<title>Predictive scheduling of a photovoltaic-geothermal cascade energy system with virtual energy storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126299</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126299</guid>
-<pubDate>Sat, 19 Dec 2026 03:01:12 GMT</pubDate>
-<description>این مقاله زمان‌بندی پیش‌بینانه یک سیستم انرژی آبشاری فتوولتائیک-زمین‌گرمایی با ذخیره‌سازی انرژی مجازی را ارائه می‌دهد و عملکرد آن را ارزیابی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 photovoltaic-geothermal system · virtual energy storage · predictive scheduling · cascade energy · renewable energy</description>
-<category>photovoltaic-geothermal system</category>
-<category>virtual energy storage</category>
-<category>predictive scheduling</category>
-<category>cascade energy</category>
-<category>renewable energy</category>
-</item>
-<item>
-<title>Protecting Solid‐State Polymer Batteries From Thermal Impact by Smartly Braking Their Li + Transport Kinetics</title>
-<link>https://doi.org/10.1002/smll.77217</link>
-<guid isPermaLink="false">10.1002/smll.77217</guid>
-<pubDate>Sat, 19 Dec 2026 02:04:47 GMT</pubDate>
-<description>این کار الکترولیت پلیمری جامد پاسخ‌دهنده به دما طراحی می‌کند که در ۱۱۰ درجه سانتی‌گراد با پلیمریزاسیون TXE انتقال Li+ را کند کرده و باتری جامد با کاتد NCM811 را از آسیب حرارتی محافظت می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a thermo-responsive solid polymer electrolyte that autonomously brakes Li+ transport at 110°C via in-situ polymerization of 1,3,5-trioxane, strengthening Li+–polar group interactions and reducing segmental mobility. This smart self-protection halts battery operation before thermal runaway, offering a significant safety strategy for high-energy-density solid-state batteries with Ni-rich cathodes.&lt;br&gt;🏷 solid polymer electrolyte · solid-state battery · thermal safety · Li+ transport · thermo-responsive</description>
-<category>solid polymer electrolyte</category>
-<category>solid-state battery</category>
-<category>thermal safety</category>
-<category>Li+ transport</category>
-<category>thermo-responsive</category>
-</item>
-<item>
-<title>Regulating host–ion interactions through interfacial phosphate anchoring for highly reversible NH4+ storage</title>
-<link>https://doi.org/10.1016/j.jmst.2026.11.098</link>
-<guid isPermaLink="false">10.1016/j.jmst.2026.11.098</guid>
-<pubDate>Sat, 19 Dec 2026 02:02:16 GMT</pubDate>
-<description>تنظیم برهم‌کنش میزبان-یون از طریق لنگراندازی فسفات در سطح، ذخیره‌سازی NH4+ با برگشت‌پذیری بالا را ممکن کرد.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 NH4+ storage · phosphate anchoring · host-ion interaction · reversibility · interfacial regulation</description>
-<category>NH4+ storage</category>
-<category>phosphate anchoring</category>
-<category>host-ion interaction</category>
-<category>reversibility</category>
-<category>interfacial regulation</category>
-</item>
-<item>
-<title>Spin-level mismatch-driven interfacial charge rearrangement in 1T/2H-MoS2 homojunction enabling efficient π back-donation toward lithium polysulfides for sulfur redox kinetics</title>
-<link>https://doi.org/10.1016/j.jechem.2026.12.009</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.12.009</guid>
-<pubDate>Sat, 19 Dec 2026 01:04:21 GMT</pubDate>
-<description>این مقاله نشان می‌دهد که ناهماهنگی سطح اسپین در هموژانکشن 1T/2H-MoS2 بازآرایی بار در فصل مشترک را ایجاد کرده و با π back-donation به پلی‌سولفیدهای لیتیوم، سینتیک ردوکس گوگرد را بهبود می‌بخشد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 1T/2H-MoS2 homojunction · lithium polysulfides · sulfur redox · π back-donation · spin-level mismatch</description>
-<category>1T/2H-MoS2 homojunction</category>
-<category>lithium polysulfides</category>
-<category>sulfur redox</category>
-<category>π back-donation</category>
-<category>spin-level mismatch</category>
 </item>
 </channel>
 </rss>
