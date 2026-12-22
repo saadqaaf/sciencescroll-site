@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 19:06:11 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:03:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A Bioinspired Double-Sided Tape That Conquers Chemical and Mechanical Degradation for Durable Graphite Anodes</title>
+<link>https://doi.org/10.1016/j.carbon.2026.122419</link>
+<guid isPermaLink="false">10.1016/j.carbon.2026.122419</guid>
+<pubDate>Tue, 22 Dec 2026 20:03:06 GMT</pubDate>
+<description>این پژوهش یک نوار چسب دوطرفه الهام‌گرفته از طبیعت را برای غلبه بر تخریب شیمیایی و مکانیکی آندهای گرافیتی پایدار معرفی می‌کند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 graphite anode · double-sided tape · bioinspired binder · chemical degradation · mechanical degradation</description>
+<category>graphite anode</category>
+<category>double-sided tape</category>
+<category>bioinspired binder</category>
+<category>chemical degradation</category>
+<category>mechanical degradation</category>
+</item>
+<item>
+<title>Molecular Bridging Enabled Interfacial Reconstruction for High‐Performance Composite Solid Electrolytes</title>
+<link>https://doi.org/10.1002/smll.77387</link>
+<guid isPermaLink="false">10.1002/smll.77387</guid>
+<pubDate>Tue, 22 Dec 2026 20:02:37 GMT</pubDate>
+<description>با اصلاح سطح LLZTO توسط اسید فیتیک، رابط معدنی/آلی بازسازی شد و رسانایی یونی و عدد انتقال Li+ در الکترولیت جامد کامپوزیت بهبود یافت و عملکرد نرخ باتری Li||NCM811 ارتقا پیدا کرد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using phytic acid as a molecular bridge to reconstruct the LLZTO/polymer interface, removing Li₂CO₃ and creating active Li⁺ conduction pathways. Significance: the optimized electrolyte achieves 0.31 mS cm⁻¹ conductivity, 0.52 Li⁺ transference number, and 135 mAh g⁻¹ at 5C, transforming passive ceramic/polymer boundaries into active, stress-adaptive interphases for high-performance solid-state batteries.&lt;br&gt;🏷 composite solid electrolyte · LLZTO · phytic acid · interfacial engineering · Li-ion conduction</description>
+<category>composite solid electrolyte</category>
+<category>LLZTO</category>
+<category>phytic acid</category>
+<category>interfacial engineering</category>
+<category>Li-ion conduction</category>
+</item>
+<item>
+<title>Stabilizing High‐Energy Layered Sodium Cathodes Through Cooperative Control of Structural Compliance and Oxygen Delocalization</title>
+<link>https://doi.org/10.1002/smll.77120</link>
+<guid isPermaLink="false">10.1002/smll.77120</guid>
+<pubDate>Tue, 22 Dec 2026 20:02:32 GMT</pubDate>
+<description>کاتد O3 لایه‌ای با آنتروپی بالا و تنظیم الکترونی لایه سدیم طراحی شد که انتقال فاز برگشت‌پذیر و پایداری ساختاری را بهبود داده و ظرفیت و عمر چرخه بالایی در باتری یون سدیم ارائه می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a site-selective electronic regulation strategy combining high-entropy engineering in TM layers with Na-layer electronic regulation, creating ordered oxygen electron redistribution and an intermediate ELF region. Significance: this stabilizes TM–oxygen redox, enables reversible O3↔P3 transitions with only ~1.17% volume change, suppresses cracking and oxygen loss, and delivers 151.3 mAh g⁻¹ with 80.5% retention over 500 cycles, advancing durable high-energy SIB cathodes.&lt;br&gt;🏷 sodium-ion battery · O3 layered oxide · high-entropy cathode · oxygen redox · structural stability</description>
+<category>sodium-ion battery</category>
+<category>O3 layered oxide</category>
+<category>high-entropy cathode</category>
+<category>oxygen redox</category>
+<category>structural stability</category>
+</item>
 <item>
 <title>Active strain management-driven high-performance 2D Si-based anodes: Structural construction, mechanistic elucidation, and application outlook</title>
 <link>https://doi.org/10.1016/j.jechem.2026.12.015</link>
@@ -1176,42 +1212,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>layered 2D materials</category>
 <category>potassium storage mechanism</category>
 <category>anode performance</category>
-</item>
-<item>
-<title>Zn2+ doping mediated phase structure regulation of α/β-Ni(OH)2 and its supercapacitive performance</title>
-<link>https://doi.org/10.1016/j.est.2026.126440</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126440</guid>
-<pubDate>Sat, 19 Dec 2026 13:01:52 GMT</pubDate>
-<description>دوپینگ Zn2+ ساختار فازی α/β-Ni(OH)2 را تنظیم کرده و عملکرد ابرخازنی آن را بهبود می‌بخشد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Zn2+ doping · Ni(OH)2 · phase regulation · supercapacitor · electrode performance</description>
-<category>Zn2+ doping</category>
-<category>Ni(OH)2</category>
-<category>phase regulation</category>
-<category>supercapacitor</category>
-<category>electrode performance</category>
-</item>
-<item>
-<title>In-situ strategy constructing high-performance rod-on-layer sulfur host</title>
-<link>https://doi.org/10.1016/j.est.2026.126445</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126445</guid>
-<pubDate>Sat, 19 Dec 2026 13:01:48 GMT</pubDate>
-<description>استراتژی درجای ساخت میزبان گوگرد rod-on-layer با عملکرد بالا برای باتری‌های لیتیوم-گوگرد توسعه داده می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 sulfur host · rod-on-layer · in-situ strategy · lithium-sulfur battery · cathode</description>
-<category>sulfur host</category>
-<category>rod-on-layer</category>
-<category>in-situ strategy</category>
-<category>lithium-sulfur battery</category>
-<category>cathode</category>
-</item>
-<item>
-<title>Interpretable machine learning-guided design of biomass-derived porous carbon electrodes toward high specific capacitance</title>
-<link>https://doi.org/10.1016/j.est.2026.126448</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126448</guid>
-<pubDate>Sat, 19 Dec 2026 13:01:44 GMT</pubDate>
-<description>یادگیری ماشین تفسیرپذیر برای طراحی الکترودهای کربن متخلخل زیست‌توده‌ای با ظرفیت ویژه بالا در ابرخازن‌ها به کار می‌رود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 biomass-derived carbon · porous carbon electrode · machine learning · specific capacitance · supercapacitor</description>
-<category>biomass-derived carbon</category>
-<category>porous carbon electrode</category>
-<category>machine learning</category>
-<category>specific capacitance</category>
-<category>supercapacitor</category>
 </item>
 </channel>
 </rss>
