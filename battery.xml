@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 09:05:15 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:03:23 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Residual‐Value‐Guided Regeneration and Upgrading of Spent LiFePO 4 Towards Next‐Generation LFP‐Family Cathodes</title>
+<link>https://doi.org/10.1002/smll.77315</link>
+<guid isPermaLink="false">10.1002/smll.77315</guid>
+<pubDate>Tue, 22 Dec 2026 10:03:07 GMT</pubDate>
+<description>این مقاله چارچوبی مبتنی بر ارزش باقیمانده برای بازتولید و ارتقای کاتدهای مستعمل LiFePO4 ارائه می‌کند و مسیرهای بازیابی عنصری، بازتولید ساختارمحور و ارتقای عملکردی برای نسل بعدی باتری‌های LFP را سازمان‌دهی می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 The novelty lies in a residual-value-guided framework that shifts spent LFP recycling from elemental recovery or capacity restoration toward target-oriented regeneration and upgrading for next-generation LFP-family cathodes. Its significance is defining target-dependent criteria, mapping multiscale degradation and repairability boundaries, organizing pathways by preserved residual value, and linking selection to feedstock, compatibility, and environmental-economic performance.&lt;br&gt;🏷 LiFePO4 cathode · battery recycling · cathode regeneration · LFP upgrading · residual value</description>
+<category>LiFePO4 cathode</category>
+<category>battery recycling</category>
+<category>cathode regeneration</category>
+<category>LFP upgrading</category>
+<category>residual value</category>
+</item>
+<item>
+<title>Black Phosphorus‐Based Semiconductor Heterointerface Initiating In Situ Photopolymerization for Ultrathin Conformal PEDOT Coating Toward High‐Stable Lithium Storage</title>
+<link>https://doi.org/10.1002/advs.78773</link>
+<guid isPermaLink="false">10.1002/advs.78773</guid>
+<pubDate>Tue, 22 Dec 2026 10:02:34 GMT</pubDate>
+<description>این کار با استفاده از هتروجانکشن نیمه‌رسانای مبتنی بر فسفر سیاه، پلیمریزاسیون نوری درجا را برای پوشش هم‌شکل PEDOT آغاز می‌کند و پایداری ذخیره‌سازی لیتیوم را بهبود می‌بخشد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelty: Exploits BP&amp;#x27;s semiconductor heterointerface to generate photogenerated holes under UV, initiating in situ EDOT photopolymerization without conventional oxidants, forming conformal PEDOT coatings at low temperature. Significance: The intimate PEDOT/BP interface and absence of free byproducts enhance mechanical confinement and interfacial stability, accommodating volume expansion and suppressing pulverization—offering a general semiconductor-enabled route to stable high-capacity alloying anodes for lithium storage.&lt;br&gt;🏷 black phosphorus · PEDOT coating · photopolymerization · lithium storage · heterojunction</description>
+<category>black phosphorus</category>
+<category>PEDOT coating</category>
+<category>photopolymerization</category>
+<category>lithium storage</category>
+<category>heterojunction</category>
+</item>
 <item>
 <title>Fluorinated dielectric as multifunctional modulator for dual optimization of Li+ transport and interfacial chemistry in polymer electrolytes</title>
 <link>https://doi.org/10.1016/j.jechem.2026.12.014</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>microwave pretreatment</category>
 <category>graphene</category>
 <category>zinc-ion battery</category>
-</item>
-<item>
-<title>High‐Entropy Porous Liquid Electrolytes for Metal‐Gas Batteries: Coupling Permanent Porosity with Entropy‐Engineered Solvation</title>
-<link>https://doi.org/10.1002/aenm.71966</link>
-<guid isPermaLink="false">10.1002/aenm.71966</guid>
-<pubDate>Fri, 18 Dec 2026 22:01:53 GMT</pubDate>
-<description>این چشم‌انداز الکترولیت‌های مایع متخلخل با آنتروپی بالا را برای باتری‌های فلز-گاز پیشنهاد می‌کند و چالش‌های ترمودینامیکی، انتقال گاز و پایداری فازی آن‌ها را بررسی می‌کند.&lt;br&gt;Advanced Energy Materials | 💭 Perspective&lt;br&gt;💡 The novelty lies in proposing high-entropy porous liquid electrolytes that couple permanent porosity with entropy-engineered solvation—an unexplored combination for metal-gas batteries. Significance: accessible cavities buffer O₂/CO₂ supply and curb concentration polarization and cathode passivation, while compositional diversity tunes ion association, transference, and interphase chemistry. The Perspective also defines thermodynamic feasibility criteria, failure modes, and matched comparison protocols to guide rational electrolyte design.&lt;br&gt;🏷 metal-gas battery · porous liquid electrolyte · high-entropy electrolyte · solvation · gas transport</description>
-<category>metal-gas battery</category>
-<category>porous liquid electrolyte</category>
-<category>high-entropy electrolyte</category>
-<category>solvation</category>
-<category>gas transport</category>
-</item>
-<item>
-<title>Microstructural Origins and Design of Stable NaSICON Membranes for Aqueous Flow Batteries</title>
-<link>https://doi.org/10.1002/aenm.71754</link>
-<guid isPermaLink="false">10.1002/aenm.71754</guid>
-<pubDate>Fri, 18 Dec 2026 22:01:48 GMT</pubDate>
-<description>این پژوهش ریشه‌های ریزساختاری ناپایداری غشای NaSICON را آشکار و با طراحی ریزساختار نانوکریستالی بدون فاز شیشه‌ای، رسانایی یونی و پایداری شیمیایی آن را در باتری‌های جریان آبی بهبود می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in uncovering microstructural origins of NaSICON instability—glassy intergranular phases and coarse ZrO₂ grains—via cryogenic STEM and 3D FIB-SEM, then designing a glass-free nanocrystalline microstructure with coherent grain boundaries. This yields enhanced conductivity, mechanical integrity, and chemical stability, establishing new design principles for durable membranes in aqueous flow batteries.&lt;br&gt;🏷 NaSICON membrane · aqueous flow battery · microstructure · grain boundary · ionic conductivity</description>
-<category>NaSICON membrane</category>
-<category>aqueous flow battery</category>
-<category>microstructure</category>
-<category>grain boundary</category>
-<category>ionic conductivity</category>
 </item>
 </channel>
 </rss>
