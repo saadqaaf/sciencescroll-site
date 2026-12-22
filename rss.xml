@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 04:01:44 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 05:01:52 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Ductile thermoelectric composites fabricated by accumulative roll bonding technique</title>
+<link>https://doi.org/10.1039/d6ee07183j</link>
+<guid isPermaLink="false">10.1039/d6ee07183j</guid>
+<pubDate>Tue, 22 Dec 2026 05:01:50 GMT</pubDate>
+<description>کامپوزیت‌های ترموالکتریک انعطاف‌پذیر بر پایه Ag2S با روش اتصال نورد تجمعی ساخته شدند تا خواص الکتریکی آن‌ها بهبود یابد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 ductile thermoelectric · Ag2S composites · accumulative roll bonding · flexible thermoelectrics · electrical properties</description>
+<category>ductile thermoelectric</category>
+<category>Ag2S composites</category>
+<category>accumulative roll bonding</category>
+<category>flexible thermoelectrics</category>
+<category>electrical properties</category>
+</item>
 <item>
 <title>Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00401</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 NorA e
 <category>AI</category>
 <category>turbulence modeling</category>
 <category>scientific computing</category>
-</item>
-<item>
-<title>Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models</title>
-<link>https://doi.org/10.1038/s42256-026-01361-2</link>
-<guid isPermaLink="false">10.1038/s42256-026-01361-2</guid>
-<pubDate>Mon, 21 Dec 2026 20:01:28 GMT</pubDate>
-<description>این مقاله یک سطح انرژی آزاد مشتق‌پذیر را به‌عنوان رویکردی تغییراتی برای مشاهده مستقیم رویدادهای نادر با مدل‌های یادگیری عمیق مولد معرفی می‌کند.&lt;br&gt;Nature Machine Intelligence | 🔬 Research Article&lt;br&gt;🏷 free-energy surface · rare events · generative deep learning · variational approach · differentiable modeling</description>
-<category>free-energy surface</category>
-<category>rare events</category>
-<category>generative deep learning</category>
-<category>variational approach</category>
-<category>differentiable modeling</category>
 </item>
 </channel>
 </rss>
