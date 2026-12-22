@@ -5,8 +5,80 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 02:01:47 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 03:03:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Polyhalide Reservoir Control in Aqueous Halide Flow Batteries</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00721</link>
+<guid isPermaLink="false">10.1021/acs.chemrev.6c00721</guid>
+<pubDate>Tue, 22 Dec 2026 03:02:58 GMT</pubDate>
+<description>این مرور چگونگی کنترل مخزن پلی‌هالید در باتری‌های جریان هالیدی آبی را بررسی کرده و قواعد طراحی و گزارش‌دهی استاندارد ارائه می‌دهد.&lt;br&gt;Chemical Reviews | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 The novelty lies in reframing halide flow batteries around polyhalide reservoir control rather than cell chemistry or materials, linking four measurable quantities: reactive-halogen activity, exchange time, transport flux, and accessible capacity. Significance: it shows stronger binding is not inherently better, and provides an evidence hierarchy, normalized reporting standards, and design rules for matching reservoir chemistry to membranes, electrodes, and operating windows.&lt;br&gt;🏷 halide flow battery · polyhalide reservoir · halogen activity · membrane crossover · electrolyte design</description>
+<category>halide flow battery</category>
+<category>polyhalide reservoir</category>
+<category>halogen activity</category>
+<category>membrane crossover</category>
+<category>electrolyte design</category>
+</item>
+<item>
+<title>An ionic liquid enables a “water-poor, bromine-rich” electrolyte for dendrite-free four-electron Zn–I 2 batteries</title>
+<link>https://doi.org/10.1039/d6ta08304h</link>
+<guid isPermaLink="false">10.1039/d6ta08304h</guid>
+<pubDate>Tue, 22 Dec 2026 03:02:52 GMT</pubDate>
+<description>این کار با الکترولیت هیبریدی مایع یونی-نمک معدنی، رابط کم‌آب و غنی از برم ساخته و شیمی چهارالکترونی برگشت‌پذیر Zn-I2 را ممکن می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an ionic liquid–inorganic salt hybrid electrolyte that creates a water-poor, bromine-rich interface, stabilizing high-valent iodine and suppressing polyiodide shuttling. Its significance is enabling reversible four-electron Zn–I₂ chemistry, achieving dendrite-free batteries with higher energy density than conventional two-electron systems.&lt;br&gt;🏷 Zn-I2 battery · ionic liquid electrolyte · four-electron chemistry · polyiodide shuttling · dendrite-free</description>
+<category>Zn-I2 battery</category>
+<category>ionic liquid electrolyte</category>
+<category>four-electron chemistry</category>
+<category>polyiodide shuttling</category>
+<category>dendrite-free</category>
+</item>
+<item>
+<title>Defining safe humidity temperature handling windows of Li 6.25 Al 0.25 La 3 Zr 2 O 12 in laboratory and manufacturing environment using in-situ deep UV Raman spectroscopy</title>
+<link>https://doi.org/10.1039/d6ta08986k</link>
+<guid isPermaLink="false">10.1039/d6ta08986k</guid>
+<pubDate>Tue, 22 Dec 2026 03:02:47 GMT</pubDate>
+<description>این مطالعه با طیف‌سنجی رامان UV درجا، پنجره‌های ایمن دما و رطوبت برای جابه‌جایی و ساخت Li6.25Al0.25La3Zr2O12 را تعیین می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelty: First in-situ deep UV Raman study mapping humidity-temperature safety windows for Li6.25Al0.25La3Zr2O12, enabling real-time tracking of Li+/H+ exchange, LiOH, and Li2CO3 formation. Significance: Provides actionable handling thresholds for laboratory and manufacturing environments, preventing moisture-induced degradation and preserving ionic conductivity of LLZO solid electrolytes for all-solid-state batteries.&lt;br&gt;🏷 LLZO solid electrolyte · humidity stability · UV Raman spectroscopy · Li2CO3 contamination · handling window</description>
+<category>LLZO solid electrolyte</category>
+<category>humidity stability</category>
+<category>UV Raman spectroscopy</category>
+<category>Li2CO3 contamination</category>
+<category>handling window</category>
+</item>
+<item>
+<title>Semi-Quantitative Analysis of Micropore-Governed Polysulfide Confinement in Recycled Microporous-Carbon-Coated Separators for Practical Lithium-Sulfur Cells</title>
+<link>https://doi.org/10.1039/d6ta08624a</link>
+<guid isPermaLink="false">10.1039/d6ta08624a</guid>
+<pubDate>Tue, 22 Dec 2026 03:02:39 GMT</pubDate>
+<description>این کار با تحلیل نیمه‌کمی محدودسازی پلی‌سولفید توسط میکروپورهای کربن پوشش‌داده‌شده روی جداکننده، عملکرد سلول‌های عملی Li-S را بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in semi-quantitatively analyzing micropore-governed polysulfide confinement using recycled microporous-carbon-coated separators, linking pore structure to sulfur conversion chemistry under practical cell constraints. Significance: enables rational design of sustainable, low-cost separators that suppress polysulfide shuttling, advancing lithium-sulfur cells toward viable high-energy-density applications.&lt;br&gt;🏷 lithium-sulfur battery · microporous carbon · separator coating · polysulfide confinement · semi-quantitative analysis</description>
+<category>lithium-sulfur battery</category>
+<category>microporous carbon</category>
+<category>separator coating</category>
+<category>polysulfide confinement</category>
+<category>semi-quantitative analysis</category>
+</item>
+<item>
+<title>Macroscopic 3D Crystalline Sodium Metal Deposition in a Redox-Active Electrolyte Enabling Ultrahigh Capacity</title>
+<link>https://doi.org/10.1039/d6ta09217a</link>
+<guid isPermaLink="false">10.1039/d6ta09217a</guid>
+<pubDate>Tue, 22 Dec 2026 03:02:29 GMT</pubDate>
+<description>این پژوهش رسوب سه‌بعدی ماکروسکوپی سدیم فلزی را در الکترولیت ردوکس‌فعال Na-BP با ظرفیت سطحی 100 mAh cm-2 نشان می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in achieving macroscopic 3D crystalline, faceted hopper-type Na deposition at an ultrahigh areal capacity of 100 mAh cm⁻² using a redox-active sodium-biphenyl electrolyte. Its significance is enabling dendrite-free, high-capacity sodium metal anodes, advancing practical high-energy Na-metal batteries.&lt;br&gt;🏷 sodium metal anode · redox-active electrolyte · sodium-biphenyl · 3D deposition · high capacity</description>
+<category>sodium metal anode</category>
+<category>redox-active electrolyte</category>
+<category>sodium-biphenyl</category>
+<category>3D deposition</category>
+<category>high capacity</category>
+</item>
+<item>
+<title>Dual-functional Cation Regulation Stabilizes Lattice and Interphase toward Ultrastable Ni-rich Cathodes</title>
+<link>https://doi.org/10.1039/d6ta09647f</link>
+<guid isPermaLink="false">10.1039/d6ta09647f</guid>
+<pubDate>Tue, 22 Dec 2026 03:02:24 GMT</pubDate>
+<description>این کار با تنظیم دوگانه کاتیونی، شبکه و فاز بین‌سطحی کاتدهای غنی از نیکل را تثبیت کرده و پایداری چرخه‌ای باتری لیتیوم-یون را بهبود می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dual-functional cation regulation strategy that simultaneously stabilizes the bulk lattice and the cathode–electrolyte interphase of Ni-rich layered oxide cathodes. Its significance is enabling ultrastable cycling and mitigating capacity/voltage degradation, thus advancing the practical deployment of high-energy-density lithium-ion batteries.&lt;br&gt;🏷 Ni-rich cathode · cation regulation · lithium-ion battery · lattice stabilization · interphase</description>
+<category>Ni-rich cathode</category>
+<category>cation regulation</category>
+<category>lithium-ion battery</category>
+<category>lattice stabilization</category>
+<category>interphase</category>
+</item>
 <item>
 <title>Cocklebur-inspired spiny phase change microcapsules for thermal protective textiles and battery thermal management</title>
 <link>https://doi.org/10.1016/j.est.2026.126339</link>
@@ -1135,78 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>heterostructure</category>
 <category>micro-supercapacitor</category>
 <category>printable hydrogel</category>
-</item>
-<item>
-<title>High-rate single-crystal Ni-rich positive electrodes via uniform lithium distribution for lithium-ion batteries</title>
-<link>https://doi.org/10.1038/s41467-026-80682-7</link>
-<guid isPermaLink="false">10.1038/s41467-026-80682-7</guid>
-<pubDate>Fri, 18 Dec 2026 15:03:52 GMT</pubDate>
-<description>این پژوهش با هم‌دپینگ Mg در حجم و W/Mo در سطح، توزیع یکنواخت Li و پایداری ساختاری را در کاتدهای تک‌کریستالی غنی از Ni برای باتری‌های لیتیوم-یون بهبود می‌بخشد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a dual-functional co-doping strategy: bulk Mg doping creates a cation-ordered superlattice, while surface W/Mo co-doping forms an interface-reinforced buffer layer. This homogenizes Li-ion flux, mitigates stress, and suppresses degradation in single-crystal Ni-rich (&amp;gt;0.9) electrodes. Significance: enables high-rate capability (175.9 mAh g⁻¹ at 5 C), 88.4% retention after 400 cycles, and stable 4.5 V and wide-temperature operation.&lt;br&gt;🏷 single-crystal Ni-rich cathode · lithium-ion battery · co-doping · lithium distribution · rate capability</description>
-<category>single-crystal Ni-rich cathode</category>
-<category>lithium-ion battery</category>
-<category>co-doping</category>
-<category>lithium distribution</category>
-<category>rate capability</category>
-</item>
-<item>
-<title>A Stress‐Dissipating Interface Layer With Dynamic Disulfide Bonds for Stable Zinc Anodes Under High Utilization</title>
-<link>https://doi.org/10.1002/anie.2971489</link>
-<guid isPermaLink="false">10.1002/anie.2971489</guid>
-<pubDate>Fri, 18 Dec 2026 15:02:05 GMT</pubDate>
-<description>یک لایه SEI خودتنظیم با پیوندهای دی‌سولفیدی پویا بر روی آند Zn ساخته شد که تنش را dissipate کرده و پایداری آند را در DoD بالا بهبود می‌بخشد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an in situ self-adaptive SEI using dynamic disulfide bonds from DTT additive, which dissipates stress via sacrificial S–S cleavage during plating and self-heals upon stripping. This enables stable Zn anodes at 70% DoD (350 h) and full cells with low N/P ratio (2.8), offering new design insights for high-utilization aqueous zinc-ion batteries.&lt;br&gt;🏷 zinc anode · solid electrolyte interphase · disulfide bonds · stress dissipation · aqueous zinc-ion battery</description>
-<category>zinc anode</category>
-<category>solid electrolyte interphase</category>
-<category>disulfide bonds</category>
-<category>stress dissipation</category>
-<category>aqueous zinc-ion battery</category>
-</item>
-<item>
-<title>“Zero-strain” behavior and mechanism of lithium-rich disordered rock salt Li3.05V2O5 fibers within a full-temperature range</title>
-<link>https://doi.org/10.1016/j.nanoen.2026.112722</link>
-<guid isPermaLink="false">10.1016/j.nanoen.2026.112722</guid>
-<pubDate>Fri, 18 Dec 2026 15:01:57 GMT</pubDate>
-<description>رفتار «کرنش صفر» و مکانیسم الیاف Li3.05V2O5 نمک سنگی بی‌نظم غنی از لیتیوم در محدوده دمایی کامل بررسی شده است.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 lithium-rich disordered rock salt · Li3.05V2O5 fibers · zero-strain · full-temperature range · cathode</description>
-<category>lithium-rich disordered rock salt</category>
-<category>Li3.05V2O5 fibers</category>
-<category>zero-strain</category>
-<category>full-temperature range</category>
-<category>cathode</category>
-</item>
-<item>
-<title>Interfacial Sulfur Films on Conductive Polar Hosts With Strong Interfacial Interactions for Fast‐Kinetics All‐Solid‐State Li‐S Batteries</title>
-<link>https://doi.org/10.1002/adfm.80235</link>
-<guid isPermaLink="false">10.1002/adfm.80235</guid>
-<pubDate>Fri, 18 Dec 2026 14:02:39 GMT</pubDate>
-<description>این پژوهش با تثبیت یک فیلم فوق‌نازک گوگرد بر روی Ti2O3 رسانا و تقویت برهم‌کنش‌های فصل مشترکی Ti-S، سینتیک تبدیل جامد-جامد را در باتری‌های تمام‌جامد Li-S تسریع کرده و ظرفیت و پایداری چرخه‌ای بالا را در دمای اتاق و 50°C به دست می‌آورد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a surface-confined 40–60 nm sulfur film on conductive Ti₂O₃ via melt-diffusion, creating intimate triple-phase contact and strong Ti–S interfacial interactions (d–p hybridization, charge redistribution) that lower conversion barriers. Significance: this enables fast solid-state sulfur redox kinetics, delivering &amp;gt;1500 mAh g⁻¹ at 0.1 C and 1000-cycle stability, offering a design strategy for high-performance all-solid-state Li–S batteries.&lt;br&gt;🏷 all-solid-state Li-S battery · ultrathin sulfur film · Ti2O3 host · interfacial interaction · conversion kinetics</description>
-<category>all-solid-state Li-S battery</category>
-<category>ultrathin sulfur film</category>
-<category>Ti2O3 host</category>
-<category>interfacial interaction</category>
-<category>conversion kinetics</category>
-</item>
-<item>
-<title>Dual‐Piezoelectric Electrolyte With Printing‐Induced Polar Phase for Stable Solid State Sodium Metal Batteries</title>
-<link>https://doi.org/10.1002/adfm.80311</link>
-<guid isPermaLink="false">10.1002/adfm.80311</guid>
-<pubDate>Fri, 18 Dec 2026 14:02:29 GMT</pubDate>
-<description>این کار یک الکترولیت جامد کامپوزیتی دوگانه-پیزوالکتریک با فاز β-PVDF القاشده توسط نانوذرات NaNbO3 می‌سازد که رسانایی یونی بالا و سرکوب دندریت سدیم را فراهم کرده و با چاپ سه‌بعدی DIW باتری‌های تمام‌جامد پایدار تولید می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dual-piezoelectric composite electrolyte combining hydroxyl-rich NaNbO₃ nanoparticles with PVDF β-phase, plus DIW 3D printing whose shear field enriches the polar phase. Significance: synergistic piezoelectricity suppresses Na dendrites, enables 5.0×10⁻⁴ S cm⁻¹ conductivity, 1000 h symmetric cycling, 90.1% capacity retention over 500 cycles, and 1800 cycles via printable, customizable solid-state sodium batteries.&lt;br&gt;🏷 solid-state sodium battery · piezoelectric electrolyte · PVDF beta phase · NaNbO3 nanoparticles · 3D printing</description>
-<category>solid-state sodium battery</category>
-<category>piezoelectric electrolyte</category>
-<category>PVDF beta phase</category>
-<category>NaNbO3 nanoparticles</category>
-<category>3D printing</category>
-</item>
-<item>
-<title>In situ Thermochemical Engineering of a Robust F‐Based Gradient Interphase for Dense Energy and Durable Sodium Metal Batteries</title>
-<link>https://doi.org/10.1002/adfm.79441</link>
-<guid isPermaLink="false">10.1002/adfm.79441</guid>
-<pubDate>Fri, 18 Dec 2026 14:02:24 GMT</pubDate>
-<description>این مقاله با اصلاح سطحی درجای ترمکاتالیستی، یک لایه میانی غنی از F در فصل مشترک الکترولیت/الکترود برای باتری‌های سدیم-فلز می‌سازد که رشد دندریت را مهار کرده و پایداری چرخه‌ای بالا را در دمای اتاق و −20°C فراهم می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an in situ thermocatalytic surface modification that builds an F-rich gradient interphase via chemical potential gradient diffusion and anion decomposition. This homogenizes Na+ flux, suppresses dendrites, and lowers charge-transfer resistance, enabling high-rate, long-cycle sodium metal batteries (1100 h at 0.5 mA cm−2; 83% retention after 1800 cycles; 82.5% at −20°C), showing practical potential.&lt;br&gt;🏷 sodium metal battery · F-rich interphase · thermocatalytic modification · dendrite suppression · Na3V2(PO4)3</description>
-<category>sodium metal battery</category>
-<category>F-rich interphase</category>
-<category>thermocatalytic modification</category>
-<category>dendrite suppression</category>
-<category>Na3V2(PO4)3</category>
 </item>
 </channel>
 </rss>
