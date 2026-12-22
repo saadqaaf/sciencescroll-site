@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 10:03:23 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:02:40 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Integrating statistical optimization and data-driven geometry design in laser-fabricated rGO/cobalt oxide electrodes for supercapacitors</title>
+<link>https://doi.org/10.1016/j.est.2026.126338</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126338</guid>
+<pubDate>Tue, 22 Dec 2026 11:02:38 GMT</pubDate>
+<description>این مقاله بهینه‌سازی آماری و طراحی هندسی داده‌محور را برای الکترودهای rGO/اکسید کبالت ساخته‌شده با لیزر در ابرخازن‌ها ادغام می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 supercapacitors · rGO/cobalt oxide · laser fabrication · statistical optimization · geometry design</description>
+<category>supercapacitors</category>
+<category>rGO/cobalt oxide</category>
+<category>laser fabrication</category>
+<category>statistical optimization</category>
+<category>geometry design</category>
+</item>
+<item>
+<title>Adaptive data-physics fusion framework for robust lithium-ion battery state of charge estimation across wide temperature ranges and dynamic load profiles</title>
+<link>https://doi.org/10.1016/j.est.2026.126313</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126313</guid>
+<pubDate>Tue, 22 Dec 2026 11:02:34 GMT</pubDate>
+<description>این مقاله چارچوب تلفیق داده و فیزیک تطبیقی را برای تخمین مقاوم حالت شارژ باتری لیتیوم-یون در دماهای گسترده و بارهای دینامیک ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · state of charge · data-physics fusion · temperature robustness · dynamic load</description>
+<category>lithium-ion battery</category>
+<category>state of charge</category>
+<category>data-physics fusion</category>
+<category>temperature robustness</category>
+<category>dynamic load</category>
+</item>
+<item>
+<title>Broad-temperature-range supercapacitors based on N/O-enriched porous carbon fabricated from coal liquefaction byproduct via molten salt activation strategy</title>
+<link>https://doi.org/10.1016/j.est.2026.126442</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126442</guid>
+<pubDate>Tue, 22 Dec 2026 11:02:27 GMT</pubDate>
+<description>این مقاله کربن متخلخل غنی از N/O را از محصول جانبی مایع‌سازی زغال‌سنگ با فعال‌سازی نمک مذاب برای ابرخازن‌های دمای گسترده می‌سازد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 supercapacitors · porous carbon · coal liquefaction byproduct · molten salt activation · N/O doping</description>
+<category>supercapacitors</category>
+<category>porous carbon</category>
+<category>coal liquefaction byproduct</category>
+<category>molten salt activation</category>
+<category>N/O doping</category>
+</item>
+<item>
+<title>Adaptive three-stage resilience planning for distribution systems with pre-event resource provisioning and mobile energy storage coordination</title>
+<link>https://doi.org/10.1016/j.est.2026.126335</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126335</guid>
+<pubDate>Tue, 22 Dec 2026 11:02:23 GMT</pubDate>
+<description>این مقاله برنامه‌ریزی تاب‌آوری سه‌مرحله‌ای تطبیقی برای سیستم‌های توزیع با تأمین پیش از رخداد و هماهنگی ذخیره‌سازی انرژی سیار ارائه می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 resilience planning · distribution systems · mobile energy storage · resource provisioning · three-stage optimization</description>
+<category>resilience planning</category>
+<category>distribution systems</category>
+<category>mobile energy storage</category>
+<category>resource provisioning</category>
+<category>three-stage optimization</category>
+</item>
+<item>
+<title>Interval forecasting-driven optimization for a hybrid energy storage configuration and dispatch</title>
+<link>https://doi.org/10.1016/j.est.2026.126246</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126246</guid>
+<pubDate>Tue, 22 Dec 2026 11:02:19 GMT</pubDate>
+<description>این مقاله یک چارچوب بهینه‌سازی مبتنی بر پیش‌بینی بازه‌ای برای پیکربندی و دیسپاچ ذخیره‌سازی انرژی هیبریدی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 hybrid energy storage · interval forecasting · configuration optimization · dispatch optimization · uncertainty</description>
+<category>hybrid energy storage</category>
+<category>interval forecasting</category>
+<category>configuration optimization</category>
+<category>dispatch optimization</category>
+<category>uncertainty</category>
+</item>
 <item>
 <title>Residual‐Value‐Guided Regeneration and Upgrading of Spent LiFePO 4 Towards Next‐Generation LFP‐Family Cathodes</title>
 <link>https://doi.org/10.1002/smll.77315</link>
@@ -1149,66 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>sulfur redox</category>
 <category>π back-donation</category>
 <category>spin-level mismatch</category>
-</item>
-<item>
-<title>Conformation-Induced Dipole Polarization Engineering in Polyimides for High-Temperature Electrostatic Energy Storage</title>
-<link>https://doi.org/10.1038/s41467-026-81257-2</link>
-<guid isPermaLink="false">10.1038/s41467-026-81257-2</guid>
-<pubDate>Sat, 19 Dec 2026 01:02:58 GMT</pubDate>
-<description>مهندسی قطبش دوقطبی ناشی از کنفورماسیون در پلی‌ایمیدها برای ذخیره‌سازی انرژی الکترواستاتیکی در دمای بالا بهینه شده است.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in conformation-induced dipole polarization engineering: bulky substituents disrupt polyimide backbone coplanarity and π-delocalization, suppressing conjugation and π–π stacking to block charge transport while enhancing dipolar polarization without lowering Tg. Significance: HBPDA-6FODA achieves 7.30 J cm−3 at 200 °C and 4.68 J cm−3 at 250 °C with &amp;gt;90% efficiency, 200,000-cycle stability, self-cleaning, and thermal management—enabling extreme-environment capacitors.&lt;br&gt;🏷 polyimides · dipole polarization · electrostatic energy storage · high-temperature capacitors · conformation engineering</description>
-<category>polyimides</category>
-<category>dipole polarization</category>
-<category>electrostatic energy storage</category>
-<category>high-temperature capacitors</category>
-<category>conformation engineering</category>
-</item>
-<item>
-<title>Selective Solvation Engineering Enables Stable Lithium Metal Batteries through Modulated Interphase Evolution</title>
-<link>https://doi.org/10.1021/acsnano.6c17665</link>
-<guid isPermaLink="false">10.1021/acsnano.6c17665</guid>
-<pubDate>Sat, 19 Dec 2026 01:02:29 GMT</pubDate>
-<description>الکترولیت هیبریدی TEG/PC با مهندسی سولواسیون انتخابی، ساختار هم‌آرایی Li+ و تکامل SEI را تنظیم کرده و پایداری باتری‌های لیتیوم-فلزی را بهبود می‌بخشد.&lt;br&gt;ACS Nano | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a hybrid TEG/PC electrolyte enabling selective cosolvation that reorganizes Li+ coordination via cooperative ether–carbonate interactions. This yields a thin organic-rich SEI initially, then uniform inorganic accumulation during cycling. Significance: reduced interfacial resistance, stable Li||Li cycling, and high-loading LFP cells retaining 96.2% after 120 cycles, establishing a molecular-level design principle linking solvation, interphase evolution, and performance.&lt;br&gt;🏷 lithium metal battery · selective solvation · SEI evolution · hybrid electrolyte · LiFePO4</description>
-<category>lithium metal battery</category>
-<category>selective solvation</category>
-<category>SEI evolution</category>
-<category>hybrid electrolyte</category>
-<category>LiFePO4</category>
-</item>
-<item>
-<title>Desodiated Interlayer Configuration Induced by Retained Co‐Intercalated Solvent Molecules Boosts Fast Sodium Storage in Hard Carbon Anodes</title>
-<link>https://doi.org/10.1002/anie-26-23387</link>
-<guid isPermaLink="false">10.1002/anie-26-23387</guid>
-<pubDate>Sat, 19 Dec 2026 01:02:18 GMT</pubDate>
-<description>این کار نشان می‌دهد مولکول‌های حلال باقی‌مانده در بین‌لایه‌های کربن سخت پس از دفسداسیون، با اثر سپر و ستون ساختاری، سینتیک سریع ذخیره سدیم را در الکترولیت اتری تقویت می‌کنند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 Novelty: First reveals that in ether electrolytes, Na+-solvent co-intercalation is not fully reversed during desodiation; retained solvent molecules shield interlayer constraints on Na+ and act as pillars enlarging diffusion pathways. Significance: Shifts focus from sodiation to desodiation kinetics, explaining ether electrolytes&amp;#x27; fast-charging advantage and guiding electrolyte and carbon design for high-power sodium-ion batteries.&lt;br&gt;🏷 hard carbon anode · sodium-ion battery · solvent co-intercalation · desodiation kinetics · ether electrolyte</description>
-<category>hard carbon anode</category>
-<category>sodium-ion battery</category>
-<category>solvent co-intercalation</category>
-<category>desodiation kinetics</category>
-<category>ether electrolyte</category>
-</item>
-<item>
-<title>Dynamic polyiodide capturing and static molecule potential modulating engineering for high-capacity transvalent-ion organoiodine batteries</title>
-<link>https://doi.org/10.1016/j.matt.2026.103142</link>
-<guid isPermaLink="false">10.1016/j.matt.2026.103142</guid>
-<pubDate>Sat, 19 Dec 2026 01:01:57 GMT</pubDate>
-<description>این مقاله با مهندسی هم‌زمان به دام‌اندازی پویای پلی‌یدید و تعدیل پتانسیل مولکولی، باتری‌های آلی‌یدید یونی چندظرفیتی با ظرفیت بالا را ارائه می‌دهد.&lt;br&gt;Matter | 🔬 Research Article&lt;br&gt;🏷 organoiodine battery · polyiodide capture · molecule potential · transvalent-ion · high capacity</description>
-<category>organoiodine battery</category>
-<category>polyiodide capture</category>
-<category>molecule potential</category>
-<category>transvalent-ion</category>
-<category>high capacity</category>
-</item>
-<item>
-<title>Synergistic Microwave Pretreatment Enabling Flash Joule Heating of Lignin to High‐Quality Graphene for Long‐Cycle Aqueous Zinc‐Ion Batteries</title>
-<link>https://doi.org/10.1002/cey2.70380</link>
-<guid isPermaLink="false">10.1002/cey2.70380</guid>
-<pubDate>Fri, 18 Dec 2026 22:02:04 GMT</pubDate>
-<description>پیش‌تیمار مایکروویو امکان تبدیل لیگنین به گرافن با کیفیت بالا از طریق گرمایش فلش ژول را فراهم می‌کند و آند mFG در باتری یون-روی آبی بیش از 94% ظرفیت را پس از 1000 چرخه حفظ می‌کند.&lt;br&gt;Carbon Energy | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in combining microwave pretreatment with flash Joule heating to overcome lignin&amp;#x27;s insulation and structural complexity, enabling direct conversion into high-quality graphene. Microwave pretreatment selectively cleaves labile bonds, removes heteroatoms, and enhances conductivity, suppressing side reactions and explosion risks. Significance: a sustainable, low-cost, scalable route from biomass to high-performance graphene anodes, retaining over 94% capacity after 1000 cycles in aqueous zinc-ion batteries.&lt;br&gt;🏷 lignin · flash Joule heating · microwave pretreatment · graphene · zinc-ion battery</description>
-<category>lignin</category>
-<category>flash Joule heating</category>
-<category>microwave pretreatment</category>
-<category>graphene</category>
-<category>zinc-ion battery</category>
 </item>
 </channel>
 </rss>
