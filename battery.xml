@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 17:02:32 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 18:03:19 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Redox‐Coupled Li 2 S–CoS 2 Heterointerfaces Enable Fast and Durable Sulfur Conversion in All‐Solid‐State Lithium–Sulfur Batteries</title>
+<link>https://doi.org/10.1002/adfm.80412</link>
+<guid isPermaLink="false">10.1002/adfm.80412</guid>
+<pubDate>Tue, 22 Dec 2026 18:03:15 GMT</pubDate>
+<description>رابط ناهمگون Li2S–CoS2 با کوپل ردوکس، تبدیل سریع و پایدار گوگرد را در باتری‌های تمام‌جامد لیتیوم–گوگرد امکان‌پذیر می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in constructing a redox-coupled Li2S–CoS2 sulfide heterointerface that enables intimate nanoscale contact, accelerating Li2S activation and suppressing conversion polarization. Significantly, this strategy yields 1014.5 mAh g−1 at 0.05 C and 91.2% capacity retention over 2500 cycles at 2 C, offering a viable route to durable, high-loading all-solid-state lithium–sulfur batteries.&lt;br&gt;🏷 all-solid-state Li-S battery · Li2S-CoS2 heterointerface · redox coupling · sulfur conversion · composite cathode</description>
+<category>all-solid-state Li-S battery</category>
+<category>Li2S-CoS2 heterointerface</category>
+<category>redox coupling</category>
+<category>sulfur conversion</category>
+<category>composite cathode</category>
+</item>
+<item>
+<title>Weakly Coordinating Polymeric Diluents Enable Selective Plasticization and Functional Decoupling in Bicontinuous Polymer Electrolytes</title>
+<link>https://doi.org/10.1002/adfm.80428</link>
+<guid isPermaLink="false">10.1002/adfm.80428</guid>
+<pubDate>Tue, 22 Dec 2026 18:03:05 GMT</pubDate>
+<description>دیلوئنت‌های پلیمری ضعیف‌کوئوردینه‌کننده در الکترولیت دوفازی Pebax/PAA، رسانایی یونی و استحکام مکانیکی را هم‌زمان بهبود می‌دهند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using weakly coordinating polymeric diluents (polyamic acid) to selectively plasticize Li+-solvating Pebax domains in bicontinuous electrolytes, decoupling ion transport from mechanical strength. Significance: achieves 0.317 mS cm−1 conductivity, 6.06 MPa strength, 2.7 mA cm−2 critical current density, and 1000 h Li||Li cycling, establishing selective plasticization as a design strategy for multiphase polymer electrolytes.&lt;br&gt;🏷 polymer electrolyte · selective plasticization · bicontinuous structure · lithium metal battery · Pebax-PAA</description>
+<category>polymer electrolyte</category>
+<category>selective plasticization</category>
+<category>bicontinuous structure</category>
+<category>lithium metal battery</category>
+<category>Pebax-PAA</category>
+</item>
+<item>
+<title>Competitive Adsorption‐Reconstructed Helmholtz Layer Enables Low‐Temperature Hard Carbon Sodium‐Ion Batteries</title>
+<link>https://doi.org/10.1002/adfm.80122</link>
+<guid isPermaLink="false">10.1002/adfm.80122</guid>
+<pubDate>Tue, 22 Dec 2026 18:02:46 GMT</pubDate>
+<description>این مقاله با افزودن HFT به الکترولیت، لایه هلمهولتز را بازسازی کرده و با تشکیل SEI غنی از NaF و Na3N، عملکرد دمای پایین باتری یون سدیم با آند کربن سخت را بهبود می‌بخشد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Novelty: HFT additive competitively adsorbs on hard carbon, reconstructs the Helmholtz layer, tunes Na⁺ solvation, promotes PF₆⁻ reduction, and scavenges PF₅/HF to build an inorganic-rich NaF/Na₃N SEI. Significance: This enables stable cycling and superior low-temperature full-cell performance (74.4% vs 50.6% capacity retention after 200 cycles), proving Helmholtz layer modulation as a viable design route for advanced sodium-ion batteries.&lt;br&gt;🏷 sodium-ion battery · hard carbon anode · Helmholtz layer · electrolyte additive · low-temperature</description>
+<category>sodium-ion battery</category>
+<category>hard carbon anode</category>
+<category>Helmholtz layer</category>
+<category>electrolyte additive</category>
+<category>low-temperature</category>
+</item>
 <item>
 <title>Dynamic thermal asymmetry for rapid and homogeneous electrolyte infiltration in lithium-ion batteries</title>
 <link>https://doi.org/10.1039/d6ee05704g</link>
@@ -1173,42 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>spin polarization</category>
 <category>DFT</category>
 <category>charge storage</category>
-</item>
-<item>
-<title>Regulating the Cation Concentration Gradient in Separators for High‐Performance Aqueous Zinc‐Ion Batteries</title>
-<link>https://doi.org/10.1002/anie-26-25126</link>
-<guid isPermaLink="false">10.1002/anie-26-25126</guid>
-<pubDate>Sat, 19 Dec 2026 11:02:02 GMT</pubDate>
-<description>این کار با اصلاح درجای جداکننده و ایجاد گرادیان غلظت کاتیون، رسوب یکنواخت Zn و عمر چرخه‌ای 1510 ساعته را در باتری‌های یون‌روی آبی محقق می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in an in situ phase-transition strategy that creates porous, electrolyte-rich interfacial layers on both sides of a commercial separator, where Zn(OTf)₂ induces PVDF-HFP β-phase transition and uniform pores. This regulates the cation concentration gradient, mitigates polarization, and enables uniform Zn deposition. Significance: 99.4% Coulombic efficiency, 1,510 h Zn||Zn cycling, and 7,500-cycle Zn||I₂ pouch cells with 85.6% retention.&lt;br&gt;🏷 aqueous zinc-ion batteries · separator modification · cation concentration gradient · Zn deposition · PVDF-HFP</description>
-<category>aqueous zinc-ion batteries</category>
-<category>separator modification</category>
-<category>cation concentration gradient</category>
-<category>Zn deposition</category>
-<category>PVDF-HFP</category>
-</item>
-<item>
-<title>Synergistic Electrolyte Self‐Purifying and Li + Desolvation Regulation via a Permselective MOF‐Tethered‐Polyacrylamide Separator</title>
-<link>https://doi.org/10.1002/anie-26-24591</link>
-<guid isPermaLink="false">10.1002/anie-26-24591</guid>
-<pubDate>Sat, 19 Dec 2026 11:01:50 GMT</pubDate>
-<description>این پژوهش یک جداکننده MOF-پلی‌آکریل‌آمید کووالانسی طراحی می‌کند که با خودپالایی الکترولیت و تنظیم دسولواتاسیون Li+، پایداری باتری‌های لیتیومی پرانرژی را بهبود می‌بخشد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a covalently integrated MOF-polyacrylamide separator (c-MPN) that bridges inter-crystalline gaps, enabling dual-site electrolyte self-purification (amide traps H₂O, MOF nitrogen sequesters HF) plus partial Li⁺ desolvation with a 0.83 transference number. Significance: it redefines separators from passive barriers to active chemical regulators, retaining 80.2% capacity after 200 cycles under 1000 ppm H₂O and 91.4% after 100 cycles under 1000 ppm HF.&lt;br&gt;🏷 MOF-polyacrylamide separator · electrolyte self-purification · Li+ desolvation · lithium batteries · permselective transport</description>
-<category>MOF-polyacrylamide separator</category>
-<category>electrolyte self-purification</category>
-<category>Li+ desolvation</category>
-<category>lithium batteries</category>
-<category>permselective transport</category>
-</item>
-<item>
-<title>Metal Halide Perovskites: From Material Design to Electrochemical Energy Conversion and Storage</title>
-<link>https://doi.org/10.1039/d6ta07245c</link>
-<guid isPermaLink="false">10.1039/d6ta07245c</guid>
-<pubDate>Sat, 19 Dec 2026 05:01:11 GMT</pubDate>
-<description>این مقاله مروری به طراحی مواد پروسکایت‌های هالید فلزی و کاربرد آن‌ها در تبدیل و ذخیره‌سازی الکتروشیمیایی انرژی می‌پردازد.&lt;br&gt;Journal of Materials Chemistry A | ⭐ Review&lt;br&gt;💡 The novelty lies in framing MHPs as a versatile electrochemical platform, leveraging soft ionic lattices, tunable compositions, and rich cation-anion redox chemistry for energy conversion and storage. Significance: this perspective bridges material design with electrochemical applications, offering design principles and highlighting opportunities beyond conventional uses, thereby guiding future MHP-based energy technologies.&lt;br&gt;🏷 metal halide perovskites · electrochemical energy storage · energy conversion · redox chemistry · ionic lattices</description>
-<category>metal halide perovskites</category>
-<category>electrochemical energy storage</category>
-<category>energy conversion</category>
-<category>redox chemistry</category>
-<category>ionic lattices</category>
 </item>
 </channel>
 </rss>
