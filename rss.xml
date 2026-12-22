@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 05:01:52 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 06:02:16 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Coordination chemistry of intrinsically self-healing protective coatings: metal-ligand dynamics, network design and dynamic covalent integration</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218943</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218943</guid>
+<pubDate>Tue, 22 Dec 2026 06:02:14 GMT</pubDate>
+<description>این مرور به شیمی کوئوردیناسیون پوشش‌های محافظ خودترمیم‌شونده می‌پردازد و دینامیک فلز-لیگاند، طراحی شبکه و ادغام پیوندهای کووالانسی دینامیک را بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 self-healing coatings · coordination chemistry · metal-ligand dynamics · dynamic covalent bonds · network design</description>
+<category>self-healing coatings</category>
+<category>coordination chemistry</category>
+<category>metal-ligand dynamics</category>
+<category>dynamic covalent bonds</category>
+<category>network design</category>
+</item>
+<item>
+<title>Eroding trust: The systemic threat of storage degradation to power grid resilience</title>
+<link>https://doi.org/10.1016/j.xinn.2026.101702</link>
+<guid isPermaLink="false">10.1016/j.xinn.2026.101702</guid>
+<pubDate>Tue, 22 Dec 2026 06:02:10 GMT</pubDate>
+<description>این مقاله تهدید سیستمیک تخریب ذخیره‌سازی انرژی را برای تاب‌آوری شبکه برق بررسی می‌کند و نشان می‌دهد افت عملکرد باتری‌ها می‌تواند اعتماد به زیرساخت را فرسایش دهد.&lt;br&gt;The Innovation | 💭 Perspective | 🔓 Open Access&lt;br&gt;🏷 storage degradation · grid resilience · battery aging · power systems · trust erosion</description>
+<category>storage degradation</category>
+<category>grid resilience</category>
+<category>battery aging</category>
+<category>power systems</category>
+<category>trust erosion</category>
+</item>
 <item>
 <title>Ductile thermoelectric composites fabricated by accumulative roll bonding technique</title>
 <link>https://doi.org/10.1039/d6ee07183j</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 NorA e
 <category>nanomedicine</category>
 <category>precision therapy</category>
 <category>cancer treatment</category>
-</item>
-<item>
-<title>Learning parallel decoding for real-time quantum error correction</title>
-<link>https://doi.org/10.1038/s42256-026-01337-2</link>
-<guid isPermaLink="false">10.1038/s42256-026-01337-2</guid>
-<pubDate>Mon, 21 Dec 2026 20:01:34 GMT</pubDate>
-<description>این مقاله روشی مبتنی بر یادگیری برای رمزگشایی موازی و بلادرنگ کدهای تصحیح خطای کوانتومی ارائه می‌کند تا تأخیر رمزگشایی کاهش یابد.&lt;br&gt;Nature Machine Intelligence | 🔬 Research Article&lt;br&gt;🏷 quantum error correction · parallel decoding · real-time decoding · machine learning · fault tolerance</description>
-<category>quantum error correction</category>
-<category>parallel decoding</category>
-<category>real-time decoding</category>
-<category>machine learning</category>
-<category>fault tolerance</category>
-</item>
-<item>
-<title>A forward look on AI foundation models in computational fluid dynamics</title>
-<link>https://doi.org/10.1038/s42256-026-01342-5</link>
-<guid isPermaLink="false">10.1038/s42256-026-01342-5</guid>
-<pubDate>Mon, 21 Dec 2026 20:01:31 GMT</pubDate>
-<description>این مقاله چشم‌اندازی درباره کاربرد مدل‌های بنیادی هوش مصنوعی در دینامیک سیالات محاسباتی و چالش‌ها و فرصت‌های آن ارائه می‌دهد.&lt;br&gt;Nature Machine Intelligence | 💭 Perspective&lt;br&gt;🏷 foundation models · computational fluid dynamics · AI · turbulence modeling · scientific computing</description>
-<category>foundation models</category>
-<category>computational fluid dynamics</category>
-<category>AI</category>
-<category>turbulence modeling</category>
-<category>scientific computing</category>
 </item>
 </channel>
 </rss>
