@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 14:03:14 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 15:02:40 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dynamic thermal asymmetry for rapid and homogeneous electrolyte infiltration in lithium-ion batteries</title>
+<link>https://doi.org/10.1039/d6ee05704g</link>
+<guid isPermaLink="false">10.1039/d6ee05704g</guid>
+<pubDate>Tue, 22 Dec 2026 15:02:25 GMT</pubDate>
+<description>گرمایش پالسی نامتقارن پس از تزریق الکترولیت، زمان خیس‌شدگی را در سلول‌های پاکتی از ۲۴ به ۴ ساعت و در سلول‌های منشوری ۹۱.۵ و ۱۰۴ آمپرساعتی نصف می‌کند.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using asymmetric pulsed heating—a periodic one-sided thermal field applied post-injection—to drive electrolyte infiltration, rather than conventional symmetric or static heating. Its significance: wetting time drops from 24 h to 4 h in pouch cells and halves in 91.5 Ah and 104 Ah prismatic cells, enabling faster, more homogeneous electrolyte infiltration and reduced manufacturing time for lithium-ion batteries.&lt;br&gt;🏷 lithium-ion battery · electrolyte wetting · asymmetric pulsed heating · pouch cells · prismatic cells</description>
+<category>lithium-ion battery</category>
+<category>electrolyte wetting</category>
+<category>asymmetric pulsed heating</category>
+<category>pouch cells</category>
+<category>prismatic cells</category>
+</item>
 <item>
 <title>Recent Advances and Strategic Insights into Inorganic Solid Electrolytes and Interface Engineering for High-Performance All-Solid-State Lithium Metal Batteries</title>
 <link>https://doi.org/10.1007/s41918-026-00307-x</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>energy conversion</category>
 <category>redox chemistry</category>
 <category>ionic lattices</category>
-</item>
-<item>
-<title>Distributed coordinated control for hybrid energy storage in electric vehicle integrated direct current microgrid super uninterruptible power system</title>
-<link>https://doi.org/10.1016/j.est.2026.126317</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126317</guid>
-<pubDate>Sat, 19 Dec 2026 03:01:20 GMT</pubDate>
-<description>این مقاله یک کنترل هماهنگ توزیع‌شده برای ذخیره‌سازی انرژی هیبریدی در ریزشبکه DC یکپارچه خودروی برقی با سیستم UPS فوق‌العاده ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 hybrid energy storage · distributed control · DC microgrid · electric vehicle · super UPS</description>
-<category>hybrid energy storage</category>
-<category>distributed control</category>
-<category>DC microgrid</category>
-<category>electric vehicle</category>
-<category>super UPS</category>
 </item>
 </channel>
 </rss>
