@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 21:02:20 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 22:01:54 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>From Composition to Structure: Advanced Characterizations Promoting the Understanding of Solid Electrolyte Interphase in Liquid‐Electrolyte Lithium Batteries</title>
+<link>https://doi.org/10.1002/aenm.71985</link>
+<guid isPermaLink="false">10.1002/aenm.71985</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:52 GMT</pubDate>
+<description>این مرور، پیشرفت‌های اخیر در شناسایی ترکیب و ساختار SEI در باتری‌های لیتیومی با روش‌های پیشرفته مانند Cryo-EM، Nano-IR، ssNMR و in situ/operando را جمع‌بندی کرده و محدودیت‌ها و مسیرهای آینده را بررسی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This review highlights how cutting-edge characterizations—Cryo-EM, Nano-IR, ssNMR, and in situ/operando techniques—overcome resolution and artifact limits to reveal novel SEI components (LiH, LiHxFy) and ordered layered structures beyond mosaic models. It analyzes technique limitations and proposes standardized protocols and AI-assisted analysis to build structure-performance relationships, advancing high-performance lithium battery development.&lt;br&gt;🏷 solid electrolyte interphase · lithium batteries · cryogenic electron microscopy · operando characterization · SEI structure</description>
+<category>solid electrolyte interphase</category>
+<category>lithium batteries</category>
+<category>cryogenic electron microscopy</category>
+<category>operando characterization</category>
+<category>SEI structure</category>
+</item>
+<item>
+<title>In‐Electrode Electrolyte Wetting Dynamics in Lithium‐Ion Batteries: Insights from Real‐World Electrode Architectures</title>
+<link>https://doi.org/10.1002/aenm.71995</link>
+<guid isPermaLink="false">10.1002/aenm.71995</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:48 GMT</pubDate>
+<description>این پژوهش با ترکیب توموگرافی اشعه ایکس سه‌بعدی و شبیه‌سازی لتیس بولتزمن، دینامیک خیس‌شدگی الکترولیت در الکترودهای واقعی LiB را بررسی کرده و نشان می‌دهد ریزساختار الکترود و درجه کالندرینگ، نفوذ الکترولیت و تشکیل هوای محبوس را کنترل می‌کنند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 This study uniquely integrates 3D X-ray tomography with multiphase lattice Boltzmann simulations to resolve electrolyte wetting in realistic LiB electrodes, revealing how calendering, pore geometry, and separator wicking govern infiltration and trapped air. It provides a microstructure-resolved framework and actionable design parameters to improve wetting homogeneity and reduce manufacturing time and cost.&lt;br&gt;🏷 electrolyte wetting · lithium-ion battery · X-ray tomography · lattice Boltzmann · electrode microstructure</description>
+<category>electrolyte wetting</category>
+<category>lithium-ion battery</category>
+<category>X-ray tomography</category>
+<category>lattice Boltzmann</category>
+<category>electrode microstructure</category>
+</item>
 <item>
 <title>Adsorption Catalysis Synergy Triggered by Cation‐Vacancy for Robust Four‐Electron Zn‐I 2 Batteries</title>
 <link>https://doi.org/10.1002/adma.76219</link>
@@ -1187,30 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>starch</category>
 <category>zinc-ion capacitor</category>
 <category>hybrid capacitor</category>
-</item>
-<item>
-<title>Trust-aware multi-fidelity global sensitivity analysis for fast-charging lithium-ion cells: Single particle model parameter rankings across the Doyle–Fuller–Newman fidelity gap</title>
-<link>https://doi.org/10.1016/j.est.2026.126259</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126259</guid>
-<pubDate>Tue, 22 Dec 2026 01:02:14 GMT</pubDate>
-<description>این مطالعه تحلیل حساسیت جهانی چندسطحی و آگاه از اعتماد را برای رتبه‌بندی پارامترهای مدل تک‌ذره‌ای در سلول‌های لیتیوم-یون با شارژ سریع انجام می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion cells · fast charging · sensitivity analysis · single particle model · parameter ranking</description>
-<category>lithium-ion cells</category>
-<category>fast charging</category>
-<category>sensitivity analysis</category>
-<category>single particle model</category>
-<category>parameter ranking</category>
-</item>
-<item>
-<title>Online Open Circuit Voltage profile and maximum capacity characterization for real-time state of charge estimation of lithium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126296</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126296</guid>
-<pubDate>Tue, 22 Dec 2026 01:02:10 GMT</pubDate>
-<description>این مقاله پروفایل آنلاین ولتاژ مدار باز و مشخصه ظرفیت بیشینه را برای تخمین بلادرنگ حالت شارژ باتری‌های لیتیوم-یون ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 lithium-ion battery · open circuit voltage · state of charge · capacity characterization · real-time estimation</description>
-<category>lithium-ion battery</category>
-<category>open circuit voltage</category>
-<category>state of charge</category>
-<category>capacity characterization</category>
-<category>real-time estimation</category>
 </item>
 </channel>
 </rss>

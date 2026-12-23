@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 21:02:20 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 22:01:54 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>From Composition to Structure: Advanced Characterizations Promoting the Understanding of Solid Electrolyte Interphase in Liquid‐Electrolyte Lithium Batteries</title>
+<link>https://doi.org/10.1002/aenm.71985</link>
+<guid isPermaLink="false">10.1002/aenm.71985</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:52 GMT</pubDate>
+<description>این مرور، پیشرفت‌های اخیر در شناسایی ترکیب و ساختار SEI در باتری‌های لیتیومی با روش‌های پیشرفته مانند Cryo-EM، Nano-IR، ssNMR و in situ/operando را جمع‌بندی کرده و محدودیت‌ها و مسیرهای آینده را بررسی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This review highlights how cutting-edge characterizations—Cryo-EM, Nano-IR, ssNMR, and in situ/operando techniques—overcome resolution and artifact limits to reveal novel SEI components (LiH, LiHxFy) and ordered layered structures beyond mosaic models. It analyzes technique limitations and proposes standardized protocols and AI-assisted analysis to build structure-performance relationships, advancing high-performance lithium battery development.&lt;br&gt;🏷 solid electrolyte interphase · lithium batteries · cryogenic electron microscopy · operando characterization · SEI structure</description>
+<category>solid electrolyte interphase</category>
+<category>lithium batteries</category>
+<category>cryogenic electron microscopy</category>
+<category>operando characterization</category>
+<category>SEI structure</category>
+</item>
+<item>
+<title>In‐Electrode Electrolyte Wetting Dynamics in Lithium‐Ion Batteries: Insights from Real‐World Electrode Architectures</title>
+<link>https://doi.org/10.1002/aenm.71995</link>
+<guid isPermaLink="false">10.1002/aenm.71995</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:48 GMT</pubDate>
+<description>این پژوهش با ترکیب توموگرافی اشعه ایکس سه‌بعدی و شبیه‌سازی لتیس بولتزمن، دینامیک خیس‌شدگی الکترولیت در الکترودهای واقعی LiB را بررسی کرده و نشان می‌دهد ریزساختار الکترود و درجه کالندرینگ، نفوذ الکترولیت و تشکیل هوای محبوس را کنترل می‌کنند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 This study uniquely integrates 3D X-ray tomography with multiphase lattice Boltzmann simulations to resolve electrolyte wetting in realistic LiB electrodes, revealing how calendering, pore geometry, and separator wicking govern infiltration and trapped air. It provides a microstructure-resolved framework and actionable design parameters to improve wetting homogeneity and reduce manufacturing time and cost.&lt;br&gt;🏷 electrolyte wetting · lithium-ion battery · X-ray tomography · lattice Boltzmann · electrode microstructure</description>
+<category>electrolyte wetting</category>
+<category>lithium-ion battery</category>
+<category>X-ray tomography</category>
+<category>lattice Boltzmann</category>
+<category>electrode microstructure</category>
+</item>
 <item>
 <title>Sensitization Strategy for Visible‐Light‐Excited Organic Room‐Temperature Phosphorescence</title>
 <link>https://doi.org/10.1002/adma.76212</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 pyruvi
 <category>molecular separation</category>
 <category>interlayer transport</category>
 <category>composite membranes</category>
-</item>
-<item>
-<title>A Wet‐Adhesion and Ion‐Exclusion Interphase for Durable Seawater Electrolysis</title>
-<link>https://doi.org/10.1002/adma.76133</link>
-<guid isPermaLink="false">10.1002/adma.76133</guid>
-<pubDate>Wed, 23 Dec 2026 11:03:43 GMT</pubDate>
-<description>یک فاز میانی پلی‌پیرولی با چسبندگی مرطوب و دفع یون کلر، الکترود NiFe LDH را در الکترولیز آب دریا برای بیش از ۵۰۰ ساعت در چگالی جریان آمپری پایدار نگه می‌دارد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;🏷 seawater electrolysis · wet adhesion · ion exclusion · polypyrrole interphase · NiFe LDH</description>
-<category>seawater electrolysis</category>
-<category>wet adhesion</category>
-<category>ion exclusion</category>
-<category>polypyrrole interphase</category>
-<category>NiFe LDH</category>
-</item>
-<item>
-<title>One‐Step Phase Separation Generates Hierarchical Optical Physical Unclonable Functions With Multiscale Entropy</title>
-<link>https://doi.org/10.1002/adma.76184</link>
-<guid isPermaLink="false">10.1002/adma.76184</guid>
-<pubDate>Wed, 23 Dec 2026 11:03:40 GMT</pubDate>
-<description>جدایش فازی مایع-مایع در یک مرحله، فیلم کامپوزیت PMMA/CNC/DEDB با آنتروپی نوری چندمقیاسی و اثر انگشت‌های فیزیکی غیرقابل تکثیر ایجاد می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;🏷 physical unclonable functions · phase separation · multiscale entropy · optical security · PMMA composite</description>
-<category>physical unclonable functions</category>
-<category>phase separation</category>
-<category>multiscale entropy</category>
-<category>optical security</category>
-<category>PMMA composite</category>
 </item>
 </channel>
 </rss>
