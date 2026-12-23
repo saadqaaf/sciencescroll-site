@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 10:02:37 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 11:04:02 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A Polarity‐Decoupled Janus Shield for Zn(101) Epitaxy in Ultradurable Zinc–Iodine Batteries</title>
+<link>https://doi.org/10.1002/adma.76201</link>
+<guid isPermaLink="false">10.1002/adma.76201</guid>
+<pubDate>Wed, 23 Dec 2026 11:03:56 GMT</pubDate>
+<description>یک سپر Janus مبتنی بر anserine با جداسازی قطبیت، رشد اپیتاکسیال Zn(101) را هدایت و HER و عبور پلی‌یدید را سرکوب می‌کند و باتری Zn-I2 را فوق‌پایدار می‌سازد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an LLM-guided anserine Janus shield that decouples molecular polarity to bidirectionally protect the Zn/electrolyte interface: it redirects Zn²⁺ toward compact Zn(101) epitaxy while repelling H₂O and blocking polyiodide shuttling. Significance: this enables ultradurable zinc–iodine batteries—7,190 h symmetric cycling and 55,000 full-cell cycles at 5 A g⁻¹ with minimal decay—integrating crystallographic control with interfacial protection.&lt;br&gt;🏷 zinc-iodine battery · Janus shield · Zn(101) epitaxy · polyiodide shuttling · hydrogen evolution</description>
+<category>zinc-iodine battery</category>
+<category>Janus shield</category>
+<category>Zn(101) epitaxy</category>
+<category>polyiodide shuttling</category>
+<category>hydrogen evolution</category>
+</item>
+<item>
+<title>Interfacial Phase Reconstruction by Metal Sulfides Enables Accelerated Ion‐Transfer Kinetics in Low‐Temperature Solid‐State Li Metal Batteries</title>
+<link>https://doi.org/10.1002/adma.76216</link>
+<guid isPermaLink="false">10.1002/adma.76216</guid>
+<pubDate>Wed, 23 Dec 2026 11:03:51 GMT</pubDate>
+<description>بازسازی فاز میانی با Li_xWS2 انتقال یون را در باتری‌های لیتیوم-فلز حالت جامد تا −۴۰°C تسریع می‌کند و سلول Li/NCM811 حدود ۷۷٪ ظرفیت را حفظ می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using metal disulfide interfacial phase reconstruction—specifically lithiated LixWS2—to bridge fast ion transfer between Li metal and solid electrolyte. Significance: enables high ionic conductivity (1.48×10−3 S cm−1), Li+ transference number 0.66, stable cycling at −20°C, and 77% capacity retention down to −40°C, advancing ultralow-temperature solid-state Li metal batteries.&lt;br&gt;🏷 solid-state Li battery · low temperature · interfacial reconstruction · metal disulfide · ion transfer</description>
+<category>solid-state Li battery</category>
+<category>low temperature</category>
+<category>interfacial reconstruction</category>
+<category>metal disulfide</category>
+<category>ion transfer</category>
+</item>
+<item>
+<title>Heating‐Rate‐Modulated Ion‐Exchange Homogeneity for Durable O2‐LiCoO 2 Cathodes</title>
+<link>https://doi.org/10.1002/adma.76199</link>
+<guid isPermaLink="false">10.1002/adma.76199</guid>
+<pubDate>Wed, 23 Dec 2026 11:03:20 GMT</pubDate>
+<description>استراتژی نرخ گرمایش برای همگن‌سازی تبادل یونی در سنتز O2-LiCoO2، نقص‌های ساختاری را کاهش داده و پایداری چرخه و قابلیت نرخ را در ولتاژ بالا بهبود می‌بخشد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in revealing that substantial Li+/Na+ exchange occurs before salt melting via localized solid–solid contacts, causing heterogeneous structure and defects. A heating-rate strategy shortens this premelting window, shifting exchange to uniform liquid-mediated conditions. This simple kinetic route preserves structural integrity, enabling durable 4.65 V O2-LiCoO2 cathodes with excellent cycling stability and rate capability.&lt;br&gt;🏷 O2-LiCoO2 cathode · ion-exchange synthesis · heating rate · structural homogeneity · high-voltage cycling</description>
+<category>O2-LiCoO2 cathode</category>
+<category>ion-exchange synthesis</category>
+<category>heating rate</category>
+<category>structural homogeneity</category>
+<category>high-voltage cycling</category>
+</item>
+<item>
+<title>Asymmetric Electrolyte Design for Lithium Metal Batteries: From Molecular/Ionic Asymmetry to Topological Asymmetry</title>
+<link>https://doi.org/10.1039/d6ee06799a</link>
+<guid isPermaLink="false">10.1039/d6ee06799a</guid>
+<pubDate>Wed, 23 Dec 2026 11:02:59 GMT</pubDate>
+<description>این مقاله طراحی الکترولیت نامتقارن را از عدم تقارن مولکولی/یونی تا عدم تقارن توپولوژیکی برای باتری‌های فلز لیتیوم بررسی می‌کند تا به چگالی انرژی بالاتر دست یابد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | ⭐ Review&lt;br&gt;💡 The novelty lies in extending electrolyte asymmetry beyond molecular/ionic design to topological asymmetry, a new design dimension for lithium metal battery electrolytes. Its significance is enabling rational, asymmetric electrolyte engineering to stabilize lithium metal anodes, suppress dendrites, and unlock higher energy density, offering a pathway past conventional lithium-ion energy ceilings.&lt;br&gt;🏷 lithium metal batteries · asymmetric electrolyte · molecular asymmetry · ionic asymmetry · topological asymmetry</description>
+<category>lithium metal batteries</category>
+<category>asymmetric electrolyte</category>
+<category>molecular asymmetry</category>
+<category>ionic asymmetry</category>
+<category>topological asymmetry</category>
+</item>
 <item>
 <title>Interlocking lamellar antiferroelectric nanodomains enables quasi‑linear polarization and ultrahigh energy storage in NaNbO3‑based MLCCs</title>
 <link>https://doi.org/10.1039/d6ta08762k</link>
@@ -1164,54 +1212,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>dual-carbon</category>
 <category>presodiation agent</category>
 <category>mechanistic insight</category>
-</item>
-<item>
-<title>Lean Graphite Outperforms Anode-Free Design in High-Energy NMC90 18650 Batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105745</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105745</guid>
-<pubDate>Mon, 21 Dec 2026 11:02:07 GMT</pubDate>
-<description>گرافیت کم‌مقدار در باتری‌های 18650 با کاتد NMC90 از طراحی بدون آند در انرژی بالا بهتر عمل می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 NMC90 18650 · lean graphite · anode-free · high-energy battery · Li-ion battery</description>
-<category>NMC90 18650</category>
-<category>lean graphite</category>
-<category>anode-free</category>
-<category>high-energy battery</category>
-<category>Li-ion battery</category>
-</item>
-<item>
-<title>Dynamic Coordination-Field Relay Enables Ultra-Wide-Temperature (-40 ∼ 80°C) Fast-Charging Sodium-Ion Batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105741</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105741</guid>
-<pubDate>Mon, 21 Dec 2026 11:02:03 GMT</pubDate>
-<description>رلهٔ میدان هماهنگی پویا، شارژ سریع باتری‌های یون سدیم را در محدودهٔ دمایی بسیار گستردهٔ ۴۰- تا ۸۰ درجهٔ سانتی‌گراد ممکن می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 sodium-ion battery · fast charging · wide temperature · coordination-field relay · dynamic coordination</description>
-<category>sodium-ion battery</category>
-<category>fast charging</category>
-<category>wide temperature</category>
-<category>coordination-field relay</category>
-<category>dynamic coordination</category>
-</item>
-<item>
-<title>A dual-functional Si-graphene interfacial architecture enabling stable Li metal interfaces in sulfide-based all-solid-state batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105747</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105747</guid>
-<pubDate>Mon, 21 Dec 2026 11:01:59 GMT</pubDate>
-<description>معماری بین‌سطحی دوکارهٔ Si-گرافن، رابط‌های فلز لیتیم پایدار را در باتری‌های تمام‌جامد سولفیدی فراهم می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 all-solid-state battery · Li metal interface · Si-graphene · sulfide electrolyte · interfacial architecture</description>
-<category>all-solid-state battery</category>
-<category>Li metal interface</category>
-<category>Si-graphene</category>
-<category>sulfide electrolyte</category>
-<category>interfacial architecture</category>
-</item>
-<item>
-<title>Pore-Wall Fluorination of Ultranarrow-Pore Vinylene-Linked Covalent Organic Frameworks for Stable Lithium Metal Anodes</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105749</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105749</guid>
-<pubDate>Mon, 21 Dec 2026 11:01:55 GMT</pubDate>
-<description>فلوئوردارسازی دیوارهٔ حفره‌های COF وینیلن‌دار با حفره‌های فوق‌باریک، آندهای فلز لیتیم پایدار را ممکن می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 covalent organic framework · pore-wall fluorination · lithium metal anode · ultranarrow pores · vinylene linkage</description>
-<category>covalent organic framework</category>
-<category>pore-wall fluorination</category>
-<category>lithium metal anode</category>
-<category>ultranarrow pores</category>
-<category>vinylene linkage</category>
 </item>
 </channel>
 </rss>
