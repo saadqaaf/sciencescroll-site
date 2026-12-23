@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 20:01:54 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:02:20 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Adsorption Catalysis Synergy Triggered by Cation‐Vacancy for Robust Four‐Electron Zn‐I 2 Batteries</title>
+<link>https://doi.org/10.1002/adma.76219</link>
+<guid isPermaLink="false">10.1002/adma.76219</guid>
+<pubDate>Wed, 23 Dec 2026 21:02:09 GMT</pubDate>
+<description>جایگاه‌های خالی کاتیونی در NiFe-LDH با هم‌افزایی جذب و کاتالیز، تبدیل چهارالکترونی ید را در باتری Zn-I2 تقویت کرده و ظرفیت نزدیک به نظری و عمر طولانی فراهم می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using metal cation vacancies in defective NiFe layered double hydroxide to expose Ni sites, enabling synergistic adsorption-catalysis that suppresses polyiodide shuttling and stabilizes I⁺ for reversible four-electron I⁻/I⁰/I⁺ conversion at low Br⁻ concentration. Significance: near-theoretical 420 mAh g⁻¹ capacity, 30,000-cycle lifespan, and a 650 mAh pouch cell, advancing practical Zn-I₂ batteries.&lt;br&gt;🏷 Zn-I2 batteries · cation vacancies · adsorption catalysis · four-electron conversion · polyiodide shuttling</description>
+<category>Zn-I2 batteries</category>
+<category>cation vacancies</category>
+<category>adsorption catalysis</category>
+<category>four-electron conversion</category>
+<category>polyiodide shuttling</category>
+</item>
 <item>
 <title>Engineering Na+ host anodes for advanced sodium dual-ion batteries and hybrid capacitors</title>
 <link>https://doi.org/10.1016/j.est.2026.126498</link>
@@ -1199,18 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>state of charge</category>
 <category>capacity characterization</category>
 <category>real-time estimation</category>
-</item>
-<item>
-<title>Optimizing the size and design of hybrid wind-photovoltaic systems with energy storage solutions for enhanced power management and control strategies</title>
-<link>https://doi.org/10.1016/j.est.2026.126245</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126245</guid>
-<pubDate>Tue, 22 Dec 2026 01:02:05 GMT</pubDate>
-<description>این مقاله اندازه و طراحی بهینه سیستم‌های هیبریدی باد-فتوولتائیک با ذخیره‌سازی انرژی را برای بهبود مدیریت توان و راهبردهای کنترلی بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 hybrid wind-PV · energy storage · system sizing · power management · control strategies</description>
-<category>hybrid wind-PV</category>
-<category>energy storage</category>
-<category>system sizing</category>
-<category>power management</category>
-<category>control strategies</category>
 </item>
 </channel>
 </rss>
