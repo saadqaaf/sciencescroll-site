@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 13:03:03 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:04:13 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Advancing Room-Temperature Sodium Batteries with Layered Oxide Cathodes through Electrode/Electrolyte Interfacial Stabilization</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02516</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02516</guid>
+<pubDate>Wed, 23 Dec 2026 14:04:11 GMT</pubDate>
+<description>این مقاله با افزودن سولفون‌ها به الکترولیت پلیمری جامد بدون حلال، پایداری رابط الکترود/الکترولیت را در باتری سدیم دمای اتاق با کاتد اکسید لایه‌ای بهبود می‌دهد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 First demonstration of solvent-free sulfone-additive-engineered hybrid solid polymer electrolytes (HSPE-S/HSPE-D) for room-temperature sodium batteries. HSPE-S enables 0.46 mS cm−1 conductivity at 30 °C and ~124/110 mAh g−1 at C/40 and C/5 with layered oxide cathodes, stable cycling, and reduced interfacial resistance versus HSPE-D. Sulfone additive selection is established as a strategy for stabilizing electrode/electrolyte interfaces in polymer-based sodium batteries.&lt;br&gt;🏷 room-temperature sodium battery · layered oxide cathode · solid polymer electrolyte · sulfone additive · interfacial stabilization</description>
+<category>room-temperature sodium battery</category>
+<category>layered oxide cathode</category>
+<category>solid polymer electrolyte</category>
+<category>sulfone additive</category>
+<category>interfacial stabilization</category>
+</item>
+<item>
+<title>Constructing a Water‐Depleted Inner Helmholtz Plane for Durable Aqueous Zn‐S Batteries</title>
+<link>https://doi.org/10.1002/adfm.80069</link>
+<guid isPermaLink="false">10.1002/adfm.80069</guid>
+<pubDate>Wed, 23 Dec 2026 14:04:03 GMT</pubDate>
+<description>این مقاله با افزودن THF و کولین یدید به الکترولیت آبی ZnSO4، صفحه هلمهولتز داخلی کم‌آب ایجاد کرده و سینتیک تبدیل ZnS و پایداری باتری Zn-S را بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using THF cosolvent with choline iodide to reconstruct the interfacial electric double layer, creating a water-depleted inner Helmholtz plane and Zn²⁺-enriched outer Helmholtz plane at the sulfur cathode while also reshaping the Zn²⁺ solvation sheath. This dual-interface regulation suppresses water-induced side reactions, accelerates sulfur redox kinetics, and enables durable cycling (442 mAh g⁻¹ at 5 C after 2000 cycles), offering a rational design strategy for practical aqueous zinc-sulfur batteries.&lt;br&gt;🏷 aqueous Zn-S battery · water-depleted inner Helmholtz plane · THF cosolvent · choline iodide additive · ZnS conversion kinetics</description>
+<category>aqueous Zn-S battery</category>
+<category>water-depleted inner Helmholtz plane</category>
+<category>THF cosolvent</category>
+<category>choline iodide additive</category>
+<category>ZnS conversion kinetics</category>
+</item>
+<item>
+<title>Breaking the Kinetics‐Stability Trade‐Off in Proton Storage via Polymorphic Homointerfaces</title>
+<link>https://doi.org/10.1002/adfm.80405</link>
+<guid isPermaLink="false">10.1002/adfm.80405</guid>
+<pubDate>Wed, 23 Dec 2026 14:03:52 GMT</pubDate>
+<description>این مقاله با ایجاد همواینترفیس پلی‌مورفیک در MoO3، انتقال پروتون را تسریع و شبکه را تثبیت می‌کند و ذخیره‌سازی پروتون آبی با نرخ بالا و پایداری چرخه‌ای بالا را ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in creating polymorphic homointerfaces between chemically identical monoclinic and orthorhombic MoO₃ domains, which decouple proton transport from lattice stability. This coherent coupling enables charge redistribution, lower proton-migration barriers, and lattice pinning that suppresses distortion and Mo dissolution. Significance: it breaks the kinetics–stability trade-off, delivering high-rate, durable aqueous proton storage and an interfacial design principle for energy materials.&lt;br&gt;🏷 aqueous proton storage · MoO3 polymorphic homointerface · proton transport kinetics · lattice stabilization · high-rate cycling</description>
+<category>aqueous proton storage</category>
+<category>MoO3 polymorphic homointerface</category>
+<category>proton transport kinetics</category>
+<category>lattice stabilization</category>
+<category>high-rate cycling</category>
+</item>
 <item>
 <title>Overcoming Site-Dependent Limitations through Na Coordination Reconfiguration in Na4Fe3(PO4)2P2O7 Cathodes</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105754</link>
@@ -1175,42 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>all-solid-state battery</category>
 <category>lithium metal battery</category>
 <category>reversible cathode</category>
-</item>
-<item>
-<title>Interlayer Fe-ion engineering of natural montmorillonite for selective nitrate-to-ammonia electrocatalysis</title>
-<link>https://doi.org/10.1039/d6ta09741c</link>
-<guid isPermaLink="false">10.1039/d6ta09741c</guid>
-<pubDate>Mon, 21 Dec 2026 17:02:09 GMT</pubDate>
-<description>مونتموریلونیت طبیعی با تبادل یون Fe در لایه‌های بین‌لایه‌ای به الکتروکاتالیست انتخابی نیترات به آمونیاک تبدیل و در باتری Zn-NO3 برای تولید هم‌زمان آمونیاک و توان به‌کار گرفته می‌شود.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using interlayer Fe-ion exchange engineering to convert natural montmorillonite into a selective nitrate-to-ammonia electrocatalyst, a low-cost clay-based approach rarely explored for this reaction. Its significance is dual: enabling efficient ambient ammonia electrosynthesis from nitrate waste while integrating the catalyst into a Zn–NO₃⁻ battery for simultaneous ammonia production and power generation.&lt;br&gt;🏷 montmorillonite · Fe-ion exchange · nitrate-to-ammonia · electrocatalysis · Zn-NO3 battery</description>
-<category>montmorillonite</category>
-<category>Fe-ion exchange</category>
-<category>nitrate-to-ammonia</category>
-<category>electrocatalysis</category>
-<category>Zn-NO3 battery</category>
-</item>
-<item>
-<title>Flexible electrical energy storage structure with built-in liquid metal charging/discharging module for wearable electronics and soft robotics</title>
-<link>https://doi.org/10.1016/j.est.2026.126379</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126379</guid>
-<pubDate>Mon, 21 Dec 2026 15:03:12 GMT</pubDate>
-<description>این مقاله یک ساختار ذخیره‌سازی انرژی الکتریکی انعطاف‌پذیر با ماژول شارژ/دشارژ فلز مایع داخلی برای الکترونیک پوشیدنی و رباتیک نرم ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 flexible energy storage · liquid metal · charging/discharging module · wearable electronics · soft robotics</description>
-<category>flexible energy storage</category>
-<category>liquid metal</category>
-<category>charging/discharging module</category>
-<category>wearable electronics</category>
-<category>soft robotics</category>
-</item>
-<item>
-<title>Bidirectional Interfacial Stabilization via Cathodic Chemical Microenvironment and Anodic Interfacial Multi‐Physical Fields Regulation for Durable Six‐Electron Zinc‐Iodine Batteries</title>
-<link>https://doi.org/10.1002/smll.76417</link>
-<guid isPermaLink="false">10.1002/smll.76417</guid>
-<pubDate>Mon, 21 Dec 2026 14:05:03 GMT</pubDate>
-<description>با تنظیم ریز محیط شیمیایی کاتد و میدان‌های چندفیزیکی آند، انتقال شش‌الکترونی پایدار و سرکوب دندریت روی در باتری‌های زینک-یدین با پایداری چرخه‌ای بالا محقق می‌شود.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a &amp;quot;divide-and-conquer&amp;quot; electrolyte strategy using 3-chloropropylamine hydrochloride to bidirectionally stabilize interfaces: cathodically via chemical microenvironment control enabling durable six-electron iodine redox, and anodically via multi-physical field regulation suppressing Zn dendrites. Significance: Ah-level pouch cells (1.52 Ah) demonstrate a rational design paradigm for high-energy, long-life multi-electron batteries.&lt;br&gt;🏷 zinc-iodine battery · six-electron transfer · interfacial stabilization · electrolyte additive · Zn dendrites</description>
-<category>zinc-iodine battery</category>
-<category>six-electron transfer</category>
-<category>interfacial stabilization</category>
-<category>electrolyte additive</category>
-<category>Zn dendrites</category>
 </item>
 </channel>
 </rss>
