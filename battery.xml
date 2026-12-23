@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 14:04:13 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 15:03:30 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Crystal-Field Engineering Enables Near-Zero-Strain, High-Rate Na+ Storage for Ternary Mixed-Phosphate Cathodes</title>
+<link>https://doi.org/10.1021/acsnano.6c18329</link>
+<guid isPermaLink="false">10.1021/acsnano.6c18329</guid>
+<pubDate>Wed, 23 Dec 2026 15:03:13 GMT</pubDate>
+<description>این پژوهش با هم‌جانشینی Mn2+/V3+ و مهندسی میدان بلوری در کاتد فسفات مختلط، ذخیره‌سازی Na+ با کرنش نزدیک به صفر، نرخ بالا و پایداری چرخه‌ای طولانی را ممکن می‌کند.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in Mn2+/V3+ cosubstitution crystal-field engineering that drives Mn2+ to low-spin, suppressing Jahn–Teller distortion and MnO6–P2O7 coupling, while V3+ creates Na+ vacancies for strain compensation. This converts two-phase reactions into solid-solution, enabling near-zero-strain Na+ storage with 408.3 Wh kg–1, 87.8 mAh g–1 at 50 C, and 75.6% retention over 10000 cycles.&lt;br&gt;🏷 sodium-ion battery · mixed-phosphate cathode · crystal-field engineering · near-zero strain · high-rate performance</description>
+<category>sodium-ion battery</category>
+<category>mixed-phosphate cathode</category>
+<category>crystal-field engineering</category>
+<category>near-zero strain</category>
+<category>high-rate performance</category>
+</item>
+<item>
+<title>Electronic-Structure Reconfiguration Suppresses Jahn–Teller Distortion in Voltage-Stable Sodium-Ion Battery Cathodes</title>
+<link>https://doi.org/10.1021/acsnano.6c17961</link>
+<guid isPermaLink="false">10.1021/acsnano.6c17961</guid>
+<pubDate>Wed, 23 Dec 2026 15:02:52 GMT</pubDate>
+<description>این مقاله با بازآرایی ساختار الکترونی Mn–O در کاتد دوفازی P2/O3، اعوجاج Jahn–Teller را سرکوب کرده و پایداری ولتاژ و ظرفیت باتری سدیم-یون را بهبود می‌بخشد.&lt;br&gt;ACS Nano | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in reconfiguring Mn–O electronic structure via a P2/O3 biphase Na0.66Mg0.1Cu0.1Ni0.3Mn0.5O2 cathode, where O3 domains create a delocalized Mn–O network that suppresses asymmetric charge localization and Jahn–Teller distortion. Significance: this stabilizes symmetric MnO6 coordination, enables reversible oxygen and manganese redox, and delivers 98.4% capacity and 99.4% voltage retention after 100 cycles.&lt;br&gt;🏷 sodium-ion battery · layered oxide cathode · Jahn-Teller distortion · voltage stability · electronic structure</description>
+<category>sodium-ion battery</category>
+<category>layered oxide cathode</category>
+<category>Jahn-Teller distortion</category>
+<category>voltage stability</category>
+<category>electronic structure</category>
+</item>
 <item>
 <title>Advancing Room-Temperature Sodium Batteries with Layered Oxide Cathodes through Electrode/Electrolyte Interfacial Stabilization</title>
 <link>https://doi.org/10.1021/acsenergylett.6c02516</link>
@@ -1187,30 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>Co/CoS2</category>
 <category>polysulfide shuttle</category>
 <category>dynamic reconstruction</category>
-</item>
-<item>
-<title>Unlocking rechargeable fluorinated carbon</title>
-<link>https://doi.org/10.1038/s41563-026-02791-4</link>
-<guid isPermaLink="false">10.1038/s41563-026-02791-4</guid>
-<pubDate>Mon, 21 Dec 2026 18:02:07 GMT</pubDate>
-<description>این مقاله چشم‌اندازی برای آزادسازی پتانسیل کربن فلوئوردار به‌عنوان کاتد قابل شارژ در باتری‌ها ارائه می‌دهد.&lt;br&gt;Nature Materials | 💭 Perspective&lt;br&gt;💡 The novelty lies in using a solid halide catholyte to generate interhalogen species in situ, weakening C–F bonds and enabling LiF oxidation. This unlocks reversible fluorine conversion in fluorinated graphite cathodes, turning normally non-rechargeable fluorinated carbon into a rechargeable battery chemistry—a significant advance for high-energy-density lithium batteries.&lt;br&gt;🏷 fluorinated carbon · rechargeable battery · cathode · fluorine chemistry · energy storage</description>
-<category>fluorinated carbon</category>
-<category>rechargeable battery</category>
-<category>cathode</category>
-<category>fluorine chemistry</category>
-<category>energy storage</category>
-</item>
-<item>
-<title>Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries</title>
-<link>https://doi.org/10.1038/s41563-026-02814-0</link>
-<guid isPermaLink="false">10.1038/s41563-026-02814-0</guid>
-<pubDate>Mon, 21 Dec 2026 18:01:59 GMT</pubDate>
-<description>این مقاله شیمی فلوئور برگشت‌پذیر را در کاتد گرافیتی برای باتری‌های تمام‌جامد لیتیم-فلز نشان می‌دهد.&lt;br&gt;Nature Materials | 🔬 Research Article&lt;br&gt;💡 The novelty is using Br and I redox mediators in a halide catholyte to form interhalogen IBrF2 within graphite, lowering C–F binding energy from 6.3 to 0.1 eV and LiF oxidation voltage to 4.1 V. This enables reversible fluorine intercalation/deintercalation in all-solid-state Li||CF1.1 batteries, achieving 99.6% initial Coulombic efficiency, 840 Wh kg−1, and 75% capacity retention over 1,000 cycles.&lt;br&gt;🏷 fluorine chemistry · graphitic cathode · all-solid-state battery · lithium metal battery · reversible cathode</description>
-<category>fluorine chemistry</category>
-<category>graphitic cathode</category>
-<category>all-solid-state battery</category>
-<category>lithium metal battery</category>
-<category>reversible cathode</category>
 </item>
 </channel>
 </rss>
