@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 00:02:43 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:01:55 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nanostructured Lead‐Free Oxide Films With Large Quasi‐Linear Electrostrain for Substrate‐Decoupled Multimodal Human–Machine Interfaces</title>
+<link>https://doi.org/10.1002/adma.76195</link>
+<guid isPermaLink="false">10.1002/adma.76195</guid>
+<pubDate>Wed, 23 Dec 2026 01:01:53 GMT</pubDate>
+<description>فیلم‌های نازک اکسیدی بدون سرب Zn-Cu-Fe-Li-O با نانوبلورهای قطبی، کرنش الکتریکی شبه‌خطی ۱٫۰۳٪ و حسگرهای خمشی خودتولید برای رابط‌های انسان-ماشین انعطاف‌پذیر ارائه می‌دهند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;🏷 lead-free piezoelectric films · quasi-linear electrostrain · flexible electronics · human-machine interface · substrate decoupling</description>
+<category>lead-free piezoelectric films</category>
+<category>quasi-linear electrostrain</category>
+<category>flexible electronics</category>
+<category>human-machine interface</category>
+<category>substrate decoupling</category>
+</item>
 <item>
 <title>Anisotropic thermal expansion in coordination polymers and metal–organic frameworks: structural design parameters and applications</title>
 <link>https://doi.org/10.1039/d5cs01119a</link>
@@ -1207,18 +1219,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 molecular memory · stimu
 <category>nanoindentation</category>
 <category>mechanotransduction</category>
 <category>epigenetic reprogramming</category>
-</item>
-<item>
-<title>Carbon-Free Ultralight Aluminum Current Collectors with a Porous/Dense Bilayer toward Ambient Li–Air Batteries</title>
-<link>https://doi.org/10.1021/acsnano.6c16476</link>
-<guid isPermaLink="false">10.1021/acsnano.6c16476</guid>
-<pubDate>Tue, 22 Dec 2026 19:03:10 GMT</pubDate>
-<description>جمع‌کننده جریان آلومینیومی فوق‌سبک با ساختار دولایه متخلخل/متراکم برای باتری‌های Li–air طراحی شد که با کاهش Li2CO3 عمر چرخه را افزایش می‌دهد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty is a carbon-free, ultralight bilayer current collector (DP-Al@PI) with porous outer aluminum for Li2O2 formation/decomposition and dense inner aluminum for mechanical support and conductivity. Significance: it resolves the activity–conductivity trade-off, suppresses parasitic Li2CO3, extends cycle life by 25.9% (300 cycles with LiI), and enables flexible ambient Li–air batteries stable over 60 h.&lt;br&gt;🏷 Li-air battery · aluminum current collector · bilayer structure · polyimide nanofiber · Li2CO3 suppression</description>
-<category>Li-air battery</category>
-<category>aluminum current collector</category>
-<category>bilayer structure</category>
-<category>polyimide nanofiber</category>
-<category>Li2CO3 suppression</category>
 </item>
 </channel>
 </rss>
