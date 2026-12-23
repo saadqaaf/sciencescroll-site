@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 11:04:02 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 12:03:03 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Interphase‐Generating Separators Enable Interface‐Controlled Sodium Metal Growth via Spontaneous Na 2 S/W Formation</title>
+<link>https://doi.org/10.1002/aenm.71998</link>
+<guid isPermaLink="false">10.1002/aenm.71998</guid>
+<pubDate>Wed, 23 Dec 2026 12:02:55 GMT</pubDate>
+<description>جداکننده تولیدکننده فاز میانی با لایه WS2 که در تماس با سدیم به Na2S/W تبدیل می‌شود، رشد یکنواخت سدیم و پایداری باتری‌های سدیم-فلز و باتری آب دریا را به‌طور چشمگیری بهبود می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 Novelty: A blade-cast WS₂ layer on polypropylene separator spontaneously converts on contact with Na metal, forming a Na₂S/W interphase that regulates deposition. Significance: This interphase converts dendritic growth into compact, homogeneous Na plating, lowering charge-transfer resistance and enabling 1000 h symmetric-cell cycling at 2 mA cm⁻² (~20 mV overpotential), improved Na‖Na₃V₂(PO₄)₃ full cells, and seawater battery life extended from ~180 h to ~1000 h via a scalable process.&lt;br&gt;🏷 sodium metal anode · interphase-generating separator · WS2 conversion · dendrite suppression · seawater battery</description>
+<category>sodium metal anode</category>
+<category>interphase-generating separator</category>
+<category>WS2 conversion</category>
+<category>dendrite suppression</category>
+<category>seawater battery</category>
+</item>
+<item>
+<title>Dual‐Interface Stabilization by Molecular‐Clamp Crosslinker Empowering Poly‐DOL Electrolyte for High‐Voltage Quasi‐Solid‐State Lithium Metal Batteries</title>
+<link>https://doi.org/10.1002/aenm.72010</link>
+<guid isPermaLink="false">10.1002/aenm.72010</guid>
+<pubDate>Wed, 23 Dec 2026 12:02:44 GMT</pubDate>
+<description>این کار الکترولیت شبکه‌ای سه‌بعدی DGEDC-PDOL را با عامل اتصال‌دهنده مولکولی سنتز کرده که با تنظیم هماهنگی یونی و تثبیت دوگانه فصل مشترک، پایداری باتری لیتیوم-فلز شبه‌جامد ولتاژ بالا را بهبود می‌بخشد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty is an ester-based molecular-clamp crosslinker converting linear PDOL into a 3D network that tunes Li+ coordination, raising transference number and enabling uniform deposition and a stable SEI. Significance: dual-interface stabilization gives &amp;gt;2000 h Li plating/stripping and 81% retention after 600 cycles at 4.5 V with NCM811, offering a design strategy for high-voltage quasi-solid-state batteries.&lt;br&gt;🏷 quasi-solid-state electrolyte · poly-DOL · crosslinked polyether · lithium metal battery · high-voltage cathode</description>
+<category>quasi-solid-state electrolyte</category>
+<category>poly-DOL</category>
+<category>crosslinked polyether</category>
+<category>lithium metal battery</category>
+<category>high-voltage cathode</category>
+</item>
+<item>
+<title>Calling for a Paradigm Shift in Electrolyte Developments for Metal Anode Batteries</title>
+<link>https://doi.org/10.1002/aenm.72003</link>
+<guid isPermaLink="false">10.1002/aenm.72003</guid>
+<pubDate>Wed, 23 Dec 2026 12:02:32 GMT</pubDate>
+<description>این مقاله با بازنگری اصول طراحی الکترولیت برای باتری‌های فلز-آندی، برهم‌کنش‌های دینامیکی الکترولیت-فلز و فازهای میانی مایع‌مانند و گازی را بررسی کرده و معیارهای چندبعدی برای ارزیابی سازگاری پیشنهاد می‌کند.&lt;br&gt;Advanced Energy Materials | 💭 Perspective&lt;br&gt;💡 The novelty lies in reframing electrolyte-metal interactions dynamically, revealing liquid-like and gaseous interphases, introducing Salt-SEI incompatibility, and proposing multidimensional metrics beyond coulombic efficiency and critical current density. Significance: these insights expose overlooked failure mechanisms, guide interfacial control, enable meaningful cross-system comparison, and support AI/ML models for electrolyte development in metal anode batteries.&lt;br&gt;🏷 metal anode batteries · electrolyte design · interphase · coulombic efficiency · critical current density</description>
+<category>metal anode batteries</category>
+<category>electrolyte design</category>
+<category>interphase</category>
+<category>coulombic efficiency</category>
+<category>critical current density</category>
+</item>
 <item>
 <title>A Polarity‐Decoupled Janus Shield for Zn(101) Epitaxy in Ultradurable Zinc–Iodine Batteries</title>
 <link>https://doi.org/10.1002/adma.76201</link>
@@ -1176,42 +1212,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>superlattice disordering</category>
 <category>transition metal migration</category>
 <category>voltage decay</category>
-</item>
-<item>
-<title>Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries</title>
-<link>https://doi.org/10.1038/s41467-026-81318-6</link>
-<guid isPermaLink="false">10.1038/s41467-026-81318-6</guid>
-<pubDate>Mon, 21 Dec 2026 13:05:48 GMT</pubDate>
-<description>این پژوهش طراحی الکترولیت هم‌حل‌کننده بدون افزودنی هالوژنی را برای باتری‌های آبی Zn||I2 با انتقال شش‌الکترونی ارائه می‌دهد.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a halide-additive-free cosolvent strategy using N-methylformamide in ZnSO4 electrolyte, reshaping the solvation complex to lower interfacial energy barriers and accelerate I–/I2/IO3− cascade kinetics. Significance: enables high reversibility and fast six-electron conversion, achieving 708.9 mAh g−1 at 10 A g−1, 361.1 mAh g−1 at 50 A g−1, and 10,500-cycle life, advancing safe high-energy multi-electron aqueous batteries.&lt;br&gt;🏷 aqueous Zn-I2 battery · cosolvent electrolyte · six-electron transfer · halogen-additive-free · electrolyte design</description>
-<category>aqueous Zn-I2 battery</category>
-<category>cosolvent electrolyte</category>
-<category>six-electron transfer</category>
-<category>halogen-additive-free</category>
-<category>electrolyte design</category>
-</item>
-<item>
-<title>Bridging electrolyte and solid electrolyte interphase design principles to enhance lithium-mediated electrochemical ammonia synthesis</title>
-<link>https://doi.org/10.1038/s41467-026-80020-x</link>
-<guid isPermaLink="false">10.1038/s41467-026-80020-x</guid>
-<pubDate>Mon, 21 Dec 2026 13:03:47 GMT</pubDate>
-<description>این مقاله اصول طراحی الکترولیت و لایه بین‌فازی الکترولیت جامد را برای بهبود سنتز الکتروشیمیایی آمونیاک با واسطه لیتیوم به هم مرتبط می‌کند.&lt;br&gt;Nature Communications | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in showing that weaker Li+ solvation and ethanol-induced SEI transformation (e.g., dissolving Li2S) govern reactant transport and Li corrosion, enabling &amp;gt;90% ammonia Faradaic efficiency in diverse electrolytes like DMTMSA and diglyme. Significance: this bridges electrolyte and SEI design principles, overcoming the ether-only limitation and enabling low-carbon ammonia synthesis across broader electrolyte classes.&lt;br&gt;🏷 lithium-mediated ammonia synthesis · solid electrolyte interphase · electrolyte design · electrochemical synthesis · SEI</description>
-<category>lithium-mediated ammonia synthesis</category>
-<category>solid electrolyte interphase</category>
-<category>electrolyte design</category>
-<category>electrochemical synthesis</category>
-<category>SEI</category>
-</item>
-<item>
-<title>Mechanistic Insights into NaCl as an efficient and Cost-Effective Presodiation Agent for Dual-Carbon Sodium-Ion Capacitors</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105746</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105746</guid>
-<pubDate>Mon, 21 Dec 2026 11:02:11 GMT</pubDate>
-<description>این مطالعه سازوکار NaCl را به‌عنوان عامل پیش‌سدیم‌دارسازی کارآمد و کم‌هزینه برای خازن‌های یون سدیم دوکربنی روشن می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 sodium-ion capacitor · NaCl presodiation · dual-carbon · presodiation agent · mechanistic insight</description>
-<category>sodium-ion capacitor</category>
-<category>NaCl presodiation</category>
-<category>dual-carbon</category>
-<category>presodiation agent</category>
-<category>mechanistic insight</category>
 </item>
 </channel>
 </rss>
