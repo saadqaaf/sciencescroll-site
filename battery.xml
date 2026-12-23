@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 07:03:31 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 08:02:03 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nickel-Rich Cathodes with Transition-Metal Concentration-Gradient Multiple Shells for High-Capacity and Stable Lithium-Ion Batteries</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c05182</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c05182</guid>
+<pubDate>Wed, 23 Dec 2026 08:02:01 GMT</pubDate>
+<description>کاتد LiNi0.79Co0.09Mn0.12O2 با پوسته‌های چندگانه و گرادیان غلظت فلزات واسطه ساخته شد که ظرفیت 220.4 mAh g–1 و پایداری چرخه‌ای بالا در باتری‌های لیتیوم-یون ارائه می‌دهد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combining compositional regulation with hierarchical multishelled architecture, creating a shell-to-shell transition-metal concentration gradient in LiNi0.79Co0.09Mn0.12O2. Significance: nickel-rich inner shells deliver high capacity, nickel-lean outer shells stabilize interfaces, and intershell cavities buffer strain and suppress radial TM migration, enabling 220.4 mAh g–1, 91.4% initial Coulombic efficiency, and 95.8% retention after 100 cycles at 4.5 V.&lt;br&gt;🏷 nickel-rich cathode · concentration gradient · multishell structure · lithium-ion battery · cyclic stability</description>
+<category>nickel-rich cathode</category>
+<category>concentration gradient</category>
+<category>multishell structure</category>
+<category>lithium-ion battery</category>
+<category>cyclic stability</category>
+</item>
 <item>
 <title>Fuzzy active disturbance rejection control-based energy management with soft arbitration for battery–supercapacitor hybrid energy storage systems of quadruped robots</title>
 <link>https://doi.org/10.1016/j.est.2026.126388</link>
@@ -1200,18 +1212,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-re
 <category>all-solid-state battery</category>
 <category>high-voltage cathode</category>
 <category>ionic conductivity</category>
-</item>
-<item>
-<title>Dynamic Bond Chemistry Regulated Self‐Healing Poly(thiourea) Electrolyte for Solid‐State Lithium‐Metal Batteries</title>
-<link>https://doi.org/10.1002/adma.76200</link>
-<guid isPermaLink="false">10.1002/adma.76200</guid>
-<pubDate>Mon, 21 Dec 2026 09:02:33 GMT</pubDate>
-<description>الکترولیت پلیمری خودترمیم‌شونده بر پایه پلی(تیواوره) با پیوندهای دینامیکی، پایداری چرخه و رسانایی یونی را در باتری‌های لیتیوم-فلز حالت جامد بهبود می‌بخشد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in regulating dynamic covalent (thiourea, disulfide) and hydrogen bonds to create a room-temperature self-healing poly(thiourea) electrolyte, with crosslinking yielding a 3D network (15 GPa modulus, 0.58 mS cm⁻¹). Significance: enables interface repair, electrolyte recycling, 1000-cycle LFP stability, high-voltage NCM811 cycling, and a 1.5 Ah pouch cell passing nail penetration.&lt;br&gt;🏷 solid polymer electrolyte · self-healing · lithium-metal battery · dynamic covalent bonds · poly(thiourea)</description>
-<category>solid polymer electrolyte</category>
-<category>self-healing</category>
-<category>lithium-metal battery</category>
-<category>dynamic covalent bonds</category>
-<category>poly(thiourea)</category>
 </item>
 </channel>
 </rss>
