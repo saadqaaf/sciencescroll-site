@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 12:03:03 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:03:03 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Overcoming Site-Dependent Limitations through Na Coordination Reconfiguration in Na4Fe3(PO4)2P2O7 Cathodes</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105754</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105754</guid>
+<pubDate>Wed, 23 Dec 2026 13:03:01 GMT</pubDate>
+<description>این مقاله با بازآرایی هماهنگی Na در کاتدهای Na4Fe3(PO4)2P2O7 محدودیت‌های وابسته به سایت را برطرف می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Na4Fe3(PO4)2P2O7 · Na coordination · cathode · site-dependent limitations · sodium-ion battery</description>
+<category>Na4Fe3(PO4)2P2O7</category>
+<category>Na coordination</category>
+<category>cathode</category>
+<category>site-dependent limitations</category>
+<category>sodium-ion battery</category>
+</item>
+<item>
+<title>Li+ Coordination Environment Modulates Ionogel Phase Separation: Enabling Simultaneous Excellent Ion Transport and Mechanical Properties</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105755</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105755</guid>
+<pubDate>Wed, 23 Dec 2026 13:02:57 GMT</pubDate>
+<description>این مقاله نشان می‌دهد محیط هماهنگی Li+ جدایش فاز ionogel را تنظیم می‌کند و انتقال یون و خواص مکانیکی عالی را همزمان ممکن می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Li+ coordination · ionogel phase separation · ion transport · mechanical properties · electrolyte</description>
+<category>Li+ coordination</category>
+<category>ionogel phase separation</category>
+<category>ion transport</category>
+<category>mechanical properties</category>
+<category>electrolyte</category>
+</item>
 <item>
 <title>Interphase‐Generating Separators Enable Interface‐Controlled Sodium Metal Growth via Spontaneous Na 2 S/W Formation</title>
 <link>https://doi.org/10.1002/aenm.71998</link>
@@ -1187,31 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>interfacial stabilization</category>
 <category>electrolyte additive</category>
 <category>Zn dendrites</category>
-</item>
-<item>
-<title>Tailoring Hard Carbon Chemistry via Pre‐Carbonization‐Driven Defect/Carbonyl Evolution for Na‐Ion Storage</title>
-<link>https://doi.org/10.1002/smll.77374</link>
-<guid isPermaLink="false">10.1002/smll.77374</guid>
-<pubDate>Mon, 21 Dec 2026 14:04:55 GMT</pubDate>
-<description>دمای پیش‌کربن‌سازی ساختار حفره‌ها، عیوب و گروه‌های کربونیلی کربن سخت را تنظیم می‌کند و کربن سخت HC-600 با کمترین OCV اولیه، بازده کولمبی اولیه 96.8٪ را در باتری یون سدیم نشان می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Novelty: Pre-carbonization temperature is shown to govern coupled defect, carbonyl, and closed-pore evolution in hard carbon, with a weighted adsorption descriptor (vacancies plus carbonyls) explaining initial OCV ordering. Significance: Closed-pore parameters alone cannot explain initial Na-ion storage; the work links microstructure to the empirical OCV–ICE correlation, achieving 96.8% ICE and guiding rational hard carbon design for Na-ion batteries.&lt;br&gt;🏷 hard carbon anode · sodium-ion battery · pre-carbonization · closed pores · initial Coulombic efficiency</description>
-<category>hard carbon anode</category>
-<category>sodium-ion battery</category>
-<category>pre-carbonization</category>
-<category>closed pores</category>
-<category>initial Coulombic efficiency</category>
-</item>
-<item>
-<title>Superlattice Disordering and Spin-State Regulation Enables Mitigation of Transition Metal Migration for Voltage-Stable Layered Lithium-Rich Oxide Cathodes</title>
-<link>https://doi.org/10.1021/jacs.6c20135</link>
-<guid isPermaLink="false">10.1021/jacs.6c20135</guid>
-<pubDate>Mon, 21 Dec 2026 13:06:17 GMT</pubDate>
-<description>این کار با تنظیم اسپین Mn3+ و اختلال در ابرشبکه LiMn6، مهاجرت فلزات واسطه را کاهش داده و کاتد لیتیوم-غنی با افت ولتاژ کم و ظرفیت پایدار ارائه می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in co-regulating Mn3+ spin state (high-spin to low-spin) and disrupting LiMn6 superlattice order to suppress Jahn–Teller distortion. Significance: this mitigates transition-metal migration, enabling a voltage-stable layered lithium-rich cathode with only 0.17 mV/cycle decay over 500 cycles, high capacity retention, and excellent rate capability—advancing high-energy Mn-based batteries.&lt;br&gt;🏷 lithium-rich oxide cathode · spin-state regulation · superlattice disordering · transition metal migration · voltage decay</description>
-<category>lithium-rich oxide cathode</category>
-<category>spin-state regulation</category>
-<category>superlattice disordering</category>
-<category>transition metal migration</category>
-<category>voltage decay</category>
 </item>
 </channel>
 </rss>
