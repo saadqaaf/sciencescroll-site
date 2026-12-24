@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 16:02:24 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:02:59 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Halogen‐Functionalized COF‐Based Gel Polymer Electrolytes for Quasi‐Solid‐State Lithium Metal Batteries</title>
+<link>https://doi.org/10.1002/adma.76250</link>
+<guid isPermaLink="false">10.1002/adma.76250</guid>
+<pubDate>Thu, 24 Dec 2026 17:02:57 GMT</pubDate>
+<description>الکترولیت ژل پلیمری COF فلوئوردار با تثبیت Ni2+ و تسهیل انتقال Li+، پایداری رابط و عملکرد باتری لیتیوم-فلز ولتاژ بالا را بهبود می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in fluorine-functionalized COF-based gel polymer electrolytes that immobilize leached Ni²⁺ ions and suppress solvent decomposition, forming thin dense EEIs while enabling fast Li⁺ transport. Significance: achieving a 0.82 Li⁺ transference number, 9.5×10⁻⁴ S cm⁻¹ conductivity, 3000 h cycling, 86% capacity retention after 200 cycles at 4.6 V, and stable operation at −10°C, offering a new strategy for interfacial stability in quasi-solid-state lithium metal batteries.&lt;br&gt;🏷 COF gel electrolyte · lithium metal battery · fluorine functionalization · interfacial stability · Li+ transport</description>
+<category>COF gel electrolyte</category>
+<category>lithium metal battery</category>
+<category>fluorine functionalization</category>
+<category>interfacial stability</category>
+<category>Li+ transport</category>
+</item>
 <item>
 <title>Activation-driven capacity enhancement in dual redox-active disulfide polymers for lithium-organic batteries</title>
 <link>https://doi.org/10.1016/j.est.2026.126401</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: An integrated re
 <category>redox coupling</category>
 <category>sulfur conversion</category>
 <category>composite cathode</category>
-</item>
-<item>
-<title>Weakly Coordinating Polymeric Diluents Enable Selective Plasticization and Functional Decoupling in Bicontinuous Polymer Electrolytes</title>
-<link>https://doi.org/10.1002/adfm.80428</link>
-<guid isPermaLink="false">10.1002/adfm.80428</guid>
-<pubDate>Tue, 22 Dec 2026 18:03:05 GMT</pubDate>
-<description>دیلوئنت‌های پلیمری ضعیف‌کوئوردینه‌کننده در الکترولیت دوفازی Pebax/PAA، رسانایی یونی و استحکام مکانیکی را هم‌زمان بهبود می‌دهند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using weakly coordinating polymeric diluents (polyamic acid) to selectively plasticize Li+-solvating Pebax domains in bicontinuous electrolytes, decoupling ion transport from mechanical strength. Significance: achieves 0.317 mS cm−1 conductivity, 6.06 MPa strength, 2.7 mA cm−2 critical current density, and 1000 h Li||Li cycling, establishing selective plasticization as a design strategy for multiphase polymer electrolytes.&lt;br&gt;🏷 polymer electrolyte · selective plasticization · bicontinuous structure · lithium metal battery · Pebax-PAA</description>
-<category>polymer electrolyte</category>
-<category>selective plasticization</category>
-<category>bicontinuous structure</category>
-<category>lithium metal battery</category>
-<category>Pebax-PAA</category>
 </item>
 </channel>
 </rss>
