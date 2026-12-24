@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 18:02:33 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:02:10 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A thio-to-oxo coordination relay constructs Ru–O–Fe single-atom sites for lattice oxygen OER</title>
+<link>https://doi.org/10.1016/j.apcatb.2026.127946</link>
+<guid isPermaLink="false">10.1016/j.apcatb.2026.127946</guid>
+<pubDate>Thu, 24 Dec 2026 19:02:08 GMT</pubDate>
+<description>این پژوهش با یک رله هماهنگی thio-to-oxo، جایگاه‌های تک‌اتمی Ru–O–Fe را برای واکنش OER مبتنی بر اکسیژن شبکه می‌سازد.&lt;br&gt;Applied Catalysis B: Environment and Energy | 🔬 Research Article&lt;br&gt;🏷 Ru-O-Fe single-atom · lattice oxygen OER · coordination relay · thio-to-oxo conversion · electrocatalysis</description>
+<category>Ru-O-Fe single-atom</category>
+<category>lattice oxygen OER</category>
+<category>coordination relay</category>
+<category>thio-to-oxo conversion</category>
+<category>electrocatalysis</category>
+</item>
+<item>
+<title>Advances in Recycling Processes for NCM and LFP Li‐Ion Batteries: From Pretreatment to Material Recovery</title>
+<link>https://doi.org/10.1002/sus2.70122</link>
+<guid isPermaLink="false">10.1002/sus2.70122</guid>
+<pubDate>Thu, 24 Dec 2026 19:02:05 GMT</pubDate>
+<description>این مقاله مروری فرآیندهای بازیافت باتری‌های Li-ion با کاتد NCM و LFP را از پیش‌تیمار تا بازیابی مواد بررسی می‌کند و بر مسیرهای وابسته به شیمی کاتد تأکید دارد.&lt;br&gt;SusMat | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 The review&amp;#x27;s novelty lies in its integrated, chemistry-specific perspective linking upstream pretreatment and separation to downstream recovery efficiency for NCM and LFP batteries. It highlights emerging advances—low-temperature roasting, selective LFP separation, and direct relithiation—and their economic and environmental potential. Its significance is guiding tailored, sustainable circular recycling strategies that account for battery chemistry and material value.&lt;br&gt;🏷 Li-ion battery recycling · NCM cathode · LFP cathode · hydrometallurgical recovery · direct regeneration</description>
+<category>Li-ion battery recycling</category>
+<category>NCM cathode</category>
+<category>LFP cathode</category>
+<category>hydrometallurgical recovery</category>
+<category>direct regeneration</category>
+</item>
 <item>
 <title>Thermodynamic engineering of oxygen potentials enabling ultra-low oxygen in fine titanium powders</title>
 <link>https://doi.org/10.1016/j.mattod.2026.103606</link>
@@ -1189,30 +1213,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 liquid metal · active si
 <category>structure-activity relationships</category>
 <category>AI platforms</category>
 <category>multimodal sensing</category>
-</item>
-<item>
-<title>In Situ Growth of Mesoporous Transition Metal Dichalcogenides on Multidimensional Functional Layer: Wavelength‐Selective Response Enables Multilevel Key Wrap</title>
-<link>https://doi.org/10.1002/adma.76198</link>
-<guid isPermaLink="false">10.1002/adma.76198</guid>
-<pubDate>Thu, 24 Dec 2026 07:02:35 GMT</pubDate>
-<description>این کار روشی الکتروشیمیایی برای رشد درجای فیلم‌های مزوپور TMDC روی اسکلت‌های سه‌بعدی ارائه و پاسخ نوری انتخابی طول‌موج را برای رمزنگاری چندسطحی به کار می‌برد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;🏷 mesoporous TMDCs · in situ growth · photoresponse · PUF · key wrap</description>
-<category>mesoporous TMDCs</category>
-<category>in situ growth</category>
-<category>photoresponse</category>
-<category>PUF</category>
-<category>key wrap</category>
-</item>
-<item>
-<title>Quantitative Cryogenic Orbitrap Secondary Ion Mass Spectrometry for Structural Characterization of Lipid Nanoparticles</title>
-<link>https://doi.org/10.1002/adma.76239</link>
-<guid isPermaLink="false">10.1002/adma.76239</guid>
-<pubDate>Thu, 24 Dec 2026 07:02:31 GMT</pubDate>
-<description>این مقاله با Q-Cryo-OrbiSIMS و شبکه عصبی، ترکیب سطحی و جهت‌گیری لیپیدهای نانوذرات لیپیدی حامل RNA را به‌صورت کمی تعیین می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;🏷 lipid nanoparticles · Cryo-OrbiSIMS · quantitative analysis · neural network · RNA delivery</description>
-<category>lipid nanoparticles</category>
-<category>Cryo-OrbiSIMS</category>
-<category>quantitative analysis</category>
-<category>neural network</category>
-<category>RNA delivery</category>
 </item>
 </channel>
 </rss>

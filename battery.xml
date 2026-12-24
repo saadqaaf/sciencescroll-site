@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 18:02:33 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:02:10 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Advances in Recycling Processes for NCM and LFP Li‐Ion Batteries: From Pretreatment to Material Recovery</title>
+<link>https://doi.org/10.1002/sus2.70122</link>
+<guid isPermaLink="false">10.1002/sus2.70122</guid>
+<pubDate>Thu, 24 Dec 2026 19:02:05 GMT</pubDate>
+<description>این مقاله مروری فرآیندهای بازیافت باتری‌های Li-ion با کاتد NCM و LFP را از پیش‌تیمار تا بازیابی مواد بررسی می‌کند و بر مسیرهای وابسته به شیمی کاتد تأکید دارد.&lt;br&gt;SusMat | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 The review&amp;#x27;s novelty lies in its integrated, chemistry-specific perspective linking upstream pretreatment and separation to downstream recovery efficiency for NCM and LFP batteries. It highlights emerging advances—low-temperature roasting, selective LFP separation, and direct relithiation—and their economic and environmental potential. Its significance is guiding tailored, sustainable circular recycling strategies that account for battery chemistry and material value.&lt;br&gt;🏷 Li-ion battery recycling · NCM cathode · LFP cathode · hydrometallurgical recovery · direct regeneration</description>
+<category>Li-ion battery recycling</category>
+<category>NCM cathode</category>
+<category>LFP cathode</category>
+<category>hydrometallurgical recovery</category>
+<category>direct regeneration</category>
+</item>
 <item>
 <title>Confinement Engineering in Supercapacitors: From Fundamental Mechanisms to Hybrid Ion Capacitors</title>
 <link>https://doi.org/10.1002/aenm.72002</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: An integrated re
 <category>Li2S4 conversion</category>
 <category>surface stratification</category>
 <category>reaction network</category>
-</item>
-<item>
-<title>Carbon-Free Ultralight Aluminum Current Collectors with a Porous/Dense Bilayer toward Ambient Li–Air Batteries</title>
-<link>https://doi.org/10.1021/acsnano.6c16476</link>
-<guid isPermaLink="false">10.1021/acsnano.6c16476</guid>
-<pubDate>Tue, 22 Dec 2026 19:03:10 GMT</pubDate>
-<description>جمع‌کننده جریان آلومینیومی فوق‌سبک با ساختار دولایه متخلخل/متراکم برای باتری‌های Li–air طراحی شد که با کاهش Li2CO3 عمر چرخه را افزایش می‌دهد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty is a carbon-free, ultralight bilayer current collector (DP-Al@PI) with porous outer aluminum for Li2O2 formation/decomposition and dense inner aluminum for mechanical support and conductivity. Significance: it resolves the activity–conductivity trade-off, suppresses parasitic Li2CO3, extends cycle life by 25.9% (300 cycles with LiI), and enables flexible ambient Li–air batteries stable over 60 h.&lt;br&gt;🏷 Li-air battery · aluminum current collector · bilayer structure · polyimide nanofiber · Li2CO3 suppression</description>
-<category>Li-air battery</category>
-<category>aluminum current collector</category>
-<category>bilayer structure</category>
-<category>polyimide nanofiber</category>
-<category>Li2CO3 suppression</category>
 </item>
 </channel>
 </rss>
