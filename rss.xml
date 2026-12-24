@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 05:02:28 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:02:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Machine learning in peptidic antifreeze materials</title>
+<link>https://doi.org/10.1016/j.pmatsci.2026.101933</link>
+<guid isPermaLink="false">10.1016/j.pmatsci.2026.101933</guid>
+<pubDate>Thu, 24 Dec 2026 06:02:09 GMT</pubDate>
+<description>این مقاله مروری کاربرد یادگیری ماشین در طراحی و مطالعه مواد ضدیخ پپتیدی و مهار بازبلورینگ یخ را بررسی می‌کند.&lt;br&gt;Progress in Materials Science | ⭐ Review&lt;br&gt;🏷 peptidic antifreeze · machine learning · ice recrystallization inhibition · peptide design · antifreeze proteins</description>
+<category>peptidic antifreeze</category>
+<category>machine learning</category>
+<category>ice recrystallization inhibition</category>
+<category>peptide design</category>
+<category>antifreeze proteins</category>
+</item>
 <item>
 <title>Bioinspired Self-Assembled Cu₄I₄ Cubane–FeN₄ Platforms as Bifunctional Electrocatalysts for ORR and HER</title>
 <link>https://doi.org/10.1039/d6ta08376e</link>
@@ -1207,18 +1219,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 proximity labeling · neu
 <category>VOx/TiO2 catalyst</category>
 <category>N2O selectivity</category>
 <category>selective catalytic reduction</category>
-</item>
-<item>
-<title>Spatial immunoregulation via cell-state programming and direct architectural intervention</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.052</link>
-<guid isPermaLink="false">10.1016/j.scib.2026.12.052</guid>
-<pubDate>Wed, 23 Dec 2026 23:02:03 GMT</pubDate>
-<description>این مقاله با برنامه‌ریزی وضعیت سلولی و مداخله معماری مستقیم، تنظیم فضایی پاسخ ایمنی را برای بازسازی بافت ارائه می‌کند.&lt;br&gt;Science Bulletin | 🔬 Research Article&lt;br&gt;🏷 spatial immunoregulation · cell-state programming · architectural intervention · immune microenvironment · tissue engineering</description>
-<category>spatial immunoregulation</category>
-<category>cell-state programming</category>
-<category>architectural intervention</category>
-<category>immune microenvironment</category>
-<category>tissue engineering</category>
 </item>
 </channel>
 </rss>
