@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 07:02:37 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 08:03:08 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Bioinspired lattice–solid architectures for capillarity-encoded shape morphing</title>
+<link>https://doi.org/10.1016/j.mattod.2026.103604</link>
+<guid isPermaLink="false">10.1016/j.mattod.2026.103604</guid>
+<pubDate>Thu, 24 Dec 2026 08:03:06 GMT</pubDate>
+<description>این پژوهش معماری‌های شبکه‌ای-جامد الهام‌گرفته از طبیعت را برای تغییرشکل کدگذاری‌شده با مویینگی معرفی می‌کند و سازوکار آن را نشان می‌دهد.&lt;br&gt;Materials Today | 🔬 Research Article&lt;br&gt;🏷 bioinspired lattices · shape morphing · capillarity · solid architectures · mechanical metamaterials</description>
+<category>bioinspired lattices</category>
+<category>shape morphing</category>
+<category>capillarity</category>
+<category>solid architectures</category>
+<category>mechanical metamaterials</category>
+</item>
+<item>
+<title>Engineering atomic catalysts for next-generation biosensing: rational design, structure-activity relationships, and emerging AI based multimodal platforms</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218945</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218945</guid>
+<pubDate>Thu, 24 Dec 2026 08:03:03 GMT</pubDate>
+<description>این مقاله مروری به طراحی منطقی کاتالیست‌های اتمی برای حسگرهای زیستی نسل بعد، روابط ساختار-فعالیت و پلتفرم‌های چندوجهی مبتنی بر هوش مصنوعی می‌پردازد.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 atomic catalysts · biosensing · structure-activity relationships · AI platforms · multimodal sensing</description>
+<category>atomic catalysts</category>
+<category>biosensing</category>
+<category>structure-activity relationships</category>
+<category>AI platforms</category>
+<category>multimodal sensing</category>
+</item>
 <item>
 <title>In Situ Growth of Mesoporous Transition Metal Dichalcogenides on Multidimensional Functional Layer: Wavelength‐Selective Response Enables Multilevel Key Wrap</title>
 <link>https://doi.org/10.1002/adma.76198</link>
@@ -1195,30 +1219,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 proximity labeling · neu
 <category>chain extension</category>
 <category>toughness</category>
 <category>supramolecular</category>
-</item>
-<item>
-<title>Nanocrystalline Heterojunction‐Induced High‐Density Interfacial Electronic Coupling for Broadband Microwave Absorption and Enhanced Infrared Radiation</title>
-<link>https://doi.org/10.1002/adfm.80474</link>
-<guid isPermaLink="false">10.1002/adfm.80474</guid>
-<pubDate>Thu, 24 Dec 2026 00:02:28 GMT</pubDate>
-<description>این کار نانوهتروجانکشن Dy2O3/DyFeO3 روی rGO را معرفی می‌کند که جذب مایکروویو پهن‌باند و گسیل مادون قرمز را هم‌زمان بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 microwave absorption · infrared emissivity · heterojunction · Dy2O3/DyFeO3 · reduced graphene oxide</description>
-<category>microwave absorption</category>
-<category>infrared emissivity</category>
-<category>heterojunction</category>
-<category>Dy2O3/DyFeO3</category>
-<category>reduced graphene oxide</category>
-</item>
-<item>
-<title>Anion‐Enriched Solvation Chemistry Enables Stable 4.3 V Layered‐Oxide Anode‐Free Sodium Batteries</title>
-<link>https://doi.org/10.1002/adfm.80424</link>
-<guid isPermaLink="false">10.1002/adfm.80424</guid>
-<pubDate>Thu, 24 Dec 2026 00:02:24 GMT</pubDate>
-<description>این پژوهش با مهندسی ساختار حلال‌پوشی غنی از آنیون در الکترولیت NaPF6، پایداری کاتد ولتاژ بالا و رابط‌های بدون آند را در باتری‌های سدیمی بهبود می‌بخشد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a solvation-structure engineering strategy coupling weak solvent coordination with high NaPF6 concentration to enrich PF6− in the Na+ solvation sheath, reducing free solvent and enhancing oxidative stability. Significance: this electrolyte enables stable 4.3 V layered-oxide anode-free sodium batteries, with Na||NFM cells retaining 84.1% capacity after 200 cycles and pouch cells 82.3% after 300 cycles, offering a viable design strategy for high-voltage AFSMBs.&lt;br&gt;🏷 anode-free sodium battery · solvation structure · high-voltage cathode · electrolyte design · NaPF6</description>
-<category>anode-free sodium battery</category>
-<category>solvation structure</category>
-<category>high-voltage cathode</category>
-<category>electrolyte design</category>
-<category>NaPF6</category>
 </item>
 </channel>
 </rss>
