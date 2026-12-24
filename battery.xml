@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 21:03:02 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 22:04:04 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Enhancing the Potassium Storage Performance of SbBi Alloy Anodes for PIBs via the Synergistic Effect of rGO Compositing and Voltage‐Induced SEI Formation</title>
+<link>https://doi.org/10.1002/smll.77326</link>
+<guid isPermaLink="false">10.1002/smll.77326</guid>
+<pubDate>Thu, 24 Dec 2026 22:03:50 GMT</pubDate>
+<description>آند کامپوزیت SbBi-rGO با تنظیم پنجره ولتاژ و تشکیل SEI غنی از پیوند S-F، ظرفیت 311.5 mAh g−1 پس از 200 چرخه و پایداری بیش از 450 چرخه را در PIBs ارائه می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Novelty: One-step liquid-phase co-reduction of SbBi nanoparticles on rGO, plus voltage-window regulation (3 V cut-off) that induces an S-F-rich, resilient SEI accommodating volume expansion. Significance: Synergistically mitigates 384% volume change and suppresses side reactions, yielding 311.5 mAh g⁻¹ after 200 cycles and 450+ stable cycles, with ex situ and DFT insights into a two-step mechanism—offering a simple design strategy for alloy anodes in potassium-ion batteries.&lt;br&gt;🏷 potassium-ion battery · SbBi alloy · rGO composite · SEI regulation · anode</description>
+<category>potassium-ion battery</category>
+<category>SbBi alloy</category>
+<category>rGO composite</category>
+<category>SEI regulation</category>
+<category>anode</category>
+</item>
+<item>
+<title>Electrolyte and Cathode Design Strategies for Non‐Aqueous Zinc‐Ion Batteries</title>
+<link>https://doi.org/10.1002/smll.77252</link>
+<guid isPermaLink="false">10.1002/smll.77252</guid>
+<pubDate>Thu, 24 Dec 2026 22:03:39 GMT</pubDate>
+<description>این مرور راهبردهای طراحی الکترولیت و کاتد برای باتری‌های یون روی غیرآبی را بررسی کرده و چارچوبی برای مواد کاتدی پایدار و کارآمد ارائه می‌دهد.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 This review uniquely integrates cathode material innovation, structural design, electrolyte engineering, and AI/ML perspectives for non-aqueous Zn-ion batteries. Its significance lies in providing a rational design framework addressing sluggish Zn2+ kinetics, desolvation penalties, and structural distortion, guiding development of safe, high-performance, durable batteries for large-scale energy storage.&lt;br&gt;🏷 zinc-ion battery · non-aqueous electrolyte · cathode design · Zn2+ transport · interfacial compatibility</description>
+<category>zinc-ion battery</category>
+<category>non-aqueous electrolyte</category>
+<category>cathode design</category>
+<category>Zn2+ transport</category>
+<category>interfacial compatibility</category>
+</item>
+<item>
+<title>Mechanism of Metal–Oxygen Bonding Modulation for Stabilizing High‐Nickel Layered Cathodes</title>
+<link>https://doi.org/10.1002/smll.77365</link>
+<guid isPermaLink="false">10.1002/smll.77365</guid>
+<pubDate>Thu, 24 Dec 2026 22:03:35 GMT</pubDate>
+<description>دوپینگ گرادیانی Co در کاتد لایه‌ای پرنیکل LNO پیوندهای Ni-O را تثبیت کرده و پایداری ساختاری و عملکرد الکتروشیمیایی را در دلیتیاسیون عمیق بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using gradient Co doping to anchor lattice oxygen via strong Co─O ionic interactions, enhancing neighboring Ni─O bond ionicity. Advanced spectroscopy reveals suppressed structural distortion and reversible Ni─O evolution during deep delithiation. Significance: C-LNO achieves 178 mAh g⁻¹ after 100 cycles at 0.5 C with stability from −20°C to 50°C, offering mechanistic insight and a strategy for durable high-energy cathodes.&lt;br&gt;🏷 high-nickel cathode · lithium-ion battery · Co gradient doping · lattice oxygen · Ni-O bonding</description>
+<category>high-nickel cathode</category>
+<category>lithium-ion battery</category>
+<category>Co gradient doping</category>
+<category>lattice oxygen</category>
+<category>Ni-O bonding</category>
+</item>
+<item>
+<title>Sustainable Precursor Engineering of Mesopore‐Rich Closed‐Pore Hard Carbon from Sugarcane Bagasse for High‐Performance Sodium‐Ion Batteries: Mechanistic Insights and Practical Validation</title>
+<link>https://doi.org/10.1002/smll.77262</link>
+<guid isPermaLink="false">10.1002/smll.77262</guid>
+<pubDate>Thu, 24 Dec 2026 22:03:28 GMT</pubDate>
+<description>مهندسی پیش‌ماده با بنزیل‌آمین از باگاس نیشکر، کربن سخت غنی از مزوپور و حفره بسته برای آند باتری یون سدیم با ذخیره‌سازی پایدار می‌سازد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a benzylamine-assisted hydrothermal precursor-engineering strategy using sugarcane bagasse to tailor hard carbon pore architecture via amino–aldehyde condensation. This yields mesopore-rich, closed-pore carbon with low surface area (18.5 m²/g), enabling 386 mAh/g, 65% plateau contribution, and 94% retention over 400 cycles. Significance: it links precursor chemistry to Na-storage mechanism and validates scalability in full and pouch cells, offering a sustainable anode route.&lt;br&gt;🏷 hard carbon · sodium-ion battery · sugarcane bagasse · closed-pore · precursor engineering</description>
+<category>hard carbon</category>
+<category>sodium-ion battery</category>
+<category>sugarcane bagasse</category>
+<category>closed-pore</category>
+<category>precursor engineering</category>
+</item>
+<item>
+<title>Metal–Organic Frameworks and Prussian Blue Analogs for Advanced Rechargeable Batteries: Structural Engineering, Ion Transport, and Electrochemical Energy Storage</title>
+<link>https://doi.org/10.1002/smll.77258</link>
+<guid isPermaLink="false">10.1002/smll.77258</guid>
+<pubDate>Thu, 24 Dec 2026 22:02:45 GMT</pubDate>
+<description>این مرور جامع، پیشرفت MOFها و آنالوگ‌های Prussian blue را برای باتری‌های قابل شارژ بررسی و نقش مهندسی ساختار در انتقال یون و ذخیره‌سازی انرژی را تحلیل می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 This review uniquely integrates MOF-derived materials with Prussian blue analogs across five battery systems (LIBs, SIBs, PIBs, LSBs, ZIBs), emphasizing defect engineering, oxygen vacancies, conductive substrates, multi-metal doping, and morphology control. Its significance lies in linking structural design to ion transport, conductivity, and kinetics, highlighting PBAs&amp;#x27; open 3D frameworks and redox centers for efficient multielectron reactions in advanced rechargeable batteries.&lt;br&gt;🏷 metal-organic frameworks · Prussian blue analogs · rechargeable batteries · ion transport · electrode materials</description>
+<category>metal-organic frameworks</category>
+<category>Prussian blue analogs</category>
+<category>rechargeable batteries</category>
+<category>ion transport</category>
+<category>electrode materials</category>
+</item>
 <item>
 <title>An Oxide Solid Electrolyte with Exposed Li-Rich Active Surfaces and a Low Elastic Modulus</title>
 <link>https://doi.org/10.1021/jacs.6c13022</link>
@@ -1147,66 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>graphene oxide</category>
 <category>plasma modification</category>
 <category>zinc deposition</category>
-</item>
-<item>
-<title>Solvophilicity-Regulated Bicontinuous Polymerized Deep Eutectic Electrolytes for Concurrently Fast Ion Transport and Stable Lithium Metal Batteries</title>
-<link>https://doi.org/10.1039/d6ta08115k</link>
-<guid isPermaLink="false">10.1039/d6ta08115k</guid>
-<pubDate>Tue, 22 Dec 2026 23:01:57 GMT</pubDate>
-<description>این مقاله الکترولیت‌های یوتکتیک عمیق پلیمری دوفازی با تنظیم solvophilicity را برای انتقال سریع یون و باتری‌های لیتیوم فلزی پایدار ارائه می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in regulating solvophilicity to create bicontinuous polymerized deep eutectic electrolytes, overcoming the conductivity–mechanics trade-off. Significance: enables concurrently fast ion transport and stable lithium metal batteries, advancing safe, high-performance LMBs.&lt;br&gt;🏷 polymerized deep eutectic electrolyte · lithium metal battery · ion transport · solvophilicity · bicontinuous electrolyte</description>
-<category>polymerized deep eutectic electrolyte</category>
-<category>lithium metal battery</category>
-<category>ion transport</category>
-<category>solvophilicity</category>
-<category>bicontinuous electrolyte</category>
-</item>
-<item>
-<title>Mechanochemical Synthesis and Redox Mechanism of Na-excess Cation-Disordered Rocksalt Cathodes</title>
-<link>https://doi.org/10.1039/d6ta06390j</link>
-<guid isPermaLink="false">10.1039/d6ta06390j</guid>
-<pubDate>Tue, 22 Dec 2026 23:01:44 GMT</pubDate>
-<description>این مقاله سنتز مکانیوشیمیایی و مکانیسم ردوکس کاتدهای راکسالت بی‌نظم غنی از سدیم را برای باتری‌های یون سدیم بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using mechanochemical synthesis to create Na-excess cation-disordered rocksalt cathodes, bypassing conventional high-temperature routes, and in elucidating their redox mechanism. Significance: these cathodes can deliver high capacity and structural stability, advancing sodium-ion batteries for large-scale energy storage and electric mobility, where sustainable, low-cost cathode materials are critically needed.&lt;br&gt;🏷 sodium-ion battery · disordered rocksalt cathode · mechanochemical synthesis · redox mechanism · Na-excess cathode</description>
-<category>sodium-ion battery</category>
-<category>disordered rocksalt cathode</category>
-<category>mechanochemical synthesis</category>
-<category>redox mechanism</category>
-<category>Na-excess cathode</category>
-</item>
-<item>
-<title>MnFe2O4/graphene oxide nanostructures on copper-modified nickel foam: Toward high-stability and high-capacitance supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126482</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126482</guid>
-<pubDate>Tue, 22 Dec 2026 21:02:26 GMT</pubDate>
-<description>این مطالعه نانوساختارهای MnFe2O4/گرافن اکسید را روی فوم نیکل اصلاح‌شده با مس برای ابرخازن‌هایی با ظرفیت بالا و پایداری بالا بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MnFe2O4 · graphene oxide · nickel foam · supercapacitor · high capacitance</description>
-<category>MnFe2O4</category>
-<category>graphene oxide</category>
-<category>nickel foam</category>
-<category>supercapacitor</category>
-<category>high capacitance</category>
-</item>
-<item>
-<title>Battery energy storage flexibility passports for import-dependent power systems: Duration, readiness, reliability, and network deliverability</title>
-<link>https://doi.org/10.1016/j.est.2026.126415</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126415</guid>
-<pubDate>Tue, 22 Dec 2026 21:02:22 GMT</pubDate>
-<description>این مقاله گذرنامه‌های انعطاف‌پذیری ذخیره‌سازی انرژی باتری را از نظر مدت، آمادگی، قابلیت اطمینان و تحویل شبکه برای سیستم‌های قدرت وابسته به واردات بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 battery energy storage · flexibility passports · import-dependent power systems · network deliverability · reliability</description>
-<category>battery energy storage</category>
-<category>flexibility passports</category>
-<category>import-dependent power systems</category>
-<category>network deliverability</category>
-<category>reliability</category>
-</item>
-<item>
-<title>Real-world battery state of health estimation with large language model: An adaptation framework integrating dynamic prompt generation and feature modulation</title>
-<link>https://doi.org/10.1016/j.est.2026.126471</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126471</guid>
-<pubDate>Tue, 22 Dec 2026 21:02:18 GMT</pubDate>
-<description>این مقاله یک چارچوب تطبیقی مبتنی بر مدل زبانی بزرگ با تولید پویای پرامپت و مدولاسیون ویژگی‌ها برای تخمین وضعیت سلامت باتری در شرایط واقعی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 battery state of health · large language model · dynamic prompt generation · feature modulation · adaptation framework</description>
-<category>battery state of health</category>
-<category>large language model</category>
-<category>dynamic prompt generation</category>
-<category>feature modulation</category>
-<category>adaptation framework</category>
 </item>
 </channel>
 </rss>
