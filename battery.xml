@@ -5,8 +5,33 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 20:04:04 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:03:02 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An Oxide Solid Electrolyte with Exposed Li-Rich Active Surfaces and a Low Elastic Modulus</title>
+<link>https://doi.org/10.1021/jacs.6c13022</link>
+<guid isPermaLink="false">10.1021/jacs.6c13022</guid>
+<pubDate>Thu, 24 Dec 2026 21:02:53 GMT</pubDate>
+<description>این مقاله الکترولیت جامد اکسیدی LLPO با سطوح فعال غنی از Li و مدول الاستیک پایین را معرفی می‌کند که چگالی‌پذیری و عملکرد باتری‌های تمام‌جامد را بهبود می‌دهد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engineering Li3La(PO4)2 with exposed (101̅) Li-rich surfaces that drive interparticle fusion, achieving 91.1% density by cold compression and lowering elastic modulus to 21 GPa via Li dislocations. Significance: this overcomes oxide rigidity, reduces interfacial impedance, enables stable high-capacity ASSB cycling (300 cycles, up to 4.5 mAh cm–2 pouch cell at 1.7 MPa), advancing practical oxide-based solid-state batteries.&lt;br&gt;🏷 oxide solid electrolyte · Li3La(PO4)2 · all-solid-state battery · low elastic modulus · Li-rich surfaces</description>
+<category>oxide solid electrolyte</category>
+<category>Li3La(PO4)2</category>
+<category>all-solid-state battery</category>
+<category>low elastic modulus</category>
+<category>Li-rich surfaces</category>
+</item>
+<item>
+<title>Locally concentrated zinc micro-aqueous cluster electrolyte enabling 5.4 V stability for high-voltage zinc-ion batteries across wide temperatures</title>
+<link>https://doi.org/10.1093/nsr/nwag790</link>
+<guid isPermaLink="false">10.1093/nsr/nwag790</guid>
+<pubDate>Thu, 24 Dec 2026 21:02:23 GMT</pubDate>
+<description>الکترولیت خوشه‌ای میکروآبی با فاز میانی SiO2-P2O5 پنجره پایداری الکتروشیمیایی را به ۵٫۴ ولت گسترش داده و باتری یون‌روی با پایداری بالا در دمای ۲۰- تا ۶۰ درجه سانتی‌گراد ارائه می‌دهد.&lt;br&gt;National Science Review | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a micro-aqueous cluster electrolyte that disrupts bulk hydrogen bonding and forms a SiO2-P2O5 interphase on both electrodes, enabling a 5.4 V stability window and Zn(100) deposition. Significance: high-voltage V2O5//Zn cells with 1.6 V plateau operate from −20 to 60°C, delivering 254.8 Wh kg−1 pouch cells and advancing practical high-energy aqueous zinc batteries.&lt;br&gt;🏷 zinc-ion batteries · micro-aqueous cluster electrolyte · high-voltage stability · wide temperature range · inorganic interphase</description>
+<category>zinc-ion batteries</category>
+<category>micro-aqueous cluster electrolyte</category>
+<category>high-voltage stability</category>
+<category>wide temperature range</category>
+<category>inorganic interphase</category>
+</item>
 <item>
 <title>Diamond‐Derived Graphite with Flexible Li‐Ion Pathways for Fast‐Charging Lithium‐Ion Batteries</title>
 <link>https://doi.org/10.1002/adfm.80447</link>
@@ -1182,30 +1207,6 @@
 <category>dynamic prompt generation</category>
 <category>feature modulation</category>
 <category>adaptation framework</category>
-</item>
-<item>
-<title>A Bioinspired Double-Sided Tape That Conquers Chemical and Mechanical Degradation for Durable Graphite Anodes</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122419</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122419</guid>
-<pubDate>Tue, 22 Dec 2026 20:03:06 GMT</pubDate>
-<description>این پژوهش یک نوار چسب دوطرفه الهام‌گرفته از طبیعت را برای غلبه بر تخریب شیمیایی و مکانیکی آندهای گرافیتی پایدار معرفی می‌کند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 graphite anode · double-sided tape · bioinspired binder · chemical degradation · mechanical degradation</description>
-<category>graphite anode</category>
-<category>double-sided tape</category>
-<category>bioinspired binder</category>
-<category>chemical degradation</category>
-<category>mechanical degradation</category>
-</item>
-<item>
-<title>Molecular Bridging Enabled Interfacial Reconstruction for High‐Performance Composite Solid Electrolytes</title>
-<link>https://doi.org/10.1002/smll.77387</link>
-<guid isPermaLink="false">10.1002/smll.77387</guid>
-<pubDate>Tue, 22 Dec 2026 20:02:37 GMT</pubDate>
-<description>با اصلاح سطح LLZTO توسط اسید فیتیک، رابط معدنی/آلی بازسازی شد و رسانایی یونی و عدد انتقال Li+ در الکترولیت جامد کامپوزیت بهبود یافت و عملکرد نرخ باتری Li||NCM811 ارتقا پیدا کرد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using phytic acid as a molecular bridge to reconstruct the LLZTO/polymer interface, removing Li₂CO₃ and creating active Li⁺ conduction pathways. Significance: the optimized electrolyte achieves 0.31 mS cm⁻¹ conductivity, 0.52 Li⁺ transference number, and 135 mAh g⁻¹ at 5C, transforming passive ceramic/polymer boundaries into active, stress-adaptive interphases for high-performance solid-state batteries.&lt;br&gt;🏷 composite solid electrolyte · LLZTO · phytic acid · interfacial engineering · Li-ion conduction</description>
-<category>composite solid electrolyte</category>
-<category>LLZTO</category>
-<category>phytic acid</category>
-<category>interfacial engineering</category>
-<category>Li-ion conduction</category>
 </item>
 </channel>
 </rss>
