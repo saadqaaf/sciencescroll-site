@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 22:04:04 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:02:25 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Decentralised dispatch of mobile energy storage using closed-form locational pricing in coupled traffic–power networks</title>
+<link>https://doi.org/10.1016/j.est.2026.126446</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126446</guid>
+<pubDate>Thu, 24 Dec 2026 23:02:23 GMT</pubDate>
+<description>این پژوهش روشی غیرمتمرکز برای اعزام ذخیره‌سازی انرژی متحرک با قیمت‌گذاری مکانی بسته در شبکه‌های درهم‌تنیده ترافیک و برق ارائه می‌دهد و کارایی آن را نشان می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 mobile energy storage · decentralised dispatch · locational pricing · traffic-power networks · closed-form pricing</description>
+<category>mobile energy storage</category>
+<category>decentralised dispatch</category>
+<category>locational pricing</category>
+<category>traffic-power networks</category>
+<category>closed-form pricing</category>
+</item>
+<item>
+<title>Influence of coolant parameters on thermal and electrical performance of “cell-to-pack”-structured battery</title>
+<link>https://doi.org/10.1016/j.est.2026.126429</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126429</guid>
+<pubDate>Thu, 24 Dec 2026 23:02:12 GMT</pubDate>
+<description>این پژوهش تأثیر پارامترهای خنک‌کننده را بر عملکرد حرارتی و الکتریکی باتری با ساختار cell-to-pack بررسی می‌کند و نشان می‌دهد که این پارامترها عملکرد سیستم را تحت تأثیر قرار می‌دهند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 cell-to-pack battery · coolant parameters · thermal performance · electrical performance · battery cooling</description>
+<category>cell-to-pack battery</category>
+<category>coolant parameters</category>
+<category>thermal performance</category>
+<category>electrical performance</category>
+<category>battery cooling</category>
+</item>
+<item>
+<title>Testing information assumptions in hybrid storage sizing: Outage foresight and market time resolution</title>
+<link>https://doi.org/10.1016/j.est.2026.126394</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126394</guid>
+<pubDate>Thu, 24 Dec 2026 23:02:08 GMT</pubDate>
+<description>این مقاله فرض‌های اطلاعاتی در اندازه‌گذاری ذخیره‌سازی هیبریدی را با تمرکز بر پیش‌بینی قطعی و تفکیک زمانی بازار آزمون می‌کند و تأثیر آن‌ها بر نتایج را نشان می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 hybrid storage sizing · outage foresight · market time resolution · information assumptions · energy storage</description>
+<category>hybrid storage sizing</category>
+<category>outage foresight</category>
+<category>market time resolution</category>
+<category>information assumptions</category>
+<category>energy storage</category>
+</item>
+<item>
+<title>Out-of-fold analysis of observed versus expected SOC consumption in real-world electric vehicle fleets</title>
+<link>https://doi.org/10.1016/j.est.2026.126329</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126329</guid>
+<pubDate>Thu, 24 Dec 2026 23:02:04 GMT</pubDate>
+<description>این پژوهش مصرف واقعی SOC در ناوگان‌های خودروی برقی را با مقادیر مورد انتظار مقایسه می‌کند و با تحلیل out-of-fold، الگوهای مصرف و انحرافات را در شرایط رانندگی واقعی ارزیابی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 electric vehicle fleets · SOC consumption · out-of-fold analysis · real-world driving · battery modeling</description>
+<category>electric vehicle fleets</category>
+<category>SOC consumption</category>
+<category>out-of-fold analysis</category>
+<category>real-world driving</category>
+<category>battery modeling</category>
+</item>
 <item>
 <title>Enhancing the Potassium Storage Performance of SbBi Alloy Anodes for PIBs via the Synergistic Effect of rGO Compositing and Voltage‐Induced SEI Formation</title>
 <link>https://doi.org/10.1002/smll.77326</link>
@@ -1159,54 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>interfacial stability</category>
 <category>full cell integration</category>
 <category>sodium metal</category>
-</item>
-<item>
-<title>Tailoring a Multifunction-Coupled Polymer Protective Layer for Highly Reversible Zn Metal Anodes</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105751</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105751</guid>
-<pubDate>Wed, 23 Dec 2026 03:03:02 GMT</pubDate>
-<description>این مقاله یک لایه محافظ پلیمری چندکاره را برای آندهای فلزی Zn با برگشت‌پذیری بالا طراحی و تنظیم می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Zn metal anode · polymer protective layer · multifunction coupling · reversibility · zinc battery</description>
-<category>Zn metal anode</category>
-<category>polymer protective layer</category>
-<category>multifunction coupling</category>
-<category>reversibility</category>
-<category>zinc battery</category>
-</item>
-<item>
-<title>Decoupled Bulk and Interfacial Chemistry via Flame-Retardant Quasi-Solid-State Electrolyte for High-Voltage Lithium Metal Batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105737</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105737</guid>
-<pubDate>Wed, 23 Dec 2026 03:02:58 GMT</pubDate>
-<description>یک الکترولیت شبه‌جامد ضدشعله با جداسازی شیمی حجمی و سطحی، باتری‌های لیتیوم-فلزی ولتاژ بالا را پایدار می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 quasi-solid-state electrolyte · lithium metal battery · flame retardant · high voltage · interfacial chemistry</description>
-<category>quasi-solid-state electrolyte</category>
-<category>lithium metal battery</category>
-<category>flame retardant</category>
-<category>high voltage</category>
-<category>interfacial chemistry</category>
-</item>
-<item>
-<title>Integrating Cost Modeling with Manufacturing Methods for Single Crystal Cathode Materials: Industrial Insights and Innovation Pathways</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00295</link>
-<guid isPermaLink="false">10.1021/acs.chemrev.6c00295</guid>
-<pubDate>Tue, 22 Dec 2026 23:02:06 GMT</pubDate>
-<description>این مقاله مروری مدل‌سازی هزینه را با روش‌های تولید کاتدهای تک‌کریستالی ترکیب کرده و چارچوبی ساده برای ارزیابی اقتصادی و مسیرهای نوآوری ارائه می‌دهد.&lt;br&gt;Chemical Reviews | ⭐ Review&lt;br&gt;💡 This work uniquely integrates cost modeling with manufacturing methods for single crystal cathode materials, addressing the common disconnect between economic viability and electrochemical performance in early research. It provides a cost-oriented overview of synthesis routes, highlights challenges in transferable cost models, and offers a simplified framework for preliminary techno-economic evaluation, plus industry-informed innovation pathways to reduce production costs.&lt;br&gt;🏷 single crystal cathode · cost modeling · cathode manufacturing · techno-economic evaluation · CAM production</description>
-<category>single crystal cathode</category>
-<category>cost modeling</category>
-<category>cathode manufacturing</category>
-<category>techno-economic evaluation</category>
-<category>CAM production</category>
-</item>
-<item>
-<title>Commercial Glass-Fiber Separators Modified with Plasma-Derived Graphene Oxide for Uniform Zinc Deposition and Durable Zinc-Ion Batteries</title>
-<link>https://doi.org/10.1039/d6ta07839g</link>
-<guid isPermaLink="false">10.1039/d6ta07839g</guid>
-<pubDate>Tue, 22 Dec 2026 23:02:01 GMT</pubDate>
-<description>این مقاله جداکننده‌های تجاری الیاف شیشه اصلاح‌شده با گرافن اکساید پلاسمایی را برای رسوب یکنواخت روی و باتری‌های یون روی بادوام معرفی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in plasma-derived graphene oxide modification of commercial glass-fiber separators, creating a functionalized interface that regulates Zn-ion flux. This enables uniform zinc deposition, suppresses dendrite penetration into the porous separator, and extends cycling durability. Significance: a scalable, low-cost route using commercial separators to improve safety and long-term stability of aqueous zinc-ion batteries.&lt;br&gt;🏷 zinc-ion battery · glass-fiber separator · graphene oxide · plasma modification · zinc deposition</description>
-<category>zinc-ion battery</category>
-<category>glass-fiber separator</category>
-<category>graphene oxide</category>
-<category>plasma modification</category>
-<category>zinc deposition</category>
 </item>
 </channel>
 </rss>
