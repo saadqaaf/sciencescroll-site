@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 17:02:59 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 18:02:33 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Confinement Engineering in Supercapacitors: From Fundamental Mechanisms to Hybrid Ion Capacitors</title>
+<link>https://doi.org/10.1002/aenm.72002</link>
+<guid isPermaLink="false">10.1002/aenm.72002</guid>
+<pubDate>Thu, 24 Dec 2026 18:02:20 GMT</pubDate>
+<description>این مرور، محدودسازی یون و مولکول در ابرخازن‌ها را تعریف و بر اساس شواهد عملیاتی رتبه‌بندی می‌کند و اصل «حداقل محدودسازی لازم» را برای خازن‌های هیبریدی لیتیوم، سدیم و روی پیشنهاد می‌دهد.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 The review redefines confinement by operational length-scale matching and grades evidence from inferred to operando-measured, comparing four confinement types via six measurable descriptors with working windows. It classifies architectures by when confinement acts, traces them into Li-, Na-, and Zn-ion hybrid capacitors, and proposes &amp;quot;minimum necessary confinement&amp;quot; as a design principle, plus reporting standards to curb over-confinement.&lt;br&gt;🏷 confinement engineering · supercapacitors · hybrid ion capacitors · desolvation · operando characterization</description>
+<category>confinement engineering</category>
+<category>supercapacitors</category>
+<category>hybrid ion capacitors</category>
+<category>desolvation</category>
+<category>operando characterization</category>
+</item>
+<item>
+<title>Direct Experimental Evidence for Ion Desolvation Upon Charging Sub‐Nanometer Pores</title>
+<link>https://doi.org/10.1002/aenm.71918</link>
+<guid isPermaLink="false">10.1002/aenm.71918</guid>
+<pubDate>Thu, 24 Dec 2026 18:02:16 GMT</pubDate>
+<description>این پژوهش با SAXS عملیاتی نشان می‌دهد که در اولترامیکروپورهای کربن، یون‌های CsCl در حین شارژ دسالواسیون قابل‌توجهی تجربه می‌کنند و ذخیره بار با کسر اولترامیکروپور همبستگی قوی دارد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using operando SAXS with simultaneous X-ray transmission on a hierarchical carbon model to directly resolve pore-size-specific ion adsorption and quantify desolvation in ultramicropores. Significance: it provides the first direct experimental evidence of ion desolvation upon charging sub-nanometer pores, showing ultramicropore fraction—not total micropore volume—governs charge storage, yielding design rules for supercapacitors and capacitive deionization.&lt;br&gt;🏷 ion desolvation · ultramicropores · operando SAXS · supercapacitors · capacitive deionization</description>
+<category>ion desolvation</category>
+<category>ultramicropores</category>
+<category>operando SAXS</category>
+<category>supercapacitors</category>
+<category>capacitive deionization</category>
+</item>
 <item>
 <title>Halogen‐Functionalized COF‐Based Gel Polymer Electrolytes for Quasi‐Solid‐State Lithium Metal Batteries</title>
 <link>https://doi.org/10.1002/adma.76250</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: An integrated re
 <category>bilayer structure</category>
 <category>polyimide nanofiber</category>
 <category>Li2CO3 suppression</category>
-</item>
-<item>
-<title>Scenario-Adaptive Learning Enables Generalizable Machine-Learning Potential across Complex Solid-State Electrolytes</title>
-<link>https://doi.org/10.1021/acsnano.6c21075</link>
-<guid isPermaLink="false">10.1021/acsnano.6c21075</guid>
-<pubDate>Tue, 22 Dec 2026 19:02:51 GMT</pubDate>
-<description>این کار یک گردش‌کار ساخت مجموعه آموزشی سناریو-تطبیقی برای پتانسیل یادگیری ماشین ارائه می‌دهد که شبیه‌سازی یکپارچه انتشار Li، آمورف‌شدن و تخریب رابط در Li2ZrCl6 را ممکن می‌کند.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty is a scenario-adaptive training-set workflow combining Local Structure Feature Select (minimum-complete seed set) with Scenario-Aware Residual Adaptation Select to enrich machine-learning potentials from dynamic and reactive pools. Significance: it enables unified simulation of Li-ion diffusion, amorphization, phase transformation, and interfacial degradation in Li2ZrCl6, identifies Zr-sublattice ordering as a linking descriptor, and shows transferability to layered oxides and LLZO.&lt;br&gt;🏷 machine-learning potential · solid electrolyte · Li2ZrCl6 · training-set construction · Li-ion diffusion</description>
-<category>machine-learning potential</category>
-<category>solid electrolyte</category>
-<category>Li2ZrCl6</category>
-<category>training-set construction</category>
-<category>Li-ion diffusion</category>
-</item>
-<item>
-<title>Redox‐Coupled Li 2 S–CoS 2 Heterointerfaces Enable Fast and Durable Sulfur Conversion in All‐Solid‐State Lithium–Sulfur Batteries</title>
-<link>https://doi.org/10.1002/adfm.80412</link>
-<guid isPermaLink="false">10.1002/adfm.80412</guid>
-<pubDate>Tue, 22 Dec 2026 18:03:15 GMT</pubDate>
-<description>رابط ناهمگون Li2S–CoS2 با کوپل ردوکس، تبدیل سریع و پایدار گوگرد را در باتری‌های تمام‌جامد لیتیوم–گوگرد امکان‌پذیر می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in constructing a redox-coupled Li2S–CoS2 sulfide heterointerface that enables intimate nanoscale contact, accelerating Li2S activation and suppressing conversion polarization. Significantly, this strategy yields 1014.5 mAh g−1 at 0.05 C and 91.2% capacity retention over 2500 cycles at 2 C, offering a viable route to durable, high-loading all-solid-state lithium–sulfur batteries.&lt;br&gt;🏷 all-solid-state Li-S battery · Li2S-CoS2 heterointerface · redox coupling · sulfur conversion · composite cathode</description>
-<category>all-solid-state Li-S battery</category>
-<category>Li2S-CoS2 heterointerface</category>
-<category>redox coupling</category>
-<category>sulfur conversion</category>
-<category>composite cathode</category>
 </item>
 </channel>
 </rss>
