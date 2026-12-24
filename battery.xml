@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 08:03:08 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 09:03:01 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Particle-Level Integration of Conductive and Binding Networks Enables High-Loading PTFE-Free Dry Cathodes</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105758</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105758</guid>
+<pubDate>Thu, 24 Dec 2026 09:02:59 GMT</pubDate>
+<description>ادغام شبکه‌های رسانا و چسبنده در سطح ذرات، کاتدهای خشک بدون PTFE با بارگذاری بالا را برای باتری‌ها ممکن می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 dry cathode · PTFE-free · conductive network · binding network · high-loading electrode</description>
+<category>dry cathode</category>
+<category>PTFE-free</category>
+<category>conductive network</category>
+<category>binding network</category>
+<category>high-loading electrode</category>
+</item>
+<item>
+<title>Balanced sodium storage kinetics and structural stability of Mn-vacancy rich cathode for sodium ion batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105760</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105760</guid>
+<pubDate>Thu, 24 Dec 2026 09:02:55 GMT</pubDate>
+<description>کاتد غنی از جای‌خالی Mn با تعادل سینتیک ذخیره‌سازی سدیم و پایداری ساختاری، عملکرد باتری یون‌سدیم را بهبود می‌بخشد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 sodium-ion battery · Mn-vacancy cathode · sodium storage kinetics · structural stability · cathode material</description>
+<category>sodium-ion battery</category>
+<category>Mn-vacancy cathode</category>
+<category>sodium storage kinetics</category>
+<category>structural stability</category>
+<category>cathode material</category>
+</item>
 <item>
 <title>Solution-combustion-derived porous LiNiVO4 for high-performance aqueous asymmetric supercapacitors</title>
 <link>https://doi.org/10.1016/j.est.2026.126461</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: An integrated re
 <category>coal liquefaction byproduct</category>
 <category>molten salt activation</category>
 <category>N/O doping</category>
-</item>
-<item>
-<title>Adaptive three-stage resilience planning for distribution systems with pre-event resource provisioning and mobile energy storage coordination</title>
-<link>https://doi.org/10.1016/j.est.2026.126335</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126335</guid>
-<pubDate>Tue, 22 Dec 2026 11:02:23 GMT</pubDate>
-<description>این مقاله برنامه‌ریزی تاب‌آوری سه‌مرحله‌ای تطبیقی برای سیستم‌های توزیع با تأمین پیش از رخداد و هماهنگی ذخیره‌سازی انرژی سیار ارائه می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 resilience planning · distribution systems · mobile energy storage · resource provisioning · three-stage optimization</description>
-<category>resilience planning</category>
-<category>distribution systems</category>
-<category>mobile energy storage</category>
-<category>resource provisioning</category>
-<category>three-stage optimization</category>
-</item>
-<item>
-<title>Interval forecasting-driven optimization for a hybrid energy storage configuration and dispatch</title>
-<link>https://doi.org/10.1016/j.est.2026.126246</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126246</guid>
-<pubDate>Tue, 22 Dec 2026 11:02:19 GMT</pubDate>
-<description>این مقاله یک چارچوب بهینه‌سازی مبتنی بر پیش‌بینی بازه‌ای برای پیکربندی و دیسپاچ ذخیره‌سازی انرژی هیبریدی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 hybrid energy storage · interval forecasting · configuration optimization · dispatch optimization · uncertainty</description>
-<category>hybrid energy storage</category>
-<category>interval forecasting</category>
-<category>configuration optimization</category>
-<category>dispatch optimization</category>
-<category>uncertainty</category>
 </item>
 </channel>
 </rss>
