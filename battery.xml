@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 10:02:28 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 11:05:18 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Supramolecular Anion Recognition Coupled With Solvation Topology Enables Self‐Healing Sulfide‐Based Solid‐State Lithium Metal Batteries</title>
+<link>https://doi.org/10.1002/anie.6833307</link>
+<guid isPermaLink="false">10.1002/anie.6833307</guid>
+<pubDate>Thu, 24 Dec 2026 11:03:32 GMT</pubDate>
+<description>این مقاله با ترکیب شناسایی فوق‌مولکولی آنیون و توپولوژی حلالیت، الکترولیت کامپوزیت خودترمیم‌شونده برای باتری‌های لیتیوم فلزی حالت جامد سولفیدی با رسانایی یونی 1.009×10−3 S cm−1 می‌سازد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupling supramolecular anion recognition (calix@PANI anion sieve) with solvation topology engineering (TTE/DME localized high-concentration electrolyte) in a ternary sulfide composite electrolyte. This enables selective Li⁺ transport, boron-rich self-healing interphases via in situ polymerization, and stable cycling (14,000 h symmetric; 94.4% retention after 240 cycles), significantly advancing interfacial stability of sulfide solid-state lithium metal batteries.&lt;br&gt;🏷 solid-state lithium battery · sulfide electrolyte · supramolecular anion recognition · self-healing electrolyte · solvation topology</description>
+<category>solid-state lithium battery</category>
+<category>sulfide electrolyte</category>
+<category>supramolecular anion recognition</category>
+<category>self-healing electrolyte</category>
+<category>solvation topology</category>
+</item>
+<item>
+<title>Synergistic Particle-Size Regulation and Electrolyte Engineering Enable Stable 4.6V LiCoO2 from -20 to 60 ℃</title>
+<link>https://doi.org/10.1016/j.nanoen.2026.112743</link>
+<guid isPermaLink="false">10.1016/j.nanoen.2026.112743</guid>
+<pubDate>Thu, 24 Dec 2026 11:02:43 GMT</pubDate>
+<description>تنظیم هم‌افزای اندازه ذرات و مهندسی الکترولیت، پایداری LiCoO2 در ولتاژ 4.6V را از -20 تا 60 درجه سانتی‌گراد ممکن می‌سازد.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 LiCoO2 cathode · electrolyte engineering · particle-size regulation · high-voltage stability · wide-temperature operation</description>
+<category>LiCoO2 cathode</category>
+<category>electrolyte engineering</category>
+<category>particle-size regulation</category>
+<category>high-voltage stability</category>
+<category>wide-temperature operation</category>
+</item>
 <item>
 <title>Particle-Level Integration of Conductive and Binding Networks Enables High-Loading PTFE-Free Dry Cathodes</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105758</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: An integrated re
 <category>laser fabrication</category>
 <category>statistical optimization</category>
 <category>geometry design</category>
-</item>
-<item>
-<title>Adaptive data-physics fusion framework for robust lithium-ion battery state of charge estimation across wide temperature ranges and dynamic load profiles</title>
-<link>https://doi.org/10.1016/j.est.2026.126313</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126313</guid>
-<pubDate>Tue, 22 Dec 2026 11:02:34 GMT</pubDate>
-<description>این مقاله چارچوب تلفیق داده و فیزیک تطبیقی را برای تخمین مقاوم حالت شارژ باتری لیتیوم-یون در دماهای گسترده و بارهای دینامیک ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · state of charge · data-physics fusion · temperature robustness · dynamic load</description>
-<category>lithium-ion battery</category>
-<category>state of charge</category>
-<category>data-physics fusion</category>
-<category>temperature robustness</category>
-<category>dynamic load</category>
-</item>
-<item>
-<title>Broad-temperature-range supercapacitors based on N/O-enriched porous carbon fabricated from coal liquefaction byproduct via molten salt activation strategy</title>
-<link>https://doi.org/10.1016/j.est.2026.126442</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126442</guid>
-<pubDate>Tue, 22 Dec 2026 11:02:27 GMT</pubDate>
-<description>این مقاله کربن متخلخل غنی از N/O را از محصول جانبی مایع‌سازی زغال‌سنگ با فعال‌سازی نمک مذاب برای ابرخازن‌های دمای گسترده می‌سازد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 supercapacitors · porous carbon · coal liquefaction byproduct · molten salt activation · N/O doping</description>
-<category>supercapacitors</category>
-<category>porous carbon</category>
-<category>coal liquefaction byproduct</category>
-<category>molten salt activation</category>
-<category>N/O doping</category>
 </item>
 </channel>
 </rss>
