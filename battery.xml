@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 23:02:18 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:03:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Alcohol–Water Complex Dipole Modulation for Stable Ah‐Scale Aqueous Zinc Metal Batteries</title>
+<link>https://doi.org/10.1002/adfm.80408</link>
+<guid isPermaLink="false">10.1002/adfm.80408</guid>
+<pubDate>Thu, 24 Dec 2026 00:02:52 GMT</pubDate>
+<description>این مقاله با تنظیم گشتاور دوقطبی کمپلکس‌های الکل-آب، واکنش‌پذیری آب و رابط‌های دوگانه را در باتری‌های آبی روی-فلز پایدار کرده و سلول‌های کیسه‌ای آمپرساعتی را ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in tuning alcohol–water complex dipole moments via hydroxyl number to control water reactivity and dual-interface chemistry. Mono-hydroxy n-propanol forms low-dipole complexes that suppress proton transport, reconstruct Zn²⁺ solvation, and stabilize both Zn anode and vanadium cathode interfaces. Significance: enabling ampere-hour-scale aqueous zinc pouch cells (1.228 Ah VO₂, 1.0 Ah ZnI₂) with molecular-level design guidelines for multifunctional additives.&lt;br&gt;🏷 aqueous zinc battery · alcohol additive · dipole modulation · interface stabilization · pouch cell</description>
+<category>aqueous zinc battery</category>
+<category>alcohol additive</category>
+<category>dipole modulation</category>
+<category>interface stabilization</category>
+<category>pouch cell</category>
+</item>
+<item>
+<title>High‐Voltage Electrolyte With Anion‐Rich Loosened Solvation Structure for Wide‐Temperature Nickel‐Rich Cathode‐Based Lithium‐Metal Batteries</title>
+<link>https://doi.org/10.1002/adfm.80471</link>
+<guid isPermaLink="false">10.1002/adfm.80471</guid>
+<pubDate>Thu, 24 Dec 2026 00:02:44 GMT</pubDate>
+<description>این پژوهش با الکترولیت دارای ساختار حلال‌پوشی شل و غنی از آنیون، پایداری باتری لیتیوم-فلز با کاتد غنی از نیکل را از −60 تا 60°C بهبود می‌بخشد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Novelty: Introducing DTF diluent into LiBF4–methyl propionate creates an anion-rich loosened solvation structure via weakened DTF–MP and DTF–BF4− interactions, reducing Li+ confinement. Significance: This enables fast desolvation and robust LiF/LiBxOy-rich interphases, letting Li||NCM94 cells cycle stably at 4.7 V from −60 to 60°C (84.6% retention after 160 cycles at −60°C; 80.2% after 130 cycles at 60°C), advancing all-climate lithium-metal batteries.&lt;br&gt;🏷 lithium metal battery · solvation structure · wide-temperature electrolyte · nickel-rich cathode · LiBF4</description>
+<category>lithium metal battery</category>
+<category>solvation structure</category>
+<category>wide-temperature electrolyte</category>
+<category>nickel-rich cathode</category>
+<category>LiBF4</category>
+</item>
+<item>
+<title>Anion‐Enriched Solvation Chemistry Enables Stable 4.3 V Layered‐Oxide Anode‐Free Sodium Batteries</title>
+<link>https://doi.org/10.1002/adfm.80424</link>
+<guid isPermaLink="false">10.1002/adfm.80424</guid>
+<pubDate>Thu, 24 Dec 2026 00:02:24 GMT</pubDate>
+<description>این پژوهش با مهندسی ساختار حلال‌پوشی غنی از آنیون در الکترولیت NaPF6، پایداری کاتد ولتاژ بالا و رابط‌های بدون آند را در باتری‌های سدیمی بهبود می‌بخشد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a solvation-structure engineering strategy coupling weak solvent coordination with high NaPF6 concentration to enrich PF6− in the Na+ solvation sheath, reducing free solvent and enhancing oxidative stability. Significance: this electrolyte enables stable 4.3 V layered-oxide anode-free sodium batteries, with Na||NFM cells retaining 84.1% capacity after 200 cycles and pouch cells 82.3% after 300 cycles, offering a viable design strategy for high-voltage AFSMBs.&lt;br&gt;🏷 anode-free sodium battery · solvation structure · high-voltage cathode · electrolyte design · NaPF6</description>
+<category>anode-free sodium battery</category>
+<category>solvation structure</category>
+<category>high-voltage cathode</category>
+<category>electrolyte design</category>
+<category>NaPF6</category>
+</item>
 <item>
 <title>Hierarchical-Structured Separators Regulate Interfacial Solvation Environment and Spatial Lithium Deposition toward Stable Lithium-Metal Batteries</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105756</link>
@@ -1175,42 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>Au@polypyrrole electrode</category>
 <category>all-solid-state</category>
 <category>wearable electronics</category>
-</item>
-<item>
-<title>Transient-uniformity-oriented thermal–hydraulic optimization of a trabecular-bone-inspired lattice liquid cooling plate for battery thermal management</title>
-<link>https://doi.org/10.1016/j.est.2026.126438</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126438</guid>
-<pubDate>Tue, 22 Dec 2026 01:02:39 GMT</pubDate>
-<description>این مقاله بهینه‌سازی حرارتی-هیدرولیکی یک صفحه خنک‌کننده مایع با ساختار شبکه‌ای الهام‌گرفته از استخوان ترابکولار را برای مدیریت حرارتی باتری با هدف یکنواختی گذرا انجام می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 battery thermal management · liquid cooling plate · lattice structure · thermal-hydraulic optimization · transient uniformity</description>
-<category>battery thermal management</category>
-<category>liquid cooling plate</category>
-<category>lattice structure</category>
-<category>thermal-hydraulic optimization</category>
-<category>transient uniformity</category>
-</item>
-<item>
-<title>Adsorption-catalysis synergy of a polar BeN4 monolayer for efficient polysulfide regulation and sulfur conversion in lithium‑sulfur batteries: A first-principles study</title>
-<link>https://doi.org/10.1016/j.est.2026.126369</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126369</guid>
-<pubDate>Tue, 22 Dec 2026 01:02:35 GMT</pubDate>
-<description>این مطالعه نظری هم‌افزایی جذب-کاتالیز مونولایه قطبی BeN4 را برای تنظیم پلی‌سولفیدها و تبدیل گوگرد در باتری‌های لیتیوم-سولفور بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 BeN4 monolayer · lithium-sulfur battery · polysulfide regulation · adsorption-catalysis · first-principles</description>
-<category>BeN4 monolayer</category>
-<category>lithium-sulfur battery</category>
-<category>polysulfide regulation</category>
-<category>adsorption-catalysis</category>
-<category>first-principles</category>
-</item>
-<item>
-<title>Bilayer solid polymer electrolyte with decoupled anode protection and cathode activation for long-life lithium-oxygen batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126277</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126277</guid>
-<pubDate>Tue, 22 Dec 2026 01:02:31 GMT</pubDate>
-<description>این مقاله الکترولیت پلیمری جامد دولایه‌ای با محافظت آند و فعال‌سازی کاتد جداگانه را برای باتری‌های لیتیوم-اکسیژن با عمر طولانی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 solid polymer electrolyte · bilayer electrolyte · lithium-oxygen battery · anode protection · cathode activation</description>
-<category>solid polymer electrolyte</category>
-<category>bilayer electrolyte</category>
-<category>lithium-oxygen battery</category>
-<category>anode protection</category>
-<category>cathode activation</category>
 </item>
 </channel>
 </rss>
