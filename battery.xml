@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 08:03:19 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 09:03:02 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Reinventing MXene through Prussian blue analogues and metal organic framework engineering for advanced battery storage</title>
+<link>https://doi.org/10.1016/j.est.2026.126413</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126413</guid>
+<pubDate>Fri, 25 Dec 2026 09:03:00 GMT</pubDate>
+<description>این مقاله مروری راهبردهای ترکیب MXene با آنالوگ‌های آبی پروس و چارچوب‌های فلز-آلی را برای بهبود ذخیره‌سازی انرژی در باتری‌ها بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 MXene · Prussian blue analogues · metal-organic frameworks · battery storage · hybrid electrodes</description>
+<category>MXene</category>
+<category>Prussian blue analogues</category>
+<category>metal-organic frameworks</category>
+<category>battery storage</category>
+<category>hybrid electrodes</category>
+</item>
 <item>
 <title>P-coordinated Fe–Co atomic sites in porous carbon nanosheets for bifunctional oxygen electrocatalysis in durable zinc–air batteries</title>
 <link>https://doi.org/10.1016/j.jmst.2026.12.048</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>DFT</category>
 <category>curvature</category>
 <category>binding energy</category>
-</item>
-<item>
-<title>Nickel-Rich Cathodes with Transition-Metal Concentration-Gradient Multiple Shells for High-Capacity and Stable Lithium-Ion Batteries</title>
-<link>https://doi.org/10.1021/acs.nanolett.6c05182</link>
-<guid isPermaLink="false">10.1021/acs.nanolett.6c05182</guid>
-<pubDate>Wed, 23 Dec 2026 08:02:01 GMT</pubDate>
-<description>کاتد LiNi0.79Co0.09Mn0.12O2 با پوسته‌های چندگانه و گرادیان غلظت فلزات واسطه ساخته شد که ظرفیت 220.4 mAh g–1 و پایداری چرخه‌ای بالا در باتری‌های لیتیوم-یون ارائه می‌دهد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in combining compositional regulation with hierarchical multishelled architecture, creating a shell-to-shell transition-metal concentration gradient in LiNi0.79Co0.09Mn0.12O2. Significance: nickel-rich inner shells deliver high capacity, nickel-lean outer shells stabilize interfaces, and intershell cavities buffer strain and suppress radial TM migration, enabling 220.4 mAh g–1, 91.4% initial Coulombic efficiency, and 95.8% retention after 100 cycles at 4.5 V.&lt;br&gt;🏷 nickel-rich cathode · concentration gradient · multishell structure · lithium-ion battery · cyclic stability</description>
-<category>nickel-rich cathode</category>
-<category>concentration gradient</category>
-<category>multishell structure</category>
-<category>lithium-ion battery</category>
-<category>cyclic stability</category>
 </item>
 </channel>
 </rss>
