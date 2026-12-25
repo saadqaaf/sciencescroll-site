@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 10:01:37 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 11:02:18 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Multi-Element Doping and GO Compositing of Na3V2(PO4)2F3 Cathodes: Local Crystal Structure Modulation for High-Performance Sodium-Ion Batteries</title>
+<link>https://doi.org/10.1039/d6ta09476g</link>
+<guid isPermaLink="false">10.1039/d6ta09476g</guid>
+<pubDate>Fri, 25 Dec 2026 11:02:16 GMT</pubDate>
+<description>این پژوهش با دوپینگ چندعنصری Cu، Fe، Mn و Ti و کامپوزیت‌سازی با GO، ساختار محلی کاتد NVPF را برای باتری‌های سدیم‌یونی بهبود می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in multi-element (Cu, Fe, Mn, Ti) doping combined with graphene oxide compositing to modulate NVPF&amp;#x27;s local crystal structure. This dual strategy addresses poor electronic conductivity and sluggish Na+ kinetics, offering a significant route to high-performance sodium-ion battery cathodes with enhanced rate capability and cycling stability.&lt;br&gt;🏷 sodium-ion battery · NVPF cathode · multi-element doping · GO composite · crystal structure modulation</description>
+<category>sodium-ion battery</category>
+<category>NVPF cathode</category>
+<category>multi-element doping</category>
+<category>GO composite</category>
+<category>crystal structure modulation</category>
+</item>
 <item>
 <title>Reinventing MXene through Prussian blue analogues and metal organic framework engineering for advanced battery storage</title>
 <link>https://doi.org/10.1016/j.est.2026.126413</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>steric engineering</category>
 <category>glovebox-free</category>
 <category>redox flow battery</category>
-</item>
-<item>
-<title>Carbon Nanobowls and Nanotubes for Lithium Storage: Unraveling the Interplay between Structural Stability and Lithium Binding</title>
-<link>https://doi.org/10.1039/d6ta08119c</link>
-<guid isPermaLink="false">10.1039/d6ta08119c</guid>
-<pubDate>Wed, 23 Dec 2026 09:03:47 GMT</pubDate>
-<description>محاسبات DFT نشان می‌دهد که ترکیب حلقه و انحنای نانوبول‌ها و نانولوله‌های کربنی، پیوند لیتیوم را در آندهای کربنی به‌صورت وابسته به حالت بار تنظیم می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 This study uses DFT to reveal how ring composition and curvature govern lithium binding in carbon nanobowls and nanotubes, showing these effects depend on the adsorbed system&amp;#x27;s charge state. Its novelty lies in linking structural stability with lithium binding across charge states, offering design principles for improved carbon anodes in lithium storage.&lt;br&gt;🏷 carbon nanobowls · lithium storage · DFT · curvature · binding energy</description>
-<category>carbon nanobowls</category>
-<category>lithium storage</category>
-<category>DFT</category>
-<category>curvature</category>
-<category>binding energy</category>
 </item>
 </channel>
 </rss>
