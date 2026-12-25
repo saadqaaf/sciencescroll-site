@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 03:02:39 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 04:03:05 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Mn‐Fe Ratio‐Dependent Phase Formation and Cation Ordering in Sodium Layered Oxide Cathodes</title>
+<link>https://doi.org/10.1002/aenm.72008</link>
+<guid isPermaLink="false">10.1002/aenm.72008</guid>
+<pubDate>Fri, 25 Dec 2026 04:02:32 GMT</pubDate>
+<description>تغییر نسبت Mn-Fe در اکسیدهای لایه‌ای Na7/9Mn6/9-xCu2/9Fe1/9+xO2 تشکیل فاز O3 غنی از سدیم و نظم کاتیونی را کنترل کرده و ترکیب MCF423 عملکرد بهتری در سلول کامل نشان می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelty: Tracing calcination reveals Mn/Cu form a P3 intermediate while Fe enters later, driving Na-rich O3 formation; Fe substitution lowers the Mn4+/Cu2+ ratio, suppressing long-range Mn-Cu ordering, and PDF shows the O3 model fails to capture local coordination in Fe-rich MCF423. Significance: This compositional pathway enables control of phase formation and cation ordering, yielding superior full-cell performance in Ni-free Na-ion cathodes.&lt;br&gt;🏷 sodium layered oxide · cathode · Mn-Fe ratio · cation ordering · phase formation</description>
+<category>sodium layered oxide</category>
+<category>cathode</category>
+<category>Mn-Fe ratio</category>
+<category>cation ordering</category>
+<category>phase formation</category>
+</item>
+<item>
+<title>In Situ Generated Li 3 N Interlayer in Lithiophilic Porous Carbon Nanofiber Host Enables Ultra‐Stable Lithium Metal Anodes</title>
+<link>https://doi.org/10.1002/aenm.72004</link>
+<guid isPermaLink="false">10.1002/aenm.72004</guid>
+<pubDate>Fri, 25 Dec 2026 04:02:27 GMT</pubDate>
+<description>میزبان نانوالیاف کربنی دوپ‌شده با نیتروژن و لایه Li3N درجا تشکیل‌شده، آند فلز لیتیم را با کاهش موانع هسته‌زنی و پایداری چرخه‌ای بیش از 2800 ساعت در سلول‌های متقارن تقویت می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in electrospun nitrogen-doped porous carbon nanofibers that enable molten Li infiltration and in situ Li₃N interlayer formation via N-Li reaction. Significance: the mesoporous backbone homogenizes Li⁺ flux and buffers volume change, while Li₃N promotes fast Li⁺ transport and stabilizes the SEI, yielding ultra-stable anodes (2800 h symmetric cycling) and durable LiFePO₄ full cells—a scalable route for practical Li metal batteries.&lt;br&gt;🏷 lithium metal anode · Li3N interlayer · carbon nanofiber · lithiophilic host · SEI stabilization</description>
+<category>lithium metal anode</category>
+<category>Li3N interlayer</category>
+<category>carbon nanofiber</category>
+<category>lithiophilic host</category>
+<category>SEI stabilization</category>
+</item>
+<item>
+<title>Limitations of Impedance Spectroscopy in Detecting Interfacial Contact Quality – Insights from Metal Anode Dissolution in Solid‐State Batteries</title>
+<link>https://doi.org/10.1002/aenm.71893</link>
+<guid isPermaLink="false">10.1002/aenm.71893</guid>
+<pubDate>Fri, 25 Dec 2026 04:02:19 GMT</pubDate>
+<description>شبیه‌سازی شبکه الکتریکی سه‌بعدی نشان می‌دهد که اسپکتروسکوپی امپدانس در تشخیص کیفیت تماس بین‌سطحی در باتری‌های حالت جامد محدودیت دارد و نبود سیگنال لزوماً به معنای تماس پایدار نیست.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Using 3D electric network simulations, this study shows impedance spectroscopy lacks a universal detection threshold for interfacial contact loss; detectability depends on remaining contact area, lateral pore distribution, and sample thickness. Finely distributed pores can hide over 90% contact loss, revealing a morphology-induced diagnostic blind spot that undermines interface conclusions drawn from electrical measurements alone.&lt;br&gt;🏷 impedance spectroscopy · solid-state batteries · interfacial contact · metal anode dissolution · 3D electric network</description>
+<category>impedance spectroscopy</category>
+<category>solid-state batteries</category>
+<category>interfacial contact</category>
+<category>metal anode dissolution</category>
+<category>3D electric network</category>
+</item>
 <item>
 <title>Decentralised dispatch of mobile energy storage using closed-form locational pricing in coupled traffic–power networks</title>
 <link>https://doi.org/10.1016/j.est.2026.126446</link>
@@ -1171,42 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>hydrogen-bond network</category>
 <category>fast charging</category>
 <category>low-temperature operation</category>
-</item>
-<item>
-<title>Super-Toughness high-entropy self-healing composite solid electrolyte with rapid ion transport and robust interfacial chemistry for high-performance solid-state lithium metal batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105748</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105748</guid>
-<pubDate>Wed, 23 Dec 2026 03:03:13 GMT</pubDate>
-<description>یک الکترولیت جامد کامپوزیتی خودترمیم با آنتروپی بالا و چقرمگی فوق‌العاده، انتقال یون سریع و شیمی فصل مشترک قوی را برای باتری‌های لیتیوم-فلزی حالت جامد فراهم می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 composite solid electrolyte · high-entropy · self-healing · lithium metal battery · ion transport</description>
-<category>composite solid electrolyte</category>
-<category>high-entropy</category>
-<category>self-healing</category>
-<category>lithium metal battery</category>
-<category>ion transport</category>
-</item>
-<item>
-<title>Multielement Doping and Spinel–Layered Integration Enable High-Capacity Li2MnO3 with Durable Cycling and Suppressed Voltage Decay</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105743</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105743</guid>
-<pubDate>Wed, 23 Dec 2026 03:03:09 GMT</pubDate>
-<description>دوپینگ چندعنصری و ادغام اسپینل-لایه‌ای، Li2MnO3 با ظرفیت بالا و چرخه‌پذیری پایدار و افت ولتاژ سرکوب‌شده را ممکن می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Li2MnO3 · multielement doping · spinel-layered integration · voltage decay · lithium battery</description>
-<category>Li2MnO3</category>
-<category>multielement doping</category>
-<category>spinel-layered integration</category>
-<category>voltage decay</category>
-<category>lithium battery</category>
-</item>
-<item>
-<title>What Limits Solid-State Sodium Metal Batteries: Electrolyte Transport, Interfacial Stability, or Full cell Integration?</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105752</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105752</guid>
-<pubDate>Wed, 23 Dec 2026 03:03:05 GMT</pubDate>
-<description>این مرور، محدودیت‌های باتری‌های سدیم-فلزی حالت جامد را در انتقال الکترولیت، پایداری فصل مشترک و یکپارچگی سلول کامل بررسی می‌کند.&lt;br&gt;Energy Storage Materials | ⭐ Review&lt;br&gt;🏷 solid-state sodium battery · electrolyte transport · interfacial stability · full cell integration · sodium metal</description>
-<category>solid-state sodium battery</category>
-<category>electrolyte transport</category>
-<category>interfacial stability</category>
-<category>full cell integration</category>
-<category>sodium metal</category>
 </item>
 </channel>
 </rss>
