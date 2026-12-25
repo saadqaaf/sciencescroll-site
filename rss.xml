@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 01:04:23 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 02:02:39 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Laser-assisted metal plastic forming technology: mechanisms, processes, and application frontiers</title>
+<link>https://doi.org/10.1016/j.pmatsci.2026.101932</link>
+<guid isPermaLink="false">10.1016/j.pmatsci.2026.101932</guid>
+<pubDate>Fri, 25 Dec 2026 02:02:36 GMT</pubDate>
+<description>این مقاله مروری مکانیزم‌ها، فرآیندها و مرزهای کاربردی فناوری شکل‌دهی پلاستیک فلزات به کمک لیزر را بررسی می‌کند.&lt;br&gt;Progress in Materials Science | ⭐ Review&lt;br&gt;🏷 laser-assisted forming · metal plastic forming · forming mechanisms · process parameters · application frontiers</description>
+<category>laser-assisted forming</category>
+<category>metal plastic forming</category>
+<category>forming mechanisms</category>
+<category>process parameters</category>
+<category>application frontiers</category>
+</item>
+<item>
+<title>Ascendant nanocellulose aerogels for oily wastewater removal: from theories design to functional application, and degradation behavior</title>
+<link>https://doi.org/10.1016/j.pmatsci.2026.101934</link>
+<guid isPermaLink="false">10.1016/j.pmatsci.2026.101934</guid>
+<pubDate>Fri, 25 Dec 2026 02:02:33 GMT</pubDate>
+<description>این مقاله مروری طراحی نظری و کاربردهای نانوسلولز ایروژل برای حذف آلاینده‌های روغنی از پساب و رفتار تخریب آن‌ها را بررسی می‌کند.&lt;br&gt;Progress in Materials Science | ⭐ Review&lt;br&gt;🏷 nanocellulose aerogel · oily wastewater · oil-water separation · adsorption mechanism · degradation behavior</description>
+<category>nanocellulose aerogel</category>
+<category>oily wastewater</category>
+<category>oil-water separation</category>
+<category>adsorption mechanism</category>
+<category>degradation behavior</category>
+</item>
 <item>
 <title>More AI requires more mathematicians</title>
 <link>https://doi.org/10.1126/science.aen5026</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>electromagnetic wave absorption</category>
 <category>intercrystallite connectivity</category>
 <category>CuHHTP</category>
-</item>
-<item>
-<title>Atomic Confinement of Ni Species in Loosely Packed Ni 3 Ta 2 S 8 Enabling High‐Rate and 28 000‐Cycle Ultra‐Stable Sodium Storage</title>
-<link>https://doi.org/10.1002/adfm.80443</link>
-<guid isPermaLink="false">10.1002/adfm.80443</guid>
-<pubDate>Thu, 24 Dec 2026 20:03:08 GMT</pubDate>
-<description>این پژوهش با محدودسازی اتمی Ni در چارچوب Ni3Ta2S8 و کوپلینگ اوربیتالی Ni 3d–Ta 5d، آند تبدیل‌پذیر با نرخ بالا و پایداری چرخه‌ای فوق‌العاده برای باتری یون‌سدیم ارائه می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in atomically dispersing Ni into rigid Ta–S frameworks to form loosely packed 1D Ni₃Ta₂S₈ with sulfur-mediated Ni 3d–Ta 5d orbital coupling, creating a force field for in situ atomic confinement that suppresses Ni migration/aggregation. Significance: this yields ample Na⁺ channels and short diffusion paths, enabling 521 mAh g⁻¹ at 0.2 A g⁻¹ and 247 mAh g⁻¹ at 20 A g⁻¹ over 28,000 cycles, plus stable full cells even at −20°C.&lt;br&gt;🏷 sodium-ion battery · Ni3Ta2S8 anode · atomic confinement · orbital coupling · cycling stability</description>
-<category>sodium-ion battery</category>
-<category>Ni3Ta2S8 anode</category>
-<category>atomic confinement</category>
-<category>orbital coupling</category>
-<category>cycling stability</category>
-</item>
-<item>
-<title>Decoupling Crystallographic From Electronic Dimensionality in 1D Hybrid Metal Halide Scintillators: Quasi‐0D Electronic States for Balanced Exciton Transport and Localization Toward X‐Ray Detection</title>
-<link>https://doi.org/10.1002/adfm.80396</link>
-<guid isPermaLink="false">10.1002/adfm.80396</guid>
-<pubDate>Thu, 24 Dec 2026 20:03:03 GMT</pubDate>
-<description>این پژوهش با جداسازی بعد بلوری از بعد الکترونی در هالید فلزی هیبریدی یک‌بعدی، سوسوزن‌های با بازده نزدیک به یک و تصویربرداری پرتو ایکس با تفکیک مکانی بالا را ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 metal halide scintillator · quasi-0D electronic states · exciton transport · X-ray imaging · Mn doping</description>
-<category>metal halide scintillator</category>
-<category>quasi-0D electronic states</category>
-<category>exciton transport</category>
-<category>X-ray imaging</category>
-<category>Mn doping</category>
 </item>
 </channel>
 </rss>
