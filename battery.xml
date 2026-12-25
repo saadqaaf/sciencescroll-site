@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 06:02:29 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 07:04:59 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Pressure-Dynamics-Guided Prevention of Thermal Runaway in Commercial Electric Vehicle Battery Modules</title>
+<link>https://doi.org/10.1016/j.etran.2026.100675</link>
+<guid isPermaLink="false">10.1016/j.etran.2026.100675</guid>
+<pubDate>Fri, 25 Dec 2026 07:04:40 GMT</pubDate>
+<description>این مقاله با استفاده از دینامیک فشار، از فرار حرارتی در ماژول‌های باتری خودروهای برقی تجاری جلوگیری می‌کند.&lt;br&gt;eTransportation | 🔬 Research Article&lt;br&gt;🏷 thermal runaway · electric vehicle battery · pressure dynamics · battery safety · prevention</description>
+<category>thermal runaway</category>
+<category>electric vehicle battery</category>
+<category>pressure dynamics</category>
+<category>battery safety</category>
+<category>prevention</category>
+</item>
+<item>
+<title>Localized‐High‐Concentration Solid Polymer Electrolytes Enabled by an Amphoteric Ionic Ligand for Fast‐Charging Solid‐State Lithium Metal Batteries</title>
+<link>https://doi.org/10.1002/anie.9510340</link>
+<guid isPermaLink="false">10.1002/anie.9510340</guid>
+<pubDate>Fri, 25 Dec 2026 07:04:27 GMT</pubDate>
+<description>لیگاند یونی آمفوتریک CTF-TF با ایجاد ریزدامنه‌های غلیظ موضعی، انتقال Li+ را در الکترولیت پلیمری جامد PEO تقویت کرده و باتری لیتیوم-فلزی با شارژ سریع را ممکن می‌سازد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using a perfluorinated covalent triazine framework as an amphoteric ionic ligand that simultaneously immobilizes anions via anion-π interactions and weakens Li⁺-ether oxygen coordination, creating localized high-concentration micro-domains. This enables fast Li⁺ hopping, achieving high ionic conductivity (5.72×10⁻⁴ S cm⁻¹) and transference number (0.68), with stable 4 C cycling over 600 cycles—advancing fast-charging solid-state lithium metal batteries.&lt;br&gt;🏷 solid polymer electrolyte · lithium metal battery · amphoteric ionic ligand · localized high concentration · fast charging</description>
+<category>solid polymer electrolyte</category>
+<category>lithium metal battery</category>
+<category>amphoteric ionic ligand</category>
+<category>localized high concentration</category>
+<category>fast charging</category>
+</item>
+<item>
+<title>Bicontinuous Crystalline–Amorphous Heterostructures via Defect Reorganization to Modulate Jahn–Teller Distortion for Highly Stable Sodium‐Ion Batteries</title>
+<link>https://doi.org/10.1002/anie.3505402</link>
+<guid isPermaLink="false">10.1002/anie.3505402</guid>
+<pubDate>Fri, 25 Dec 2026 07:04:10 GMT</pubDate>
+<description>ساختار ناهمگن بلوری-آمورف دوفازی در Na2MnPO4F با جایگزینی وانادیم، اعوجاج Jahn-Teller را مهار کرده و پایداری چرخه‌ای کاتد باتری سدیم-یون را به‌طور چشمگیری بهبود می‌دهد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelty: In situ bicontinuous crystalline–amorphous heterostructures in Na2MnPO4F via controlled V substitution and defect reorganization, creating V/vacancy-rich amorphous channels and heterointerfaces that break Mn3+ eg degeneracy and suppress Jahn–Teller distortion. Significance: Simultaneously buffers lattice strain and modulates electronic structure, enabling 92.3% capacity retention after 500 cycles at 2 C and 73.2% after 3000 cycles at 10 C, advancing stable Mn-based polyanionic cathodes for sodium-ion batteries.&lt;br&gt;🏷 sodium-ion battery · Na2MnPO4F cathode · crystalline-amorphous heterostructure · Jahn-Teller distortion · vanadium substitution</description>
+<category>sodium-ion battery</category>
+<category>Na2MnPO4F cathode</category>
+<category>crystalline-amorphous heterostructure</category>
+<category>Jahn-Teller distortion</category>
+<category>vanadium substitution</category>
+</item>
+<item>
+<title>Screening and Constructing Loose Solvent‐Separated Ion Pairs for Reversible Magnesium Metal Batteries</title>
+<link>https://doi.org/10.1002/anie-26-24207</link>
+<guid isPermaLink="false">10.1002/anie-26-24207</guid>
+<pubDate>Fri, 25 Dec 2026 07:04:02 GMT</pubDate>
+<description>غربالگری محاسباتی برای ساخت جفت‌یون‌های جدا شده با حلال شل، الکترولیت بدون کلرید با چرخه‌پذیری بالا برای باتری‌های منیزیم فلزی قابل شارژ ارائه می‌دهد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a computational screening strategy using three descriptors to construct loose solvent-separated ion pairs (L-SSIPs) via tridentate chelation that weakens Mg²⁺-solvent interactions. Significance: this reconciles salt dissociation with facile desolvation, enabling chloride-free electrolyte with long cycling (1400 h) and high Coulombic efficiency (98.9–99.5%), establishing a rational paradigm for solvation-structure engineering in Mg metal batteries.&lt;br&gt;🏷 magnesium battery · solvent-separated ion pairs · electrolyte design · desolvation · computational screening</description>
+<category>magnesium battery</category>
+<category>solvent-separated ion pairs</category>
+<category>electrolyte design</category>
+<category>desolvation</category>
+<category>computational screening</category>
+</item>
+<item>
+<title>Catalytic Nitrate Reduction Enables Low‐Temperature Quasi‐Solid‐State Lithium Metal Batteries</title>
+<link>https://doi.org/10.1002/anie.5887846</link>
+<guid isPermaLink="false">10.1002/anie.5887846</guid>
+<pubDate>Fri, 25 Dec 2026 07:03:40 GMT</pubDate>
+<description>استراتژی کاتالیستی SnF2 برای بازبرنامه‌ریزی تشکیل SEI در دمای پایین، باتری‌های لیتیوم فلزی شبه‌جامد با چرخه‌پذیری بالا در -10 درجه سانتی‌گراد را ممکن می‌سازد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 Novelty: An SnF₂-mediated interfacial catalytic strategy reprograms low-temperature SEI formation in quasi-solid-state polymer electrolytes, using Sn²⁺ Lewis acid–base coordination to polarize N─O bonds and LiₓSn sites to catalyze deep nitrate reduction to Li₃N. Significance: This yields a robust hybrid SEI (Li₃N, LiF, LiₓSn), lowering Li⁺ transport activation energy ~28% and enabling 10,000 cycles at −10°C with 84.5% retention.&lt;br&gt;🏷 lithium metal battery · quasi-solid electrolyte · SEI formation · nitrate reduction · low temperature</description>
+<category>lithium metal battery</category>
+<category>quasi-solid electrolyte</category>
+<category>SEI formation</category>
+<category>nitrate reduction</category>
+<category>low temperature</category>
+</item>
 <item>
 <title>Deciphering abnormal anion-intercalation-driven irreversible capacity using nanoscale few-layer graphene electrodes</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105759</link>
@@ -1147,66 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>energy management</category>
 <category>battery-supercapacitor hybrid</category>
 <category>quadruped robot</category>
-</item>
-<item>
-<title>Cationic polymer binder for interfacial regulation and stress dissipation in aqueous zinc batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126499</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126499</guid>
-<pubDate>Wed, 23 Dec 2026 07:03:25 GMT</pubDate>
-<description>این پژوهش یک چسب پلیمری کاتیونی برای تنظیم سطح مشترک و کاهش تنش در باتری‌های آبی روی معرفی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 cationic polymer binder · aqueous zinc battery · interfacial regulation · stress dissipation · zinc anode</description>
-<category>cationic polymer binder</category>
-<category>aqueous zinc battery</category>
-<category>interfacial regulation</category>
-<category>stress dissipation</category>
-<category>zinc anode</category>
-</item>
-<item>
-<title>Titanium-based redox flow batteries: Chemistries, shared bottlenecks, and potential application niches</title>
-<link>https://doi.org/10.1016/j.est.2026.126502</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126502</guid>
-<pubDate>Wed, 23 Dec 2026 07:03:22 GMT</pubDate>
-<description>این مقاله مروری شیمی‌های باتری‌های جریان ردوکس مبتنی بر تیتانیوم، گلوگاه‌های مشترک و کاربردهای بالقوه آن‌ها را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 titanium redox flow battery · redox chemistries · shared bottlenecks · application niches · energy storage</description>
-<category>titanium redox flow battery</category>
-<category>redox chemistries</category>
-<category>shared bottlenecks</category>
-<category>application niches</category>
-<category>energy storage</category>
-</item>
-<item>
-<title>High interface stability and excellent thermal stability of Ni-rich LiNi0.8Co0.15Al0.05O2 cathode material via in-situ Nd dual-functional modification</title>
-<link>https://doi.org/10.1016/j.est.2026.126495</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126495</guid>
-<pubDate>Wed, 23 Dec 2026 07:03:18 GMT</pubDate>
-<description>این مقاله با اصلاح درجای دوکاره Nd، پایداری رابط و پایداری حرارتی کاتد غنی از نیکل LiNi0.8Co0.15Al0.05O2 را بهبود می‌بخشد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 NCA cathode · Nd modification · interface stability · thermal stability · lithium-ion battery</description>
-<category>NCA cathode</category>
-<category>Nd modification</category>
-<category>interface stability</category>
-<category>thermal stability</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>Breaking the MgH2 kinetic barrier through low-loading TiMn2-Ti3C2 interfacial engineering</title>
-<link>https://doi.org/10.1016/j.est.2026.126510</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126510</guid>
-<pubDate>Wed, 23 Dec 2026 07:03:15 GMT</pubDate>
-<description>این مقاله با مهندسی رابط TiMn2-Ti3C2 با بارگذاری کم، سد سینتیکی MgH2 را برای ذخیره‌سازی هیدروژن می‌شکند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MgH2 · TiMn2 · Ti3C2 MXene · interfacial engineering · hydrogen storage</description>
-<category>MgH2</category>
-<category>TiMn2</category>
-<category>Ti3C2 MXene</category>
-<category>interfacial engineering</category>
-<category>hydrogen storage</category>
-</item>
-<item>
-<title>A thermodynamic and techno-economic comparison of aquifer-based and vapor-liquid compressed carbon dioxide energy storage under assumed solar-aligned daily operating windows in South Africa</title>
-<link>https://doi.org/10.1016/j.est.2026.126367</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126367</guid>
-<pubDate>Wed, 23 Dec 2026 07:03:11 GMT</pubDate>
-<description>این مقاله مقایسه ترمودینامیکی و فنی-اقتصادی ذخیره‌سازی انرژی CO2 مبتنی بر آبخوان و فشرده بخار-مایع را در پنجره‌های عملیاتی خورشیدی در آفریقای جنوبی ارائه می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 CO2 energy storage · aquifer storage · techno-economic comparison · thermodynamic analysis · South Africa</description>
-<category>CO2 energy storage</category>
-<category>aquifer storage</category>
-<category>techno-economic comparison</category>
-<category>thermodynamic analysis</category>
-<category>South Africa</category>
 </item>
 </channel>
 </rss>
