@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 09:03:02 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 10:01:37 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Architectures of genetic therapy: Innovation in epilepsy</title>
+<link>https://doi.org/10.1016/j.cell.2026.11.042</link>
+<guid isPermaLink="false">10.1016/j.cell.2026.11.042</guid>
+<pubDate>Fri, 25 Dec 2026 10:01:35 GMT</pubDate>
+<description>این مقاله معماری‌های ژن‌درمانی برای صرع را مرور می‌کند و نوآوری‌های اخیر در راهبردهای درمان ژنتیکی این اختلال عصبی را بررسی می‌کند.&lt;br&gt;Cell | ⭐ Review&lt;br&gt;🏷 gene therapy · epilepsy · genetic therapy architectures · viral vectors · neurological disorders</description>
+<category>gene therapy</category>
+<category>epilepsy</category>
+<category>genetic therapy architectures</category>
+<category>viral vectors</category>
+<category>neurological disorders</category>
+</item>
+<item>
+<title>High-β Single-Mode Nanolaser Based on Topological Corner-State Optical Molecule</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c04926</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c04926</guid>
+<pubDate>Fri, 25 Dec 2026 10:01:32 GMT</pubDate>
+<description>این مقاله یک نانولیزور کوانتوم‌داتی مبتنی بر مولکول نوری حالت گوشه‌ای توپولوژیک را نشان می‌دهد که با بهینه‌سازی حفره به لیز تک‌مد با β=0.84 و آستانه 0.57 میکرووات دست می‌یابد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;🏷 nanolaser · topological corner state · quantum dot · single-mode lasing · SSH lattice</description>
+<category>nanolaser</category>
+<category>topological corner state</category>
+<category>quantum dot</category>
+<category>single-mode lasing</category>
+<category>SSH lattice</category>
+</item>
 <item>
 <title>Reinventing MXene through Prussian blue analogues and metal organic framework engineering for advanced battery storage</title>
 <link>https://doi.org/10.1016/j.est.2026.126413</link>
@@ -1187,30 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 transamidation · dynamic
 <category>Hf oxidation</category>
 <category>ambient exposure</category>
 <category>nanoparticles</category>
-</item>
-<item>
-<title>Sustainable Precursor Engineering of Mesopore‐Rich Closed‐Pore Hard Carbon from Sugarcane Bagasse for High‐Performance Sodium‐Ion Batteries: Mechanistic Insights and Practical Validation</title>
-<link>https://doi.org/10.1002/smll.77262</link>
-<guid isPermaLink="false">10.1002/smll.77262</guid>
-<pubDate>Thu, 24 Dec 2026 22:03:28 GMT</pubDate>
-<description>مهندسی پیش‌ماده با بنزیل‌آمین از باگاس نیشکر، کربن سخت غنی از مزوپور و حفره بسته برای آند باتری یون سدیم با ذخیره‌سازی پایدار می‌سازد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a benzylamine-assisted hydrothermal precursor-engineering strategy using sugarcane bagasse to tailor hard carbon pore architecture via amino–aldehyde condensation. This yields mesopore-rich, closed-pore carbon with low surface area (18.5 m²/g), enabling 386 mAh/g, 65% plateau contribution, and 94% retention over 400 cycles. Significance: it links precursor chemistry to Na-storage mechanism and validates scalability in full and pouch cells, offering a sustainable anode route.&lt;br&gt;🏷 hard carbon · sodium-ion battery · sugarcane bagasse · closed-pore · precursor engineering</description>
-<category>hard carbon</category>
-<category>sodium-ion battery</category>
-<category>sugarcane bagasse</category>
-<category>closed-pore</category>
-<category>precursor engineering</category>
-</item>
-<item>
-<title>Site‐Selective Fluorination Modulates Conformational Lock Regimes and Ionic‐Electronic Coupling in Glycolated Polythiophenes</title>
-<link>https://doi.org/10.1002/smll.77358</link>
-<guid isPermaLink="false">10.1002/smll.77358</guid>
-<pubDate>Thu, 24 Dec 2026 22:03:23 GMT</pubDate>
-<description>فلوئوردارسازی انتخابی موقعیت در پلی‌تیوفن‌های گلیکوله، قفل‌های کنفورماسیونی و جفت‌شدگی یونی-الکترونی را تنظیم کرده و عملکرد OECT را بهبود می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 polythiophene · site-selective fluorination · OECT · mixed ionic-electronic conductor · conformational lock</description>
-<category>polythiophene</category>
-<category>site-selective fluorination</category>
-<category>OECT</category>
-<category>mixed ionic-electronic conductor</category>
-<category>conformational lock</category>
 </item>
 </channel>
 </rss>
