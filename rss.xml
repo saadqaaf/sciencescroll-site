@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 15:02:04 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 16:01:55 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Chirality-Dependent Oxygen Evolution in Chiral-Molecule-Modified Plasmonic Photoanodes</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03473</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03473</guid>
+<pubDate>Fri, 25 Dec 2026 16:01:53 GMT</pubDate>
+<description>این مقاله نشان می‌دهد که مولکول‌های کایرال روی فوتوآندهای پلاسمونی Au/TiO2، انتقال انتخابی اسپین حامل‌های داغ را تقویت کرده و تکامل اکسیژن را وابسته به کایرالیته می‌کنند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 chiral molecules · plasmonic photoanodes · oxygen evolution · CISS effect · hot carriers</description>
+<category>chiral molecules</category>
+<category>plasmonic photoanodes</category>
+<category>oxygen evolution</category>
+<category>CISS effect</category>
+<category>hot carriers</category>
+</item>
+<item>
+<title>Electrothermal Fingerprints of Substrate Control in Identically Grown VO 2 Devices</title>
+<link>https://doi.org/10.1002/adfm.80419</link>
+<guid isPermaLink="false">10.1002/adfm.80419</guid>
+<pubDate>Fri, 25 Dec 2026 16:01:49 GMT</pubDate>
+<description>این مقاله نشان می‌دهد که انتخاب زیرلایه، نه خود لایه نازک، رفتار سوئیچینگ مقاومتی دستگاه‌های VO2 با رشد یکسان را از طریق کانال‌های حرارتی و بی‌نظمی ریزساختاری تعیین می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;🏷 VO2 · resistive switching · substrate control · insulator-metal transition · electrothermal</description>
+<category>VO2</category>
+<category>resistive switching</category>
+<category>substrate control</category>
+<category>insulator-metal transition</category>
+<category>electrothermal</category>
+</item>
 <item>
 <title>Directly Fabricated RuO2/Ti Felt Anodes with Tailored Reaction Pathways via Oxygen Vacancies for Durable Acidic OER</title>
 <link>https://doi.org/10.1016/j.apcatb.2026.127970</link>
@@ -1187,30 +1211,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 transamidation · dynamic
 <category>enteropathogens</category>
 <category>gut environment</category>
 <category>mucosal immunity</category>
-</item>
-<item>
-<title>Decentralised dispatch of mobile energy storage using closed-form locational pricing in coupled traffic–power networks</title>
-<link>https://doi.org/10.1016/j.est.2026.126446</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126446</guid>
-<pubDate>Thu, 24 Dec 2026 23:02:23 GMT</pubDate>
-<description>این پژوهش روشی غیرمتمرکز برای اعزام ذخیره‌سازی انرژی متحرک با قیمت‌گذاری مکانی بسته در شبکه‌های درهم‌تنیده ترافیک و برق ارائه می‌دهد و کارایی آن را نشان می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 mobile energy storage · decentralised dispatch · locational pricing · traffic-power networks · closed-form pricing</description>
-<category>mobile energy storage</category>
-<category>decentralised dispatch</category>
-<category>locational pricing</category>
-<category>traffic-power networks</category>
-<category>closed-form pricing</category>
-</item>
-<item>
-<title>Performance evaluation of a high-temperature borehole thermal energy storage demonstrator: Experimental insights from four years of operation</title>
-<link>https://doi.org/10.1016/j.est.2026.126363</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126363</guid>
-<pubDate>Thu, 24 Dec 2026 23:02:19 GMT</pubDate>
-<description>این مقاله عملکرد یک نمایشگر ذخیره‌سازی انرژی حرارتی در چاه با دمای بالا را بر اساس چهار سال بهره‌برداری تجربی ارزیابی می‌کند و بینش‌هایی درباره رفتار حرارتی آن ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 borehole thermal storage · high-temperature storage · thermal energy storage · demonstrator operation · experimental evaluation</description>
-<category>borehole thermal storage</category>
-<category>high-temperature storage</category>
-<category>thermal energy storage</category>
-<category>demonstrator operation</category>
-<category>experimental evaluation</category>
 </item>
 </channel>
 </rss>
