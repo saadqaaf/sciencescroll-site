@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 12:02:14 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 13:02:38 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Redox‐Activating Hydrogel for Four‐Electron Zinc‐Iodine Batteries</title>
+<link>https://doi.org/10.1002/adma.76273</link>
+<guid isPermaLink="false">10.1002/adma.76273</guid>
+<pubDate>Fri, 25 Dec 2026 13:02:20 GMT</pubDate>
+<description>هیدروژل پلی‌آکریل‌آمید ایمیددار، واکنش چهارالکترونی ید را فعال و تثبیت کرده و با کاهش واکنش‌پذیری آب، خودتخلیله‌شدن و دندریت‌های Zn را در باتری Zn-I سرکوب می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an imide-functionalized polyacrylamide hydrogel made via post-polymerization amide-to-imide conversion, whose imide moieties activate and stabilize reversible I−/I0/I+ four-electron chemistry while bridging the network and regulating polymer-water hydrogen bonds and Zn2+ solvation. This suppresses iodine hydrolysis, self-discharge, and dendrites, enabling 7500 h Zn cycling and a four-electron pouch cell, resolving the activity-stability dilemma.&lt;br&gt;🏷 zinc-iodine battery · hydrogel electrolyte · four-electron reaction · imide functionalization · Zn dendrites</description>
+<category>zinc-iodine battery</category>
+<category>hydrogel electrolyte</category>
+<category>four-electron reaction</category>
+<category>imide functionalization</category>
+<category>Zn dendrites</category>
+</item>
 <item>
 <title>Multi-Element Doping and GO Compositing of Na3V2(PO4)2F3 Cathodes: Local Crystal Structure Modulation for High-Performance Sodium-Ion Batteries</title>
 <link>https://doi.org/10.1039/d6ta09476g</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>MLCC</category>
 <category>energy storage</category>
 <category>polarization</category>
-</item>
-<item>
-<title>One-step steric engineering of viologen anolytes toward glovebox-free aqueous organic redox flow batteries</title>
-<link>https://doi.org/10.1039/d6ta09192j</link>
-<guid isPermaLink="false">10.1039/d6ta09192j</guid>
-<pubDate>Wed, 23 Dec 2026 09:03:55 GMT</pubDate>
-<description>مهندسی فضایی یک‌مرحله‌ای آنولیت‌های ویولوژن، باتری‌های جریان ردوکس آبی بدون گلاوباکس را با پایداری و مقیاس‌پذیری بهبود می‌بخشد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in one-step steric engineering of viologen anolytes to suppress dimerization/degradation, enabling glovebox-free operation. Significance: removes the need for oxygen-free assembly, simplifying manufacturing and lowering cost while improving cycling stability, advancing AORFBs toward practical large-scale energy storage.&lt;br&gt;🏷 aqueous organic flow battery · viologen anolyte · steric engineering · glovebox-free · redox flow battery</description>
-<category>aqueous organic flow battery</category>
-<category>viologen anolyte</category>
-<category>steric engineering</category>
-<category>glovebox-free</category>
-<category>redox flow battery</category>
 </item>
 </channel>
 </rss>
