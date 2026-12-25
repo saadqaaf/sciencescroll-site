@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 18:02:41 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 19:02:40 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Phase-resolved current partitioning in composite Si/C anodes: A reduced-order electrochemical model</title>
+<link>https://doi.org/10.1016/j.est.2026.126398</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126398</guid>
+<pubDate>Fri, 25 Dec 2026 19:02:35 GMT</pubDate>
+<description>این مطالعه با یک مدل الکتروشیمیایی مرتبه‌کاهش‌یافته، توزیع جریان وابسته به فاز را در آندهای کامپوزیتی Si/C تحلیل می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Si/C anode · electrochemical model · current partitioning · composite electrode · reduced-order model</description>
+<category>Si/C anode</category>
+<category>electrochemical model</category>
+<category>current partitioning</category>
+<category>composite electrode</category>
+<category>reduced-order model</category>
+</item>
+<item>
+<title>Unlocking the potential of multi-walled carbon nanotube integrated ZnFe2O4/Fe2O3 nanostructured electrode for high-performance asymmetric energy storage devices</title>
+<link>https://doi.org/10.1016/j.est.2026.126263</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126263</guid>
+<pubDate>Fri, 25 Dec 2026 19:02:31 GMT</pubDate>
+<description>این مقاله الکترود نانوساختار ZnFe2O4/Fe2O3 همراه با نانولوله‌های کربنی چندجداره را برای دستگاه‌های ذخیره‌سازی انرژی نامتقارن با عملکرد بالا معرفی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 ZnFe2O4/Fe2O3 · carbon nanotubes · asymmetric supercapacitor · energy storage · nanostructured electrode</description>
+<category>ZnFe2O4/Fe2O3</category>
+<category>carbon nanotubes</category>
+<category>asymmetric supercapacitor</category>
+<category>energy storage</category>
+<category>nanostructured electrode</category>
+</item>
+<item>
+<title>Microwave controlled partial oxidation of MXene regulates SEI formation and sodium storage kinetics</title>
+<link>https://doi.org/10.1016/j.est.2026.126308</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126308</guid>
+<pubDate>Fri, 25 Dec 2026 19:02:27 GMT</pubDate>
+<description>این پژوهش نشان می‌دهد که اکسیداسیون جزئی MXene با مایکروویو، تشکیل SEI و سینتیک ذخیره‌سازی سدیم را تنظیم می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MXene · sodium storage · SEI formation · partial oxidation · microwave treatment</description>
+<category>MXene</category>
+<category>sodium storage</category>
+<category>SEI formation</category>
+<category>partial oxidation</category>
+<category>microwave treatment</category>
+</item>
 <item>
 <title>Molecular adsorption regulation promotes LiF-enriched CEI formation in Ni-rich cathodes</title>
 <link>https://doi.org/10.1016/j.jechem.2026.11.102</link>
@@ -1172,42 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>THF cosolvent</category>
 <category>choline iodide additive</category>
 <category>ZnS conversion kinetics</category>
-</item>
-<item>
-<title>Breaking the Kinetics‐Stability Trade‐Off in Proton Storage via Polymorphic Homointerfaces</title>
-<link>https://doi.org/10.1002/adfm.80405</link>
-<guid isPermaLink="false">10.1002/adfm.80405</guid>
-<pubDate>Wed, 23 Dec 2026 14:03:52 GMT</pubDate>
-<description>این مقاله با ایجاد همواینترفیس پلی‌مورفیک در MoO3، انتقال پروتون را تسریع و شبکه را تثبیت می‌کند و ذخیره‌سازی پروتون آبی با نرخ بالا و پایداری چرخه‌ای بالا را ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in creating polymorphic homointerfaces between chemically identical monoclinic and orthorhombic MoO₃ domains, which decouple proton transport from lattice stability. This coherent coupling enables charge redistribution, lower proton-migration barriers, and lattice pinning that suppresses distortion and Mo dissolution. Significance: it breaks the kinetics–stability trade-off, delivering high-rate, durable aqueous proton storage and an interfacial design principle for energy materials.&lt;br&gt;🏷 aqueous proton storage · MoO3 polymorphic homointerface · proton transport kinetics · lattice stabilization · high-rate cycling</description>
-<category>aqueous proton storage</category>
-<category>MoO3 polymorphic homointerface</category>
-<category>proton transport kinetics</category>
-<category>lattice stabilization</category>
-<category>high-rate cycling</category>
-</item>
-<item>
-<title>Overcoming Site-Dependent Limitations through Na Coordination Reconfiguration in Na4Fe3(PO4)2P2O7 Cathodes</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105754</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105754</guid>
-<pubDate>Wed, 23 Dec 2026 13:03:01 GMT</pubDate>
-<description>این مقاله با بازآرایی هماهنگی Na در کاتدهای Na4Fe3(PO4)2P2O7 محدودیت‌های وابسته به سایت را برطرف می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Na4Fe3(PO4)2P2O7 · Na coordination · cathode · site-dependent limitations · sodium-ion battery</description>
-<category>Na4Fe3(PO4)2P2O7</category>
-<category>Na coordination</category>
-<category>cathode</category>
-<category>site-dependent limitations</category>
-<category>sodium-ion battery</category>
-</item>
-<item>
-<title>Li+ Coordination Environment Modulates Ionogel Phase Separation: Enabling Simultaneous Excellent Ion Transport and Mechanical Properties</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105755</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105755</guid>
-<pubDate>Wed, 23 Dec 2026 13:02:57 GMT</pubDate>
-<description>این مقاله نشان می‌دهد محیط هماهنگی Li+ جدایش فاز ionogel را تنظیم می‌کند و انتقال یون و خواص مکانیکی عالی را همزمان ممکن می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Li+ coordination · ionogel phase separation · ion transport · mechanical properties · electrolyte</description>
-<category>Li+ coordination</category>
-<category>ionogel phase separation</category>
-<category>ion transport</category>
-<category>mechanical properties</category>
-<category>electrolyte</category>
 </item>
 </channel>
 </rss>
