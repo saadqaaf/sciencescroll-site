@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 13:02:38 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 14:02:00 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Lithium-ion recognition dynamics in metal–organic frameworks: Coordination chemistry, solvation thermodynamics, and operando microenvironment evolution</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218920</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218920</guid>
+<pubDate>Fri, 25 Dec 2026 14:01:55 GMT</pubDate>
+<description>این مقاله دینامیک شناسایی یون لیتیوم در چارچوب‌های فلزی-آلی را از نظر شیمی کوئوردیناسیون، ترمودینامیک حلال‌پوشی و تکامل ریزمحیط operando بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 lithium-ion recognition · metal-organic frameworks · coordination chemistry · solvation thermodynamics · operando characterization</description>
+<category>lithium-ion recognition</category>
+<category>metal-organic frameworks</category>
+<category>coordination chemistry</category>
+<category>solvation thermodynamics</category>
+<category>operando characterization</category>
+</item>
 <item>
 <title>Redox‐Activating Hydrogel for Four‐Electron Zinc‐Iodine Batteries</title>
 <link>https://doi.org/10.1002/adma.76273</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>molecular asymmetry</category>
 <category>ionic asymmetry</category>
 <category>topological asymmetry</category>
-</item>
-<item>
-<title>Interlocking lamellar antiferroelectric nanodomains enables quasi‑linear polarization and ultrahigh energy storage in NaNbO3‑based MLCCs</title>
-<link>https://doi.org/10.1039/d6ta08762k</link>
-<guid isPermaLink="false">10.1039/d6ta08762k</guid>
-<pubDate>Wed, 23 Dec 2026 09:04:12 GMT</pubDate>
-<description>دامنه‌های نانویی لایه‌ای درهم‌قفل آنتی‌فروالکتریک در سرامیک‌های مبتنی بر NaNbO3، قطبش شبه‌خطی و ذخیره‌سازی انرژی فوق‌العاده بالا در MLCCها را ممکن می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engineering interlocking lamellar antiferroelectric nanodomains in NaNbO3-based MLCCs, enabling quasi-linear polarization and suppressed hysteresis. This breaks the long-standing Wrec–efficiency trade-off, delivering ultrahigh recoverable energy density with high efficiency—significant for compact, reliable pulsed-power and energy-storage capacitor applications.&lt;br&gt;🏷 antiferroelectric ceramics · NaNbO3 · MLCC · energy storage · polarization</description>
-<category>antiferroelectric ceramics</category>
-<category>NaNbO3</category>
-<category>MLCC</category>
-<category>energy storage</category>
-<category>polarization</category>
 </item>
 </channel>
 </rss>
