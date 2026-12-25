@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 07:04:59 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 08:03:19 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>P-coordinated Fe–Co atomic sites in porous carbon nanosheets for bifunctional oxygen electrocatalysis in durable zinc–air batteries</title>
+<link>https://doi.org/10.1016/j.jmst.2026.12.048</link>
+<guid isPermaLink="false">10.1016/j.jmst.2026.12.048</guid>
+<pubDate>Fri, 25 Dec 2026 08:03:03 GMT</pubDate>
+<description>سایت‌های اتمی Fe–Co هم‌آرایش‌شده با P در نانوصفحات کربن متخلخل، الکتروکاتالیز دوعملکردی اکسیژن را در باتری‌های روی-هوا پایدار می‌کند.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 zinc-air battery · oxygen electrocatalysis · Fe-Co sites · porous carbon · bifunctional catalyst</description>
+<category>zinc-air battery</category>
+<category>oxygen electrocatalysis</category>
+<category>Fe-Co sites</category>
+<category>porous carbon</category>
+<category>bifunctional catalyst</category>
+</item>
 <item>
 <title>Pressure-Dynamics-Guided Prevention of Thermal Runaway in Commercial Electric Vehicle Battery Modules</title>
 <link>https://doi.org/10.1016/j.etran.2026.100675</link>
@@ -1195,18 +1207,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>multishell structure</category>
 <category>lithium-ion battery</category>
 <category>cyclic stability</category>
-</item>
-<item>
-<title>Fuzzy active disturbance rejection control-based energy management with soft arbitration for battery–supercapacitor hybrid energy storage systems of quadruped robots</title>
-<link>https://doi.org/10.1016/j.est.2026.126388</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126388</guid>
-<pubDate>Wed, 23 Dec 2026 07:03:29 GMT</pubDate>
-<description>این مقاله کنترل فعال رد اغتشاش فازی را برای مدیریت انرژی با داوری نرم در سیستم‌های ذخیره‌سازی هیبریدی باتری-ابرخازن ربات‌های چهارپا ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 active disturbance rejection control · fuzzy control · energy management · battery-supercapacitor hybrid · quadruped robot</description>
-<category>active disturbance rejection control</category>
-<category>fuzzy control</category>
-<category>energy management</category>
-<category>battery-supercapacitor hybrid</category>
-<category>quadruped robot</category>
 </item>
 </channel>
 </rss>
