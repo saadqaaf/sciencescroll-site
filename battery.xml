@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 14:02:48 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:03:13 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Water hyacinth environmental menace - ‘Waste to utilization’: Approach to derive graphitic carbon towards prototype solid-state supercapacitor</title>
+<link>https://doi.org/10.1016/j.est.2026.126535</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126535</guid>
+<pubDate>Sat, 26 Dec 2026 15:03:07 GMT</pubDate>
+<description>سنبل آبی به‌عنوان تهدید محیطی برای تولید کربن گرافیتی به کار رفت و در ساخت نمونه اولیه ابرخازن حالت جامد استفاده شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 water hyacinth · graphitic carbon · solid-state supercapacitor · waste utilization · prototype device</description>
+<category>water hyacinth</category>
+<category>graphitic carbon</category>
+<category>solid-state supercapacitor</category>
+<category>waste utilization</category>
+<category>prototype device</category>
+</item>
+<item>
+<title>State of charge estimation of Li-ion batteries: A Transformer-based dual time-scale collaborative approach</title>
+<link>https://doi.org/10.1016/j.est.2026.126447</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126447</guid>
+<pubDate>Sat, 26 Dec 2026 15:03:03 GMT</pubDate>
+<description>یک روش همکاری دو مقیاس زمانی مبتنی بر Transformer برای تخمین وضعیت شارژ باتری‌های لیتیوم-یونی ارائه و ارزیابی شده است.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state-of-charge estimation · lithium-ion battery · Transformer · dual time-scale · collaborative approach</description>
+<category>state-of-charge estimation</category>
+<category>lithium-ion battery</category>
+<category>Transformer</category>
+<category>dual time-scale</category>
+<category>collaborative approach</category>
+</item>
+<item>
+<title>Physics-guided data augmentation with temporal refinement and label-consistency screening for lithium-ion battery state-of-charge estimation</title>
+<link>https://doi.org/10.1016/j.est.2026.126494</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126494</guid>
+<pubDate>Sat, 26 Dec 2026 15:02:58 GMT</pubDate>
+<description>روشی مبتنی بر افزون‌سازی داده فیزیک‌محور با پالایش زمانی و غربالگری سازگاری برچسب برای تخمین وضعیت شارژ باتری لیتیوم-یونی ارائه شده است.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state-of-charge estimation · lithium-ion battery · data augmentation · physics-guided learning · label-consistency screening</description>
+<category>state-of-charge estimation</category>
+<category>lithium-ion battery</category>
+<category>data augmentation</category>
+<category>physics-guided learning</category>
+<category>label-consistency screening</category>
+</item>
+<item>
+<title>Artificial Intelligence for electric vehicle battery recycling: A stage-wise review on strategies, data-driven processes, open challenges, and prospects</title>
+<link>https://doi.org/10.1016/j.est.2026.125727</link>
+<guid isPermaLink="false">10.1016/j.est.2026.125727</guid>
+<pubDate>Sat, 26 Dec 2026 15:02:52 GMT</pubDate>
+<description>این مرور مرحله‌به‌مرحله کاربرد هوش مصنوعی در بازیافت باتری خودروهای برقی را بررسی کرده و راهبردها، چالش‌ها و چشم‌اندازها را تحلیل می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 battery recycling · electric vehicles · artificial intelligence · data-driven processes · stage-wise review</description>
+<category>battery recycling</category>
+<category>electric vehicles</category>
+<category>artificial intelligence</category>
+<category>data-driven processes</category>
+<category>stage-wise review</category>
+</item>
+<item>
+<title>Visible-light-responsive BiVO₄/LiFePO₄ composite cathodes for photo-assisted lithium-ion batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.126477</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126477</guid>
+<pubDate>Sat, 26 Dec 2026 15:02:41 GMT</pubDate>
+<description>کاتدهای کامپوزیتی BiVO₄/LiFePO₄ حساس به نور مرئی برای باتری‌های لیتیوم-یونی فوتوکمکی ساخته شدند و عملکرد فوتوکمکی آن‌ها بررسی شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 BiVO4/LiFePO4 cathode · photo-assisted battery · visible-light response · lithium-ion battery · composite cathode</description>
+<category>BiVO4/LiFePO4 cathode</category>
+<category>photo-assisted battery</category>
+<category>visible-light response</category>
+<category>lithium-ion battery</category>
+<category>composite cathode</category>
+</item>
 <item>
 <title>Renaissance of Metal Hydrides in Lithium Batteries: Perspectives, Challenges, and Opportunities</title>
 <link>https://doi.org/10.1002/adma.202508165</link>
@@ -1148,66 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>kinetic bottlenecks</category>
 <category>interfacial charge transfer</category>
 <category>high-entropy strategy</category>
-</item>
-<item>
-<title>Adaptive Proton‐Blocking Sodium Layers Enable Air‐Stable Sodium‐Ion Cathodes</title>
-<link>https://doi.org/10.1002/anie.6595575</link>
-<guid isPermaLink="false">10.1002/anie.6595575</guid>
-<pubDate>Thu, 24 Dec 2026 01:02:53 GMT</pubDate>
-<description>این مقاله با مهندسی کاتیون مهمان در لایه سدیم، کاتدهای اکسید لایه‌ای پایدار در هوا برای باتری‌های یون سدیم ایجاد می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 Novelty: An adaptive proton-blocking sodium-layer strategy using ammonium guest cations that preferentially occupy vulnerable near-surface sodium sites, creating steric/electrostatic barriers against proton insertion and acting as dynamic pillars during cycling. Significance: It addresses the overlooked initiating proton-insertion mechanism under realistic H₂O/CO₂ conditions, enabling air-stable O3/P2 sodium and potassium cathodes with markedly improved capacity retention in cells and pouch cells.&lt;br&gt;🏷 sodium-ion battery · layered oxide cathode · air stability · proton blocking · ammonium intercalation</description>
-<category>sodium-ion battery</category>
-<category>layered oxide cathode</category>
-<category>air stability</category>
-<category>proton blocking</category>
-<category>ammonium intercalation</category>
-</item>
-<item>
-<title>Alcohol–Water Complex Dipole Modulation for Stable Ah‐Scale Aqueous Zinc Metal Batteries</title>
-<link>https://doi.org/10.1002/adfm.80408</link>
-<guid isPermaLink="false">10.1002/adfm.80408</guid>
-<pubDate>Thu, 24 Dec 2026 00:02:52 GMT</pubDate>
-<description>این مقاله با تنظیم گشتاور دوقطبی کمپلکس‌های الکل-آب، واکنش‌پذیری آب و رابط‌های دوگانه را در باتری‌های آبی روی-فلز پایدار کرده و سلول‌های کیسه‌ای آمپرساعتی را ممکن می‌سازد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in tuning alcohol–water complex dipole moments via hydroxyl number to control water reactivity and dual-interface chemistry. Mono-hydroxy n-propanol forms low-dipole complexes that suppress proton transport, reconstruct Zn²⁺ solvation, and stabilize both Zn anode and vanadium cathode interfaces. Significance: enabling ampere-hour-scale aqueous zinc pouch cells (1.228 Ah VO₂, 1.0 Ah ZnI₂) with molecular-level design guidelines for multifunctional additives.&lt;br&gt;🏷 aqueous zinc battery · alcohol additive · dipole modulation · interface stabilization · pouch cell</description>
-<category>aqueous zinc battery</category>
-<category>alcohol additive</category>
-<category>dipole modulation</category>
-<category>interface stabilization</category>
-<category>pouch cell</category>
-</item>
-<item>
-<title>High‐Voltage Electrolyte With Anion‐Rich Loosened Solvation Structure for Wide‐Temperature Nickel‐Rich Cathode‐Based Lithium‐Metal Batteries</title>
-<link>https://doi.org/10.1002/adfm.80471</link>
-<guid isPermaLink="false">10.1002/adfm.80471</guid>
-<pubDate>Thu, 24 Dec 2026 00:02:44 GMT</pubDate>
-<description>این پژوهش با الکترولیت دارای ساختار حلال‌پوشی شل و غنی از آنیون، پایداری باتری لیتیوم-فلز با کاتد غنی از نیکل را از −60 تا 60°C بهبود می‌بخشد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Novelty: Introducing DTF diluent into LiBF4–methyl propionate creates an anion-rich loosened solvation structure via weakened DTF–MP and DTF–BF4− interactions, reducing Li+ confinement. Significance: This enables fast desolvation and robust LiF/LiBxOy-rich interphases, letting Li||NCM94 cells cycle stably at 4.7 V from −60 to 60°C (84.6% retention after 160 cycles at −60°C; 80.2% after 130 cycles at 60°C), advancing all-climate lithium-metal batteries.&lt;br&gt;🏷 lithium metal battery · solvation structure · wide-temperature electrolyte · nickel-rich cathode · LiBF4</description>
-<category>lithium metal battery</category>
-<category>solvation structure</category>
-<category>wide-temperature electrolyte</category>
-<category>nickel-rich cathode</category>
-<category>LiBF4</category>
-</item>
-<item>
-<title>Anion‐Enriched Solvation Chemistry Enables Stable 4.3 V Layered‐Oxide Anode‐Free Sodium Batteries</title>
-<link>https://doi.org/10.1002/adfm.80424</link>
-<guid isPermaLink="false">10.1002/adfm.80424</guid>
-<pubDate>Thu, 24 Dec 2026 00:02:24 GMT</pubDate>
-<description>این پژوهش با مهندسی ساختار حلال‌پوشی غنی از آنیون در الکترولیت NaPF6، پایداری کاتد ولتاژ بالا و رابط‌های بدون آند را در باتری‌های سدیمی بهبود می‌بخشد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a solvation-structure engineering strategy coupling weak solvent coordination with high NaPF6 concentration to enrich PF6− in the Na+ solvation sheath, reducing free solvent and enhancing oxidative stability. Significance: this electrolyte enables stable 4.3 V layered-oxide anode-free sodium batteries, with Na||NFM cells retaining 84.1% capacity after 200 cycles and pouch cells 82.3% after 300 cycles, offering a viable design strategy for high-voltage AFSMBs.&lt;br&gt;🏷 anode-free sodium battery · solvation structure · high-voltage cathode · electrolyte design · NaPF6</description>
-<category>anode-free sodium battery</category>
-<category>solvation structure</category>
-<category>high-voltage cathode</category>
-<category>electrolyte design</category>
-<category>NaPF6</category>
-</item>
-<item>
-<title>Hierarchical-Structured Separators Regulate Interfacial Solvation Environment and Spatial Lithium Deposition toward Stable Lithium-Metal Batteries</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105756</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105756</guid>
-<pubDate>Wed, 23 Dec 2026 23:02:16 GMT</pubDate>
-<description>این مقاله با جداکننده‌های سلسله‌مراتبی، محیط حل‌شوندگی سطحی و رسوب فضایی لیتیم را تنظیم کرده و پایداری باتری‌های لیتیم-فلزی را بهبود می‌دهد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 lithium-metal battery · hierarchical separator · solvation environment · lithium deposition · interfacial regulation</description>
-<category>lithium-metal battery</category>
-<category>hierarchical separator</category>
-<category>solvation environment</category>
-<category>lithium deposition</category>
-<category>interfacial regulation</category>
 </item>
 </channel>
 </rss>
