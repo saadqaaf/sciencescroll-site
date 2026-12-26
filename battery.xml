@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 18:02:18 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 19:02:48 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement</title>
+<link>https://doi.org/10.1002/adma.75979</link>
+<guid isPermaLink="false">10.1002/adma.75979</guid>
+<pubDate>Sat, 26 Dec 2026 19:02:42 GMT</pubDate>
+<description>این مرور چارچوبی مکانیزم‌محور برای اثرات محدودسازی در تبدیل و ذخیره انرژی و طراحی مواد ارائه می‌دهد.&lt;br&gt;Advanced Materials | ⭐ Review&lt;br&gt;💡 This Review&amp;#x27;s novelty lies in a mechanism-oriented framework linking confined species, boundaries, affected degrees of freedom, and transport penalties, distinguishing geometric confinement, electronic regulation, and microenvironment modulation as coupled yet separable processes. It compares confinement across catalysis and storage systems, provides evidence matrices separating established effects from theory, and identifies species–boundary matching and stabilization–transport balance as key design principles.&lt;br&gt;🏷 confinement engineering · energy conversion · energy storage · ion transport · interfacial stability</description>
+<category>confinement engineering</category>
+<category>energy conversion</category>
+<category>energy storage</category>
+<category>ion transport</category>
+<category>interfacial stability</category>
+</item>
 <item>
 <title>Water hyacinth environmental menace - ‘Waste to utilization’: Approach to derive graphitic carbon towards prototype solid-state supercapacitor</title>
 <link>https://doi.org/10.1016/j.est.2026.126535</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>prelithiation additives</category>
 <category>scale-up</category>
 <category>mitigation strategies</category>
-</item>
-<item>
-<title>Li+/Na+ Diffusion Dynamics and Kinetic Bottlenecks in Low-Temperature Cathodes: Mechanistic Insights and Design Strategies</title>
-<link>https://doi.org/10.1021/acsnano.6c16714</link>
-<guid isPermaLink="false">10.1021/acsnano.6c16714</guid>
-<pubDate>Thu, 24 Dec 2026 01:03:08 GMT</pubDate>
-<description>این مرور، گلوگاه‌های سینتیکی کاتدهای LIB و SIB در دمای پایین را تحلیل کرده و راهکارهای اصلاح اتمی و طراحی چندمقیاسی برای کاهش موانع مهاجرت یون پیشنهاد می‌دهد.&lt;br&gt;ACS Nano | ⭐ Review&lt;br&gt;💡 This review uniquely bridges fundamental mechanistic understanding and practical design by systematically analyzing Li+/Na+ diffusion dynamics and interfacial charge-transfer bottlenecks in low-temperature cathodes. It evaluates layered oxides, polyanionics, and Prussian blue analogues, proposing atomic-level modifications, multiscale architectures, and high-entropy strategies to lower migration barriers and suppress degradation, offering a roadmap for kinetically robust extreme-temperature batteries.&lt;br&gt;🏷 low-temperature cathodes · Li+/Na+ diffusion · kinetic bottlenecks · interfacial charge transfer · high-entropy strategy</description>
-<category>low-temperature cathodes</category>
-<category>Li+/Na+ diffusion</category>
-<category>kinetic bottlenecks</category>
-<category>interfacial charge transfer</category>
-<category>high-entropy strategy</category>
 </item>
 </channel>
 </rss>

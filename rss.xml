@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 18:02:18 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 19:02:48 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dynamic reconstruction-induced spin-state engineering for metal-organic framework electrocatalysts</title>
+<link>https://doi.org/10.1016/j.mser.2026.101365</link>
+<guid isPermaLink="false">10.1016/j.mser.2026.101365</guid>
+<pubDate>Sat, 26 Dec 2026 19:02:46 GMT</pubDate>
+<description>این مقاله مهندسی حالت اسپین ناشی از بازسازی دینامیکی را برای الکتروکاتالیست‌های چارچوب فلز-آلی بررسی می‌کند.&lt;br&gt;Materials Science and Engineering: R: Reports | ⭐ Review&lt;br&gt;🏷 MOF electrocatalysts · spin-state engineering · dynamic reconstruction · electrocatalysis · metal-organic frameworks</description>
+<category>MOF electrocatalysts</category>
+<category>spin-state engineering</category>
+<category>dynamic reconstruction</category>
+<category>electrocatalysis</category>
+<category>metal-organic frameworks</category>
+</item>
+<item>
+<title>Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement</title>
+<link>https://doi.org/10.1002/adma.75979</link>
+<guid isPermaLink="false">10.1002/adma.75979</guid>
+<pubDate>Sat, 26 Dec 2026 19:02:42 GMT</pubDate>
+<description>این مرور چارچوبی مکانیزم‌محور برای اثرات محدودسازی در تبدیل و ذخیره انرژی و طراحی مواد ارائه می‌دهد.&lt;br&gt;Advanced Materials | ⭐ Review&lt;br&gt;💡 This Review&amp;#x27;s novelty lies in a mechanism-oriented framework linking confined species, boundaries, affected degrees of freedom, and transport penalties, distinguishing geometric confinement, electronic regulation, and microenvironment modulation as coupled yet separable processes. It compares confinement across catalysis and storage systems, provides evidence matrices separating established effects from theory, and identifies species–boundary matching and stabilization–transport balance as key design principles.&lt;br&gt;🏷 confinement engineering · energy conversion · energy storage · ion transport · interfacial stability</description>
+<category>confinement engineering</category>
+<category>energy conversion</category>
+<category>energy storage</category>
+<category>ion transport</category>
+<category>interfacial stability</category>
+</item>
+<item>
+<title>Programming Living Microrobots: Synthetic Gene Circuits and Modular Assembly for Intelligent Biomedical Microsystems</title>
+<link>https://doi.org/10.1002/adma.76255</link>
+<guid isPermaLink="false">10.1002/adma.76255</guid>
+<pubDate>Sat, 26 Dec 2026 19:02:36 GMT</pubDate>
+<description>این مرور، برنامه‌ریزی میکروربات‌های زنده با مدارهای ژنی مصنوعی و مونتاژ ماژولار را برای کاربردهای زیست‌پزشکی بررسی می‌کند.&lt;br&gt;Advanced Materials | ⭐ Review&lt;br&gt;🏷 living microrobots · synthetic gene circuits · modular assembly · biomedical microsystems · targeted therapy</description>
+<category>living microrobots</category>
+<category>synthetic gene circuits</category>
+<category>modular assembly</category>
+<category>biomedical microsystems</category>
+<category>targeted therapy</category>
+</item>
+<item>
+<title>Development of the ANL-Osaka model of meson-nucleon reactions in the nucleon resonance region</title>
+<link>https://doi.org/10.1016/j.physrep.2026.12.003</link>
+<guid isPermaLink="false">10.1016/j.physrep.2026.12.003</guid>
+<pubDate>Sat, 26 Dec 2026 19:02:31 GMT</pubDate>
+<description>این مقاله مدل ANL-Osaka را برای واکنش‌های مزون-نوکلئون در ناحیه رزونانس نوکلئون توسعه می‌دهد.&lt;br&gt;Physics Reports | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 meson-nucleon reactions · nucleon resonances · ANL-Osaka model · reaction amplitudes · partial-wave analysis</description>
+<category>meson-nucleon reactions</category>
+<category>nucleon resonances</category>
+<category>ANL-Osaka model</category>
+<category>reaction amplitudes</category>
+<category>partial-wave analysis</category>
+</item>
+<item>
+<title>A critical study of mathematical frameworks for the thermophysical characterization of nanofluids</title>
+<link>https://doi.org/10.1016/j.physrep.2026.12.005</link>
+<guid isPermaLink="false">10.1016/j.physrep.2026.12.005</guid>
+<pubDate>Sat, 26 Dec 2026 19:02:27 GMT</pubDate>
+<description>این مقاله چارچوب‌های ریاضی برای توصیف خواص ترموفیزیکی نانوسیال‌ها را به‌صورت انتقادی بررسی می‌کند.&lt;br&gt;Physics Reports | ⭐ Review&lt;br&gt;🏷 nanofluids · thermophysical properties · mathematical modeling · thermal conductivity · viscosity</description>
+<category>nanofluids</category>
+<category>thermophysical properties</category>
+<category>mathematical modeling</category>
+<category>thermal conductivity</category>
+<category>viscosity</category>
+</item>
 <item>
 <title>Cascaded proportional resonant tilt integral controller for multilevel inverter switched capacitor transformerless integrated EV charging station with grid-connected PV applications</title>
 <link>https://doi.org/10.1016/j.est.2026.126320</link>
@@ -1149,68 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 Fischer-Tropsch synthesis
 <category>electromagnetic absorption</category>
 <category>frequency selectivity</category>
 <category>electronic structure</category>
-</item>
-<item>
-<title>Molecular adsorption regulation promotes LiF-enriched CEI formation in Ni-rich cathodes</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.102</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.102</guid>
-<pubDate>Fri, 25 Dec 2026 17:03:26 GMT</pubDate>
-<description>این مقاله نشان می‌دهد تنظیم جذب مولکولی تشکیل CEI غنی از LiF را در کاتدهای غنی از نیکل تقویت می‌کند.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 Ni-rich cathodes · CEI formation · LiF enrichment · molecular adsorption · interface regulation</description>
-<category>Ni-rich cathodes</category>
-<category>CEI formation</category>
-<category>LiF enrichment</category>
-<category>molecular adsorption</category>
-<category>interface regulation</category>
-</item>
-<item>
-<title>Decoding temperature-induced solvation-shell redistribution in binary lithium electrolytes through interpretable machine learning</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.101</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.101</guid>
-<pubDate>Fri, 25 Dec 2026 17:03:22 GMT</pubDate>
-<description>این پژوهش با یادگیری ماشین تفسیرپذیر، بازتوزیع پوسته حل‌پوشانی ناشی از دما را در الکترولیت‌های دوتایی لیتیم رمزگشایی می‌کند.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 lithium electrolytes · solvation shell · machine learning · temperature effect · binary electrolytes</description>
-<category>lithium electrolytes</category>
-<category>solvation shell</category>
-<category>machine learning</category>
-<category>temperature effect</category>
-<category>binary electrolytes</category>
-</item>
-<item>
-<title>Deciphering the thick electrode trilemma: A cross-scale synergistic design paradigm for next-generation batteries</title>
-<link>https://doi.org/10.1016/j.jechem.2026.12.020</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.12.020</guid>
-<pubDate>Fri, 25 Dec 2026 17:03:17 GMT</pubDate>
-<description>این مقاله سه‌گانه الکترودهای ضخیم را بررسی کرده و یک پارادایم طراحی هم‌افزای چندمقیاسی برای باتری‌های نسل بعد ارائه می‌دهد.&lt;br&gt;Journal of Energy Chemistry | ⭐ Review&lt;br&gt;🏷 thick electrodes · battery design · cross-scale synergy · trilemma · next-generation batteries</description>
-<category>thick electrodes</category>
-<category>battery design</category>
-<category>cross-scale synergy</category>
-<category>trilemma</category>
-<category>next-generation batteries</category>
-</item>
-<item>
-<title>Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones</title>
-<link>https://doi.org/10.1021/jacs.6c25011</link>
-<guid isPermaLink="false">10.1021/jacs.6c25011</guid>
-<pubDate>Fri, 25 Dec 2026 17:03:13 GMT</pubDate>
-<description>این مقاله یک روش الکتروشیمیایی نیکل‌کاتالیز شده برای تبدیل کربوکسیلیک اسیدهای آلیفاتیک به کتون‌های کایرال با استفاده از کربن کربوکسیل به عنوان واحد کربونیل انتقالی معرفی می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;🏷 electrochemical transcarbonylation · carboxylic acids · chiral ketones · nickel catalysis · ligand relay</description>
-<category>electrochemical transcarbonylation</category>
-<category>carboxylic acids</category>
-<category>chiral ketones</category>
-<category>nickel catalysis</category>
-<category>ligand relay</category>
-</item>
-<item>
-<title>Anion-Mediated Proton Delivery Governs Interfacial Charge Accumulation in Sulfate Electrolytes</title>
-<link>https://doi.org/10.1021/jacs.6c16202</link>
-<guid isPermaLink="false">10.1021/jacs.6c16202</guid>
-<pubDate>Fri, 25 Dec 2026 17:03:09 GMT</pubDate>
-<description>این پژوهش با طیف‌بینی FTIR عملیاتی نشان می‌دهد که بی‌سولفات به عنوان دهنده پروتون محلی عمل کرده و بازتوزیع سولفات تجمع بار در فصل مشترک الکترولیت‌های سولفاتی را کنترل می‌کند.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelty: Identifies bisulfate (HSO4–) as a local interfacial proton donor and sulfate redistribution as a dynamic charge-accumulation mechanism, revealed via operando FTIR spectroelectrochemistry and DFT. Significance: Explains why mildly acidic sulfate electrolytes outperform proton-rich HCl at intermediate scan rates despite lower bulk proton concentration, establishing anion-mediated proton delivery as a design principle for acidic electrochemical energy storage.&lt;br&gt;🏷 sulfate electrolyte · proton delivery · bisulfate · interfacial charge · FTIR spectroelectrochemistry</description>
-<category>sulfate electrolyte</category>
-<category>proton delivery</category>
-<category>bisulfate</category>
-<category>interfacial charge</category>
-<category>FTIR spectroelectrochemistry</category>
 </item>
 </channel>
 </rss>
