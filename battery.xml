@@ -5,8 +5,92 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 03:02:25 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 04:04:33 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Polar‐Correlation Reconstruction for Field‐Efficient Capacitive Energy Storage</title>
+<link>https://doi.org/10.1002/advs.79449</link>
+<guid isPermaLink="false">10.1002/advs.79449</guid>
+<pubDate>Sat, 26 Dec 2026 04:04:25 GMT</pubDate>
+<description>بازسازی همبستگی قطبی در سرامیک‌های (Ba,Sr,Bi,Na)TiO3 با جانشینی Mg/Nb چگالی انرژی قابل بازیافت 6.1 J cm−3 و بازدهی حدود 86% را در میدان 280 kV cm−1 فراهم می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in polar-correlation reconstruction: Mg/Nb substitution in (Ba,Sr,Bi,Na)TiO3 shifts correlated tetragonal-like polarization to a polymorphic local-polar state with broader orientation distribution and weakened spatial correlations. Significance: this flattens the polarization-energy landscape, enhancing polarization utilization and reversibility, yielding 6.1 J cm⁻³ recoverable energy density at 86% efficiency at a reduced field of 280 kV cm⁻¹, decoupling energy storage from breakdown strength.&lt;br&gt;🏷 dielectric capacitors · energy storage · polar-correlation reconstruction · relaxor ceramics · polarization reversibility</description>
+<category>dielectric capacitors</category>
+<category>energy storage</category>
+<category>polar-correlation reconstruction</category>
+<category>relaxor ceramics</category>
+<category>polarization reversibility</category>
+</item>
+<item>
+<title>Mesopore‐to‐Macropore Ratio as a Structural Descriptor for Stable, High‐Specific‐Energy Lean‐Electrolyte Lithium‐Oxygen Batteries</title>
+<link>https://doi.org/10.1002/advs.79438</link>
+<guid isPermaLink="false">10.1002/advs.79438</guid>
+<pubDate>Sat, 26 Dec 2026 04:04:02 GMT</pubDate>
+<description>نسبت حجم مزوحفره به ماکروحفره به‌عنوان توصیفگر ساختاری کاتد، با تعادل ذخیره Li2O2، انتقال O2 و هدایت یونی، انرژی ویژه بالا در باتری Li-O2 با الکترولیت کم را ممکن می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is establishing the mesopore-to-macropore volume ratio as a structural descriptor for Li–O₂ cathodes, decoupled from surface area and pore volume. It reveals mesopores favor Li₂O₂ accommodation while macropores sustain O₂ transport, and that this ratio must be balanced with electrolyte inventory. Significance: enabling 1225 Wh kg⁻¹ cell-level specific energy with stable lean-electrolyte cycling.&lt;br&gt;🏷 lithium-oxygen battery · mesopore-to-macropore ratio · lean electrolyte · Li2O2 accommodation · cathode structure</description>
+<category>lithium-oxygen battery</category>
+<category>mesopore-to-macropore ratio</category>
+<category>lean electrolyte</category>
+<category>Li2O2 accommodation</category>
+<category>cathode structure</category>
+</item>
+<item>
+<title>Interconnected Cathode–Anode Redox Chemistry Accelerates Cathode Degradation in Aqueous Zinc Batteries</title>
+<link>https://doi.org/10.1002/advs.79414</link>
+<guid isPermaLink="false">10.1002/advs.79414</guid>
+<pubDate>Sat, 26 Dec 2026 04:03:24 GMT</pubDate>
+<description>این مطالعه نشان می‌دهد واکنش‌های ردوکس متقابل کاتد-آند در باتری‌های آبی روی-یون باعث تسریع تخریب کاتد V2O5·nH2O می‌شود و لایه Nafion پایداری را بهبود می‌بخشد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in revealing an overlooked degradation pathway: dissolved vanadium migrates to the Zn anode, where metallic Zn acts as a chemical sink, reducing vanadium and consuming protons, which shifts the dissolution equilibrium toward further cathode degradation. Significance: blocking this interelectrode reaction with a Nafion interlayer raises capacity retention from 34.9% to 78.3%, highlighting counter-electrode chemistry as a key design factor for cathode stability.&lt;br&gt;🏷 aqueous zinc battery · vanadium dissolution · cathode degradation · Nafion interlayer · redox chemistry</description>
+<category>aqueous zinc battery</category>
+<category>vanadium dissolution</category>
+<category>cathode degradation</category>
+<category>Nafion interlayer</category>
+<category>redox chemistry</category>
+</item>
+<item>
+<title>Steric–Electronic Engineering of a Fluorinated Nitrile Solvent Enables Solvation‐Regulated Interphases for Anode‐Free Lithium Metal Batteries</title>
+<link>https://doi.org/10.1002/advs.79340</link>
+<guid isPermaLink="false">10.1002/advs.79340</guid>
+<pubDate>Sat, 26 Dec 2026 04:02:58 GMT</pubDate>
+<description>حلال نیتریل فلوئوردار DFPPN با مهندسی فضایی-الکترونی، الکترولیت FN-LHCE را برای باتری‌های لیتیومی بدون آند با بازده کولمبی 99.73% و پایداری بهبودیافته فراهم می‌کند.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is a sterically and electronically tuned fluorinated nitrile solvent (DFPPN) that dissolves LiFSI while weakening Li⁺–solvent coordination and parasitic reactivity. Its localized high-concentration electrolyte raises anion coordination, lowers nucleation overpotential (68.4 vs 155.9 mV), and boosts Coulombic efficiency and capacity retention in anode-free Li metal cells, establishing steric–electronic solvent design for solvation-regulated interphases.&lt;br&gt;🏷 anode-free lithium battery · fluorinated nitrile solvent · localized high-concentration electrolyte · Li+ solvation · solid electrolyte interphase</description>
+<category>anode-free lithium battery</category>
+<category>fluorinated nitrile solvent</category>
+<category>localized high-concentration electrolyte</category>
+<category>Li+ solvation</category>
+<category>solid electrolyte interphase</category>
+</item>
+<item>
+<title>Regionally Enriched Zn Active Sites on β‐ZnS Enabling S 8 /Li 2 S 8 Shear‐Type Catalysis for High‐Performance Li‐S Batteries</title>
+<link>https://doi.org/10.1002/advs.79388</link>
+<guid isPermaLink="false">10.1002/advs.79388</guid>
+<pubDate>Sat, 26 Dec 2026 04:02:45 GMT</pubDate>
+<description>جداکننده β-ZnS/rGO با جایگاه‌های Zn متمرکز، کاتالیز برشی S8/Li2S8 را فعال و سینتیک پلی‌سولفید را تسریع می‌کند و باتری Li-S را تا 1000 چرخه پایدار می‌سازد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Phase-selective β-ZnS/rGO separator enables shear-type catalysis of S8/Li2S8 via regionally enriched Zn sites, unlike hexagonal α-ZnS. This accelerates polysulfide conversion, suppresses shuttling, and delivers 1000-cycle stability at 2 C, 1448.8 mAh g−1 at 0.1 C, and 967.4 mAh g−1 at 7.7 mg cm−2 loading—establishing crystallographic phase engineering plus interfacial modulation as a design paradigm for Li-S batteries.&lt;br&gt;🏷 lithium-sulfur battery · β-ZnS/rGO separator · shear-type catalysis · polysulfide conversion · phase engineering</description>
+<category>lithium-sulfur battery</category>
+<category>β-ZnS/rGO separator</category>
+<category>shear-type catalysis</category>
+<category>polysulfide conversion</category>
+<category>phase engineering</category>
+</item>
+<item>
+<title>Hemicellulose‐First Dissolution Enabling Full‐Component Lignocellulose Recombination Toward Ionic Gel Electrolytes</title>
+<link>https://doi.org/10.1002/advs.79408</link>
+<guid isPermaLink="false">10.1002/advs.79408</guid>
+<pubDate>Sat, 26 Dec 2026 04:02:40 GMT</pubDate>
+<description>راهبرد «ابتدا همی‌سلولز» انحلال کامل لیگنوسلولز را در ZnCl2/H2O ممکن می‌کند و ژل یونی تمام‌جزئی با ظرفیت 219.2 mAh g−1 در ابرخازن روی-یونی ساخته می‌شود.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a &amp;quot;hemicellulose-first&amp;quot; sequential dissolution strategy that fully dissolves lignocellulose without fractionation, retaining all components to form full-component ionic gels via hydrogen bonding and ionic coordination. Significance: it reconciles complete dissolution with direct material fabrication, enabling sustainable, high-value utilization of lignocellulose in zinc-ion hybrid supercapacitors (219.2 mAh g⁻¹, 499.9 W kg⁻¹).&lt;br&gt;🏷 lignocellulose dissolution · ionic gel electrolyte · hemicellulose-first strategy · ZnCl2/H2O solvent · zinc-ion supercapacitor</description>
+<category>lignocellulose dissolution</category>
+<category>ionic gel electrolyte</category>
+<category>hemicellulose-first strategy</category>
+<category>ZnCl2/H2O solvent</category>
+<category>zinc-ion supercapacitor</category>
+</item>
+<item>
+<title>Lewis‐Acidic Ternary Mixed‐Oxide Separators for Regulated Anion Transport and Stable Anode‐Free Lithium Batteries</title>
+<link>https://doi.org/10.1002/advs.79430</link>
+<guid isPermaLink="false">10.1002/advs.79430</guid>
+<pubDate>Sat, 26 Dec 2026 04:02:36 GMT</pubDate>
+<description>پوشش جداکننده اکسید مختلط SiO2-TiO2-Al2O3 با جایگاه‌های اسید لوئیس، انتقال آنیون را مهار و رسوب Li را یکنواخت می‌کند و باتری‌های لیتیومی بدون آند را پایدار می‌سازد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a SiO₂-TiO₂-Al₂O₃ ternary mixed-oxide separator coating whose Lewis acidic sites selectively immobilize PF₆⁻, raising Li⁺ transference number to 0.85 and homogenizing Li⁺ flux. Significance: stable Li plating/stripping over 1500 h and anode-free pouch cells with only 0.56% capacity decay per cycle under lean-electrolyte, high-areal-capacity conditions, offering a scalable route to high-performance lithium metal batteries.&lt;br&gt;🏷 anode-free lithium battery · ternary oxide separator · Lewis acid sites · PF6- immobilization · Li+ transference number</description>
+<category>anode-free lithium battery</category>
+<category>ternary oxide separator</category>
+<category>Lewis acid sites</category>
+<category>PF6- immobilization</category>
+<category>Li+ transference number</category>
+</item>
 <item>
 <title>Molecularly Coupled Interfacial and Thermal Regulation for High‐Voltage LiCoO 2 ||Graphite Pouch Cells</title>
 <link>https://doi.org/10.1002/adfm.80446</link>
@@ -1124,90 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>bridge bonds</category>
 <category>polysulfide catalysis</category>
 <category>high-energy density</category>
-</item>
-<item>
-<title>From Composition to Structure: Advanced Characterizations Promoting the Understanding of Solid Electrolyte Interphase in Liquid‐Electrolyte Lithium Batteries</title>
-<link>https://doi.org/10.1002/aenm.71985</link>
-<guid isPermaLink="false">10.1002/aenm.71985</guid>
-<pubDate>Wed, 23 Dec 2026 22:01:52 GMT</pubDate>
-<description>این مرور، پیشرفت‌های اخیر در شناسایی ترکیب و ساختار SEI در باتری‌های لیتیومی با روش‌های پیشرفته مانند Cryo-EM، Nano-IR، ssNMR و in situ/operando را جمع‌بندی کرده و محدودیت‌ها و مسیرهای آینده را بررسی می‌کند.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This review highlights how cutting-edge characterizations—Cryo-EM, Nano-IR, ssNMR, and in situ/operando techniques—overcome resolution and artifact limits to reveal novel SEI components (LiH, LiHxFy) and ordered layered structures beyond mosaic models. It analyzes technique limitations and proposes standardized protocols and AI-assisted analysis to build structure-performance relationships, advancing high-performance lithium battery development.&lt;br&gt;🏷 solid electrolyte interphase · lithium batteries · cryogenic electron microscopy · operando characterization · SEI structure</description>
-<category>solid electrolyte interphase</category>
-<category>lithium batteries</category>
-<category>cryogenic electron microscopy</category>
-<category>operando characterization</category>
-<category>SEI structure</category>
-</item>
-<item>
-<title>In‐Electrode Electrolyte Wetting Dynamics in Lithium‐Ion Batteries: Insights from Real‐World Electrode Architectures</title>
-<link>https://doi.org/10.1002/aenm.71995</link>
-<guid isPermaLink="false">10.1002/aenm.71995</guid>
-<pubDate>Wed, 23 Dec 2026 22:01:48 GMT</pubDate>
-<description>این پژوهش با ترکیب توموگرافی اشعه ایکس سه‌بعدی و شبیه‌سازی لتیس بولتزمن، دینامیک خیس‌شدگی الکترولیت در الکترودهای واقعی LiB را بررسی کرده و نشان می‌دهد ریزساختار الکترود و درجه کالندرینگ، نفوذ الکترولیت و تشکیل هوای محبوس را کنترل می‌کنند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 This study uniquely integrates 3D X-ray tomography with multiphase lattice Boltzmann simulations to resolve electrolyte wetting in realistic LiB electrodes, revealing how calendering, pore geometry, and separator wicking govern infiltration and trapped air. It provides a microstructure-resolved framework and actionable design parameters to improve wetting homogeneity and reduce manufacturing time and cost.&lt;br&gt;🏷 electrolyte wetting · lithium-ion battery · X-ray tomography · lattice Boltzmann · electrode microstructure</description>
-<category>electrolyte wetting</category>
-<category>lithium-ion battery</category>
-<category>X-ray tomography</category>
-<category>lattice Boltzmann</category>
-<category>electrode microstructure</category>
-</item>
-<item>
-<title>Adsorption Catalysis Synergy Triggered by Cation‐Vacancy for Robust Four‐Electron Zn‐I 2 Batteries</title>
-<link>https://doi.org/10.1002/adma.76219</link>
-<guid isPermaLink="false">10.1002/adma.76219</guid>
-<pubDate>Wed, 23 Dec 2026 21:02:09 GMT</pubDate>
-<description>جایگاه‌های خالی کاتیونی در NiFe-LDH با هم‌افزایی جذب و کاتالیز، تبدیل چهارالکترونی ید را در باتری Zn-I2 تقویت کرده و ظرفیت نزدیک به نظری و عمر طولانی فراهم می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using metal cation vacancies in defective NiFe layered double hydroxide to expose Ni sites, enabling synergistic adsorption-catalysis that suppresses polyiodide shuttling and stabilizes I⁺ for reversible four-electron I⁻/I⁰/I⁺ conversion at low Br⁻ concentration. Significance: near-theoretical 420 mAh g⁻¹ capacity, 30,000-cycle lifespan, and a 650 mAh pouch cell, advancing practical Zn-I₂ batteries.&lt;br&gt;🏷 Zn-I2 batteries · cation vacancies · adsorption catalysis · four-electron conversion · polyiodide shuttling</description>
-<category>Zn-I2 batteries</category>
-<category>cation vacancies</category>
-<category>adsorption catalysis</category>
-<category>four-electron conversion</category>
-<category>polyiodide shuttling</category>
-</item>
-<item>
-<title>Engineering Na+ host anodes for advanced sodium dual-ion batteries and hybrid capacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126498</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126498</guid>
-<pubDate>Wed, 23 Dec 2026 17:05:53 GMT</pubDate>
-<description>این مقاله مروری مهندسی آندهای میزبان Na+ را برای باتری‌های دو-یونی سدیم و خازن‌های هیبریدی پیشرفته بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 sodium dual-ion battery · hybrid capacitor · Na+ host anode · anode engineering · sodium storage</description>
-<category>sodium dual-ion battery</category>
-<category>hybrid capacitor</category>
-<category>Na+ host anode</category>
-<category>anode engineering</category>
-<category>sodium storage</category>
-</item>
-<item>
-<title>Benchmarking battery electrochemical impedance spectroscopy reconstruction from reduced measurements: Accuracy, physical validity, and task preservation</title>
-<link>https://doi.org/10.1016/j.est.2026.126269</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126269</guid>
-<pubDate>Wed, 23 Dec 2026 17:05:32 GMT</pubDate>
-<description>این مقاله بازسازی electrochemical impedance spectroscopy باتری از اندازه‌گیری‌های کاهش‌یافته را از نظر دقت، اعتبار فیزیکی و حفظ وظیفه محک می‌زند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 electrochemical impedance spectroscopy · battery reconstruction · reduced measurements · physical validity · benchmarking</description>
-<category>electrochemical impedance spectroscopy</category>
-<category>battery reconstruction</category>
-<category>reduced measurements</category>
-<category>physical validity</category>
-<category>benchmarking</category>
-</item>
-<item>
-<title>Joint modeling of intra-cycle dynamics and inter-cycle degradation for lithium-ion battery state-of-health prediction</title>
-<link>https://doi.org/10.1016/j.est.2026.126433</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126433</guid>
-<pubDate>Wed, 23 Dec 2026 17:05:13 GMT</pubDate>
-<description>این مقاله با مدل‌سازی مشترک دینامیک درون‌چرخه و تخریب بین‌چرخه، state of health باتری لیتیوم-یون را پیش‌بینی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state of health · lithium-ion battery · intra-cycle dynamics · inter-cycle degradation · joint modeling</description>
-<category>state of health</category>
-<category>lithium-ion battery</category>
-<category>intra-cycle dynamics</category>
-<category>inter-cycle degradation</category>
-<category>joint modeling</category>
-</item>
-<item>
-<title>Cross-scenario prediction challenges and algorithmic solution pathways for lithium-ion battery state of health</title>
-<link>https://doi.org/10.1016/j.est.2026.125871</link>
-<guid isPermaLink="false">10.1016/j.est.2026.125871</guid>
-<pubDate>Wed, 23 Dec 2026 17:04:32 GMT</pubDate>
-<description>این مقاله چالش‌های پیش‌بینی state of health باتری لیتیوم-یون در سناریوهای مختلف و راه‌حل‌های الگوریتمی را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 state of health · lithium-ion battery · cross-scenario prediction · algorithmic solutions · battery degradation</description>
-<category>state of health</category>
-<category>lithium-ion battery</category>
-<category>cross-scenario prediction</category>
-<category>algorithmic solutions</category>
-<category>battery degradation</category>
 </item>
 </channel>
 </rss>
