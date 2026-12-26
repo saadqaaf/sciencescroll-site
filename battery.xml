@@ -5,8 +5,45 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 22:01:51 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 23:03:22 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes</title>
+<link>https://doi.org/10.1021/jacs.6c20046</link>
+<guid isPermaLink="false">10.1021/jacs.6c20046</guid>
+<pubDate>Sat, 26 Dec 2026 23:02:41 GMT</pubDate>
+<description>چیدمان اکسیژن در LiCoO2 لایه‌ای بر پایداری حرارتی اثر می‌گذارد؛ O2-LCO نسبت به O3-LCO دمای شروع آزادسازی اکسیژن و تریگر فرار حرارتی بالاتری نشان می‌دهد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in linking oxygen stacking sequences (O3 vs. O2) in LiCoO2 to thermal reconstruction pathways and runaway behavior. O2-LCO shows higher oxygen-release onset (260 vs. 215 °C) and thermal runaway trigger (173.2 vs. 128.2 °C) than O3-LCO, because non-ABCABC stacking delays spinel ordering. Significance: oxygen stacking is a key design lever for safer high-energy layered cathodes, with 523.4 Wh kg–1 pouch cells demonstrated.&lt;br&gt;🏷 layered cathode · LiCoO2 · oxygen stacking · thermal runaway · pouch cells</description>
+<category>layered cathode</category>
+<category>LiCoO2</category>
+<category>oxygen stacking</category>
+<category>thermal runaway</category>
+<category>pouch cells</category>
+</item>
+<item>
+<title>Laser-based Disassembly of End-of-life Automotive Traction Battery Packs: Thermal Impact of Tray Cover Separation</title>
+<link>https://doi.org/10.1016/j.etran.2026.100677</link>
+<guid isPermaLink="false">10.1016/j.etran.2026.100677</guid>
+<pubDate>Sat, 26 Dec 2026 23:02:19 GMT</pubDate>
+<description>این مقاله اثر حرارتی جداسازی درب سینی با لیزر در جداسازی بسته‌های باتری کششی خودروهای پایان عمر را بررسی می‌کند.&lt;br&gt;eTransportation | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 battery pack disassembly · laser separation · traction battery · thermal impact · tray cover</description>
+<category>battery pack disassembly</category>
+<category>laser separation</category>
+<category>traction battery</category>
+<category>thermal impact</category>
+<category>tray cover</category>
+</item>
+<item>
+<title>Design-for-Circularity of Electric Vehicle Batteries: From Disassembly to Second-Life Value Retention and Recycling</title>
+<link>https://doi.org/10.1016/j.nanoen.2026.112751</link>
+<guid isPermaLink="false">10.1016/j.nanoen.2026.112751</guid>
+<pubDate>Sat, 26 Dec 2026 23:02:01 GMT</pubDate>
+<description>این مقاله طراحی برای چرخش‌پذیری باتری‌های خودروی برقی را از مرحله جداسازی تا حفظ ارزش در عمر دوم و بازیافت بررسی می‌کند.&lt;br&gt;Nano Energy | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 EV battery · circularity · disassembly · second-life · recycling</description>
+<category>EV battery</category>
+<category>circularity</category>
+<category>disassembly</category>
+<category>second-life</category>
+<category>recycling</category>
+</item>
 <item>
 <title>Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement</title>
 <link>https://doi.org/10.1002/adma.75979</link>
@@ -1172,42 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>all-solid-state battery</category>
 <category>Li-rich cathode</category>
 <category>amorphous electrolyte</category>
-</item>
-<item>
-<title>Concentration-driven reconstructed ion-highway solid electrolytes for high-voltage and safe lithium-metal batteries</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.099</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.099</guid>
-<pubDate>Thu, 24 Dec 2026 01:04:23 GMT</pubDate>
-<description>این مقاله الکترولیت‌های جامد بازسازی‌شده با غلظت‌محور و مسیر یونی سریع را برای باتری‌های لیتیوم-فلز ولتاژ بالا و ایمن ارائه می‌دهد.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 solid electrolytes · lithium-metal batteries · ion-highway · high-voltage · concentration-driven reconstruction</description>
-<category>solid electrolytes</category>
-<category>lithium-metal batteries</category>
-<category>ion-highway</category>
-<category>high-voltage</category>
-<category>concentration-driven reconstruction</category>
-</item>
-<item>
-<title>NH4+-mediated dynamic hydrogen-bonded perylene diimide networks for ultra-stable ammonium ion storage</title>
-<link>https://doi.org/10.1016/j.jechem.2026.12.017</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.12.017</guid>
-<pubDate>Thu, 24 Dec 2026 01:04:19 GMT</pubDate>
-<description>این مقاله شبکه‌های پریلن دی‌ایمید پیوند هیدروژنی با واسطه NH4+ را برای ذخیره‌سازی فوق‌پایدار یون آمونیوم معرفی می‌کند.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 perylene diimide · ammonium ion storage · hydrogen-bonded networks · NH4+ mediation · ultra-stable storage</description>
-<category>perylene diimide</category>
-<category>ammonium ion storage</category>
-<category>hydrogen-bonded networks</category>
-<category>NH4+ mediation</category>
-<category>ultra-stable storage</category>
-</item>
-<item>
-<title>Cathode prelithiation additives for practical lithium-ion batteries: Key challenges, mitigation strategies, and scale-up considerations</title>
-<link>https://doi.org/10.1016/j.jechem.2026.11.100</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.11.100</guid>
-<pubDate>Thu, 24 Dec 2026 01:04:15 GMT</pubDate>
-<description>این مرور چالش‌های کلیدی، راهکارهای کاهش و ملاحظات مقیاس‌پذیری افزودنی‌های پیش‌لیتیاسیون کاتد برای باتری‌های لیتیوم-یون عملی را بررسی می‌کند.&lt;br&gt;Journal of Energy Chemistry | ⭐ Review&lt;br&gt;🏷 cathode prelithiation · lithium-ion batteries · prelithiation additives · scale-up · mitigation strategies</description>
-<category>cathode prelithiation</category>
-<category>lithium-ion batteries</category>
-<category>prelithiation additives</category>
-<category>scale-up</category>
-<category>mitigation strategies</category>
 </item>
 </channel>
 </rss>
