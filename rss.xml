@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:02:07 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:02:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>From Materials Chemistry to Practical Sodium-Ion Batteries: Rational Design, Scalable Manufacturing, and Cell-Level Engineering of Na4Fe3(PO4)2P2O7 Cathodes</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105762</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105762</guid>
+<pubDate>Sat, 26 Dec 2026 01:02:05 GMT</pubDate>
+<description>این مقاله مروری طراحی منطقی، تولید مقیاس‌پذیر و مهندسی سطح سلول کاتدهای Na4Fe3(PO4)2P2O7 را برای باتری‌های سدیم-یونی کاربردی بررسی می‌کند.&lt;br&gt;Energy Storage Materials | ⭐ Review&lt;br&gt;🏷 sodium-ion battery · Na4Fe3(PO4)2P2O7 cathode · scalable manufacturing · cell-level engineering · rational design</description>
+<category>sodium-ion battery</category>
+<category>Na4Fe3(PO4)2P2O7 cathode</category>
+<category>scalable manufacturing</category>
+<category>cell-level engineering</category>
+<category>rational design</category>
+</item>
 <item>
 <title>Coordination-driven design of gallium(III) chemosensors: molecular recognition, photophysical transduction and emerging applications</title>
 <link>https://doi.org/10.1016/j.ccr.2026.218935</link>
@@ -1202,18 +1214,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 transamidation · dynamic
 <category>spin-state modulation</category>
 <category>photocatalysis</category>
 <category>magnetic field</category>
-</item>
-<item>
-<title>Mn‐Fe Ratio‐Dependent Phase Formation and Cation Ordering in Sodium Layered Oxide Cathodes</title>
-<link>https://doi.org/10.1002/aenm.72008</link>
-<guid isPermaLink="false">10.1002/aenm.72008</guid>
-<pubDate>Fri, 25 Dec 2026 04:02:32 GMT</pubDate>
-<description>تغییر نسبت Mn-Fe در اکسیدهای لایه‌ای Na7/9Mn6/9-xCu2/9Fe1/9+xO2 تشکیل فاز O3 غنی از سدیم و نظم کاتیونی را کنترل کرده و ترکیب MCF423 عملکرد بهتری در سلول کامل نشان می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelty: Tracing calcination reveals Mn/Cu form a P3 intermediate while Fe enters later, driving Na-rich O3 formation; Fe substitution lowers the Mn4+/Cu2+ ratio, suppressing long-range Mn-Cu ordering, and PDF shows the O3 model fails to capture local coordination in Fe-rich MCF423. Significance: This compositional pathway enables control of phase formation and cation ordering, yielding superior full-cell performance in Ni-free Na-ion cathodes.&lt;br&gt;🏷 sodium layered oxide · cathode · Mn-Fe ratio · cation ordering · phase formation</description>
-<category>sodium layered oxide</category>
-<category>cathode</category>
-<category>Mn-Fe ratio</category>
-<category>cation ordering</category>
-<category>phase formation</category>
 </item>
 </channel>
 </rss>

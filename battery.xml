@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:02:08 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:02:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>From Materials Chemistry to Practical Sodium-Ion Batteries: Rational Design, Scalable Manufacturing, and Cell-Level Engineering of Na4Fe3(PO4)2P2O7 Cathodes</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105762</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105762</guid>
+<pubDate>Sat, 26 Dec 2026 01:02:05 GMT</pubDate>
+<description>این مقاله مروری طراحی منطقی، تولید مقیاس‌پذیر و مهندسی سطح سلول کاتدهای Na4Fe3(PO4)2P2O7 را برای باتری‌های سدیم-یونی کاربردی بررسی می‌کند.&lt;br&gt;Energy Storage Materials | ⭐ Review&lt;br&gt;🏷 sodium-ion battery · Na4Fe3(PO4)2P2O7 cathode · scalable manufacturing · cell-level engineering · rational design</description>
+<category>sodium-ion battery</category>
+<category>Na4Fe3(PO4)2P2O7 cathode</category>
+<category>scalable manufacturing</category>
+<category>cell-level engineering</category>
+<category>rational design</category>
+</item>
 <item>
 <title>Insight into unsaturated carbon-carbon bonds as active sites for energy storage in alkali metal-ion batteries</title>
 <link>https://doi.org/10.1016/j.ccr.2026.218951</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>Jahn-Teller distortion</category>
 <category>voltage stability</category>
 <category>electronic structure</category>
-</item>
-<item>
-<title>Advancing Room-Temperature Sodium Batteries with Layered Oxide Cathodes through Electrode/Electrolyte Interfacial Stabilization</title>
-<link>https://doi.org/10.1021/acsenergylett.6c02516</link>
-<guid isPermaLink="false">10.1021/acsenergylett.6c02516</guid>
-<pubDate>Wed, 23 Dec 2026 14:04:11 GMT</pubDate>
-<description>این مقاله با افزودن سولفون‌ها به الکترولیت پلیمری جامد بدون حلال، پایداری رابط الکترود/الکترولیت را در باتری سدیم دمای اتاق با کاتد اکسید لایه‌ای بهبود می‌دهد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 First demonstration of solvent-free sulfone-additive-engineered hybrid solid polymer electrolytes (HSPE-S/HSPE-D) for room-temperature sodium batteries. HSPE-S enables 0.46 mS cm−1 conductivity at 30 °C and ~124/110 mAh g−1 at C/40 and C/5 with layered oxide cathodes, stable cycling, and reduced interfacial resistance versus HSPE-D. Sulfone additive selection is established as a strategy for stabilizing electrode/electrolyte interfaces in polymer-based sodium batteries.&lt;br&gt;🏷 room-temperature sodium battery · layered oxide cathode · solid polymer electrolyte · sulfone additive · interfacial stabilization</description>
-<category>room-temperature sodium battery</category>
-<category>layered oxide cathode</category>
-<category>solid polymer electrolyte</category>
-<category>sulfone additive</category>
-<category>interfacial stabilization</category>
 </item>
 </channel>
 </rss>
