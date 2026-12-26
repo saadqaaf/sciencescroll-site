@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 08:02:47 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 09:03:13 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Renaissance of Metal Hydrides in Lithium Batteries: Perspectives, Challenges, and Opportunities</title>
+<link>https://doi.org/10.1002/adma.202508165</link>
+<guid isPermaLink="false">10.1002/adma.202508165</guid>
+<pubDate>Sat, 26 Dec 2026 09:03:08 GMT</pubDate>
+<description>این مقاله چشم‌اندازی نظام‌مند از کاربرد هیدریدهای فلزی در الکترولیت، SEI، پیش‌لیتیاسیون و آند باتری‌های لیتیومی ارائه می‌دهد و چالش‌ها و فرصت‌های آینده را بررسی می‌کند.&lt;br&gt;Advanced Materials | 💭 Perspective&lt;br&gt;💡 The novelty lies in reframing metal hydrides (H⁻) as versatile, previously overlooked components of lithium batteries—spanning electrolytes, SEI, prelithiation, and anodes—rather than mere proton sources or harmful by-products. Its significance is the renaissance enabled by all-solid-state systems, where hydride electrolytes offer simple processing and excellent Li-metal compatibility, revealing untapped potential for hydride-based battery chemistry.&lt;br&gt;🏷 metal hydrides · lithium batteries · solid-state electrolyte · prelithiation · solid electrolyte interphase</description>
+<category>metal hydrides</category>
+<category>lithium batteries</category>
+<category>solid-state electrolyte</category>
+<category>prelithiation</category>
+<category>solid electrolyte interphase</category>
+</item>
+<item>
+<title>Entropy‐Driven Coordination–Structure Coupling in High‐Entropy Prussian Blue Analogue Cathodes for Ultralong‐Lived Aqueous Sodium‐Ion Hybrid Capacitors</title>
+<link>https://doi.org/10.1002/adma.76254</link>
+<guid isPermaLink="false">10.1002/adma.76254</guid>
+<pubDate>Sat, 26 Dec 2026 09:03:00 GMT</pubDate>
+<description>کاتدهای آنالوگ پروسیان آبی با آنتروپی بالا با تنظیم کوپلینگ هماهنگی-ساختار، انتقال Na+ و پایداری ساختاری را بهبود داده و خازن هیبریدی آبی سدیم-یون با عمر 30000 چرخه ایجاد می‌کنند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using configurational entropy as a design parameter to tune local coordination chemistry in high-entropy Prussian blue analogues, coupling multi-metal redox with lattice-strain regulation. This enables quasi-zero-strain sodium storage (1.71% volume change), high energy/power density (113.2 Wh kg⁻¹/20640 W kg⁻¹), and 30,000-cycle life in aqueous sodium-ion hybrid capacitors, advancing durable, flexible energy storage.&lt;br&gt;🏷 Prussian blue analogues · high-entropy cathode · sodium-ion hybrid capacitors · coordination-structure coupling · quasi-zero-strain</description>
+<category>Prussian blue analogues</category>
+<category>high-entropy cathode</category>
+<category>sodium-ion hybrid capacitors</category>
+<category>coordination-structure coupling</category>
+<category>quasi-zero-strain</category>
+</item>
 <item>
 <title>Polar‐Correlation Reconstruction for Field‐Efficient Capacitive Energy Storage</title>
 <link>https://doi.org/10.1002/advs.79449</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>solvation environment</category>
 <category>lithium deposition</category>
 <category>interfacial regulation</category>
-</item>
-<item>
-<title>Gradient Oxygen Vacancies Enabling Ultra-high Rate Performance in O3-type Sodium-ion Layered Oxide Cathodes</title>
-<link>https://doi.org/10.1016/j.ensm.2026.105757</link>
-<guid isPermaLink="false">10.1016/j.ensm.2026.105757</guid>
-<pubDate>Wed, 23 Dec 2026 23:02:11 GMT</pubDate>
-<description>این مقاله با ایجاد گرادیان جای‌خالی اکسیژن در کاتد اکسید لایه‌ای نوع O3، عملکرد فوق‌سریع باتری‌های یون سدیم را ممکن می‌سازد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 sodium-ion battery · layered oxide cathode · oxygen vacancies · gradient structure · ultra-high rate</description>
-<category>sodium-ion battery</category>
-<category>layered oxide cathode</category>
-<category>oxygen vacancies</category>
-<category>gradient structure</category>
-<category>ultra-high rate</category>
-</item>
-<item>
-<title>Tuning copper proximity through bridge bonds for high-energy Li-S batteries</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.053</link>
-<guid isPermaLink="false">10.1016/j.scib.2026.12.053</guid>
-<pubDate>Wed, 23 Dec 2026 23:02:00 GMT</pubDate>
-<description>این مقاله با تنظیم نزدیکی مس از طریق پیوندهای پلی، کاتالیز تبدیل پلی‌سولفیدها را در باتری‌های Li-S بهبود می‌بخشد و به چگالی انرژی بالا دست می‌یابد.&lt;br&gt;Science Bulletin | 🔬 Research Article&lt;br&gt;🏷 Li-S battery · copper proximity · bridge bonds · polysulfide catalysis · high-energy density</description>
-<category>Li-S battery</category>
-<category>copper proximity</category>
-<category>bridge bonds</category>
-<category>polysulfide catalysis</category>
-<category>high-energy density</category>
 </item>
 </channel>
 </rss>
