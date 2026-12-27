@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 10:01:41 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 11:01:38 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Lithium zeolite-enabled bilayer architecture for high-performance free-standing sulfur electrodes</title>
+<link>https://doi.org/10.1016/j.est.2026.126492</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126492</guid>
+<pubDate>Sun, 27 Dec 2026 11:01:36 GMT</pubDate>
+<description>معماری دولایه بر پایه زئولیت لیتیمی برای الکترودهای گوگردی آزاد ایستاده با عملکرد بالا در باتری‌های لیتیوم-گوگرد ارائه می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium zeolite · sulfur electrode · bilayer architecture · free-standing cathode · lithium-sulfur battery</description>
+<category>lithium zeolite</category>
+<category>sulfur electrode</category>
+<category>bilayer architecture</category>
+<category>free-standing cathode</category>
+<category>lithium-sulfur battery</category>
+</item>
 <item>
 <title>Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range</title>
 <link>https://doi.org/10.1002/anie-26-24366</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>catalytic graphite</category>
 <category>sustainable synthesis</category>
 <category>supercapacitor</category>
-</item>
-<item>
-<title>Modification of natural graphite tailings with nickel‑cobalt selenides and their granulated anodes based on electrostatic interaction for sodium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126524</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126524</guid>
-<pubDate>Thu, 24 Dec 2026 03:03:23 GMT</pubDate>
-<description>باطله گرافیت طبیعی با سلنیدهای نیکل-کبالت اصلاح شد و آندهای دانه‌ای بر پایه برهم‌کنش الکترواستاتیکی برای باتری سدیم-یون ساخته شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 graphite tailings · nickel-cobalt selenide · granulated anode · electrostatic interaction · sodium-ion battery</description>
-<category>graphite tailings</category>
-<category>nickel-cobalt selenide</category>
-<category>granulated anode</category>
-<category>electrostatic interaction</category>
-<category>sodium-ion battery</category>
 </item>
 </channel>
 </rss>
