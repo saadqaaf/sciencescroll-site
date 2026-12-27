@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 18:02:14 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 19:01:35 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Therapeutic Remodeling and Dynamic Molecular Monitoring of Diabetic Wounds</title>
+<link>https://doi.org/10.1021/acsnano.6c16855</link>
+<guid isPermaLink="false">10.1021/acsnano.6c16855</guid>
+<pubDate>Sun, 27 Dec 2026 19:01:33 GMT</pubDate>
+<description>این مقاله نانوپلتفرم Au-PB-Au TriNPs را برای درمان زخم دیابتی و پایش طولی مولکولی با SERS خودکالیبره و الگوریتم جداسازی طیفی معرفی می‌کند.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;🏷 diabetic wound healing · Au-PB-Au nanoparticles · nanozyme catalysis · SERS monitoring · spectral unmixing</description>
+<category>diabetic wound healing</category>
+<category>Au-PB-Au nanoparticles</category>
+<category>nanozyme catalysis</category>
+<category>SERS monitoring</category>
+<category>spectral unmixing</category>
+</item>
+<item>
+<title>Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring</title>
+<link>https://doi.org/10.1002/anie.6230443</link>
+<guid isPermaLink="false">10.1002/anie.6230443</guid>
+<pubDate>Sun, 27 Dec 2026 19:01:29 GMT</pubDate>
+<description>این پژوهش سیستم‌های Cas12a وابسته به توپولوژی DNA را برای پایش بلادرنگ فعالیت توپوایزومراز و غربالگری مهارکننده‌های آن با استفاده از شکافت trans طراحی و ارزیابی می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;🏷 CRISPR-Cas12a · DNA topology · topoisomerase activity · topoisomerase inhibitors · biosensing</description>
+<category>CRISPR-Cas12a</category>
+<category>DNA topology</category>
+<category>topoisomerase activity</category>
+<category>topoisomerase inhibitors</category>
+<category>biosensing</category>
+</item>
 <item>
 <title>Asymmetric Skeleton-Reinforced Porous Transport Layers: Bulk-to-Interface Engineering for Water Electrolysis</title>
 <link>https://doi.org/10.1021/acsenergylett.6c03001</link>
@@ -1196,30 +1220,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 preceramic precursor · B
 <category>modular assembly</category>
 <category>biomedical microsystems</category>
 <category>targeted therapy</category>
-</item>
-<item>
-<title>Development of the ANL-Osaka model of meson-nucleon reactions in the nucleon resonance region</title>
-<link>https://doi.org/10.1016/j.physrep.2026.12.003</link>
-<guid isPermaLink="false">10.1016/j.physrep.2026.12.003</guid>
-<pubDate>Sat, 26 Dec 2026 19:02:31 GMT</pubDate>
-<description>این مقاله مدل ANL-Osaka را برای واکنش‌های مزون-نوکلئون در ناحیه رزونانس نوکلئون توسعه می‌دهد.&lt;br&gt;Physics Reports | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 meson-nucleon reactions · nucleon resonances · ANL-Osaka model · reaction amplitudes · partial-wave analysis</description>
-<category>meson-nucleon reactions</category>
-<category>nucleon resonances</category>
-<category>ANL-Osaka model</category>
-<category>reaction amplitudes</category>
-<category>partial-wave analysis</category>
-</item>
-<item>
-<title>A critical study of mathematical frameworks for the thermophysical characterization of nanofluids</title>
-<link>https://doi.org/10.1016/j.physrep.2026.12.005</link>
-<guid isPermaLink="false">10.1016/j.physrep.2026.12.005</guid>
-<pubDate>Sat, 26 Dec 2026 19:02:27 GMT</pubDate>
-<description>این مقاله چارچوب‌های ریاضی برای توصیف خواص ترموفیزیکی نانوسیال‌ها را به‌صورت انتقادی بررسی می‌کند.&lt;br&gt;Physics Reports | ⭐ Review&lt;br&gt;🏷 nanofluids · thermophysical properties · mathematical modeling · thermal conductivity · viscosity</description>
-<category>nanofluids</category>
-<category>thermophysical properties</category>
-<category>mathematical modeling</category>
-<category>thermal conductivity</category>
-<category>viscosity</category>
 </item>
 </channel>
 </rss>
