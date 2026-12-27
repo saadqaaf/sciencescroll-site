@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 03:02:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 04:02:49 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A dynamic hydrogen-bonded and disulfide-enabled binder for self-healing lithium–sulfur batteries</title>
+<link>https://doi.org/10.1016/j.esci.2026.100695</link>
+<guid isPermaLink="false">10.1016/j.esci.2026.100695</guid>
+<pubDate>Sun, 27 Dec 2026 04:02:47 GMT</pubDate>
+<description>این مقاله یک چسب خودترمیم‌شونده مبتنی بر پیوند هیدروژنی پویا و پیوندهای دی‌سولفیدی برای باتری‌های لیتیوم-سولفور معرفی می‌کند که پایداری و عملکرد باتری را بهبود می‌بخشد.&lt;br&gt;eScience | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 lithium-sulfur battery · self-healing binder · hydrogen bonding · disulfide bonds · polysulfide trapping</description>
+<category>lithium-sulfur battery</category>
+<category>self-healing binder</category>
+<category>hydrogen bonding</category>
+<category>disulfide bonds</category>
+<category>polysulfide trapping</category>
+</item>
 <item>
 <title>Flexible and resilient microgrid scheduling with battery and electric vehicle energy storage and deferrable demand under renewable variability and grid outages</title>
 <link>https://doi.org/10.1016/j.est.2026.126467</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>bankability</category>
 <category>safety</category>
 <category>systematic review</category>
-</item>
-<item>
-<title>Thermal management of high-current supercapacitor banks: A review of cooling strategies and testing methodologies</title>
-<link>https://doi.org/10.1016/j.est.2026.126399</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126399</guid>
-<pubDate>Thu, 24 Dec 2026 03:03:09 GMT</pubDate>
-<description>این مرور راهکارهای خنک‌سازی و روش‌های آزمون برای مدیریت حرارتی بانک‌های ابرخازن جریان بالا را بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 supercapacitor bank · thermal management · cooling strategies · testing methodologies · high-current supercapacitor</description>
-<category>supercapacitor bank</category>
-<category>thermal management</category>
-<category>cooling strategies</category>
-<category>testing methodologies</category>
-<category>high-current supercapacitor</category>
 </item>
 </channel>
 </rss>

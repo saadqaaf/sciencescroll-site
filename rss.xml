@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 03:02:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 04:02:49 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A dynamic hydrogen-bonded and disulfide-enabled binder for self-healing lithium–sulfur batteries</title>
+<link>https://doi.org/10.1016/j.esci.2026.100695</link>
+<guid isPermaLink="false">10.1016/j.esci.2026.100695</guid>
+<pubDate>Sun, 27 Dec 2026 04:02:47 GMT</pubDate>
+<description>این مقاله یک چسب خودترمیم‌شونده مبتنی بر پیوند هیدروژنی پویا و پیوندهای دی‌سولفیدی برای باتری‌های لیتیوم-سولفور معرفی می‌کند که پایداری و عملکرد باتری را بهبود می‌بخشد.&lt;br&gt;eScience | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 lithium-sulfur battery · self-healing binder · hydrogen bonding · disulfide bonds · polysulfide trapping</description>
+<category>lithium-sulfur battery</category>
+<category>self-healing binder</category>
+<category>hydrogen bonding</category>
+<category>disulfide bonds</category>
+<category>polysulfide trapping</category>
+</item>
 <item>
 <title>Multifunctional UDMA/BaTiO3 Nanocomposites with Shape-Memory and Piezoelectric Responses for Direct 3D-Printed Clear Aligners</title>
 <link>https://doi.org/10.1016/j.compositesb.2026.114500</link>
@@ -1208,18 +1220,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 preceramic precursor · B
 <category>HSP90α</category>
 <category>metabolic memory</category>
 <category>endothelial dysfunction</category>
-</item>
-<item>
-<title>Foveated Vision System Inspired by Midget and Parasol Pathways of Retinal Hierarchy for Priority‐Driven AI Computing</title>
-<link>https://doi.org/10.1002/advs.79435</link>
-<guid isPermaLink="false">10.1002/advs.79435</guid>
-<pubDate>Sat, 26 Dec 2026 04:03:40 GMT</pubDate>
-<description>این مقاله یک سیستم بینایی فووه‌ای الهام‌گرفته از شبکیه را با آرایه فوتودیود سیلیکونی ارائه می‌دهد که حجم داده را کاهش و سرعت تشخیص اشیا را افزایش می‌دهد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 foveated vision · retinal hierarchy · silicon photodiode array · object detection · AI computing</description>
-<category>foveated vision</category>
-<category>retinal hierarchy</category>
-<category>silicon photodiode array</category>
-<category>object detection</category>
-<category>AI computing</category>
 </item>
 </channel>
 </rss>
