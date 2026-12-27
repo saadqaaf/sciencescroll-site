@@ -5,8 +5,80 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 23:03:22 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 00:03:37 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A Quinone Redox Mediator Enables Dispersed Li 2 CO 3 Deposition for High‐Capacity Li‐CO 2 Batteries</title>
+<link>https://doi.org/10.1002/smll.77286</link>
+<guid isPermaLink="false">10.1002/smll.77286</guid>
+<pubDate>Sun, 27 Dec 2026 00:03:21 GMT</pubDate>
+<description>این مقاله با واسطه ردوکس کینونی DCBQ در باتری Li-CO2 رسوب Li2CO3 را پراکنده‌تر کرده، پلاریزاسیون را کاهش داده و ظرفیت تخلیه را به 5641 mAh g−1 می‌رساند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in introducing 2,5-dichloro-1,4-benzoquinone (DCBQ) as a soluble quinone redox mediator for Li–CO₂ batteries, extending quinone chemistry beyond molecular studies. Its significance: DCBQ reduces polarization, boosts single deep-discharge capacity to 5641 mAh g⁻¹, enables 40 capacity-limited cycles, and uniquely regulates dispersed Li₂CO₃ deposition, overcoming insulating product accumulation and improving cathode accessibility.&lt;br&gt;🏷 Li-CO2 battery · quinone redox mediator · DCBQ · Li2CO3 deposition · discharge capacity</description>
+<category>Li-CO2 battery</category>
+<category>quinone redox mediator</category>
+<category>DCBQ</category>
+<category>Li2CO3 deposition</category>
+<category>discharge capacity</category>
+</item>
+<item>
+<title>Intrinsic Low‐Strain Engineering of O3‐Type Layered Oxides via a High‐Entropy Strategy</title>
+<link>https://doi.org/10.1002/smll.77441</link>
+<guid isPermaLink="false">10.1002/smll.77441</guid>
+<pubDate>Sun, 27 Dec 2026 00:03:16 GMT</pubDate>
+<description>این کار با راهبرد آنتروپی بالا کاتد لایه‌ای O3 برای باتری سدیم-یونی طراحی می‌کند که کرنش شبکه را کاهش داده، گذار P3→OP2 را سرکوب کرده و پایداری چرخه‌ای را بهبود می‌بخشد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Novelty: A high-entropy O3-type cathode (NaNi0.25Fe0.25Mn0.25Cu0.125Ti0.125O2) using Cu/Ti as strong TM–O structural pillars, partitioning transition metals into redox-active and stabilizing roles. Significance: It enables intrinsically low lattice strain, doubles single-particle mechanical tolerance, suppresses the detrimental P3→OP2 transition, and delivers 70.1% capacity retention after 500 cycles—a broadly applicable design principle for durable sodium-ion cathodes.&lt;br&gt;🏷 sodium-ion battery · O3 layered oxide · high-entropy cathode · low-strain engineering · cycling stability</description>
+<category>sodium-ion battery</category>
+<category>O3 layered oxide</category>
+<category>high-entropy cathode</category>
+<category>low-strain engineering</category>
+<category>cycling stability</category>
+</item>
+<item>
+<title>Operando Fiber‐Optic Decoding of Multiscale Chemo‐Mechanical Evolution in Layered H 2 V 3 O 8 Cathodes for Aqueous Zinc‐Ion Batteries</title>
+<link>https://doi.org/10.1002/smll.77293</link>
+<guid isPermaLink="false">10.1002/smll.77293</guid>
+<pubDate>Sun, 27 Dec 2026 00:03:04 GMT</pubDate>
+<description>این مقاله با حسگرهای فیبر نوری FBG کرنش عملیاتی کاتد H2V3O8 را در باتری روی-یونی آبی ردیابی کرده و نشان می‌دهد کرنش الکترود پیش‌نشانگر خرابی و پوشش پلی‌پیرول پاسخ کرنش را تنظیم می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Novelty: First operando, temperature-compensated dual-FBG platform measuring chemo-mechanical strain in layered H₂V₃O₈ zinc-ion cathodes, linking strain to a-axis lattice breathing, kinetic redistribution, and failure precursors. Significance: Establishes electrode strain as a mechanistically informative state variable bridging lattice, kinetics, and degradation; polypyrrole coating reconfigures strain, reduces polarization, and enables 10,000-cycle durability.&lt;br&gt;🏷 aqueous zinc-ion battery · H2V3O8 cathode · fiber Bragg grating · operando strain · chemo-mechanical coupling</description>
+<category>aqueous zinc-ion battery</category>
+<category>H2V3O8 cathode</category>
+<category>fiber Bragg grating</category>
+<category>operando strain</category>
+<category>chemo-mechanical coupling</category>
+</item>
+<item>
+<title>Reconstructing Ion Transport Topology in Thick Graphite Electrodes via Ionic Percolation Bridging</title>
+<link>https://doi.org/10.1002/smll.77464</link>
+<guid isPermaLink="false">10.1002/smll.77464</guid>
+<pubDate>Sun, 27 Dec 2026 00:02:49 GMT</pubDate>
+<description>پل‌زنی نفوذ یونی با شبکهٔ سیلانی پیوسته، انتقال یون Li+ را در الکترودهای ضخیم گرافیتی بهبود داده و پوشش‌دهی Li و افت ظرفیت را در شارژ سریع کاهش می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in an ionic percolation bridging strategy that builds a continuous, silane-derived anionic interphase on graphite, enabling surface hopping transport that bypasses pore-constriction bottlenecks. Significance: it reveals network continuity as key to homogenizing Li⁺ flux, suppressing plating at 3.0 C, and retaining 76.5% capacity over 800 cycles in high-loading (4.0 mAh cm⁻²), dense (1.55 g cm⁻³) NCM811 full cells.&lt;br&gt;🏷 thick graphite electrode · ionic percolation · lithium-ion battery · fast charging · Li plating</description>
+<category>thick graphite electrode</category>
+<category>ionic percolation</category>
+<category>lithium-ion battery</category>
+<category>fast charging</category>
+<category>Li plating</category>
+</item>
+<item>
+<title>Cooperative Multivalent Cation Pillaring Enables Fast and Durable Zn 2+ Storage in Layered Ammonium Vanadates</title>
+<link>https://doi.org/10.1002/smll.77438</link>
+<guid isPermaLink="false">10.1002/smll.77438</guid>
+<pubDate>Sun, 27 Dec 2026 00:02:45 GMT</pubDate>
+<description>ستون‌بندی هم‌افزای کاتیون‌های Ca2+ و Al3+ در NH4V4O10 کانال‌های انتشار Zn2+ را گسترش داده و ذخیره‌سازی سریع و پایدار Zn2+ را در باتری آبی روی فراهم می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in cooperatively pillaring layered NH4V4O10 with both Ca2+ and Al3+, creating an expanded, charge-reconstructed interlayer that weakens Zn2+ coupling and boosts electronic states near the Fermi level. This dual-cation strategy simultaneously stabilizes the structure and accelerates kinetics, enabling 493.2 mAh g−1 and 8000-cycle durability, establishing a general route for high-performance aqueous zinc-ion cathodes.&lt;br&gt;🏷 aqueous zinc-ion battery · ammonium vanadate · multivalent cation pillaring · Zn2+ storage · cathode</description>
+<category>aqueous zinc-ion battery</category>
+<category>ammonium vanadate</category>
+<category>multivalent cation pillaring</category>
+<category>Zn2+ storage</category>
+<category>cathode</category>
+</item>
+<item>
+<title>Electronic Reconstruction and Morphological Evolution in Se–MoCo LDH With a Proposed Core–Shell‐Like Architecture for Quasi‐Solid‐State Supercapacitors</title>
+<link>https://doi.org/10.1002/smll.77357</link>
+<guid isPermaLink="false">10.1002/smll.77357</guid>
+<pubDate>Sun, 27 Dec 2026 00:02:35 GMT</pubDate>
+<description>ورود Se به MoCo LDH ساختار دندریتی هسته-پوسته و ساختار الکترونی بهینه ایجاد می‌کند و ابرخازن شبه‌جامد با ظرفیت بالا و پایداری چرخه‌ای ارائه می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Se-induced morphological evolution of MoCo LDH nanosheets into hierarchical dendritic core–shell-like structures is novel. DFT/KPFM link Se incorporation to modulated electronic structure and negative surface potential, enhancing redox activity. The electrode delivers high capacitance (2442 F g⁻¹) and hybrid supercapacitor energy density (131.3 Wh kg⁻¹) with 93.1% retention over 10,000 cycles, establishing Se incorporation as an effective electronic-optimization strategy.&lt;br&gt;🏷 Se-MoCo LDH · quasi-solid-state supercapacitor · core-shell architecture · electronic reconstruction · specific capacitance</description>
+<category>Se-MoCo LDH</category>
+<category>quasi-solid-state supercapacitor</category>
+<category>core-shell architecture</category>
+<category>electronic reconstruction</category>
+<category>specific capacitance</category>
+</item>
 <item>
 <title>Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes</title>
 <link>https://doi.org/10.1021/jacs.6c20046</link>
@@ -1137,78 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>multi-node thermal equilibrium</category>
 <category>thermal reconstruction</category>
 <category>battery thermal management</category>
-</item>
-<item>
-<title>Defective biochar modified graphite felt as high-performance electrodes for vanadium redox flow batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126566</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126566</guid>
-<pubDate>Thu, 24 Dec 2026 03:03:01 GMT</pubDate>
-<description>گرافیت نمدی اصلاح‌شده با بیوچار معیوب به‌عنوان الکترود با عملکرد بالا برای باتری جریان ردوکس وانادیوم معرفی شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 biochar-modified graphite felt · vanadium redox flow battery · defective biochar · electrode modification · redox flow battery</description>
-<category>biochar-modified graphite felt</category>
-<category>vanadium redox flow battery</category>
-<category>defective biochar</category>
-<category>electrode modification</category>
-<category>redox flow battery</category>
-</item>
-<item>
-<title>Enhanced synergistic effects and interfacial structure of Al-Co3O4/Mo2C hybrid composite electrodes for solid-state asymmetric supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126528</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126528</guid>
-<pubDate>Thu, 24 Dec 2026 03:02:55 GMT</pubDate>
-<description>الکترود هیبریدی Al-Co3O4/Mo2C با ساختار بین‌سطحی بهبودیافته برای ابرخازن نامتقارن حالت جامد ساخته شد و اثر هم‌افزایی آن بررسی گردید.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Al-Co3O4/Mo2C composite · solid-state supercapacitor · asymmetric supercapacitor · interfacial structure · synergistic effect</description>
-<category>Al-Co3O4/Mo2C composite</category>
-<category>solid-state supercapacitor</category>
-<category>asymmetric supercapacitor</category>
-<category>interfacial structure</category>
-<category>synergistic effect</category>
-</item>
-<item>
-<title>Sacrificial Template-Assisted Rapid Joule Heating for Lignin-Derived Boron-Doped Hard Carbon Anodes with Enriched Closed Pores</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122472</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122472</guid>
-<pubDate>Thu, 24 Dec 2026 02:04:18 GMT</pubDate>
-<description>این مقاله با روش قالب فداشونده و گرمایش ژول سریع، آندهای کربن سخت مشتق از لیگنین با بور دوپ‌شده و حفرات بسته غنی‌شده برای باتری‌های یون-سدیم می‌سازد.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 lignin-derived hard carbon · boron doping · closed pores · Joule heating · sodium-ion battery</description>
-<category>lignin-derived hard carbon</category>
-<category>boron doping</category>
-<category>closed pores</category>
-<category>Joule heating</category>
-<category>sodium-ion battery</category>
-</item>
-<item>
-<title>Carbon Microstructure Regulates Interfacial Reactivity and Chemomechanical Evolution in Silicon Anodes</title>
-<link>https://doi.org/10.1016/j.carbon.2026.122473</link>
-<guid isPermaLink="false">10.1016/j.carbon.2026.122473</guid>
-<pubDate>Thu, 24 Dec 2026 02:04:10 GMT</pubDate>
-<description>این مقاله تأثیر ریزساختار کربن را بر واکنش‌پذیری سطحی و تحول شیمی‌مکانیکی آندهای سیلیکونی در باتری‌های لیتیوم-یون بررسی می‌کند.&lt;br&gt;Carbon | 🔬 Research Article&lt;br&gt;🏷 silicon anode · carbon microstructure · interfacial reactivity · chemomechanical evolution · lithium-ion battery</description>
-<category>silicon anode</category>
-<category>carbon microstructure</category>
-<category>interfacial reactivity</category>
-<category>chemomechanical evolution</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>High‐Capacity Cu‐Doped Mn 3 O 4 Cathode in Aqueous Zinc‐Ion Batteries Enabled by Dopant‐Leaching‐Induced Cationic Vacancies</title>
-<link>https://doi.org/10.1002/smll.77376</link>
-<guid isPermaLink="false">10.1002/smll.77376</guid>
-<pubDate>Thu, 24 Dec 2026 02:03:53 GMT</pubDate>
-<description>کاتد Cu-doped Mn3O4 در باتری یون-روی آبی با انحلال الکتروشیمیایی دوپانت و ایجاد جای‌خالی کاتیونی، ظرفیت ۲۳۹٫۴ mAh g−1 و پایداری ۱۰۰۰ چرخه‌ای نشان می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using electrochemical dissolution of Cu dopants from Cu-doped Mn3O4 to dynamically generate tetrahedral cation vacancies in situ, creating abundant Zn2+ storage sites, improving conductivity, and accelerating kinetics. This dopant-leaching strategy yields high capacity (239.4 mAh g−1) and excellent durability (94.9% retention over 1000 cycles), offering a promising route for practical AZIB cathodes.&lt;br&gt;🏷 aqueous zinc-ion battery · Mn3O4 cathode · Cu doping · cation vacancies · dopant leaching</description>
-<category>aqueous zinc-ion battery</category>
-<category>Mn3O4 cathode</category>
-<category>Cu doping</category>
-<category>cation vacancies</category>
-<category>dopant leaching</category>
-</item>
-<item>
-<title>Amorphous fluoride–chloride electrolytes enable durable all-solid-state lithium batteries with Li-rich layered cathodes</title>
-<link>https://doi.org/10.1016/j.jmst.2026.12.034</link>
-<guid isPermaLink="false">10.1016/j.jmst.2026.12.034</guid>
-<pubDate>Thu, 24 Dec 2026 02:03:17 GMT</pubDate>
-<description>الکترولیت‌های آمورف فلورید-کلرید باتری‌های تمام‌جامد لیتیومی با کاتدهای لایه‌ای غنی از Li را پایدار می‌کنند.&lt;br&gt;Journal of Materials Science &amp;amp;amp; Technology | 🔬 Research Article&lt;br&gt;🏷 solid electrolyte · fluoride-chloride · all-solid-state battery · Li-rich cathode · amorphous electrolyte</description>
-<category>solid electrolyte</category>
-<category>fluoride-chloride</category>
-<category>all-solid-state battery</category>
-<category>Li-rich cathode</category>
-<category>amorphous electrolyte</category>
 </item>
 </channel>
 </rss>
