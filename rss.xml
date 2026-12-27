@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 16:02:22 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 17:01:57 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Molecularly Selective Regulation of I3⁻ Conversion to I⁻/I2 by a Dipeptide–Chlorophyll Hydrogel Electrolyte for Ultrastable Zn–I2 Batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105763</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105763</guid>
+<pubDate>Sun, 27 Dec 2026 17:01:55 GMT</pubDate>
+<description>این مقاله یک الکترولیت هیدروژل دی‌پپتید-کلروفیل برای باتری Zn-I2 معرفی می‌کند که تبدیل انتخابی I3⁻ به I⁻/I2 را تنظیم کرده و پایداری فوق‌العاده باتری را بهبود می‌بخشد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Zn-I2 battery · hydrogel electrolyte · dipeptide-chlorophyll · I3- conversion · molecular selectivity</description>
+<category>Zn-I2 battery</category>
+<category>hydrogel electrolyte</category>
+<category>dipeptide-chlorophyll</category>
+<category>I3- conversion</category>
+<category>molecular selectivity</category>
+</item>
 <item>
 <title>Enantioselective C–H/B–H functionalization of o-carborane: 3D arene bioisosteres</title>
 <link>https://doi.org/10.1016/j.ccr.2026.218965</link>
@@ -1208,18 +1220,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 preceramic precursor · B
 <category>Transformer</category>
 <category>dual time-scale</category>
 <category>collaborative approach</category>
-</item>
-<item>
-<title>Physics-guided data augmentation with temporal refinement and label-consistency screening for lithium-ion battery state-of-charge estimation</title>
-<link>https://doi.org/10.1016/j.est.2026.126494</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126494</guid>
-<pubDate>Sat, 26 Dec 2026 15:02:58 GMT</pubDate>
-<description>روشی مبتنی بر افزون‌سازی داده فیزیک‌محور با پالایش زمانی و غربالگری سازگاری برچسب برای تخمین وضعیت شارژ باتری لیتیوم-یونی ارائه شده است.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state-of-charge estimation · lithium-ion battery · data augmentation · physics-guided learning · label-consistency screening</description>
-<category>state-of-charge estimation</category>
-<category>lithium-ion battery</category>
-<category>data augmentation</category>
-<category>physics-guided learning</category>
-<category>label-consistency screening</category>
 </item>
 </channel>
 </rss>

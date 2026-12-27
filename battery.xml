@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 16:02:22 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 17:01:57 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Molecularly Selective Regulation of I3⁻ Conversion to I⁻/I2 by a Dipeptide–Chlorophyll Hydrogel Electrolyte for Ultrastable Zn–I2 Batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105763</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105763</guid>
+<pubDate>Sun, 27 Dec 2026 17:01:55 GMT</pubDate>
+<description>این مقاله یک الکترولیت هیدروژل دی‌پپتید-کلروفیل برای باتری Zn-I2 معرفی می‌کند که تبدیل انتخابی I3⁻ به I⁻/I2 را تنظیم کرده و پایداری فوق‌العاده باتری را بهبود می‌بخشد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 Zn-I2 battery · hydrogel electrolyte · dipeptide-chlorophyll · I3- conversion · molecular selectivity</description>
+<category>Zn-I2 battery</category>
+<category>hydrogel electrolyte</category>
+<category>dipeptide-chlorophyll</category>
+<category>I3- conversion</category>
+<category>molecular selectivity</category>
+</item>
 <item>
 <title>Lithium zeolite-enabled bilayer architecture for high-performance free-standing sulfur electrodes</title>
 <link>https://doi.org/10.1016/j.est.2026.126492</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>supercapacitor electrode</category>
 <category>microwave electrodeposition</category>
 <category>charge transfer</category>
-</item>
-<item>
-<title>Towards sustainable synthesis of Ti3C2Tx-NiSe composite cathode and catalytic graphite-derived rGO anode for high-performance supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126481</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126481</guid>
-<pubDate>Thu, 24 Dec 2026 03:03:26 GMT</pubDate>
-<description>کامپوزیت کاتدی Ti3C2Tx-NiSe و آند rGO مشتق از گرافیت کاتالیستی با سنتز پایدار برای ابرخازن با عملکرد بالا تهیه شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Ti3C2Tx-NiSe composite · rGO anode · catalytic graphite · sustainable synthesis · supercapacitor</description>
-<category>Ti3C2Tx-NiSe composite</category>
-<category>rGO anode</category>
-<category>catalytic graphite</category>
-<category>sustainable synthesis</category>
-<category>supercapacitor</category>
 </item>
 </channel>
 </rss>
