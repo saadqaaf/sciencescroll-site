@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 19:01:35 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 20:01:57 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Bulk‐to‐Interface Synergy of Intrinsic Cs‐Amino Zeolite/PVDF Electrolytes Upcycled From Lithium Slag for Dendrite‐Free Lithium Metal Batteries</title>
+<link>https://doi.org/10.1002/smll.77432</link>
+<guid isPermaLink="false">10.1002/smll.77432</guid>
+<pubDate>Sun, 27 Dec 2026 20:01:55 GMT</pubDate>
+<description>زئولیت Cs-آمینی بازیافتی از سرباره لیتیم در الکترولیت PVDF/LiFSI، انتقال یون Li+ را بهبود و رشد دندریت را در باتری لیتیم فلزی سرکوب می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in upcycling lithium slag into Cs-amino-functionalized 13X zeolite fillers for PVDF/LiFSI electrolytes, coupling amine interfaces with released Cs+ to anchor anions and form an electrostatic shielding layer. Significance: enables dendrite-free Li deposition, high Li+ transference (0.63), low activation energy (0.19 eV), 4.8 V stability, and &amp;gt;3500 h cycling—a sustainable route to robust solid-state batteries.&lt;br&gt;🏷 solid polymer electrolyte · zeolite filler · lithium metal battery · dendrite suppression · Cs+ shielding</description>
+<category>solid polymer electrolyte</category>
+<category>zeolite filler</category>
+<category>lithium metal battery</category>
+<category>dendrite suppression</category>
+<category>Cs+ shielding</category>
+</item>
+<item>
+<title>Manipulating THF Solvation Competition Through Molecularly Engineered Co‐Solvents Toward Stable Interphases for High‐Performance Silicon Anodes</title>
+<link>https://doi.org/10.1002/smll.77435</link>
+<guid isPermaLink="false">10.1002/smll.77435</guid>
+<pubDate>Sun, 27 Dec 2026 20:01:45 GMT</pubDate>
+<description>هم‌حلال‌های مهندسی‌شده در الکترولیت THF رقابت حلال‌پوشی را تنظیم و SEI پایدار برای آند سیلیسیم میکرونی با ظرفیت و پایداری بالا ایجاد می‌کنند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in molecularly engineering linear ether co-solvents (EGDE) and a weakly coordinating fluorinated diluent (HFE) in THF-based electrolytes to tune Li+ solvation competition, promoting FSI− entry into the primary sheath. This yields a stable Li2S/Li3N-rich inner and LiF-containing outer SEI, enabling µSi anodes with 85.4% retention after 200 cycles and full cells with 82.3%, establishing molecular structure regulation as a design strategy for durable silicon anodes.&lt;br&gt;🏷 silicon anode · solvation structure · co-solvent electrolyte · solid electrolyte interphase · lithium-ion battery</description>
+<category>silicon anode</category>
+<category>solvation structure</category>
+<category>co-solvent electrolyte</category>
+<category>solid electrolyte interphase</category>
+<category>lithium-ion battery</category>
+</item>
 <item>
 <title>Molecularly Selective Regulation of I3⁻ Conversion to I⁻/I2 by a Dipeptide–Chlorophyll Hydrogel Electrolyte for Ultrastable Zn–I2 Batteries</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105763</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>sodium storage kinetics</category>
 <category>structural stability</category>
 <category>cathode material</category>
-</item>
-<item>
-<title>Solution-combustion-derived porous LiNiVO4 for high-performance aqueous asymmetric supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126461</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126461</guid>
-<pubDate>Thu, 24 Dec 2026 03:03:34 GMT</pubDate>
-<description>این مقاله LiNiVO4 متخلخل را با احتراق محلولی سنتز می‌کند و عملکرد آن را به‌عنوان الکترود در ابرخازن نامتقارن آبی ارزیابی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 LiNiVO4 · porous material · aqueous supercapacitor · solution combustion · asymmetric device</description>
-<category>LiNiVO4</category>
-<category>porous material</category>
-<category>aqueous supercapacitor</category>
-<category>solution combustion</category>
-<category>asymmetric device</category>
-</item>
-<item>
-<title>Architectural polarity-dependent charge transfer in microwave electrodeposited Bi₂S₃@Co(OH)₂ heterostructures for high-performance supercapacitor positive electrodes</title>
-<link>https://doi.org/10.1016/j.est.2026.126508</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126508</guid>
-<pubDate>Thu, 24 Dec 2026 03:03:30 GMT</pubDate>
-<description>این مقاله الکترودهای مثبت Bi2S3@Co(OH)2 را با الکترودپوزیشن مایکروویوی می‌سازد و نشان می‌دهد قطبیت معماری، انتقال بار و عملکرد ابرخازن را بهبود می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Bi2S3@Co(OH)2 · heterostructure · supercapacitor electrode · microwave electrodeposition · charge transfer</description>
-<category>Bi2S3@Co(OH)2</category>
-<category>heterostructure</category>
-<category>supercapacitor electrode</category>
-<category>microwave electrodeposition</category>
-<category>charge transfer</category>
 </item>
 </channel>
 </rss>
