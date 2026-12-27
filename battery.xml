@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 00:03:37 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 01:02:24 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Flexible and resilient microgrid scheduling with battery and electric vehicle energy storage and deferrable demand under renewable variability and grid outages</title>
+<link>https://doi.org/10.1016/j.est.2026.126467</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126467</guid>
+<pubDate>Sun, 27 Dec 2026 01:02:22 GMT</pubDate>
+<description>این مقاله یک مدل زمان‌بندی انعطاف‌پذیر و تاب‌آور برای ریزشبکه با ذخیره‌سازی باتری و خودروی برقی و تقاضای قابل تعویق تحت نوسانات تجدیدپذیر و قطعی شبکه ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 microgrid scheduling · battery storage · electric vehicles · renewable variability · grid outages</description>
+<category>microgrid scheduling</category>
+<category>battery storage</category>
+<category>electric vehicles</category>
+<category>renewable variability</category>
+<category>grid outages</category>
+</item>
 <item>
 <title>A Quinone Redox Mediator Enables Dispersed Li 2 CO 3 Deposition for High‐Capacity Li‐CO 2 Batteries</title>
 <link>https://doi.org/10.1002/smll.77286</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>cooling strategies</category>
 <category>testing methodologies</category>
 <category>high-current supercapacitor</category>
-</item>
-<item>
-<title>Rapid reconstruction of the surface temperature field in lithium-ion batteries using a multi-node thermal equilibrium method</title>
-<link>https://doi.org/10.1016/j.est.2026.126470</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126470</guid>
-<pubDate>Thu, 24 Dec 2026 03:03:05 GMT</pubDate>
-<description>روش تعادل حرارتی چندگرهی برای بازسازی سریع میدان دمای سطح باتری لیتیوم-یون ارائه شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 surface temperature field · lithium-ion battery · multi-node thermal equilibrium · thermal reconstruction · battery thermal management</description>
-<category>surface temperature field</category>
-<category>lithium-ion battery</category>
-<category>multi-node thermal equilibrium</category>
-<category>thermal reconstruction</category>
-<category>battery thermal management</category>
 </item>
 </channel>
 </rss>
