@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 08:02:33 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 09:03:59 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range</title>
+<link>https://doi.org/10.1002/anie-26-24366</link>
+<guid isPermaLink="false">10.1002/anie-26-24366</guid>
+<pubDate>Sun, 27 Dec 2026 09:03:31 GMT</pubDate>
+<description>این پژوهش راهبرد مدیریت موجودی Na در کل سلول را با کلکتور جریان N-Ag/Cu و کاتد غنی از Na به کار می‌گیرد و باتری آنُد-فری سدیمی با انرژی ۳۱۸ Wh kg−1 و پایداری دمایی گسترده ارائه می‌دهد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a whole-cell Na-inventory management strategy combining a nanosilver-modified current collector (N-Ag/Cu) that preserves interfacial Na via anion-derived SEI, with a Na-rich cathode (9-FN@NVP) that compensates irreversible Na loss. Significance: anode-free pouch cells achieve 318 Wh kg⁻¹, 250 stable cycles, and wide-temperature operation (−30°C to 60°C) with ~100% retention after 3500 cycles at −30°C.&lt;br&gt;🏷 anode-free sodium battery · sodium inventory · silver-modified current collector · Na-rich cathode · wide-temperature cycling</description>
+<category>anode-free sodium battery</category>
+<category>sodium inventory</category>
+<category>silver-modified current collector</category>
+<category>Na-rich cathode</category>
+<category>wide-temperature cycling</category>
+</item>
+<item>
+<title>Near‐Ideal Elastic Polymer Electrolyte Enables Li 2 O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries</title>
+<link>https://doi.org/10.1002/anie.3143794</link>
+<guid isPermaLink="false">10.1002/anie.3143794</guid>
+<pubDate>Sun, 27 Dec 2026 09:02:38 GMT</pubDate>
+<description>یک الکترولیت پلیمری جامد با کشسانی نزدیک به ایده‌آل، شیمی SEI غنی از Li2O و مکانیک تطبیقی فصل مشترک را برای باتری‌های لیتیوم-فلز حالت جامد پایدار فراهم می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty is a near-ideal elastic solid polymer electrolyte that combines Li₂O-dominant SEI regulation with adaptive interfacial mechanics, recovering instantly from cycling deformation. Its significance: intimate, stable electrolyte–Li contact homogenizes Li⁺ flux, suppresses dendrites, and enables 8700 h Li|Li cycling plus 4100 cycles with &amp;gt;90% retention in LiFePO₄ cells, establishing a new SPE design principle.&lt;br&gt;🏷 solid polymer electrolyte · lithium-metal battery · Li2O SEI · elastic electrolyte · interfacial mechanics</description>
+<category>solid polymer electrolyte</category>
+<category>lithium-metal battery</category>
+<category>Li2O SEI</category>
+<category>elastic electrolyte</category>
+<category>interfacial mechanics</category>
+</item>
+<item>
+<title>Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries</title>
+<link>https://doi.org/10.1002/anie-26-24458</link>
+<guid isPermaLink="false">10.1002/anie-26-24458</guid>
+<pubDate>Sun, 27 Dec 2026 09:02:28 GMT</pubDate>
+<description>با راهبرد مبتنی بر پیکربندی مولکولی، افزودنی DAAM برای باتری‌های آبی Zn-ion طراحی شد که پایداری دو فصل مشترک و انتقال Zn2+ را بهبود می‌بخشد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dual-descriptor framework combining molecular electrostatic potential (interfacial anchoring) and configuration dispersion index (ion-transport geometry), overcoming single-descriptor screening limits. Guided by this, DAAM additive enables dual-interface stabilization, high Zn²⁺ transference (0.89), and Ah-level pouch cells (1.73-Ah, 220 cycles; 0.8-Ah, 1450 cycles), providing a theoretical design paradigm for long-life aqueous zinc-ion batteries.&lt;br&gt;🏷 aqueous zinc-ion battery · electrolyte additive · dual-interface regulation · molecular configuration · pouch cell</description>
+<category>aqueous zinc-ion battery</category>
+<category>electrolyte additive</category>
+<category>dual-interface regulation</category>
+<category>molecular configuration</category>
+<category>pouch cell</category>
+</item>
 <item>
 <title>A dynamic hydrogen-bonded and disulfide-enabled binder for self-healing lithium–sulfur batteries</title>
 <link>https://doi.org/10.1016/j.esci.2026.100695</link>
@@ -1173,42 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>granulated anode</category>
 <category>electrostatic interaction</category>
 <category>sodium-ion battery</category>
-</item>
-<item>
-<title>Nitrogen-doped self-activated carbon derived from potassium citrate and melamine for high-performance solid-state symmetric supercapacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126444</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126444</guid>
-<pubDate>Thu, 24 Dec 2026 03:03:19 GMT</pubDate>
-<description>کربن خودفعال‌شده دوپ‌شده با نیتروژن از سیترات پتاسیم و ملامین برای ابرخازن متقارن حالت جامد با عملکرد بالا سنتز شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 nitrogen-doped carbon · self-activated carbon · potassium citrate · melamine · solid-state supercapacitor</description>
-<category>nitrogen-doped carbon</category>
-<category>self-activated carbon</category>
-<category>potassium citrate</category>
-<category>melamine</category>
-<category>solid-state supercapacitor</category>
-</item>
-<item>
-<title>1D/2D MXene nanoribbon-like anode modification to improve electrochemical performance of symmetric coin cells</title>
-<link>https://doi.org/10.1016/j.est.2026.126480</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126480</guid>
-<pubDate>Thu, 24 Dec 2026 03:03:16 GMT</pubDate>
-<description>اصلاح آند با نانوریبون‌های MXene یک‌بعدی/دوبعدی برای بهبود عملکرد الکتروشیمیایی سلول‌های سکه‌ای متقارن انجام شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MXene nanoribbon · anode modification · symmetric coin cell · 1D/2D MXene · electrochemical performance</description>
-<category>MXene nanoribbon</category>
-<category>anode modification</category>
-<category>symmetric coin cell</category>
-<category>1D/2D MXene</category>
-<category>electrochemical performance</category>
-</item>
-<item>
-<title>Bankability-driven pathways for second-life electric vehicle batteries in microgrids: A systematic review of data, markets, and safety</title>
-<link>https://doi.org/10.1016/j.est.2026.126319</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126319</guid>
-<pubDate>Thu, 24 Dec 2026 03:03:12 GMT</pubDate>
-<description>این مرور نظام‌مند مسیرهای مبتنی بر بانک‌پذیری برای باتری‌های خودروی برقی دست‌دوم در ریزشبکه‌ها را از نظر داده، بازار و ایمنی بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 second-life EV battery · microgrid · bankability · safety · systematic review</description>
-<category>second-life EV battery</category>
-<category>microgrid</category>
-<category>bankability</category>
-<category>safety</category>
-<category>systematic review</category>
 </item>
 </channel>
 </rss>
