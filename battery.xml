@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 13:02:55 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 14:03:11 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A Dynamic Polysulfide Modulator for Long-Cycling Lithium−Sulfur Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03671</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03671</guid>
+<pubDate>Mon, 28 Dec 2026 14:03:05 GMT</pubDate>
+<description>این کار یک تعدیل‌کننده دینامیک پلی‌سولفید معرفی می‌کند که با ذخیره و رهاسازی برگشت‌پذیر گوگرد، خوردگی آند لیتیوم را مهار کرده و باتری Li–S کیسه‌ای 9 Ah با چگالی انرژی 516 Wh kg−1 را ممکن می‌سازد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty is a dynamic polysulfide modulator with organic linkers covalently bonded to polysulfide segments that reversibly stores and releases sulfur atoms during cycling—suppressing polysulfide diffusion and Li anode corrosion while sustaining full cathode conversion. Significance: it reconciles anode protection with cathode kinetics, enabling a 9 Ah pouch cell with 516 Wh kg−1 and 20 stable cycles, offering a molecular-design principle for long-cycling Li−S batteries.&lt;br&gt;🏷 lithium-sulfur battery · polysulfide modulator · anode protection · pouch cell · sulfur storage</description>
+<category>lithium-sulfur battery</category>
+<category>polysulfide modulator</category>
+<category>anode protection</category>
+<category>pouch cell</category>
+<category>sulfur storage</category>
+</item>
+<item>
+<title>High Ionic Conductivity at Low Stack Pressure in Aluminum Oxychloride Electrolytes for All-Solid-State Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02497</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02497</guid>
+<pubDate>Mon, 28 Dec 2026 14:02:59 GMT</pubDate>
+<description>این پژوهش با هم‌افزایی دو منبع Ta، الکترولیت جامد اکسی‌کلریدی با رسانایی یونی بالا در فشار انباشت پایین ساخته و باتری تمام‌جامد Li–In | Li6PS5Cl | Ta2O5-LATCO | NCM811 پایداری چرخه‌ای طولانی نشان می‌دهد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using dual-Ta sources (Ta2O5 and TaCl5) to create amorphous oxyhalide heterointerfaces in LACO, enabling percolated Li+ pathways and particle compliance. Significance: Ta2O5-LATCO achieves 2.0 mS cm–1 at room temperature and 1.5 mS cm–1 at 5 MPa low stack pressure, with ASSBs retaining 81.1% capacity after 1300 cycles at 2 C under 10 MPa, advancing practical low-pressure all-solid-state batteries.&lt;br&gt;🏷 halide solid electrolyte · all-solid-state battery · low stack pressure · oxyhalide heterointerface · ionic conductivity</description>
+<category>halide solid electrolyte</category>
+<category>all-solid-state battery</category>
+<category>low stack pressure</category>
+<category>oxyhalide heterointerface</category>
+<category>ionic conductivity</category>
+</item>
 <item>
 <title>Defect‐Derived In Situ Interfacial Reconstruction Enables High‐Voltage Stable Regeneration of Spent Oxide‐Based Cathodes</title>
 <link>https://doi.org/10.1002/aenm.71940</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>spatial deposition</category>
 <category>interphase</category>
 <category>stage-resolved framework</category>
-</item>
-<item>
-<title>Mechanistic Deciphering the Oxide Coating to Suppress Thermochemical Interfacial Degradation and Crosstalk Effects for Promoting the Thermochemical Stability of LiNi 0.9 Mn 0.05 Co 0.05 O 2</title>
-<link>https://doi.org/10.1002/adfm.80415</link>
-<guid isPermaLink="false">10.1002/adfm.80415</guid>
-<pubDate>Thu, 24 Dec 2026 20:02:14 GMT</pubDate>
-<description>این پژوهش مکانیسم تخریب گرماشیمیایی و اثرات crosstalk در کاتد تک‌کریستالی NMC90 را بررسی کرده و نشان می‌دهد پوشش حاوی بور پایداری گرماشیمیایی را تا ۸۰–۱۰۰ درجه سانتی‌گراد بهبود می‌دهد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in establishing a method to decipher thermochemical interfacial degradation and crosstalk effects occurring below 100°C in single-crystal NMC90, and in showing that B-containing coatings outperform Al-containing ones, raising stability to 80–100°C versus 20–40°C for pristine. This provides rational surface-engineering strategies for safer high-energy-density lithium-ion batteries.&lt;br&gt;🏷 high-nickel NMC · surface coating · thermochemical stability · crosstalk effect · lithium-ion battery</description>
-<category>high-nickel NMC</category>
-<category>surface coating</category>
-<category>thermochemical stability</category>
-<category>crosstalk effect</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>Advances in Recycling Processes for NCM and LFP Li‐Ion Batteries: From Pretreatment to Material Recovery</title>
-<link>https://doi.org/10.1002/sus2.70122</link>
-<guid isPermaLink="false">10.1002/sus2.70122</guid>
-<pubDate>Thu, 24 Dec 2026 19:02:05 GMT</pubDate>
-<description>این مقاله مروری فرآیندهای بازیافت باتری‌های Li-ion با کاتد NCM و LFP را از پیش‌تیمار تا بازیابی مواد بررسی می‌کند و بر مسیرهای وابسته به شیمی کاتد تأکید دارد.&lt;br&gt;SusMat | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 The review&amp;#x27;s novelty lies in its integrated, chemistry-specific perspective linking upstream pretreatment and separation to downstream recovery efficiency for NCM and LFP batteries. It highlights emerging advances—low-temperature roasting, selective LFP separation, and direct relithiation—and their economic and environmental potential. Its significance is guiding tailored, sustainable circular recycling strategies that account for battery chemistry and material value.&lt;br&gt;🏷 Li-ion battery recycling · NCM cathode · LFP cathode · hydrometallurgical recovery · direct regeneration</description>
-<category>Li-ion battery recycling</category>
-<category>NCM cathode</category>
-<category>LFP cathode</category>
-<category>hydrometallurgical recovery</category>
-<category>direct regeneration</category>
 </item>
 </channel>
 </rss>
