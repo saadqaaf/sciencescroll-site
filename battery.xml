@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 22:01:26 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:02:06 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Chromium-Doped Lithium Iron Sulfide Cathodes with Enhanced Electrochemical Performance for Lithium-Ion Batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105764</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105764</guid>
+<pubDate>Mon, 28 Dec 2026 23:02:04 GMT</pubDate>
+<description>این مقاله کاتدهای سولفید آهن لیتیم دوپ‌شده با کروم را برای باتری‌های لیتیم-یون بررسی می‌کند و عملکرد الکتروشیمیایی بهبودیافته آن‌ها را نشان می‌دهد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 lithium iron sulfide · chromium doping · lithium-ion battery · cathode material · electrochemical performance</description>
+<category>lithium iron sulfide</category>
+<category>chromium doping</category>
+<category>lithium-ion battery</category>
+<category>cathode material</category>
+<category>electrochemical performance</category>
+</item>
+<item>
+<title>Seawater zinc-based batteries: from seawater chemistry to interfacial electrochemistry</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.057</link>
+<guid isPermaLink="false">10.1016/j.scib.2026.12.057</guid>
+<pubDate>Mon, 28 Dec 2026 23:01:39 GMT</pubDate>
+<description>این مقاله مروری، باتری‌های زینک مبتنی بر آب دریا را از منظر شیمی آب دریا تا الکتروشیمی سطح مشترک بررسی می‌کند.&lt;br&gt;Science Bulletin | ⭐ Review&lt;br&gt;🏷 seawater zinc batteries · interfacial electrochemistry · seawater chemistry · zinc anode · aqueous batteries</description>
+<category>seawater zinc batteries</category>
+<category>interfacial electrochemistry</category>
+<category>seawater chemistry</category>
+<category>zinc anode</category>
+<category>aqueous batteries</category>
+</item>
 <item>
 <title>Strategies for Optimizing Ion Transport and Frequency Response in Electrode Materials and Architectures for Filter Supercapacitors</title>
 <link>https://doi.org/10.1016/j.enchem.2026.100222</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelt
 <category>pyrolysis carbonization</category>
 <category>electrochemical performance</category>
 <category>life cycle assessment</category>
-</item>
-<item>
-<title>Mn‐Fe Ratio‐Dependent Phase Formation and Cation Ordering in Sodium Layered Oxide Cathodes</title>
-<link>https://doi.org/10.1002/aenm.72008</link>
-<guid isPermaLink="false">10.1002/aenm.72008</guid>
-<pubDate>Fri, 25 Dec 2026 04:02:32 GMT</pubDate>
-<description>تغییر نسبت Mn-Fe در اکسیدهای لایه‌ای Na7/9Mn6/9-xCu2/9Fe1/9+xO2 تشکیل فاز O3 غنی از سدیم و نظم کاتیونی را کنترل کرده و ترکیب MCF423 عملکرد بهتری در سلول کامل نشان می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelty: Tracing calcination reveals Mn/Cu form a P3 intermediate while Fe enters later, driving Na-rich O3 formation; Fe substitution lowers the Mn4+/Cu2+ ratio, suppressing long-range Mn-Cu ordering, and PDF shows the O3 model fails to capture local coordination in Fe-rich MCF423. Significance: This compositional pathway enables control of phase formation and cation ordering, yielding superior full-cell performance in Ni-free Na-ion cathodes.&lt;br&gt;🏷 sodium layered oxide · cathode · Mn-Fe ratio · cation ordering · phase formation</description>
-<category>sodium layered oxide</category>
-<category>cathode</category>
-<category>Mn-Fe ratio</category>
-<category>cation ordering</category>
-<category>phase formation</category>
-</item>
-<item>
-<title>In Situ Generated Li 3 N Interlayer in Lithiophilic Porous Carbon Nanofiber Host Enables Ultra‐Stable Lithium Metal Anodes</title>
-<link>https://doi.org/10.1002/aenm.72004</link>
-<guid isPermaLink="false">10.1002/aenm.72004</guid>
-<pubDate>Fri, 25 Dec 2026 04:02:27 GMT</pubDate>
-<description>میزبان نانوالیاف کربنی دوپ‌شده با نیتروژن و لایه Li3N درجا تشکیل‌شده، آند فلز لیتیم را با کاهش موانع هسته‌زنی و پایداری چرخه‌ای بیش از 2800 ساعت در سلول‌های متقارن تقویت می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in electrospun nitrogen-doped porous carbon nanofibers that enable molten Li infiltration and in situ Li₃N interlayer formation via N-Li reaction. Significance: the mesoporous backbone homogenizes Li⁺ flux and buffers volume change, while Li₃N promotes fast Li⁺ transport and stabilizes the SEI, yielding ultra-stable anodes (2800 h symmetric cycling) and durable LiFePO₄ full cells—a scalable route for practical Li metal batteries.&lt;br&gt;🏷 lithium metal anode · Li3N interlayer · carbon nanofiber · lithiophilic host · SEI stabilization</description>
-<category>lithium metal anode</category>
-<category>Li3N interlayer</category>
-<category>carbon nanofiber</category>
-<category>lithiophilic host</category>
-<category>SEI stabilization</category>
 </item>
 </channel>
 </rss>
