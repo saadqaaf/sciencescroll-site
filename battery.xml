@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 21:01:48 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 22:01:26 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Strategies for Optimizing Ion Transport and Frequency Response in Electrode Materials and Architectures for Filter Supercapacitors</title>
+<link>https://doi.org/10.1016/j.enchem.2026.100222</link>
+<guid isPermaLink="false">10.1016/j.enchem.2026.100222</guid>
+<pubDate>Mon, 28 Dec 2026 22:01:21 GMT</pubDate>
+<description>این مقاله راهکارهای بهینه‌سازی انتقال یون و پاسخ فرکانسی در مواد و ساختارهای الکترودی ابرخازن‌های فیلتری را مرور می‌کند.&lt;br&gt;EnergyChem | ⭐ Review&lt;br&gt;🏷 filter supercapacitor · ion transport · frequency response · electrode architecture · AC line filtering</description>
+<category>filter supercapacitor</category>
+<category>ion transport</category>
+<category>frequency response</category>
+<category>electrode architecture</category>
+<category>AC line filtering</category>
+</item>
 <item>
 <title>Degradation-aware optimal dispatch of heterogeneous second-life battery fleets in renewable microgrids using an adaptive chaotic teaching–learning-based optimization with opposition-based learning</title>
 <link>https://doi.org/10.1016/j.est.2026.126389</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelt
 <category>carbon nanofiber</category>
 <category>lithiophilic host</category>
 <category>SEI stabilization</category>
-</item>
-<item>
-<title>Limitations of Impedance Spectroscopy in Detecting Interfacial Contact Quality – Insights from Metal Anode Dissolution in Solid‐State Batteries</title>
-<link>https://doi.org/10.1002/aenm.71893</link>
-<guid isPermaLink="false">10.1002/aenm.71893</guid>
-<pubDate>Fri, 25 Dec 2026 04:02:19 GMT</pubDate>
-<description>شبیه‌سازی شبکه الکتریکی سه‌بعدی نشان می‌دهد که اسپکتروسکوپی امپدانس در تشخیص کیفیت تماس بین‌سطحی در باتری‌های حالت جامد محدودیت دارد و نبود سیگنال لزوماً به معنای تماس پایدار نیست.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Using 3D electric network simulations, this study shows impedance spectroscopy lacks a universal detection threshold for interfacial contact loss; detectability depends on remaining contact area, lateral pore distribution, and sample thickness. Finely distributed pores can hide over 90% contact loss, revealing a morphology-induced diagnostic blind spot that undermines interface conclusions drawn from electrical measurements alone.&lt;br&gt;🏷 impedance spectroscopy · solid-state batteries · interfacial contact · metal anode dissolution · 3D electric network</description>
-<category>impedance spectroscopy</category>
-<category>solid-state batteries</category>
-<category>interfacial contact</category>
-<category>metal anode dissolution</category>
-<category>3D electric network</category>
 </item>
 </channel>
 </rss>
