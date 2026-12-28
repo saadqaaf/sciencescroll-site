@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 10:02:37 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 11:03:50 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Reversible Zinc Peroxide Conversion by Asymmetrically Coordinated Single Nickel Atoms for Neutral Rechargeable Zinc–Air Batteries</title>
+<link>https://doi.org/10.1002/adma.76261</link>
+<guid isPermaLink="false">10.1002/adma.76261</guid>
+<pubDate>Mon, 28 Dec 2026 11:03:18 GMT</pubDate>
+<description>این مقاله نشان می‌دهد اتم‌های تک نیکل با هماهنگی نامتقارن Ni–N3O1 تبدیل برگشت‌پذیر ZnO2 را در باتری‌های روی-هوا خنثی تقویت می‌کنند و چرخه‌پذیری پایدار 780 ساعته را ممکن می‌سازند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in asymmetrically coordinated Ni–N3O1 single atoms on carbon nanocages that weaken *OOH adsorption, boosting 2e− ORR selectivity and reversible ZnO2 conversion, aided by nanocage confinement preventing aggregation. Significance: enables neutral zinc–air batteries with 1.20 V open-circuit voltage and 780 h stable cycling, highlighting single-atom configuration engineering for durable next-generation energy technologies.&lt;br&gt;🏷 zinc-air battery · single-atom catalyst · zinc peroxide · 2e- ORR · neutral electrolyte</description>
+<category>zinc-air battery</category>
+<category>single-atom catalyst</category>
+<category>zinc peroxide</category>
+<category>2e- ORR</category>
+<category>neutral electrolyte</category>
+</item>
+<item>
+<title>Coupling Zn2+ Coordination and Halogen-Bond-Assisted Polyiodide Recognition for Ah-Scale Aqueous Zinc-Iodine Batteries</title>
+<link>https://doi.org/10.1039/d6ee07775g</link>
+<guid isPermaLink="false">10.1039/d6ee07775g</guid>
+<pubDate>Mon, 28 Dec 2026 11:03:07 GMT</pubDate>
+<description>این مقاله با کوپل کردن هماهنگی Zn2+ و شناسایی پلی‌یدید از طریق پیوند هالوژنی، مهاجرت پلی‌یدید و پایداری رسوب Zn را در باتری‌های آبی روی-یدید در مقیاس آمپرساعت بهبود می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupling Zn2+ coordination with halogen-bond-assisted polyiodide recognition, using one strategy to address both cathode polyiodide migration and anode Zn deposition instability. Its significance is enabling durable Ah-scale aqueous zinc-iodine batteries, where polyiodides stay accessible while shuttling is suppressed, advancing practical high-capacity energy storage.&lt;br&gt;🏷 zinc-iodine battery · polyiodide recognition · halogen bonding · Zn2+ coordination · aqueous electrolyte</description>
+<category>zinc-iodine battery</category>
+<category>polyiodide recognition</category>
+<category>halogen bonding</category>
+<category>Zn2+ coordination</category>
+<category>aqueous electrolyte</category>
+</item>
 <item>
 <title>Controlling Near‐Surface Chemistry in LiFePO 4 Through Supercritical Continuous Hydrothermal Synthesis</title>
 <link>https://doi.org/10.1002/advs.79171</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>operando SAXS</category>
 <category>supercapacitors</category>
 <category>capacitive deionization</category>
-</item>
-<item>
-<title>Halogen‐Functionalized COF‐Based Gel Polymer Electrolytes for Quasi‐Solid‐State Lithium Metal Batteries</title>
-<link>https://doi.org/10.1002/adma.76250</link>
-<guid isPermaLink="false">10.1002/adma.76250</guid>
-<pubDate>Thu, 24 Dec 2026 17:02:57 GMT</pubDate>
-<description>الکترولیت ژل پلیمری COF فلوئوردار با تثبیت Ni2+ و تسهیل انتقال Li+، پایداری رابط و عملکرد باتری لیتیوم-فلز ولتاژ بالا را بهبود می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in fluorine-functionalized COF-based gel polymer electrolytes that immobilize leached Ni²⁺ ions and suppress solvent decomposition, forming thin dense EEIs while enabling fast Li⁺ transport. Significance: achieving a 0.82 Li⁺ transference number, 9.5×10⁻⁴ S cm⁻¹ conductivity, 3000 h cycling, 86% capacity retention after 200 cycles at 4.6 V, and stable operation at −10°C, offering a new strategy for interfacial stability in quasi-solid-state lithium metal batteries.&lt;br&gt;🏷 COF gel electrolyte · lithium metal battery · fluorine functionalization · interfacial stability · Li+ transport</description>
-<category>COF gel electrolyte</category>
-<category>lithium metal battery</category>
-<category>fluorine functionalization</category>
-<category>interfacial stability</category>
-<category>Li+ transport</category>
-</item>
-<item>
-<title>Activation-driven capacity enhancement in dual redox-active disulfide polymers for lithium-organic batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126401</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126401</guid>
-<pubDate>Thu, 24 Dec 2026 13:03:02 GMT</pubDate>
-<description>این مقاله افزایش ظرفیت ناشی از فعال‌سازی را در پلیمرهای دی‌سولفیدی دوگانه ردوکس‌فعال برای باتری‌های لیتیوم-آلی بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 disulfide polymers · lithium-organic battery · redox-active · capacity enhancement · activation</description>
-<category>disulfide polymers</category>
-<category>lithium-organic battery</category>
-<category>redox-active</category>
-<category>capacity enhancement</category>
-<category>activation</category>
 </item>
 </channel>
 </rss>
