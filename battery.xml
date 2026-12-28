@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 02:02:32 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 03:02:51 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Multidentate Coordination Reconfigures Mg2+ Solvation in Chloride-free Electrolyte for Stable Magnesium Metal Batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105765</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105765</guid>
+<pubDate>Mon, 28 Dec 2026 03:02:49 GMT</pubDate>
+<description>این پژوهش با هماهنگی چنددندانه‌ای، حلال‌پوشی Mg2+ را در الکترولیت بدون کلر بازآرایی کرده و باتری‌های فلزی منیزیم پایدار ایجاد می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 magnesium metal battery · chloride-free electrolyte · Mg2+ solvation · multidentate coordination · electrolyte design</description>
+<category>magnesium metal battery</category>
+<category>chloride-free electrolyte</category>
+<category>Mg2+ solvation</category>
+<category>multidentate coordination</category>
+<category>electrolyte design</category>
+</item>
+<item>
+<title>Breaking through the energy density bottleneck for practical zinc-ion batteries</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.055</link>
+<guid isPermaLink="false">10.1016/j.scib.2026.12.055</guid>
+<pubDate>Mon, 28 Dec 2026 03:02:45 GMT</pubDate>
+<description>این مقاله راهکارهای عبور از گلوگاه چگالی انرژی باتری‌های یون‌روی عملی را از طریق طراحی کاتد و مهندسی الکترولیت بررسی می‌کند.&lt;br&gt;Science Bulletin | 💭 Perspective&lt;br&gt;🏷 zinc-ion battery · energy density · cathode design · electrolyte engineering · practical batteries</description>
+<category>zinc-ion battery</category>
+<category>energy density</category>
+<category>cathode design</category>
+<category>electrolyte engineering</category>
+<category>practical batteries</category>
+</item>
 <item>
 <title>Lattice distortion induced by medium-entropy effect in NiCoMn layered hydroxide boosts high-performance supercapacitors</title>
 <link>https://doi.org/10.1016/j.est.2026.126431</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>Gaussian mixture model</category>
 <category>one-class SVM</category>
 <category>energy storage</category>
-</item>
-<item>
-<title>Joint energy and frequency market participation of electric vehicles as virtual energy storage considering problem-driven scenario reduction</title>
-<link>https://doi.org/10.1016/j.est.2026.126274</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126274</guid>
-<pubDate>Thu, 24 Dec 2026 13:02:49 GMT</pubDate>
-<description>این مقاله مشارکت هم‌زمان خودروهای برقی به‌عنوان ذخیره‌سازی انرژی مجازی در بازارهای انرژی و فرکانس را با کاهش سناریوی مسئله‌محور بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 electric vehicles · virtual energy storage · frequency market · scenario reduction · energy market</description>
-<category>electric vehicles</category>
-<category>virtual energy storage</category>
-<category>frequency market</category>
-<category>scenario reduction</category>
-<category>energy market</category>
-</item>
-<item>
-<title>Coupled effects of fast-charging protocols and state-of-charge windows on electrochemical aging and electrode microstructural degradation in commercial lithium-ion batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126476</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126476</guid>
-<pubDate>Thu, 24 Dec 2026 13:02:45 GMT</pubDate>
-<description>این مقاله اثرهای هم‌زمان پروتکل‌های شارژ سریع و پنجره‌های حالت شارژ را بر پیرشدگی الکتروشیمیایی و تخریب ریزساختار الکترود باتری‌های لیتیوم-یون تجاری بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 fast charging · state-of-charge window · electrochemical aging · electrode degradation · lithium-ion battery</description>
-<category>fast charging</category>
-<category>state-of-charge window</category>
-<category>electrochemical aging</category>
-<category>electrode degradation</category>
-<category>lithium-ion battery</category>
 </item>
 </channel>
 </rss>
