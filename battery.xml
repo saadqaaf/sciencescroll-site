@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 15:04:37 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:04:33 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Chloride Ion‐Mediated Oxygen Vacancies in Molten Salt‐Derived MnCo 2 O 4 for Boosted Performance in Supercapacitors</title>
+<link>https://doi.org/10.1002/smll.77434</link>
+<guid isPermaLink="false">10.1002/smll.77434</guid>
+<pubDate>Mon, 28 Dec 2026 16:04:27 GMT</pubDate>
+<description>سنتز نمک مذاب MnCo2O4 با جایگاه‌های اکسیژن و دوپینگ Cl− برای ابرخازن، با ظرفیت 8.17 F cm−2 و پایداری 90.1% پس از 8000 چرخه.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a simple one-step molten salt synthesis using NaCl as a chloride-ion mediator to induce abundant oxygen vacancies in MnCo₂O₄, with vacancy concentration tunable via Cl⁻ content. Significance: the optimized electrode achieves high capacitance (2368.1 F g⁻¹) and 90.1% retention over 8000 cycles, while the asymmetric device delivers 63.96 Wh kg⁻¹ and 98.4% stability after 10000 cycles, offering an efficient pathway for metal oxide electrode modification.&lt;br&gt;🏷 supercapacitor · oxygen vacancies · MnCo2O4 · molten salt synthesis · chloride doping</description>
+<category>supercapacitor</category>
+<category>oxygen vacancies</category>
+<category>MnCo2O4</category>
+<category>molten salt synthesis</category>
+<category>chloride doping</category>
+</item>
+<item>
+<title>Self‐Charging Textiles With Simultaneous Energy Harvesting and Storage for Autonomous Wearable Electronics: A Review</title>
+<link>https://doi.org/10.1002/eom2.70120</link>
+<guid isPermaLink="false">10.1002/eom2.70120</guid>
+<pubDate>Mon, 28 Dec 2026 16:04:00 GMT</pubDate>
+<description>این مرور پیشرفت‌های پارچه‌های خودشارژ شونده را برای الکترونیک پوشیدنی خودمختار بررسی می‌کند و چالش‌ها و جهت‌گیری‌های آینده را ارائه می‌دهد.&lt;br&gt;EcoMat | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review uniquely consolidates triboelectric, piezoelectric, thermoelectric, and photovoltaic textile harvesters with supercapacitor and battery storage into unified self-charging wearable systems. Its novelty lies in comparing textile-native architectures—fiber, yarn, woven, knitted, and 3D—across power density, washability, durability, and commercialization readiness. It significantly guides standardization, scalability, and AI-enabled autonomous wearable development for healthcare, IoT, and military applications.&lt;br&gt;🏷 self-charging textiles · energy harvesting · wearable electronics · supercapacitors · textile batteries</description>
+<category>self-charging textiles</category>
+<category>energy harvesting</category>
+<category>wearable electronics</category>
+<category>supercapacitors</category>
+<category>textile batteries</category>
+</item>
+<item>
+<title>Coupled Pore Structure, Surface Chemistry, and Interfacial Engineering in Carbonaceous Anodes for Li‐, Na‐, and K‐Ion Batteries: Experimental Progress and DFT ‐Guided Insights</title>
+<link>https://doi.org/10.1002/eom2.70122</link>
+<guid isPermaLink="false">10.1002/eom2.70122</guid>
+<pubDate>Mon, 28 Dec 2026 16:03:52 GMT</pubDate>
+<description>این مرور به بررسی آندهای کربنی برای باتری‌های یون‌لیتیم، سدیم و پتاسیم با تمرکز بر ساختار حفره، شیمی سطح و مهندسی رابط و راهنمایی DFT می‌پردازد.&lt;br&gt;EcoMat | ⭐ Review | 🔓 Open Access&lt;br&gt;💡 This review uniquely integrates pore-structure regulation, surface chemistry, interfacial engineering, and DFT-guided design for carbonaceous anodes across Li-, Na-, and K-ion batteries. Its significance lies in linking pore characteristics, heteroatom doping, and interphase design to storage mechanisms and practical metrics—areal capacity, electrode density, full-cell performance, scalability—while exposing characterization reliability, alkali-inventory, and testing biases that distort mechanistic interpretation.&lt;br&gt;🏷 carbonaceous anodes · alkali-ion batteries · pore structure · surface chemistry · DFT-guided design</description>
+<category>carbonaceous anodes</category>
+<category>alkali-ion batteries</category>
+<category>pore structure</category>
+<category>surface chemistry</category>
+<category>DFT-guided design</category>
+</item>
 <item>
 <title>Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes</title>
 <link>https://doi.org/10.1021/jacs.6c17847</link>
@@ -1173,43 +1209,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 Novelt
 <category>rechargeable batteries</category>
 <category>ion transport</category>
 <category>electrode materials</category>
-</item>
-<item>
-<title>An Oxide Solid Electrolyte with Exposed Li-Rich Active Surfaces and a Low Elastic Modulus</title>
-<link>https://doi.org/10.1021/jacs.6c13022</link>
-<guid isPermaLink="false">10.1021/jacs.6c13022</guid>
-<pubDate>Thu, 24 Dec 2026 21:02:53 GMT</pubDate>
-<description>این مقاله الکترولیت جامد اکسیدی LLPO با سطوح فعال غنی از Li و مدول الاستیک پایین را معرفی می‌کند که چگالی‌پذیری و عملکرد باتری‌های تمام‌جامد را بهبود می‌دهد.&lt;br&gt;Journal of the American
-Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engineering Li3La(PO4)2 with exposed (101̅) Li-rich surfaces that drive interparticle fusion, achieving 91.1% density by cold compression and lowering elastic modulus to 21 GPa via Li dislocations. Significance: this overcomes oxide rigidity, reduces interfacial impedance, enables stable high-capacity ASSB cycling (300 cycles, up to 4.5 mAh cm–2 pouch cell at 1.7 MPa), advancing practical oxide-based solid-state batteries.&lt;br&gt;🏷 oxide solid electrolyte · Li3La(PO4)2 · all-solid-state battery · low elastic modulus · Li-rich surfaces</description>
-<category>oxide solid electrolyte</category>
-<category>Li3La(PO4)2</category>
-<category>all-solid-state battery</category>
-<category>low elastic modulus</category>
-<category>Li-rich surfaces</category>
-</item>
-<item>
-<title>Locally concentrated zinc micro-aqueous cluster electrolyte enabling 5.4 V stability for high-voltage zinc-ion batteries across wide temperatures</title>
-<link>https://doi.org/10.1093/nsr/nwag790</link>
-<guid isPermaLink="false">10.1093/nsr/nwag790</guid>
-<pubDate>Thu, 24 Dec 2026 21:02:23 GMT</pubDate>
-<description>الکترولیت خوشه‌ای میکروآبی با فاز میانی SiO2-P2O5 پنجره پایداری الکتروشیمیایی را به ۵٫۴ ولت گسترش داده و باتری یون‌روی با پایداری بالا در دمای ۲۰- تا ۶۰ درجه سانتی‌گراد ارائه می‌دهد.&lt;br&gt;National Science Review | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a micro-aqueous cluster electrolyte that disrupts bulk hydrogen bonding and forms a SiO2-P2O5 interphase on both electrodes, enabling a 5.4 V stability window and Zn(100) deposition. Significance: high-voltage V2O5//Zn cells with 1.6 V plateau operate from −20 to 60°C, delivering 254.8 Wh kg−1 pouch cells and advancing practical high-energy aqueous zinc batteries.&lt;br&gt;🏷 zinc-ion batteries · micro-aqueous cluster electrolyte · high-voltage stability · wide temperature range · inorganic interphase</description>
-<category>zinc-ion batteries</category>
-<category>micro-aqueous cluster electrolyte</category>
-<category>high-voltage stability</category>
-<category>wide temperature range</category>
-<category>inorganic interphase</category>
-</item>
-<item>
-<title>Diamond‐Derived Graphite with Flexible Li‐Ion Pathways for Fast‐Charging Lithium‐Ion Batteries</title>
-<link>https://doi.org/10.1002/adfm.80447</link>
-<guid isPermaLink="false">10.1002/adfm.80447</guid>
-<pubDate>Thu, 24 Dec 2026 20:03:42 GMT</pubDate>
-<description>گرافیت موج‌دار مشتق از نانودایموند با مسیرهای انعطاف‌پذیر Li+، ظرفیت 186.65 mAh/g در 5C و حفظ 94.82% ظرفیت پس از 700 چرخه را در آند باتری لیتیوم‌یون نشان داد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Novelty: Upcycling nanodiamond detonation soot waste into diamond-derived corrugated graphite (DCG) with concentric, corrugated basal planes forming flexible 3D Li+ pathways. Significance: DCG delivers 186.65 mAh/g at 5C and 94.82% retention after 700 cycles at 1C, outperforming reported high-rate graphites, enabling fast-charging, long-life batteries while integrating waste valorization with corrugated lattice design.&lt;br&gt;🏷 graphite anode · fast charging · lithium-ion battery · nanodiamond upcycling · Li+ diffusion</description>
-<category>graphite anode</category>
-<category>fast charging</category>
-<category>lithium-ion battery</category>
-<category>nanodiamond upcycling</category>
-<category>Li+ diffusion</category>
 </item>
 </channel>
 </rss>
