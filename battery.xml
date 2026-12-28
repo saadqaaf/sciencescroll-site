@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 11:03:50 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 12:02:44 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Defect‐Derived In Situ Interfacial Reconstruction Enables High‐Voltage Stable Regeneration of Spent Oxide‐Based Cathodes</title>
+<link>https://doi.org/10.1002/aenm.71940</link>
+<guid isPermaLink="false">10.1002/aenm.71940</guid>
+<pubDate>Mon, 28 Dec 2026 12:02:41 GMT</pubDate>
+<description>این پژوهش با بازسازی درجای رابط ناشی از نقص، کاتد LiMn2O4 مستعمل را بازتولید می‌کند و با تشکیل لایه CEI یکنواخت، حفظ ظرفیت حدود 96 درصد پس از 200 چرخه در ولتاژ بالا 3.0–4.5 V را نشان می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a defect-induced in situ interfacial reconstruction strategy: mechanical dissociation exposes fresh fracture surfaces and defect-rich regions, enabling Li+ replenishment and forming a Mn4+/Li+-enriched amorphous interphase with stable Li─O─Mn networks. This buffers phase-transition stress, suppresses lattice deformation, and yields uniform thin CEI films, achieving ~96% capacity retention over 200 cycles at 3.0–4.5 V, plus a closed-loop recycling model for low-temperature energy storage.&lt;br&gt;🏷 spent LiMn2O4 · direct regeneration · interfacial reconstruction · defect engineering · high-voltage cycling</description>
+<category>spent LiMn2O4</category>
+<category>direct regeneration</category>
+<category>interfacial reconstruction</category>
+<category>defect engineering</category>
+<category>high-voltage cycling</category>
+</item>
+<item>
+<title>Layered Oxide Cathodes for Sodium‐Ion Batteries: Intertwined Bulk and Surface Degradation Mechanisms and Multi‐Scale Stabilization Strategies</title>
+<link>https://doi.org/10.1002/aenm.72006</link>
+<guid isPermaLink="false">10.1002/aenm.72006</guid>
+<pubDate>Mon, 28 Dec 2026 12:02:34 GMT</pubDate>
+<description>این مرور سازوکارهای تخریب حجمی و سطحی کاتدهای اکسید لایه‌ای باتری‌های سدیم‌یونی را تحلیل می‌کند و راهبردهای پایدارسازی چندمقیاسی مانند دوپینگ، پوشش سطحی و تک‌کریستال‌سازی را برای تعادل ظرفیت و چرخه‌پذیری ارائه می‌دهد.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This review uniquely links intertwined bulk and surface degradation mechanisms in layered oxide cathodes for sodium-ion batteries, moving beyond empirical optimization to mechanism-guided design. It systematically categorizes multi-scale stabilization strategies—bulk doping, multiphase intergrowth, coatings, and single crystallization—clarifying how they balance high capacity with long-term cycling, offering mechanistic guidance for practical high-performance cathodes.&lt;br&gt;🏷 sodium-ion batteries · layered oxide cathodes · degradation mechanisms · surface coating · single crystallization</description>
+<category>sodium-ion batteries</category>
+<category>layered oxide cathodes</category>
+<category>degradation mechanisms</category>
+<category>surface coating</category>
+<category>single crystallization</category>
+</item>
 <item>
 <title>Reversible Zinc Peroxide Conversion by Asymmetrically Coordinated Single Nickel Atoms for Neutral Rechargeable Zinc–Air Batteries</title>
 <link>https://doi.org/10.1002/adma.76261</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>LFP cathode</category>
 <category>hydrometallurgical recovery</category>
 <category>direct regeneration</category>
-</item>
-<item>
-<title>Confinement Engineering in Supercapacitors: From Fundamental Mechanisms to Hybrid Ion Capacitors</title>
-<link>https://doi.org/10.1002/aenm.72002</link>
-<guid isPermaLink="false">10.1002/aenm.72002</guid>
-<pubDate>Thu, 24 Dec 2026 18:02:20 GMT</pubDate>
-<description>این مرور، محدودسازی یون و مولکول در ابرخازن‌ها را تعریف و بر اساس شواهد عملیاتی رتبه‌بندی می‌کند و اصل «حداقل محدودسازی لازم» را برای خازن‌های هیبریدی لیتیوم، سدیم و روی پیشنهاد می‌دهد.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 The review redefines confinement by operational length-scale matching and grades evidence from inferred to operando-measured, comparing four confinement types via six measurable descriptors with working windows. It classifies architectures by when confinement acts, traces them into Li-, Na-, and Zn-ion hybrid capacitors, and proposes &amp;quot;minimum necessary confinement&amp;quot; as a design principle, plus reporting standards to curb over-confinement.&lt;br&gt;🏷 confinement engineering · supercapacitors · hybrid ion capacitors · desolvation · operando characterization</description>
-<category>confinement engineering</category>
-<category>supercapacitors</category>
-<category>hybrid ion capacitors</category>
-<category>desolvation</category>
-<category>operando characterization</category>
-</item>
-<item>
-<title>Direct Experimental Evidence for Ion Desolvation Upon Charging Sub‐Nanometer Pores</title>
-<link>https://doi.org/10.1002/aenm.71918</link>
-<guid isPermaLink="false">10.1002/aenm.71918</guid>
-<pubDate>Thu, 24 Dec 2026 18:02:16 GMT</pubDate>
-<description>این پژوهش با SAXS عملیاتی نشان می‌دهد که در اولترامیکروپورهای کربن، یون‌های CsCl در حین شارژ دسالواسیون قابل‌توجهی تجربه می‌کنند و ذخیره بار با کسر اولترامیکروپور همبستگی قوی دارد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using operando SAXS with simultaneous X-ray transmission on a hierarchical carbon model to directly resolve pore-size-specific ion adsorption and quantify desolvation in ultramicropores. Significance: it provides the first direct experimental evidence of ion desolvation upon charging sub-nanometer pores, showing ultramicropore fraction—not total micropore volume—governs charge storage, yielding design rules for supercapacitors and capacitive deionization.&lt;br&gt;🏷 ion desolvation · ultramicropores · operando SAXS · supercapacitors · capacitive deionization</description>
-<category>ion desolvation</category>
-<category>ultramicropores</category>
-<category>operando SAXS</category>
-<category>supercapacitors</category>
-<category>capacitive deionization</category>
 </item>
 </channel>
 </rss>
