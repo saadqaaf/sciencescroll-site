@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 05:01:45 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 06:03:38 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Controlling Near‐Surface Chemistry in LiFePO 4 Through Supercritical Continuous Hydrothermal Synthesis</title>
+<link>https://doi.org/10.1002/advs.79171</link>
+<guid isPermaLink="false">10.1002/advs.79171</guid>
+<pubDate>Mon, 28 Dec 2026 06:03:12 GMT</pubDate>
+<description>سنتز هیدروترمال پیوسته فوق‌بحرانی در LiFePO4 یکنواختی شیمیایی نزدیک سطح را حفظ و نقص‌های آنتی‌سایت را سرکوب می‌کند و عملکرد الکتروشیمیایی را بهبود می‌بخشد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in linking hydrothermal synthesis pathways to near-surface defect chemistry in LiFePO4, using spatially resolved spectroscopy to show batch synthesis creates Li-deficient, Fe3+-rich surfaces while supercritical continuous synthesis preserves uniformity and suppresses antisite defects. Significance: enables superior rate capability and cycling stability (89.1% retention after 400 cycles) without post-synthesis calcination.&lt;br&gt;🏷 LiFePO4 · hydrothermal synthesis · near-surface chemistry · antisite defects · lithium-ion battery</description>
+<category>LiFePO4</category>
+<category>hydrothermal synthesis</category>
+<category>near-surface chemistry</category>
+<category>antisite defects</category>
+<category>lithium-ion battery</category>
+</item>
+<item>
+<title>Boosting Li + Transport and Structural Stability of Solid‐State Electrolytes Via a Bacterial Cellulose‐Engineered Composite Interlayer</title>
+<link>https://doi.org/10.1002/eem2.70542</link>
+<guid isPermaLink="false">10.1002/eem2.70542</guid>
+<pubDate>Mon, 28 Dec 2026 06:02:43 GMT</pubDate>
+<description>یک الکترولیت جامد کامپوزیتی ساندویچی PEO@LLZTO/BC با لایه میانی باکتریایی سلولز ساخته شد که رسانایی یونی و پایداری ساختاری را بهبود می‌بخشد و رشد دندریت لیتیوم را مهار می‌کند.&lt;br&gt;ENERGY &amp;amp;amp; ENVIRONMENTAL MATERIALS | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in a green, scalable bacterial cellulose-reinforced sandwich-structured composite solid electrolyte with an LLZTO/BC interlayer, preventing filler agglomeration and improving mechanical integrity. Significance: it enables uniform LLZTO dispersion, interconnected Li⁺ pathways, 87.39 MPa modulus, dendrite resistance over 1000 h, and 96.4% capacity retention after 150 cycles, offering a versatile interlayer-engineering strategy for stable solid-state batteries.&lt;br&gt;🏷 solid-state electrolyte · bacterial cellulose · LLZTO · composite interlayer · lithium dendrite</description>
+<category>solid-state electrolyte</category>
+<category>bacterial cellulose</category>
+<category>LLZTO</category>
+<category>composite interlayer</category>
+<category>lithium dendrite</category>
+</item>
 <item>
 <title>Multidentate Coordination Reconfigures Mg2+ Solvation in Chloride-free Electrolyte for Stable Magnesium Metal Batteries</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105765</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in engin
 <category>redox-active</category>
 <category>capacity enhancement</category>
 <category>activation</category>
-</item>
-<item>
-<title>Bio-inspired tortoise-shell channel for liquid cooling of high-rate lithium-ion batteries: Design and numerical analysis</title>
-<link>https://doi.org/10.1016/j.est.2026.126536</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126536</guid>
-<pubDate>Thu, 24 Dec 2026 13:02:58 GMT</pubDate>
-<description>این مقاله کانال خنک‌کننده مایع الهام‌گرفته از لاک لاک‌پشت را برای خنک‌سازی باتری‌های لیتیوم-یون با نرخ بالا طراحی و به‌صورت عددی تحلیل می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 tortoise-shell channel · liquid cooling · lithium-ion battery · high-rate · numerical analysis</description>
-<category>tortoise-shell channel</category>
-<category>liquid cooling</category>
-<category>lithium-ion battery</category>
-<category>high-rate</category>
-<category>numerical analysis</category>
-</item>
-<item>
-<title>Adaptive thresholding in anomaly detection - combining Gaussian Mixture Model and One-Class Support Vector Machine applied to energy storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126525</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126525</guid>
-<pubDate>Thu, 24 Dec 2026 13:02:53 GMT</pubDate>
-<description>این مقاله روشی برای تشخیص ناهنجاری با آستانه‌گذاری تطبیقی ترکیب مدل مخلوط گاوسی و ماشین بردار پشتیبان یک‌کلاسه را در ذخیره‌سازی انرژی به کار می‌برد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 anomaly detection · adaptive thresholding · Gaussian mixture model · one-class SVM · energy storage</description>
-<category>anomaly detection</category>
-<category>adaptive thresholding</category>
-<category>Gaussian mixture model</category>
-<category>one-class SVM</category>
-<category>energy storage</category>
 </item>
 </channel>
 </rss>
