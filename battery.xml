@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 19:01:59 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 20:03:01 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Mechanical‐Electrochemical Coupling Mechanism of Temperature Dependent Interface Evolution in High‐Energy Pouch Cells</title>
+<link>https://doi.org/10.1002/adfm.80518</link>
+<guid isPermaLink="false">10.1002/adfm.80518</guid>
+<pubDate>Tue, 29 Dec 2026 20:02:26 GMT</pubDate>
+<description>در سلول‌های کیسه‌ای NCM811||Si/C، تغییرات فشار ناشی از گذار فازی Si و دمای بالا ساختار SEI را نرم‌تر و بازه فشار برگشت‌پذیر را بزرگ‌تر می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Novelty: First dP-dV/dQ-dV analysis linking pressure changes to α-LixSi→Li15Si4 phase transitions in Si/C electrodes, and showing temperature-driven SEI composition shifts toward flexible, low-modulus structures. Significance: Reveals mechanical-electrochemical coupling governing interfacial evolution and reversible pressure range (77.89 kPa at 45°C vs 17.02 kPa at 25°C), clarifying degradation mechanisms in high-energy pouch cells.&lt;br&gt;🏷 silicon anode · pouch cell · pressure evolution · SEI · mechanical-electrochemical coupling</description>
+<category>silicon anode</category>
+<category>pouch cell</category>
+<category>pressure evolution</category>
+<category>SEI</category>
+<category>mechanical-electrochemical coupling</category>
+</item>
 <item>
 <title>High-temperature direct solid-state synthesis of large single-crystal Ni-rich layered oxides enabled by hyperbaric oxygen</title>
 <link>https://doi.org/10.1039/d6ee06712c</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in linki
 <category>energy storage</category>
 <category>ion transport</category>
 <category>interfacial stability</category>
-</item>
-<item>
-<title>Water hyacinth environmental menace - ‘Waste to utilization’: Approach to derive graphitic carbon towards prototype solid-state supercapacitor</title>
-<link>https://doi.org/10.1016/j.est.2026.126535</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126535</guid>
-<pubDate>Sat, 26 Dec 2026 15:03:07 GMT</pubDate>
-<description>سنبل آبی به‌عنوان تهدید محیطی برای تولید کربن گرافیتی به کار رفت و در ساخت نمونه اولیه ابرخازن حالت جامد استفاده شد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 water hyacinth · graphitic carbon · solid-state supercapacitor · waste utilization · prototype device</description>
-<category>water hyacinth</category>
-<category>graphitic carbon</category>
-<category>solid-state supercapacitor</category>
-<category>waste utilization</category>
-<category>prototype device</category>
 </item>
 </channel>
 </rss>
