@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 05:02:20 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 06:02:15 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Bridging the gap: advanced materials and technologies for spinal cord injury repair</title>
+<link>https://doi.org/10.1016/j.pmatsci.2026.101937</link>
+<guid isPermaLink="false">10.1016/j.pmatsci.2026.101937</guid>
+<pubDate>Tue, 29 Dec 2026 06:02:13 GMT</pubDate>
+<description>این مقاله مروری، مواد پیشرفته و فناوری‌های ترمیم آسیب نخاعی را بررسی می‌کند و بر راهکارهای بازسازی عصبی و پیوند scaffolds تأکید دارد.&lt;br&gt;Progress in Materials Science | ⭐ Review&lt;br&gt;🏷 spinal cord injury · neural regeneration · biomaterials · scaffold implants · axon guidance</description>
+<category>spinal cord injury</category>
+<category>neural regeneration</category>
+<category>biomaterials</category>
+<category>scaffold implants</category>
+<category>axon guidance</category>
+</item>
 <item>
 <title>Untethered Sustained Soft Robots: From Stimuli-Responsive Polymers to Systems</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00506</link>
@@ -1202,18 +1214,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 De May
 <category>thermal cycling</category>
 <category>substructure evolution</category>
 <category>additive manufacturing</category>
-</item>
-<item>
-<title>Colorimetric and Electrochemical Dual‐Mode Detection of Lead Ions Based on Isolated Ni−N 4 Sites</title>
-<link>https://doi.org/10.1002/smll.77287</link>
-<guid isPermaLink="false">10.1002/smll.77287</guid>
-<pubDate>Mon, 28 Dec 2026 16:04:31 GMT</pubDate>
-<description>نانوزیم تک‌اتمی NiNC با جایگاه‌های Ni−N4 برای تشخیص دوگانه رنگ‌سنجی و الکتروشیمیایی Pb2+ با حد تشخیص 13.7 و 2.9 ppb.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 single-atom nanozyme · Pb2+ detection · Ni-N4 sites · colorimetric sensing · electrochemical sensing</description>
-<category>single-atom nanozyme</category>
-<category>Pb2+ detection</category>
-<category>Ni-N4 sites</category>
-<category>colorimetric sensing</category>
-<category>electrochemical sensing</category>
 </item>
 </channel>
 </rss>
