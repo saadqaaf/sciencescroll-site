@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 08:04:39 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 09:03:52 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Localized Entropy Modulation Enables Surface Superstructure Relaxation for High-Energy-Density and Stable Sodium Layered Oxide Cathodes</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105768</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105768</guid>
+<pubDate>Tue, 29 Dec 2026 09:03:50 GMT</pubDate>
+<description>این پژوهش با تنظیم آنتروپی موضعی، آرام‌سازی ابرساختار سطحی را در کاتدهای اکسید لایه‌ای سدیم برای چگالی انرژی بالا و پایداری فراهم می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 sodium layered oxide · entropy modulation · surface superstructure · cathode · energy density</description>
+<category>sodium layered oxide</category>
+<category>entropy modulation</category>
+<category>surface superstructure</category>
+<category>cathode</category>
+<category>energy density</category>
+</item>
+<item>
+<title>Local Structural Modulation Enables Balanced Bonding Interactions Toward Highly Active and Stable Cobalt-Free Lithium-Rich Oxides</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105769</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105769</guid>
+<pubDate>Tue, 29 Dec 2026 09:03:46 GMT</pubDate>
+<description>این مقاله با تنظیم ساختار موضعی، برهم‌کنش‌های پیوندی متعادل را در اکسیدهای غنی از لیتیوم بدون کبالت برای کاتدهای فعال و پایدار ایجاد می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 cobalt-free cathode · lithium-rich oxide · local structure · bonding interaction · cycling stability</description>
+<category>cobalt-free cathode</category>
+<category>lithium-rich oxide</category>
+<category>local structure</category>
+<category>bonding interaction</category>
+<category>cycling stability</category>
+</item>
 <item>
 <title>Novel Salt/Polymer Composite Mg‐Ion Solid‐State Electrolyte for Safe, Low‐Cost, and Long‐Cycle‐Life Magnesium–Liquid Sulfur Batteries</title>
 <link>https://doi.org/10.1002/aenm.72024</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in linki
 <category>current partitioning</category>
 <category>composite electrode</category>
 <category>reduced-order model</category>
-</item>
-<item>
-<title>Unlocking the potential of multi-walled carbon nanotube integrated ZnFe2O4/Fe2O3 nanostructured electrode for high-performance asymmetric energy storage devices</title>
-<link>https://doi.org/10.1016/j.est.2026.126263</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126263</guid>
-<pubDate>Fri, 25 Dec 2026 19:02:31 GMT</pubDate>
-<description>این مقاله الکترود نانوساختار ZnFe2O4/Fe2O3 همراه با نانولوله‌های کربنی چندجداره را برای دستگاه‌های ذخیره‌سازی انرژی نامتقارن با عملکرد بالا معرفی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 ZnFe2O4/Fe2O3 · carbon nanotubes · asymmetric supercapacitor · energy storage · nanostructured electrode</description>
-<category>ZnFe2O4/Fe2O3</category>
-<category>carbon nanotubes</category>
-<category>asymmetric supercapacitor</category>
-<category>energy storage</category>
-<category>nanostructured electrode</category>
-</item>
-<item>
-<title>Microwave controlled partial oxidation of MXene regulates SEI formation and sodium storage kinetics</title>
-<link>https://doi.org/10.1016/j.est.2026.126308</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126308</guid>
-<pubDate>Fri, 25 Dec 2026 19:02:27 GMT</pubDate>
-<description>این پژوهش نشان می‌دهد که اکسیداسیون جزئی MXene با مایکروویو، تشکیل SEI و سینتیک ذخیره‌سازی سدیم را تنظیم می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 MXene · sodium storage · SEI formation · partial oxidation · microwave treatment</description>
-<category>MXene</category>
-<category>sodium storage</category>
-<category>SEI formation</category>
-<category>partial oxidation</category>
-<category>microwave treatment</category>
 </item>
 </channel>
 </rss>
