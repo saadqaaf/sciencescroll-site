@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 16:02:28 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 17:03:07 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>High-temperature direct solid-state synthesis of large single-crystal Ni-rich layered oxides enabled by hyperbaric oxygen</title>
+<link>https://doi.org/10.1039/d6ee06712c</link>
+<guid isPermaLink="false">10.1039/d6ee06712c</guid>
+<pubDate>Tue, 29 Dec 2026 17:02:31 GMT</pubDate>
+<description>این پژوهش سنتز مستقیم حالت جامد اکسیدهای لایه‌ای غنی از نیکل تک‌بلور بزرگ را با اکسیژن پرفشار در دمای بالا ممکن می‌سازد و پایداری ساختاری را بهبود می‌بخشد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is using hyperbaric oxygen to enable high-temperature direct solid-state synthesis of large single-crystal Ni-rich layered oxides, overcoming oxygen-loss-driven instability that normally restricts synthesis to moderate temperatures. Significance: this route yields large single crystals with improved structural stability, offering a scalable path to higher-energy-density lithium-ion battery cathodes.&lt;br&gt;🏷 Ni-rich layered oxide · single-crystal cathode · hyperbaric oxygen · solid-state synthesis · lithium-ion battery</description>
+<category>Ni-rich layered oxide</category>
+<category>single-crystal cathode</category>
+<category>hyperbaric oxygen</category>
+<category>solid-state synthesis</category>
+<category>lithium-ion battery</category>
+</item>
+<item>
+<title>Enabling High Voltage Disordered Rock-Salt Cathodes in All-Solid-State Batteries with an Earth-Abundant Oxychloride Solid Electrolyte</title>
+<link>https://doi.org/10.1039/d6ee06054d</link>
+<guid isPermaLink="false">10.1039/d6ee06054d</guid>
+<pubDate>Tue, 29 Dec 2026 17:02:27 GMT</pubDate>
+<description>این مقاله کاتدهای راک‌سالت بی‌نظم را با الکترولیت جامد اکسی‌کلرید فراوان در زمین در باتری‌های تمام‌جامد فعال می‌کند و پایداری ولتاژ بالا را نشان می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in pairing high-voltage DRX cathodes with an earth-abundant oxychloride solid electrolyte, addressing interfacial instability and nanoscale morphology challenges. Significance: enables high-capacity, cobalt-free ASSBs using cheap materials, advancing scalable, sustainable solid-state energy storage.&lt;br&gt;🏷 disordered rock-salt cathode · all-solid-state battery · oxychloride electrolyte · high voltage · earth-abundant electrolyte</description>
+<category>disordered rock-salt cathode</category>
+<category>all-solid-state battery</category>
+<category>oxychloride electrolyte</category>
+<category>high voltage</category>
+<category>earth-abundant electrolyte</category>
+</item>
 <item>
 <title>Solvation, Screening and Protons: A Quantitative Electrostatic Analysis of Prussian Blue Analogue Cathodes for Multivalent Ion Batteries</title>
 <link>https://doi.org/10.1039/d6ta08499k</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in linki
 <category>solid-state supercapacitor</category>
 <category>waste utilization</category>
 <category>prototype device</category>
-</item>
-<item>
-<title>State of charge estimation of Li-ion batteries: A Transformer-based dual time-scale collaborative approach</title>
-<link>https://doi.org/10.1016/j.est.2026.126447</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126447</guid>
-<pubDate>Sat, 26 Dec 2026 15:03:03 GMT</pubDate>
-<description>یک روش همکاری دو مقیاس زمانی مبتنی بر Transformer برای تخمین وضعیت شارژ باتری‌های لیتیوم-یونی ارائه و ارزیابی شده است.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state-of-charge estimation · lithium-ion battery · Transformer · dual time-scale · collaborative approach</description>
-<category>state-of-charge estimation</category>
-<category>lithium-ion battery</category>
-<category>Transformer</category>
-<category>dual time-scale</category>
-<category>collaborative approach</category>
-</item>
-<item>
-<title>Physics-guided data augmentation with temporal refinement and label-consistency screening for lithium-ion battery state-of-charge estimation</title>
-<link>https://doi.org/10.1016/j.est.2026.126494</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126494</guid>
-<pubDate>Sat, 26 Dec 2026 15:02:58 GMT</pubDate>
-<description>روشی مبتنی بر افزون‌سازی داده فیزیک‌محور با پالایش زمانی و غربالگری سازگاری برچسب برای تخمین وضعیت شارژ باتری لیتیوم-یونی ارائه شده است.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state-of-charge estimation · lithium-ion battery · data augmentation · physics-guided learning · label-consistency screening</description>
-<category>state-of-charge estimation</category>
-<category>lithium-ion battery</category>
-<category>data augmentation</category>
-<category>physics-guided learning</category>
-<category>label-consistency screening</category>
 </item>
 </channel>
 </rss>
