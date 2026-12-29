@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:03:44 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 22:03:36 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A Zwitterionic Arginine Hydrochloride Additive Enabling Synergistic Dual‐Electrode Interface Regulation for Long‐Life Aqueous Zinc–Iodine Batteries</title>
+<link>https://doi.org/10.1002/smll.77459</link>
+<guid isPermaLink="false">10.1002/smll.77459</guid>
+<pubDate>Tue, 29 Dec 2026 22:03:31 GMT</pubDate>
+<description>افزودنی آرژنین هیدروکلراید با تنظیم هم‌زمان رابط کاتد و آند، شاتلینگ پلی‌یدید و واکنش‌های جانبی را در باتری‌های آبی Zn-I2 سرکوب می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Arginine hydrochloride is introduced as a single, naturally derived zwitterionic additive whose three functional groups act synergistically: guanidyl groups complex polyiodides to suppress shuttling, protonated amino groups buffer pH and inhibit zinc corrosion, and carboxylate groups tune Zn²⁺ solvation for uniform deposition. This dual-electrode regulation enables 3300 h Zn||Zn cycling, 15,000-cycle Zn–I₂ stability, and practical pouch cells, offering a low-cost strategy for AZIBs.&lt;br&gt;🏷 aqueous zinc-iodine battery · arginine hydrochloride · electrolyte additive · polyiodide shuttling · zinc anode</description>
+<category>aqueous zinc-iodine battery</category>
+<category>arginine hydrochloride</category>
+<category>electrolyte additive</category>
+<category>polyiodide shuttling</category>
+<category>zinc anode</category>
+</item>
+<item>
+<title>Unraveling the Failure Mechanism of LTO Batteries Under Pulse Discharge</title>
+<link>https://doi.org/10.1002/smll.77274</link>
+<guid isPermaLink="false">10.1002/smll.77274</guid>
+<pubDate>Tue, 29 Dec 2026 22:02:52 GMT</pubDate>
+<description>تخلیه پالسی باتری LTO ظرفیت را افزایش اما با تشکیل SEI ناکافی و ترک‌خوردگی NCM باعث افت سریع ظرفیت و افزایش خطر حرارتی می‌شود.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in revealing that high-rate pulse discharge causes insufficient Li₂CO₃ SEI formation and discontinuous rest steps that interrupt LiPF₆ reduction, lowering interfacial LiF and stability. Intragranular cracking in single-crystal NCM cathodes from uneven stress at high depth of discharge drives degradation. Significance: explains rapid capacity fading and elevated thermal risk in LTO batteries, guiding battery management system design for high-power special equipment.&lt;br&gt;🏷 LTO battery · pulse discharge · SEI formation · capacity fading · thermal risk</description>
+<category>LTO battery</category>
+<category>pulse discharge</category>
+<category>SEI formation</category>
+<category>capacity fading</category>
+<category>thermal risk</category>
+</item>
 <item>
 <title>From interfacial degradation to protective reconstruction in O3-type NaNi0.33Fe0.33Mn0.33O2 via boric-acid-assisted annealing</title>
 <link>https://doi.org/10.1016/j.jechem.2026.12.028</link>
@@ -1185,30 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a top
 <category>lithium-ion battery</category>
 <category>fast charging</category>
 <category>Li plating</category>
-</item>
-<item>
-<title>Cooperative Multivalent Cation Pillaring Enables Fast and Durable Zn 2+ Storage in Layered Ammonium Vanadates</title>
-<link>https://doi.org/10.1002/smll.77438</link>
-<guid isPermaLink="false">10.1002/smll.77438</guid>
-<pubDate>Sun, 27 Dec 2026 00:02:45 GMT</pubDate>
-<description>ستون‌بندی هم‌افزای کاتیون‌های Ca2+ و Al3+ در NH4V4O10 کانال‌های انتشار Zn2+ را گسترش داده و ذخیره‌سازی سریع و پایدار Zn2+ را در باتری آبی روی فراهم می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in cooperatively pillaring layered NH4V4O10 with both Ca2+ and Al3+, creating an expanded, charge-reconstructed interlayer that weakens Zn2+ coupling and boosts electronic states near the Fermi level. This dual-cation strategy simultaneously stabilizes the structure and accelerates kinetics, enabling 493.2 mAh g−1 and 8000-cycle durability, establishing a general route for high-performance aqueous zinc-ion cathodes.&lt;br&gt;🏷 aqueous zinc-ion battery · ammonium vanadate · multivalent cation pillaring · Zn2+ storage · cathode</description>
-<category>aqueous zinc-ion battery</category>
-<category>ammonium vanadate</category>
-<category>multivalent cation pillaring</category>
-<category>Zn2+ storage</category>
-<category>cathode</category>
-</item>
-<item>
-<title>Electronic Reconstruction and Morphological Evolution in Se–MoCo LDH With a Proposed Core–Shell‐Like Architecture for Quasi‐Solid‐State Supercapacitors</title>
-<link>https://doi.org/10.1002/smll.77357</link>
-<guid isPermaLink="false">10.1002/smll.77357</guid>
-<pubDate>Sun, 27 Dec 2026 00:02:35 GMT</pubDate>
-<description>ورود Se به MoCo LDH ساختار دندریتی هسته-پوسته و ساختار الکترونی بهینه ایجاد می‌کند و ابرخازن شبه‌جامد با ظرفیت بالا و پایداری چرخه‌ای ارائه می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Se-induced morphological evolution of MoCo LDH nanosheets into hierarchical dendritic core–shell-like structures is novel. DFT/KPFM link Se incorporation to modulated electronic structure and negative surface potential, enhancing redox activity. The electrode delivers high capacitance (2442 F g⁻¹) and hybrid supercapacitor energy density (131.3 Wh kg⁻¹) with 93.1% retention over 10,000 cycles, establishing Se incorporation as an effective electronic-optimization strategy.&lt;br&gt;🏷 Se-MoCo LDH · quasi-solid-state supercapacitor · core-shell architecture · electronic reconstruction · specific capacitance</description>
-<category>Se-MoCo LDH</category>
-<category>quasi-solid-state supercapacitor</category>
-<category>core-shell architecture</category>
-<category>electronic reconstruction</category>
-<category>specific capacitance</category>
 </item>
 </channel>
 </rss>
