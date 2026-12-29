@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 04:01:12 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 05:02:20 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Untethered Sustained Soft Robots: From Stimuli-Responsive Polymers to Systems</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00506</link>
+<guid isPermaLink="false">10.1021/acs.chemrev.6c00506</guid>
+<pubDate>Tue, 29 Dec 2026 05:02:18 GMT</pubDate>
+<description>این مرور نقشه راهی برای ساخت ربات‌های نرم خودکفا از طریق یکپارچه‌سازی سلسله‌مراتبی هوش مادی، ساختاری و سیستمی ارائه می‌دهد.&lt;br&gt;Chemical Reviews | ⭐ Review&lt;br&gt;🏷 soft robots · stimuli-responsive polymers · untethered actuation · structural intelligence · autonomous systems</description>
+<category>soft robots</category>
+<category>stimuli-responsive polymers</category>
+<category>untethered actuation</category>
+<category>structural intelligence</category>
+<category>autonomous systems</category>
+</item>
 <item>
 <title>Distributionally robust optimal scheduling of virtual power plant considering the adjustable potential of electric vehicles</title>
 <link>https://doi.org/10.1016/j.est.2026.126325</link>
@@ -1202,18 +1214,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 De May
 <category>Ni-N4 sites</category>
 <category>colorimetric sensing</category>
 <category>electrochemical sensing</category>
-</item>
-<item>
-<title>Chloride Ion‐Mediated Oxygen Vacancies in Molten Salt‐Derived MnCo 2 O 4 for Boosted Performance in Supercapacitors</title>
-<link>https://doi.org/10.1002/smll.77434</link>
-<guid isPermaLink="false">10.1002/smll.77434</guid>
-<pubDate>Mon, 28 Dec 2026 16:04:27 GMT</pubDate>
-<description>سنتز نمک مذاب MnCo2O4 با جایگاه‌های اکسیژن و دوپینگ Cl− برای ابرخازن، با ظرفیت 8.17 F cm−2 و پایداری 90.1% پس از 8000 چرخه.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a simple one-step molten salt synthesis using NaCl as a chloride-ion mediator to induce abundant oxygen vacancies in MnCo₂O₄, with vacancy concentration tunable via Cl⁻ content. Significance: the optimized electrode achieves high capacitance (2368.1 F g⁻¹) and 90.1% retention over 8000 cycles, while the asymmetric device delivers 63.96 Wh kg⁻¹ and 98.4% stability after 10000 cycles, offering an efficient pathway for metal oxide electrode modification.&lt;br&gt;🏷 supercapacitor · oxygen vacancies · MnCo2O4 · molten salt synthesis · chloride doping</description>
-<category>supercapacitor</category>
-<category>oxygen vacancies</category>
-<category>MnCo2O4</category>
-<category>molten salt synthesis</category>
-<category>chloride doping</category>
 </item>
 </channel>
 </rss>
