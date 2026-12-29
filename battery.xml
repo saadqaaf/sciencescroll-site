@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 10:06:12 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 11:03:34 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Broadband Passive Acoustic Emission Sensing for Early Warning of Thermal Abuse in Lithium-Ion Battery Cells and Modules</title>
+<link>https://doi.org/10.1016/j.etran.2026.100678</link>
+<guid isPermaLink="false">10.1016/j.etran.2026.100678</guid>
+<pubDate>Tue, 29 Dec 2026 11:03:01 GMT</pubDate>
+<description>حسگری غیرفعال گسیل آکوستیک پهن‌باند برای هشدار زودهنگام سوءاستفاده حرارتی در سلول‌ها و ماژول‌های باتری لیتیوم-یون به کار گرفته می‌شود.&lt;br&gt;eTransportation | 🔬 Research Article&lt;br&gt;🏷 lithium-ion battery · thermal abuse · acoustic emission · early warning · battery safety</description>
+<category>lithium-ion battery</category>
+<category>thermal abuse</category>
+<category>acoustic emission</category>
+<category>early warning</category>
+<category>battery safety</category>
+</item>
 <item>
 <title>Kinetic-Mismatch-Driven Sodium Plating in Commercial Sodium-Ion Batteries: Operando Probing and Mitigation Strategies</title>
 <link>https://doi.org/10.1021/acsenergylett.6c02889</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in linki
 <category>lean electrolyte</category>
 <category>Li2O2 accommodation</category>
 <category>cathode structure</category>
-</item>
-<item>
-<title>Interconnected Cathode–Anode Redox Chemistry Accelerates Cathode Degradation in Aqueous Zinc Batteries</title>
-<link>https://doi.org/10.1002/advs.79414</link>
-<guid isPermaLink="false">10.1002/advs.79414</guid>
-<pubDate>Sat, 26 Dec 2026 04:03:24 GMT</pubDate>
-<description>این مطالعه نشان می‌دهد واکنش‌های ردوکس متقابل کاتد-آند در باتری‌های آبی روی-یون باعث تسریع تخریب کاتد V2O5·nH2O می‌شود و لایه Nafion پایداری را بهبود می‌بخشد.&lt;br&gt;Advanced Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in revealing an overlooked degradation pathway: dissolved vanadium migrates to the Zn anode, where metallic Zn acts as a chemical sink, reducing vanadium and consuming protons, which shifts the dissolution equilibrium toward further cathode degradation. Significance: blocking this interelectrode reaction with a Nafion interlayer raises capacity retention from 34.9% to 78.3%, highlighting counter-electrode chemistry as a key design factor for cathode stability.&lt;br&gt;🏷 aqueous zinc battery · vanadium dissolution · cathode degradation · Nafion interlayer · redox chemistry</description>
-<category>aqueous zinc battery</category>
-<category>vanadium dissolution</category>
-<category>cathode degradation</category>
-<category>Nafion interlayer</category>
-<category>redox chemistry</category>
 </item>
 </channel>
 </rss>
