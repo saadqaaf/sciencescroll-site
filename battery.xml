@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 05:02:35 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:02:52 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cathode-Integrated Lithium Reservoir Mitigates Stripping-Induced Contact Loss in Anode-Free Solid-State Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02434</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02434</guid>
+<pubDate>Wed, 30 Dec 2026 06:02:43 GMT</pubDate>
+<description>مخزن لیتیوم یکپارچه با کاتد در باتری‌های حالت جامد بدون آند، افت تماس ناشی از stripping لیتیوم را کاهش داده و پایداری چرخه را بهبود می‌بخشد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is placing a tunable Li3N-CNT-LPSC lithium reservoir between the Al current collector and NMC cathode, decoupling Li dose from cathode formulation. Significance: 1.27 mg cm−2 Li3N raised first-charge capacity from 1.9 to 3.5 mAh cm−2 and enabled 89 mAh g−1 after 300 cycles versus early shorting in controls, showing a modest Li surplus mitigates stripping-induced interfacial contact loss.&lt;br&gt;🏷 anode-free solid-state batteries · lithium reservoir · Li3N-CNT · interfacial contact loss · sulfide electrolyte</description>
+<category>anode-free solid-state batteries</category>
+<category>lithium reservoir</category>
+<category>Li3N-CNT</category>
+<category>interfacial contact loss</category>
+<category>sulfide electrolyte</category>
+</item>
 <item>
 <title>A functionally stratified binder architecture stabilizes micro-silicon anodes in sulfide all-solid-state batteries</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105766</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a top
 <category>Ni doping</category>
 <category>aqueous zinc-ion battery</category>
 <category>ion kinetics</category>
-</item>
-<item>
-<title>Coupled electronic and defect regulation of NiOBr through Fe/Co co-doping for asymmetric energy storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126345</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126345</guid>
-<pubDate>Sun, 27 Dec 2026 21:01:39 GMT</pubDate>
-<description>این پژوهش با هم‌دوبی Fe/Co در NiOBr تنظیم الکترونی و نقص را انجام داده و ذخیره‌سازی انرژی نامتقارن را بهبود می‌بخشد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 NiOBr · Fe/Co co-doping · defect regulation · asymmetric supercapacitor · energy storage</description>
-<category>NiOBr</category>
-<category>Fe/Co co-doping</category>
-<category>defect regulation</category>
-<category>asymmetric supercapacitor</category>
-<category>energy storage</category>
 </item>
 </channel>
 </rss>
