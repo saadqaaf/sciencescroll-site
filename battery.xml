@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 00:01:18 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 01:02:10 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Percolating SPAN Networks Suppress Phase Segregation for Enhanced FeS 2 Conversion Reversibility</title>
+<link>https://doi.org/10.1039/d6ta07676a</link>
+<guid isPermaLink="false">10.1039/d6ta07676a</guid>
+<pubDate>Wed, 30 Dec 2026 01:02:02 GMT</pubDate>
+<description>این پژوهش با ایجاد شبکه‌های SPAN نفوذکننده، جدایش فاز را در کاتد تبدیل FeS2 سرکوب کرده و برگشت‌پذیری تبدیل و عملکرد باتری را بهبود می‌بخشد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in constructing percolating SPAN (sulfurized polyacrylonitrile) networks that suppress phase segregation of FeS₂ during conversion reactions. This design mitigates volume expansion and pulverization while promoting reversible re-formation of the parent FeS₂ structure. Significance: enables enhanced conversion reversibility and cycling stability in low-cost, high-energy-density FeS₂ cathodes, advancing practical battery applications.&lt;br&gt;🏷 FeS2 cathode · SPAN network · phase segregation · conversion reversibility · lithium battery</description>
+<category>FeS2 cathode</category>
+<category>SPAN network</category>
+<category>phase segregation</category>
+<category>conversion reversibility</category>
+<category>lithium battery</category>
+</item>
 <item>
 <title>High-entropy alloy modified separator for high-performance lithium-sulfur batteries</title>
 <link>https://doi.org/10.1016/j.est.2026.126640</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a top
 <category>Li2O SEI</category>
 <category>elastic electrolyte</category>
 <category>interfacial mechanics</category>
-</item>
-<item>
-<title>Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries</title>
-<link>https://doi.org/10.1002/anie-26-24458</link>
-<guid isPermaLink="false">10.1002/anie-26-24458</guid>
-<pubDate>Sun, 27 Dec 2026 09:02:28 GMT</pubDate>
-<description>با راهبرد مبتنی بر پیکربندی مولکولی، افزودنی DAAM برای باتری‌های آبی Zn-ion طراحی شد که پایداری دو فصل مشترک و انتقال Zn2+ را بهبود می‌بخشد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a dual-descriptor framework combining molecular electrostatic potential (interfacial anchoring) and configuration dispersion index (ion-transport geometry), overcoming single-descriptor screening limits. Guided by this, DAAM additive enables dual-interface stabilization, high Zn²⁺ transference (0.89), and Ah-level pouch cells (1.73-Ah, 220 cycles; 0.8-Ah, 1450 cycles), providing a theoretical design paradigm for long-life aqueous zinc-ion batteries.&lt;br&gt;🏷 aqueous zinc-ion battery · electrolyte additive · dual-interface regulation · molecular configuration · pouch cell</description>
-<category>aqueous zinc-ion battery</category>
-<category>electrolyte additive</category>
-<category>dual-interface regulation</category>
-<category>molecular configuration</category>
-<category>pouch cell</category>
 </item>
 </channel>
 </rss>

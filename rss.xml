@@ -5,8 +5,56 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 00:01:18 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 01:02:10 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>The Role of Water in Amyloid Fibril Structure and Dynamics</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00800</link>
+<guid isPermaLink="false">10.1021/acs.chemrev.6c00800</guid>
+<pubDate>Wed, 30 Dec 2026 01:02:08 GMT</pubDate>
+<description>این مرور، دانش کنونی درباره آب محبوس در هسته فیبریل‌های آمیلوئیدی را از محاسبات و آزمایش‌ها بررسی کرده و نشان می‌دهد آب ممکن است عنصری رایج‌تر در این ساختارها باشد.&lt;br&gt;Chemical Reviews | ⭐ Review&lt;br&gt;🏷 amyloid fibrils · confined water · solid-state NMR · protein misfolding · fibril dynamics</description>
+<category>amyloid fibrils</category>
+<category>confined water</category>
+<category>solid-state NMR</category>
+<category>protein misfolding</category>
+<category>fibril dynamics</category>
+</item>
+<item>
+<title>Hybrid Nanoarchitectonics with Borophene–Ti3C2Ox for Alkaline Oxygen Evolution</title>
+<link>https://doi.org/10.1039/d6ta09017f</link>
+<guid isPermaLink="false">10.1039/d6ta09017f</guid>
+<pubDate>Wed, 30 Dec 2026 01:02:05 GMT</pubDate>
+<description>این مقاله نانوساختارهای هیبریدی بوروفن–Ti3C2Ox را با روش سونوشیمیایی-سلوترمال سنتز کرده و فعالیت الکتروکاتالیستی آن‌ها را برای واکنش آزادسازی اکسیژن در محیط قلیایی بررسی می‌کند.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;🏷 borophene · Ti3C2Ox · oxygen evolution · heterostructure · alkaline electrocatalysis</description>
+<category>borophene</category>
+<category>Ti3C2Ox</category>
+<category>oxygen evolution</category>
+<category>heterostructure</category>
+<category>alkaline electrocatalysis</category>
+</item>
+<item>
+<title>Percolating SPAN Networks Suppress Phase Segregation for Enhanced FeS 2 Conversion Reversibility</title>
+<link>https://doi.org/10.1039/d6ta07676a</link>
+<guid isPermaLink="false">10.1039/d6ta07676a</guid>
+<pubDate>Wed, 30 Dec 2026 01:02:02 GMT</pubDate>
+<description>این پژوهش با ایجاد شبکه‌های SPAN نفوذکننده، جدایش فاز را در کاتد تبدیل FeS2 سرکوب کرده و برگشت‌پذیری تبدیل و عملکرد باتری را بهبود می‌بخشد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in constructing percolating SPAN (sulfurized polyacrylonitrile) networks that suppress phase segregation of FeS₂ during conversion reactions. This design mitigates volume expansion and pulverization while promoting reversible re-formation of the parent FeS₂ structure. Significance: enables enhanced conversion reversibility and cycling stability in low-cost, high-energy-density FeS₂ cathodes, advancing practical battery applications.&lt;br&gt;🏷 FeS2 cathode · SPAN network · phase segregation · conversion reversibility · lithium battery</description>
+<category>FeS2 cathode</category>
+<category>SPAN network</category>
+<category>phase segregation</category>
+<category>conversion reversibility</category>
+<category>lithium battery</category>
+</item>
+<item>
+<title>Sub-stoichiometric 1D Covalent Organic Framework with Aldehyde-Functionalized Chain for Efficient Photocatalytic H 2 O 2 Synthesis</title>
+<link>https://doi.org/10.1039/d6ta07773k</link>
+<guid isPermaLink="false">10.1039/d6ta07773k</guid>
+<pubDate>Wed, 30 Dec 2026 01:01:57 GMT</pubDate>
+<description>این مقاله یک COF یک‌بعدی زیراستوکیومتری با زنجیره عامل‌دار آلدهیدی را برای سنتز فوتوکاتالیستی کارآمد H2O2 معرفی می‌کند و بهبود عملکرد کاتالیستی را نشان می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;🏷 covalent organic framework · photocatalytic H2O2 · aldehyde functionalization · sub-stoichiometric COF · active center</description>
+<category>covalent organic framework</category>
+<category>photocatalytic H2O2</category>
+<category>aldehyde functionalization</category>
+<category>sub-stoichiometric COF</category>
+<category>active center</category>
+</item>
 <item>
 <title>Physics-constrained coupling of propagation structure learning and graph signal recovery for CFRP damage localization with missing guided wave paths</title>
 <link>https://doi.org/10.1016/j.compositesb.2026.114445</link>
@@ -1162,54 +1210,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 ammoni
 <category>triflate additives</category>
 <category>operational stability</category>
 <category>FA+ immobilization</category>
-</item>
-<item>
-<title>Deep Learning Screening of Visible‐Light‐Responsive MOFs for Dual‐Mode Colorimetric and Photoelectrochemical Hydroquinone Sensing</title>
-<link>https://doi.org/10.1002/adma.76270</link>
-<guid isPermaLink="false">10.1002/adma.76270</guid>
-<pubDate>Tue, 29 Dec 2026 17:02:38 GMT</pubDate>
-<description>این کار با یادگیری عمیق چندسطحی MOFهای حساس به نور را غربال می‌کند و Fe-MOF-274 را برای حس‌گری دوگانه رنگ‌سنجی و فوتوالکتروشیمیایی هیدروکینون معرفی می‌کند.&lt;br&gt;Advanced Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 metal-organic frameworks · deep learning screening · hydroquinone sensing · photoelectrochemical detection · colorimetric detection</description>
-<category>metal-organic frameworks</category>
-<category>deep learning screening</category>
-<category>hydroquinone sensing</category>
-<category>photoelectrochemical detection</category>
-<category>colorimetric detection</category>
-</item>
-<item>
-<title>Recent Advances in Pressure‐Induced Low‐Dimensional Metal Halide Perovskites and Related Materials: Prospects for Optoelectronic Applications</title>
-<link>https://doi.org/10.1002/adma.76253</link>
-<guid isPermaLink="false">10.1002/adma.76253</guid>
-<pubDate>Tue, 29 Dec 2026 17:02:34 GMT</pubDate>
-<description>این مرور، رفتار گذار فازی فشار بالا در پروسکایت‌های هالید فلزی کم‌بعدی را بررسی و کاربرد مهندسی فشار برای تنظیم خواص نشری و اپتوالکترونیکی را بحث می‌کند.&lt;br&gt;Advanced Materials | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 metal halide perovskites · high-pressure phase transitions · low-dimensional perovskites · pressure-induced emission · optoelectronic applications</description>
-<category>metal halide perovskites</category>
-<category>high-pressure phase transitions</category>
-<category>low-dimensional perovskites</category>
-<category>pressure-induced emission</category>
-<category>optoelectronic applications</category>
-</item>
-<item>
-<title>High-temperature direct solid-state synthesis of large single-crystal Ni-rich layered oxides enabled by hyperbaric oxygen</title>
-<link>https://doi.org/10.1039/d6ee06712c</link>
-<guid isPermaLink="false">10.1039/d6ee06712c</guid>
-<pubDate>Tue, 29 Dec 2026 17:02:31 GMT</pubDate>
-<description>این پژوهش سنتز مستقیم حالت جامد اکسیدهای لایه‌ای غنی از نیکل تک‌بلور بزرگ را با اکسیژن پرفشار در دمای بالا ممکن می‌سازد و پایداری ساختاری را بهبود می‌بخشد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is using hyperbaric oxygen to enable high-temperature direct solid-state synthesis of large single-crystal Ni-rich layered oxides, overcoming oxygen-loss-driven instability that normally restricts synthesis to moderate temperatures. Significance: this route yields large single crystals with improved structural stability, offering a scalable path to higher-energy-density lithium-ion battery cathodes.&lt;br&gt;🏷 Ni-rich layered oxide · single-crystal cathode · hyperbaric oxygen · solid-state synthesis · lithium-ion battery</description>
-<category>Ni-rich layered oxide</category>
-<category>single-crystal cathode</category>
-<category>hyperbaric oxygen</category>
-<category>solid-state synthesis</category>
-<category>lithium-ion battery</category>
-</item>
-<item>
-<title>Enabling High Voltage Disordered Rock-Salt Cathodes in All-Solid-State Batteries with an Earth-Abundant Oxychloride Solid Electrolyte</title>
-<link>https://doi.org/10.1039/d6ee06054d</link>
-<guid isPermaLink="false">10.1039/d6ee06054d</guid>
-<pubDate>Tue, 29 Dec 2026 17:02:27 GMT</pubDate>
-<description>این مقاله کاتدهای راک‌سالت بی‌نظم را با الکترولیت جامد اکسی‌کلرید فراوان در زمین در باتری‌های تمام‌جامد فعال می‌کند و پایداری ولتاژ بالا را نشان می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in pairing high-voltage DRX cathodes with an earth-abundant oxychloride solid electrolyte, addressing interfacial instability and nanoscale morphology challenges. Significance: enables high-capacity, cobalt-free ASSBs using cheap materials, advancing scalable, sustainable solid-state energy storage.&lt;br&gt;🏷 disordered rock-salt cathode · all-solid-state battery · oxychloride electrolyte · high voltage · earth-abundant electrolyte</description>
-<category>disordered rock-salt cathode</category>
-<category>all-solid-state battery</category>
-<category>oxychloride electrolyte</category>
-<category>high voltage</category>
-<category>earth-abundant electrolyte</category>
 </item>
 </channel>
 </rss>
