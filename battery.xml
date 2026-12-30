@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 15:02:19 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 16:19:37 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Surface Metallurgical Reconstruction for Built-In Subsurface Sodiophilic Seeding towards Reversible Anode-Free Sodium Metal Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03194</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03194</guid>
+<pubDate>Wed, 30 Dec 2026 16:19:31 GMT</pubDate>
+<description>این کار با بازسازی متالورژیکی سطحی، دانه‌های سدیم‌دوست زیرسطحی ایجاد کرده و پایداری چرخه‌ای باتری‌های سدیم-فلزی بدون آند را بهبود می‌بخشد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a surface metallurgical reconstruction (SMR) strategy that creates built-in subsurface sodiophilic seeding directly from the parent alloy substrate, eliminating foreign coatings or bulky hosts. This enables uniform Na nucleation, compact deposition, and a stable NaF-rich SEI, achieving 5000 h symmetric cycling and 76.27% pouch-cell capacity retention after 200 cycles—significantly advancing reversible anode-free sodium metal batteries.&lt;br&gt;🏷 anode-free sodium battery · sodium metal anode · surface metallurgical reconstruction · sodiophilic seeding · solid electrolyte interphase</description>
+<category>anode-free sodium battery</category>
+<category>sodium metal anode</category>
+<category>surface metallurgical reconstruction</category>
+<category>sodiophilic seeding</category>
+<category>solid electrolyte interphase</category>
+</item>
+<item>
+<title>Lessons Learned from Processing LLZO Solid-State Electrolytes</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03096</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03096</guid>
+<pubDate>Wed, 30 Dec 2026 16:19:22 GMT</pubDate>
+<description>این مقاله درس‌های آموخته‌شده از پردازش الکترولیت‌های جامد LLZO را برای کاربردهای باتری حالت جامد مرور می‌کند.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;🏷 LLZO · solid-state electrolyte · processing · garnet · lessons learned</description>
+<category>LLZO</category>
+<category>solid-state electrolyte</category>
+<category>processing</category>
+<category>garnet</category>
+<category>lessons learned</category>
+</item>
+<item>
+<title>Rebalancing Noncovalent Interactions via Supramolecular Binder Engineering for Aqueous Processing of Thick Sodium-Ion Battery Cathodes</title>
+<link>https://doi.org/10.1021/acsenergylett.6c02903</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c02903</guid>
+<pubDate>Wed, 30 Dec 2026 16:19:15 GMT</pubDate>
+<description>این کار با مهندسی بایندر CMKGM برای پردازش آبی کاتدهای ضخیم Na-ion، ظرفیت سطحی بالا و بهبود پایداری چرخه‌ای را در باتری‌های سدیم-یون نشان می‌دهد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in carboxymethylating konjac glucomannan to rebalance noncovalent interactions, yielding an extended binder conformation for uniform dispersion and adhesion. This enables aqueous processing of thick Na4Fe3(PO4)2P2O7 cathodes, achieving 3.2 mAh cm−2 at 31.1 mg cm−2 and 87.2% capacity retention over 300 cycles—far exceeding PVDF—offering a sustainable binder strategy for high-energy sodium-ion batteries.&lt;br&gt;🏷 sodium-ion battery · thick cathode · supramolecular binder · carboxymethylated KGM · aqueous processing</description>
+<category>sodium-ion battery</category>
+<category>thick cathode</category>
+<category>supramolecular binder</category>
+<category>carboxymethylated KGM</category>
+<category>aqueous processing</category>
+</item>
 <item>
 <title>Spatial Charge Induction Strategy Enables Stable One-Step Two-Electron Neutral Aqueous Organic Redox Flow Batteries</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105767</link>
@@ -1174,42 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a top
 <category>low stack pressure</category>
 <category>oxyhalide heterointerface</category>
 <category>ionic conductivity</category>
-</item>
-<item>
-<title>Defect‐Derived In Situ Interfacial Reconstruction Enables High‐Voltage Stable Regeneration of Spent Oxide‐Based Cathodes</title>
-<link>https://doi.org/10.1002/aenm.71940</link>
-<guid isPermaLink="false">10.1002/aenm.71940</guid>
-<pubDate>Mon, 28 Dec 2026 12:02:41 GMT</pubDate>
-<description>این پژوهش با بازسازی درجای رابط ناشی از نقص، کاتد LiMn2O4 مستعمل را بازتولید می‌کند و با تشکیل لایه CEI یکنواخت، حفظ ظرفیت حدود 96 درصد پس از 200 چرخه در ولتاژ بالا 3.0–4.5 V را نشان می‌دهد.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a defect-induced in situ interfacial reconstruction strategy: mechanical dissociation exposes fresh fracture surfaces and defect-rich regions, enabling Li+ replenishment and forming a Mn4+/Li+-enriched amorphous interphase with stable Li─O─Mn networks. This buffers phase-transition stress, suppresses lattice deformation, and yields uniform thin CEI films, achieving ~96% capacity retention over 200 cycles at 3.0–4.5 V, plus a closed-loop recycling model for low-temperature energy storage.&lt;br&gt;🏷 spent LiMn2O4 · direct regeneration · interfacial reconstruction · defect engineering · high-voltage cycling</description>
-<category>spent LiMn2O4</category>
-<category>direct regeneration</category>
-<category>interfacial reconstruction</category>
-<category>defect engineering</category>
-<category>high-voltage cycling</category>
-</item>
-<item>
-<title>Layered Oxide Cathodes for Sodium‐Ion Batteries: Intertwined Bulk and Surface Degradation Mechanisms and Multi‐Scale Stabilization Strategies</title>
-<link>https://doi.org/10.1002/aenm.72006</link>
-<guid isPermaLink="false">10.1002/aenm.72006</guid>
-<pubDate>Mon, 28 Dec 2026 12:02:34 GMT</pubDate>
-<description>این مرور سازوکارهای تخریب حجمی و سطحی کاتدهای اکسید لایه‌ای باتری‌های سدیم‌یونی را تحلیل می‌کند و راهبردهای پایدارسازی چندمقیاسی مانند دوپینگ، پوشش سطحی و تک‌کریستال‌سازی را برای تعادل ظرفیت و چرخه‌پذیری ارائه می‌دهد.&lt;br&gt;Advanced Energy Materials | ⭐ Review&lt;br&gt;💡 This review uniquely links intertwined bulk and surface degradation mechanisms in layered oxide cathodes for sodium-ion batteries, moving beyond empirical optimization to mechanism-guided design. It systematically categorizes multi-scale stabilization strategies—bulk doping, multiphase intergrowth, coatings, and single crystallization—clarifying how they balance high capacity with long-term cycling, offering mechanistic guidance for practical high-performance cathodes.&lt;br&gt;🏷 sodium-ion batteries · layered oxide cathodes · degradation mechanisms · surface coating · single crystallization</description>
-<category>sodium-ion batteries</category>
-<category>layered oxide cathodes</category>
-<category>degradation mechanisms</category>
-<category>surface coating</category>
-<category>single crystallization</category>
-</item>
-<item>
-<title>Reversible Zinc Peroxide Conversion by Asymmetrically Coordinated Single Nickel Atoms for Neutral Rechargeable Zinc–Air Batteries</title>
-<link>https://doi.org/10.1002/adma.76261</link>
-<guid isPermaLink="false">10.1002/adma.76261</guid>
-<pubDate>Mon, 28 Dec 2026 11:03:18 GMT</pubDate>
-<description>این مقاله نشان می‌دهد اتم‌های تک نیکل با هماهنگی نامتقارن Ni–N3O1 تبدیل برگشت‌پذیر ZnO2 را در باتری‌های روی-هوا خنثی تقویت می‌کنند و چرخه‌پذیری پایدار 780 ساعته را ممکن می‌سازند.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in asymmetrically coordinated Ni–N3O1 single atoms on carbon nanocages that weaken *OOH adsorption, boosting 2e− ORR selectivity and reversible ZnO2 conversion, aided by nanocage confinement preventing aggregation. Significance: enables neutral zinc–air batteries with 1.20 V open-circuit voltage and 780 h stable cycling, highlighting single-atom configuration engineering for durable next-generation energy technologies.&lt;br&gt;🏷 zinc-air battery · single-atom catalyst · zinc peroxide · 2e- ORR · neutral electrolyte</description>
-<category>zinc-air battery</category>
-<category>single-atom catalyst</category>
-<category>zinc peroxide</category>
-<category>2e- ORR</category>
-<category>neutral electrolyte</category>
 </item>
 </channel>
 </rss>
