@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 10:01:47 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:02:28 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Confined selenium sites trigger interlayer Se-Li redox on Nb2C MXene</title>
+<link>https://doi.org/10.1039/d6ta09186e</link>
+<guid isPermaLink="false">10.1039/d6ta09186e</guid>
+<pubDate>Wed, 30 Dec 2026 11:02:26 GMT</pubDate>
+<description>این مقاله با جای‌گذاری محدود سلنیوم در Nb2C MXene، واکنش ردوکس بین‌لایه‌ای Se-Li را فعال کرده و ظرفیت و بازده اولیه آند لیتیمی را بهبود می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in confining selenium sites within Nb2C MXene to trigger interlayer Se-Li redox chemistry, a mechanism not previously exploited in MXene anodes. This addresses low reversible capacity and poor initial Coulombic efficiency. Significance: it establishes a design strategy for high-capacity, high-ICE MXene-based lithium storage, advancing practical anode performance.&lt;br&gt;🏷 Nb2C MXene · selenium sites · Li storage · interlayer redox · anode</description>
+<category>Nb2C MXene</category>
+<category>selenium sites</category>
+<category>Li storage</category>
+<category>interlayer redox</category>
+<category>anode</category>
+</item>
 <item>
 <title>Life cycle assessment of valuable metals recovery from waste lithium-ion batteries via oxalic acid-based solvents leaching system</title>
 <link>https://doi.org/10.1016/j.est.2026.126644</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a top
 <category>Mg2+ solvation</category>
 <category>multidentate coordination</category>
 <category>electrolyte design</category>
-</item>
-<item>
-<title>Breaking through the energy density bottleneck for practical zinc-ion batteries</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.055</link>
-<guid isPermaLink="false">10.1016/j.scib.2026.12.055</guid>
-<pubDate>Mon, 28 Dec 2026 03:02:45 GMT</pubDate>
-<description>این مقاله راهکارهای عبور از گلوگاه چگالی انرژی باتری‌های یون‌روی عملی را از طریق طراحی کاتد و مهندسی الکترولیت بررسی می‌کند.&lt;br&gt;Science Bulletin | 💭 Perspective&lt;br&gt;🏷 zinc-ion battery · energy density · cathode design · electrolyte engineering · practical batteries</description>
-<category>zinc-ion battery</category>
-<category>energy density</category>
-<category>cathode design</category>
-<category>electrolyte engineering</category>
-<category>practical batteries</category>
 </item>
 </channel>
 </rss>
