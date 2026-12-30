@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 02:02:29 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 03:02:50 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Reaction‐Specific Hetero‐Interfacial Sites in Bifunctional Oxygen Electrode for Reversible Solid Oxide Cells</title>
+<link>https://doi.org/10.1002/adma.76284</link>
+<guid isPermaLink="false">10.1002/adma.76284</guid>
+<pubDate>Wed, 30 Dec 2026 03:02:26 GMT</pubDate>
+<description>الکترود هوای دوعملکردی با سایت‌های واکنشی اختصاصی در فصل مشترک ناهمگن، تبادل اکسیژن را تسریع کرده و در ۶۵۰ درجه سلسیوس عملکرد بالایی در حالت پیل سوختی و الکترولیز نشان می‌دهد.&lt;br&gt;Advanced Materials | 🔬 Research Article&lt;br&gt;💡 The novelty is a reaction-specific hetero-interfacial site strategy in a PSCN–NCO bifunctional air electrode, where electron redistribution creates distinct metal sites favoring ORR and oxygen sites favoring OER. This reconciles the conflicting requirements of ORR and OER, enabling fast oxygen exchange, 1.30 W cm⁻² fuel cell power and 1.35 A cm⁻² electrolysis at 650°C with reproducible switching.&lt;br&gt;🏷 reversible solid oxide cell · bifunctional oxygen electrode · heterointerface · oxygen reduction reaction · oxygen evolution reaction</description>
+<category>reversible solid oxide cell</category>
+<category>bifunctional oxygen electrode</category>
+<category>heterointerface</category>
+<category>oxygen reduction reaction</category>
+<category>oxygen evolution reaction</category>
+</item>
 <item>
 <title>Percolating SPAN Networks Suppress Phase Segregation for Enhanced FeS 2 Conversion Reversibility</title>
 <link>https://doi.org/10.1039/d6ta07676a</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a top
 <category>silver-modified current collector</category>
 <category>Na-rich cathode</category>
 <category>wide-temperature cycling</category>
-</item>
-<item>
-<title>Near‐Ideal Elastic Polymer Electrolyte Enables Li 2 O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries</title>
-<link>https://doi.org/10.1002/anie.3143794</link>
-<guid isPermaLink="false">10.1002/anie.3143794</guid>
-<pubDate>Sun, 27 Dec 2026 09:02:38 GMT</pubDate>
-<description>یک الکترولیت پلیمری جامد با کشسانی نزدیک به ایده‌آل، شیمی SEI غنی از Li2O و مکانیک تطبیقی فصل مشترک را برای باتری‌های لیتیوم-فلز حالت جامد پایدار فراهم می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty is a near-ideal elastic solid polymer electrolyte that combines Li₂O-dominant SEI regulation with adaptive interfacial mechanics, recovering instantly from cycling deformation. Its significance: intimate, stable electrolyte–Li contact homogenizes Li⁺ flux, suppresses dendrites, and enables 8700 h Li|Li cycling plus 4100 cycles with &amp;gt;90% retention in LiFePO₄ cells, establishing a new SPE design principle.&lt;br&gt;🏷 solid polymer electrolyte · lithium-metal battery · Li2O SEI · elastic electrolyte · interfacial mechanics</description>
-<category>solid polymer electrolyte</category>
-<category>lithium-metal battery</category>
-<category>Li2O SEI</category>
-<category>elastic electrolyte</category>
-<category>interfacial mechanics</category>
 </item>
 </channel>
 </rss>
