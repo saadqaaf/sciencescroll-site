@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 14:02:15 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 15:02:19 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Spatial Charge Induction Strategy Enables Stable One-Step Two-Electron Neutral Aqueous Organic Redox Flow Batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105767</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105767</guid>
+<pubDate>Wed, 30 Dec 2026 15:02:16 GMT</pubDate>
+<description>این مقاله یک استراتژی القای بار فضایی برای دستیابی به باتری جریان ردوکس آبی آلی خنثی با انتقال دو الکترونی یک‌مرحله‌ای و پایداری بالا ارائه می‌دهد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 aqueous organic redox flow battery · two-electron transfer · neutral electrolyte · spatial charge induction · stability</description>
+<category>aqueous organic redox flow battery</category>
+<category>two-electron transfer</category>
+<category>neutral electrolyte</category>
+<category>spatial charge induction</category>
+<category>stability</category>
+</item>
 <item>
 <title>Anion Regulation Sustains Superlattice Ordering in High‐Voltage Layered Oxide Cathodes</title>
 <link>https://doi.org/10.1002/adma.76308</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a top
 <category>zinc peroxide</category>
 <category>2e- ORR</category>
 <category>neutral electrolyte</category>
-</item>
-<item>
-<title>Coupling Zn2+ Coordination and Halogen-Bond-Assisted Polyiodide Recognition for Ah-Scale Aqueous Zinc-Iodine Batteries</title>
-<link>https://doi.org/10.1039/d6ee07775g</link>
-<guid isPermaLink="false">10.1039/d6ee07775g</guid>
-<pubDate>Mon, 28 Dec 2026 11:03:07 GMT</pubDate>
-<description>این مقاله با کوپل کردن هماهنگی Zn2+ و شناسایی پلی‌یدید از طریق پیوند هالوژنی، مهاجرت پلی‌یدید و پایداری رسوب Zn را در باتری‌های آبی روی-یدید در مقیاس آمپرساعت بهبود می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article&lt;br&gt;💡 The novelty lies in coupling Zn2+ coordination with halogen-bond-assisted polyiodide recognition, using one strategy to address both cathode polyiodide migration and anode Zn deposition instability. Its significance is enabling durable Ah-scale aqueous zinc-iodine batteries, where polyiodides stay accessible while shuttling is suppressed, advancing practical high-capacity energy storage.&lt;br&gt;🏷 zinc-iodine battery · polyiodide recognition · halogen bonding · Zn2+ coordination · aqueous electrolyte</description>
-<category>zinc-iodine battery</category>
-<category>polyiodide recognition</category>
-<category>halogen bonding</category>
-<category>Zn2+ coordination</category>
-<category>aqueous electrolyte</category>
 </item>
 </channel>
 </rss>

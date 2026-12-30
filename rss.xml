@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 14:02:15 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 15:02:19 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Spatial Charge Induction Strategy Enables Stable One-Step Two-Electron Neutral Aqueous Organic Redox Flow Batteries</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105767</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105767</guid>
+<pubDate>Wed, 30 Dec 2026 15:02:16 GMT</pubDate>
+<description>این مقاله یک استراتژی القای بار فضایی برای دستیابی به باتری جریان ردوکس آبی آلی خنثی با انتقال دو الکترونی یک‌مرحله‌ای و پایداری بالا ارائه می‌دهد.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 aqueous organic redox flow battery · two-electron transfer · neutral electrolyte · spatial charge induction · stability</description>
+<category>aqueous organic redox flow battery</category>
+<category>two-electron transfer</category>
+<category>neutral electrolyte</category>
+<category>spatial charge induction</category>
+<category>stability</category>
+</item>
+<item>
+<title>Vinylene‐Linked MCOFs With Functionally Partitioned Activation and Reduction Sites for Uranium Recovery From Seawater</title>
+<link>https://doi.org/10.1002/sus2.70127</link>
+<guid isPermaLink="false">10.1002/sus2.70127</guid>
+<pubDate>Wed, 30 Dec 2026 15:02:11 GMT</pubDate>
+<description>دو MCOF وینیلن‌دار با سایت‌های مس و سیانو برای بازیابی اورانیوم از آب دریا ساخته شد که Cu-TMBN-COF ظرفیت استخراج را ۳۳.۴٪ افزایش داد.&lt;br&gt;SusMat | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 uranium recovery · metal-covalent organic framework · photocatalytic reduction · seawater · charge separation</description>
+<category>uranium recovery</category>
+<category>metal-covalent organic framework</category>
+<category>photocatalytic reduction</category>
+<category>seawater</category>
+<category>charge separation</category>
+</item>
 <item>
 <title>A dopant-assisted grain-boundary strengthening strategy for microcrack-resistant protective oxide scales</title>
 <link>https://doi.org/10.1016/j.mattod.2026.103612</link>
@@ -1192,30 +1216,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 vibrational strong coupli
 <category>aldehyde functionalization</category>
 <category>sub-stoichiometric COF</category>
 <category>active center</category>
-</item>
-<item>
-<title>Physics-constrained coupling of propagation structure learning and graph signal recovery for CFRP damage localization with missing guided wave paths</title>
-<link>https://doi.org/10.1016/j.compositesb.2026.114445</link>
-<guid isPermaLink="false">10.1016/j.compositesb.2026.114445</guid>
-<pubDate>Wed, 30 Dec 2026 00:01:15 GMT</pubDate>
-<description>این مقاله یک چارچوب فیزیک‌مقید برای یادگیری ساختار انتشار و بازیابی سیگنال گراف ارائه می‌دهد تا مکان‌یابی آسیب CFRP با مسیرهای موج هدایت‌شده گمشده را ممکن سازد.&lt;br&gt;Composites Part B: Engineering | 🔬 Research Article&lt;br&gt;🏷 CFRP damage localization · guided wave · graph signal recovery · propagation structure learning · missing paths</description>
-<category>CFRP damage localization</category>
-<category>guided wave</category>
-<category>graph signal recovery</category>
-<category>propagation structure learning</category>
-<category>missing paths</category>
-</item>
-<item>
-<title>Intrinsic Longitudinal Spin Conductivity from Ferroaxial Spin-Symmetry Breaking</title>
-<link>https://doi.org/10.1021/acs.nanolett.6c04547</link>
-<guid isPermaLink="false">10.1021/acs.nanolett.6c04547</guid>
-<pubDate>Wed, 30 Dec 2026 00:01:12 GMT</pubDate>
-<description>این مقاله نشان می‌دهد که شکست تقارن چرخشی اسپین در آنتی‌فرومغناطیس‌های هم‌صفحه با نظم کایرال برداری، رسانایی اسپین طولی ذاتی و بدون اتلاف ایجاد می‌کند و ۲۸ ماده کاندید را معرفی می‌کند.&lt;br&gt;Nano Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 coplanar antiferromagnet · spin conductivity · spin-symmetry breaking · vector spin chirality · altermagnet</description>
-<category>coplanar antiferromagnet</category>
-<category>spin conductivity</category>
-<category>spin-symmetry breaking</category>
-<category>vector spin chirality</category>
-<category>altermagnet</category>
 </item>
 </channel>
 </rss>
