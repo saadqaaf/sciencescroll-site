@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 03:02:50 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 04:02:27 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Crystal chemistry and structural engineering of Fe-based spinel electrocatalysts for rechargeable zinc-air batteries</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218973</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218973</guid>
+<pubDate>Wed, 30 Dec 2026 04:02:25 GMT</pubDate>
+<description>این مقاله مروری، شیمی بلوری و مهندسی ساختاری الکتروکاتالیست‌های اسپینل پایه آهن را برای باتری‌های قابل شارژ روی-هوا بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 Fe-based spinel · zinc-air battery · electrocatalyst · crystal chemistry · structural engineering</description>
+<category>Fe-based spinel</category>
+<category>zinc-air battery</category>
+<category>electrocatalyst</category>
+<category>crystal chemistry</category>
+<category>structural engineering</category>
+</item>
 <item>
 <title>Reaction‐Specific Hetero‐Interfacial Sites in Bifunctional Oxygen Electrode for Reversible Solid Oxide Cells</title>
 <link>https://doi.org/10.1002/adma.76284</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a top
 <category>bilayer architecture</category>
 <category>free-standing cathode</category>
 <category>lithium-sulfur battery</category>
-</item>
-<item>
-<title>Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range</title>
-<link>https://doi.org/10.1002/anie-26-24366</link>
-<guid isPermaLink="false">10.1002/anie-26-24366</guid>
-<pubDate>Sun, 27 Dec 2026 09:03:31 GMT</pubDate>
-<description>این پژوهش راهبرد مدیریت موجودی Na در کل سلول را با کلکتور جریان N-Ag/Cu و کاتد غنی از Na به کار می‌گیرد و باتری آنُد-فری سدیمی با انرژی ۳۱۸ Wh kg−1 و پایداری دمایی گسترده ارائه می‌دهد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a whole-cell Na-inventory management strategy combining a nanosilver-modified current collector (N-Ag/Cu) that preserves interfacial Na via anion-derived SEI, with a Na-rich cathode (9-FN@NVP) that compensates irreversible Na loss. Significance: anode-free pouch cells achieve 318 Wh kg⁻¹, 250 stable cycles, and wide-temperature operation (−30°C to 60°C) with ~100% retention after 3500 cycles at −30°C.&lt;br&gt;🏷 anode-free sodium battery · sodium inventory · silver-modified current collector · Na-rich cathode · wide-temperature cycling</description>
-<category>anode-free sodium battery</category>
-<category>sodium inventory</category>
-<category>silver-modified current collector</category>
-<category>Na-rich cathode</category>
-<category>wide-temperature cycling</category>
 </item>
 </channel>
 </rss>
