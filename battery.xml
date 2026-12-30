@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 16:19:37 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:05:53 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Protein-Inspired Molecular Preorganization Strategy Enables Phase-Separated Zwitterionic-Hydrophobic Hydrogel Electrolytes for Stable Zinc-Ion Batteries</title>
+<link>https://doi.org/10.1021/acsnano.6c17055</link>
+<guid isPermaLink="false">10.1021/acsnano.6c17055</guid>
+<pubDate>Wed, 30 Dec 2026 17:05:22 GMT</pubDate>
+<description>الکترولیت هیدروژل دوفازی زویتریونی-آب‌گریز با الهام از پیش‌سازماندهی پروتئین، آب آزاد را از آند Zn دور کرده و عمر چرخه‌ای بیش از 7000 ساعت در سلول Zn||Zn فراهم می‌کند.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a protein-inspired molecular preorganization strategy using a zwitterionic monomer to stabilize hydrophobic precursors, creating phase-separated hydrogel electrolytes with tunable alkyl-chain length (optimal C12). Significance: ordered hydrophilic Zn2+ pathways confined by hydrophobic domains suppress water-driven side reactions and dendrites, enabling 7000 h Zn||Zn cycling and 90.11% capacity retention after 2000 cycles in Zn||NVO cells.&lt;br&gt;🏷 hydrogel electrolyte · zinc-ion battery · phase separation · zwitterionic monomer · Zn deposition</description>
+<category>hydrogel electrolyte</category>
+<category>zinc-ion battery</category>
+<category>phase separation</category>
+<category>zwitterionic monomer</category>
+<category>Zn deposition</category>
+</item>
 <item>
 <title>Surface Metallurgical Reconstruction for Built-In Subsurface Sodiophilic Seeding towards Reversible Anode-Free Sodium Metal Batteries</title>
 <link>https://doi.org/10.1021/acsenergylett.6c03194</link>
@@ -1198,18 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a top
 <category>anode protection</category>
 <category>pouch cell</category>
 <category>sulfur storage</category>
-</item>
-<item>
-<title>High Ionic Conductivity at Low Stack Pressure in Aluminum Oxychloride Electrolytes for All-Solid-State Batteries</title>
-<link>https://doi.org/10.1021/acsenergylett.6c02497</link>
-<guid isPermaLink="false">10.1021/acsenergylett.6c02497</guid>
-<pubDate>Mon, 28 Dec 2026 14:02:59 GMT</pubDate>
-<description>این پژوهش با هم‌افزایی دو منبع Ta، الکترولیت جامد اکسی‌کلریدی با رسانایی یونی بالا در فشار انباشت پایین ساخته و باتری تمام‌جامد Li–In | Li6PS5Cl | Ta2O5-LATCO | NCM811 پایداری چرخه‌ای طولانی نشان می‌دهد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using dual-Ta sources (Ta2O5 and TaCl5) to create amorphous oxyhalide heterointerfaces in LACO, enabling percolated Li+ pathways and particle compliance. Significance: Ta2O5-LATCO achieves 2.0 mS cm–1 at room temperature and 1.5 mS cm–1 at 5 MPa low stack pressure, with ASSBs retaining 81.1% capacity after 1300 cycles at 2 C under 10 MPa, advancing practical low-pressure all-solid-state batteries.&lt;br&gt;🏷 halide solid electrolyte · all-solid-state battery · low stack pressure · oxyhalide heterointerface · ionic conductivity</description>
-<category>halide solid electrolyte</category>
-<category>all-solid-state battery</category>
-<category>low stack pressure</category>
-<category>oxyhalide heterointerface</category>
-<category>ionic conductivity</category>
 </item>
 </channel>
 </rss>
