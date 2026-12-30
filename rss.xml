@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:02:50 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 00:01:18 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Physics-constrained coupling of propagation structure learning and graph signal recovery for CFRP damage localization with missing guided wave paths</title>
+<link>https://doi.org/10.1016/j.compositesb.2026.114445</link>
+<guid isPermaLink="false">10.1016/j.compositesb.2026.114445</guid>
+<pubDate>Wed, 30 Dec 2026 00:01:15 GMT</pubDate>
+<description>این مقاله یک چارچوب فیزیک‌مقید برای یادگیری ساختار انتشار و بازیابی سیگنال گراف ارائه می‌دهد تا مکان‌یابی آسیب CFRP با مسیرهای موج هدایت‌شده گمشده را ممکن سازد.&lt;br&gt;Composites Part B: Engineering | 🔬 Research Article&lt;br&gt;🏷 CFRP damage localization · guided wave · graph signal recovery · propagation structure learning · missing paths</description>
+<category>CFRP damage localization</category>
+<category>guided wave</category>
+<category>graph signal recovery</category>
+<category>propagation structure learning</category>
+<category>missing paths</category>
+</item>
+<item>
+<title>Intrinsic Longitudinal Spin Conductivity from Ferroaxial Spin-Symmetry Breaking</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c04547</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c04547</guid>
+<pubDate>Wed, 30 Dec 2026 00:01:12 GMT</pubDate>
+<description>این مقاله نشان می‌دهد که شکست تقارن چرخشی اسپین در آنتی‌فرومغناطیس‌های هم‌صفحه با نظم کایرال برداری، رسانایی اسپین طولی ذاتی و بدون اتلاف ایجاد می‌کند و ۲۸ ماده کاندید را معرفی می‌کند.&lt;br&gt;Nano Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 coplanar antiferromagnet · spin conductivity · spin-symmetry breaking · vector spin chirality · altermagnet</description>
+<category>coplanar antiferromagnet</category>
+<category>spin conductivity</category>
+<category>spin-symmetry breaking</category>
+<category>vector spin chirality</category>
+<category>altermagnet</category>
+</item>
 <item>
 <title>High-entropy alloy modified separator for high-performance lithium-sulfur batteries</title>
 <link>https://doi.org/10.1016/j.est.2026.126640</link>
@@ -1186,30 +1210,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 ammoni
 <category>oxychloride electrolyte</category>
 <category>high voltage</category>
 <category>earth-abundant electrolyte</category>
-</item>
-<item>
-<title>Solvation, Screening and Protons: A Quantitative Electrostatic Analysis of Prussian Blue Analogue Cathodes for Multivalent Ion Batteries</title>
-<link>https://doi.org/10.1039/d6ta08499k</link>
-<guid isPermaLink="false">10.1039/d6ta08499k</guid>
-<pubDate>Tue, 29 Dec 2026 15:02:46 GMT</pubDate>
-<description>این مقاله تحلیل الکترواستاتیکی کمّی کاتدهای Prussian blue analogue را برای باتری‌های یون چندظرفیتی بررسی می‌کند و نقش حل‌پوشانی، غربالگری و پروتون‌ها را نشان می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 This study provides a quantitative electrostatic analysis of Prussian blue analogue cathodes, examining solvation, screening, and proton effects for multivalent ion batteries (Zn²⁺, Mg²⁺, Ca²⁺, Al³⁺). Its novelty lies in quantitatively linking ion charge density to interfacial electrostatics, while its significance is guiding rational cathode design and electrolyte optimization to overcome high-charge-density limitations in post-lithium multivalent battery systems.&lt;br&gt;🏷 Prussian blue analogue · multivalent ion battery · electrostatic analysis · solvation · proton screening</description>
-<category>Prussian blue analogue</category>
-<category>multivalent ion battery</category>
-<category>electrostatic analysis</category>
-<category>solvation</category>
-<category>proton screening</category>
-</item>
-<item>
-<title>Capillary-Fed Breathable Electrode with Integrated Separator for Bubble-Less Gas Evolution in Alkaline Water Electrolysis</title>
-<link>https://doi.org/10.1039/d6ta05832a</link>
-<guid isPermaLink="false">10.1039/d6ta05832a</guid>
-<pubDate>Tue, 29 Dec 2026 15:02:37 GMT</pubDate>
-<description>این مقاله الکترود تنفس‌پذیر با تغذیه مویین و جداکننده یکپارچه را برای تکامل گاز بدون حباب در الکترولیز آب قلیایی ارائه می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;🏷 alkaline water electrolysis · breathable electrode · capillary feeding · bubble-less gas evolution · integrated separator</description>
-<category>alkaline water electrolysis</category>
-<category>breathable electrode</category>
-<category>capillary feeding</category>
-<category>bubble-less gas evolution</category>
-<category>integrated separator</category>
 </item>
 </channel>
 </rss>
