@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 20:01:48 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:01:43 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Unlocking Enhanced Kinetics in Room-Temperature Na-S Batteries via Synergistic In Situ Cu2S Reconstruction and Cobalt Electron Reservoirs</title>
+<link>https://doi.org/10.1039/d6ta08689f</link>
+<guid isPermaLink="false">10.1039/d6ta08689f</guid>
+<pubDate>Wed, 30 Dec 2026 21:01:37 GMT</pubDate>
+<description>بازسازی درجای Cu2S همراه با مخازن الکترونی کبالت، سینتیک ردوکس را در باتری‌های سدیم-گوگرد دمای اتاق بهبود می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in synergistically combining in situ Cu2S reconstruction with cobalt electron reservoirs to accelerate polysulfide redox kinetics in RT Na–S batteries. This dual strategy enhances reaction kinetics and sulfur utilization, addressing sluggish redox and polysulfide shuttling, offering a promising route to high-performance, low-cost large-scale energy storage.&lt;br&gt;🏷 Na-S battery · Cu2S reconstruction · cobalt · redox kinetics · polysulfide</description>
+<category>Na-S battery</category>
+<category>Cu2S reconstruction</category>
+<category>cobalt</category>
+<category>redox kinetics</category>
+<category>polysulfide</category>
+</item>
 <item>
 <title>Effect of humid air on the dynamic characteristics of the advanced adiabatic compressed air energy storage system: From single cycle to multiple cycles</title>
 <link>https://doi.org/10.1016/j.est.2026.126527</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 This study links lithium 
 <category>surface termination</category>
 <category>electrochemical storage</category>
 <category>DFT</category>
-</item>
-<item>
-<title>Weakly supervised traceable risk aggregation for early warning of sudden-death thermal runaway in large-scale real-world electric vehicle fleets</title>
-<link>https://doi.org/10.1016/j.est.2026.126532</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126532</guid>
-<pubDate>Mon, 28 Dec 2026 17:02:35 GMT</pubDate>
-<description>این مقاله یک روش یادگیری ضعیف‌نظارت‌شده برای تجمیع ریسک و هشدار زودهنگام فرار حرارتی ناگهانی در ناوگان‌های بزرگ خودروهای برقی واقعی ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 thermal runaway · early warning · weakly supervised · risk aggregation · electric vehicle fleets</description>
-<category>thermal runaway</category>
-<category>early warning</category>
-<category>weakly supervised</category>
-<category>risk aggregation</category>
-<category>electric vehicle fleets</category>
 </item>
 </channel>
 </rss>
