@@ -5,8 +5,33 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 06:02:52 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 07:03:23 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Carbon-based negative electrodes for zinc-based flow batteries: controlling Zn deposition across thermodynamics, kinetics, and transport</title>
+<link>https://doi.org/10.1016/j.jechem.2026.12.022</link>
+<guid isPermaLink="false">10.1016/j.jechem.2026.12.022</guid>
+<pubDate>Wed, 30 Dec 2026 07:03:21 GMT</pubDate>
+<description>این مقاله مروری، کنترل رسوب Zn بر الکترودهای منفی کربنی در باتری‌های جریان روی را از منظر ترمودینامیک، سینتیک و انتقال بررسی می‌کند.&lt;br&gt;Journal of Energy Chemistry | ⭐ Review&lt;br&gt;🏷 zinc-based flow batteries · carbon negative electrodes · Zn deposition · thermodynamics · transport</description>
+<category>zinc-based flow batteries</category>
+<category>carbon negative electrodes</category>
+<category>Zn deposition</category>
+<category>thermodynamics</category>
+<category>transport</category>
+</item>
+<item>
+<title>Atomically Dispersed Single-Site Bifunctional Covalent Organic Framework Separators for High-Performance Copper-Free Magnesium–Sulfur Batteries</title>
+<link>https://doi.org/10.1021/jacs.6c21425</link>
+<guid isPermaLink="false">10.1021/jacs.6c21425</guid>
+<pubDate>Wed, 30 Dec 2026 07:03:11 GMT</pubDate>
+<description>جداکننده‌های COF حاوی سایت‌های تک‌اتمی M–N4 با کاتالیز تبدیل پلی‌سولفید منیزیم، باتری Mg–S بدون مس با ظرفیت ۱۰۴۶ mAh g–1 و پایداری ۵۰۰ چرخه ارائه می‌دهند.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using atomically dispersed M–N4 sites in metal phthalocyanine COFs as bifunctional separator modifiers, enabling copper-free Mg–S batteries via single-site polysulfide anchoring and catalysis. Significance: NiPc-PD-COF lowers the MgS2→MgS barrier to 0.44 eV, delivering 1046 mAh g–1, 500-cycle stability, and 5.59 mAh cm–2, establishing a transferable design principle for multivalent metal–sulfur batteries.&lt;br&gt;🏷 magnesium-sulfur battery · covalent organic framework · single-atom catalyst · separator modifier · polysulfide conversion</description>
+<category>magnesium-sulfur battery</category>
+<category>covalent organic framework</category>
+<category>single-atom catalyst</category>
+<category>separator modifier</category>
+<category>polysulfide conversion</category>
+</item>
 <item>
 <title>Cathode-Integrated Lithium Reservoir Mitigates Stripping-Induced Contact Loss in Anode-Free Solid-State Batteries</title>
 <link>https://doi.org/10.1021/acsenergylett.6c02434</link>
@@ -1185,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a top
 <category>Zn ion coordination</category>
 <category>dendrite-free</category>
 <category>long lifespan</category>
-</item>
-<item>
-<title>From static feasibility to lifecycle intelligence: An integrative review of bankability-oriented feasibility assessment for utility-scale battery energy storage systems</title>
-<link>https://doi.org/10.1016/j.est.2026.126515</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126515</guid>
-<pubDate>Sun, 27 Dec 2026 21:01:53 GMT</pubDate>
-<description>این مرور جامع، ارزیابی امکان‌سنجی بانک‌پذیری سیستم‌های ذخیره‌سازی انرژی باتری در مقیاس شهری را از امکان‌سنجی ایستا به هوشمندی چرخه عمر بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 battery energy storage · feasibility assessment · bankability · lifecycle intelligence · utility-scale BESS</description>
-<category>battery energy storage</category>
-<category>feasibility assessment</category>
-<category>bankability</category>
-<category>lifecycle intelligence</category>
-<category>utility-scale BESS</category>
-</item>
-<item>
-<title>Room-temperature rapid fabrication of Ni-doped Mn3O4 with rich oxygen vacancies: Boosted ion kinetics and structural stability for high-energy aqueous zinc-ion battery cathodes</title>
-<link>https://doi.org/10.1016/j.est.2026.126493</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126493</guid>
-<pubDate>Sun, 27 Dec 2026 21:01:43 GMT</pubDate>
-<description>ساخت سریع Ni-doped Mn3O4 با نقص اکسیژن فراوان در دمای اتاق، سینتیک یونی و پایداری ساختاری کاتد باتری آبی Zn-ion را بهبود می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 Mn3O4 cathode · oxygen vacancies · Ni doping · aqueous zinc-ion battery · ion kinetics</description>
-<category>Mn3O4 cathode</category>
-<category>oxygen vacancies</category>
-<category>Ni doping</category>
-<category>aqueous zinc-ion battery</category>
-<category>ion kinetics</category>
 </item>
 </channel>
 </rss>
