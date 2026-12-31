@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 16:01:10 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 17:02:21 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Concentration-Controlled [TFSA]- Coordination Revealing Opposite Interphase Requirements for Mg Metal and Mg-Accommodating Oxide Cathodes</title>
+<link>https://doi.org/10.1039/d6ta07466a</link>
+<guid isPermaLink="false">10.1039/d6ta07466a</guid>
+<pubDate>Thu, 31 Dec 2026 17:01:53 GMT</pubDate>
+<description>این مقاله اثر غلظت آنیون TFSA بر ساختار حلال‌پوشی الکترولیت و تشکیل فاز میانی در آند منیزیم و کاتد اکسیدی را بررسی می‌کند و نیازهای متضاد فصل مشترک را نشان می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in showing that [TFSA]- coordination concentration controls interphase chemistry, revealing opposing interphase requirements for Mg metal versus Mg-accommodating oxide cathodes. Significance: this decouples anode and cathode interfacial design, guiding electrolyte solvation engineering to simultaneously achieve reversible Mg plating and stable oxide cathode cycling, advancing practical rechargeable magnesium batteries.&lt;br&gt;🏷 magnesium battery · electrolyte solvation · interphase · oxide cathode · TFSA anion</description>
+<category>magnesium battery</category>
+<category>electrolyte solvation</category>
+<category>interphase</category>
+<category>oxide cathode</category>
+<category>TFSA anion</category>
+</item>
 <item>
 <title>Progressive structural refinement and full-system flow-path redesign for enhanced thermal management of a portable energy storage power supply system: A CFD simulation-driven approach</title>
 <link>https://doi.org/10.1016/j.est.2026.126544</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>thermal management</category>
 <category>electrochemical energy storage</category>
 <category>heteroatom doping</category>
-</item>
-<item>
-<title>Energy‐Band Engineered Quasi‐High‐Entropy SEI for Durable Anode‐Free Lithium Metal Batteries</title>
-<link>https://doi.org/10.1002/adfm.80502</link>
-<guid isPermaLink="false">10.1002/adfm.80502</guid>
-<pubDate>Tue, 29 Dec 2026 10:05:30 GMT</pubDate>
-<description>SEI شبه‌آنتروپی‌بالا با مهندسی نوار انرژی، انتقال Li+ سریع و بلوکه‌کردن الکترون را در باتری‌های لیتیومی بدون آند بهبود می‌بخشد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in constructing a quasi-high-entropy SEI via in situ electrochemical conversion of a Cu₂Se/Cu₂O heterojunction flower array on Cu foil, using energy-band engineering to widen the SEI bandgap while lowering the Li⁺ migration barrier. This yields fast ion transport and superior electron blocking, suppressing electrolyte consumption and dendrites. Significance: anode-free LFP cells deliver 165.1 mAh g⁻¹ with high retention, enabling durable, high-performance anode-free lithium metal batteries.&lt;br&gt;🏷 anode-free lithium battery · quasi-high-entropy SEI · energy-band engineering · Li dendrite · Cu2Se/Cu2O</description>
-<category>anode-free lithium battery</category>
-<category>quasi-high-entropy SEI</category>
-<category>energy-band engineering</category>
-<category>Li dendrite</category>
-<category>Cu2Se/Cu2O</category>
 </item>
 </channel>
 </rss>
