@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 15:02:16 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 16:01:10 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Lysozyme Is an Advanced Endosomal Escape Agent and Activates Cellular Immunity in Oral Vaccine Delivery</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c02863</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c02863</guid>
+<pubDate>Thu, 31 Dec 2026 16:01:08 GMT</pubDate>
+<description>این پژوهش لیزوزیم را به‌عنوان عامل زیست‌سازگار فرار از اندوزوم معرفی می‌کند که با نانوذرات سیلیکایی اصلاح‌شده، ایمنی سلولی و پاسخ سلول T سیتوتوکسیک را در واکسن خوراکی القا می‌کند.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;🏷 lysozyme · endosomal escape · oral vaccine · cellular immunity · silica nanoparticles</description>
+<category>lysozyme</category>
+<category>endosomal escape</category>
+<category>oral vaccine</category>
+<category>cellular immunity</category>
+<category>silica nanoparticles</category>
+</item>
 <item>
 <title>Progressive structural refinement and full-system flow-path redesign for enhanced thermal management of a portable energy storage power supply system: A CFD simulation-driven approach</title>
 <link>https://doi.org/10.1016/j.est.2026.126544</link>
@@ -1200,18 +1212,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;🏷 single-vesicle electroche
 <category>polypyrrole</category>
 <category>proton supply</category>
 <category>C2+ products</category>
-</item>
-<item>
-<title>Facet‐Engineered 3D Zn–Cu Alloy Scaffolds Enable Long‐Lifespan Aqueous Zn Metal‐based Energy Storage Systems</title>
-<link>https://doi.org/10.1002/adfm.80519</link>
-<guid isPermaLink="false">10.1002/adfm.80519</guid>
-<pubDate>Thu, 31 Dec 2026 12:03:52 GMT</pubDate>
-<description>داربست آلیاژی سه‌بعدی Zn-Cu با مهندسی وجه، رسوب یکنواخت روی و واکنش‌های انگلی را سرکوب و عمر چرخه‌ای باتری آبی روی را به بیش از ۳۰۰۰ ساعت می‌رساند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in using in situ dynamic hydrogen bubble templating to build facet-engineered 3D Zn–Cu alloy scaffolds on Zn foil, tuning architecture and crystallographic orientation via precursor composition. Significance: the optimized CuZn5 scaffold enables 3000 h symmetric cycling, 99.9% Coulombic efficiency over 5000 cycles, and long-life full cells, offering a scalable route to durable aqueous Zn energy storage.&lt;br&gt;🏷 aqueous zinc battery · Zn-Cu alloy · 3D scaffold · facet engineering · dendrite suppression</description>
-<category>aqueous zinc battery</category>
-<category>Zn-Cu alloy</category>
-<category>3D scaffold</category>
-<category>facet engineering</category>
-<category>dendrite suppression</category>
 </item>
 </channel>
 </rss>
