@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 12:04:06 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 13:02:58 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Aluminometallurgy: Chloroaluminum‐Mediated Chemical Delithiation and Deconstruction of Lithium‐Ion Battery Cathodes</title>
+<link>https://doi.org/10.1002/anie.2301823</link>
+<guid isPermaLink="false">10.1002/anie.2301823</guid>
+<pubDate>Thu, 31 Dec 2026 13:02:13 GMT</pubDate>
+<description>آلومینومتالورژی با واسطه کلروآلومینیوم، کاتدهای لایه‌ای لیتیوم-یون را در شرایط ملایم دلتیته و تخریب کرده و Li و Co را با خلوص بالا بازیابی می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty is a chloroaluminum-mediated &amp;quot;aluminometallurgy&amp;quot; that chemically delithiates and deconstructs layered Li-ion cathodes under mild conditions via Al─Cl cleavage, enabling near-neutral aqueous recovery of Co, Li, and Al. Significance: it offers a molecularly defined, ore-refining-independent recycling route applicable to multiple cathode chemistries, demonstrated at 2-L scale directly on shredded spent batteries with &amp;gt;98% Li and Co recovery.&lt;br&gt;🏷 lithium-ion battery recycling · aluminometallurgy · chemical delithiation · LiCoO2 · cathode deconstruction</description>
+<category>lithium-ion battery recycling</category>
+<category>aluminometallurgy</category>
+<category>chemical delithiation</category>
+<category>LiCoO2</category>
+<category>cathode deconstruction</category>
+</item>
 <item>
 <title>Facet‐Engineered 3D Zn–Cu Alloy Scaffolds Enable Long‐Lifespan Aqueous Zn Metal‐based Energy Storage Systems</title>
 <link>https://doi.org/10.1002/adfm.80519</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>ion transport</category>
 <category>polyiodide shuttling</category>
 <category>interfacial reactions</category>
-</item>
-<item>
-<title>Dendrite‐Free Lithium Deposition Enabled by Intelligent Gel Interphase</title>
-<link>https://doi.org/10.1002/aenm.72028</link>
-<guid isPermaLink="false">10.1002/aenm.72028</guid>
-<pubDate>Tue, 29 Dec 2026 08:04:02 GMT</pubDate>
-<description>یک فاز میانی ژلی هوشمند با انجمن سولوفوبیک، رسوب بدون دندریت لیتیوم و پایداری چرخه طولانی را فراهم می‌کند.&lt;br&gt;Advanced Energy Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a solvophobic-association-enabled intelligent gel interphase (PAHF) formed in situ via copolymerization, whose reversible fluorinated side-chain associations provide both mechanical reinforcement and adaptive self-healing. Significance: it homogenizes Li⁺ flux and forms a LiF-rich interphase, enabling dendrite-free deposition with over 2000 h cycling at 1 mA cm⁻², offering a molecular strategy for stable lithium metal batteries.&lt;br&gt;🏷 lithium metal anode · gel interphase · dendrite suppression · self-healing · solvophobic association</description>
-<category>lithium metal anode</category>
-<category>gel interphase</category>
-<category>dendrite suppression</category>
-<category>self-healing</category>
-<category>solvophobic association</category>
 </item>
 </channel>
 </rss>
