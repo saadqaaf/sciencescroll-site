@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 19:02:09 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:01:29 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Chain-Mobility Amplified Zwitterionic Effect in Ultrathin Polyurethane Electrolytes for High-Performance Solid-State Lithium Metal Batteries</title>
+<link>https://doi.org/10.1016/j.enchem.2026.100223</link>
+<guid isPermaLink="false">10.1016/j.enchem.2026.100223</guid>
+<pubDate>Thu, 31 Dec 2026 20:01:27 GMT</pubDate>
+<description>این مقاله اثر زویتریونی تقویت‌شده با تحرک زنجیره را در الکترولیت‌های پلی‌یورتان فوق‌نازک برای باتری‌های لیتیوم فلزی حالت جامد بررسی می‌کند.&lt;br&gt;EnergyChem | ⭐ Review&lt;br&gt;🏷 solid-state lithium battery · polyurethane electrolyte · zwitterionic effect · chain mobility · lithium metal anode</description>
+<category>solid-state lithium battery</category>
+<category>polyurethane electrolyte</category>
+<category>zwitterionic effect</category>
+<category>chain mobility</category>
+<category>lithium metal anode</category>
+</item>
 <item>
 <title>Concentration-Controlled [TFSA]- Coordination Revealing Opposite Interphase Requirements for Mg Metal and Mg-Accommodating Oxide Cathodes</title>
 <link>https://doi.org/10.1039/d6ta07466a</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>solvation structure</category>
 <category>high-voltage</category>
 <category>low-temperature</category>
-</item>
-<item>
-<title>Porous Diamond Frameworks: Recent Advances in Synthesis, Properties, and Thermal and Electrochemical Applications</title>
-<link>https://doi.org/10.1002/adfm.80385</link>
-<guid isPermaLink="false">10.1002/adfm.80385</guid>
-<pubDate>Tue, 29 Dec 2026 10:05:38 GMT</pubDate>
-<description>این مرور، روش‌های ساخت چارچوب‌های الماس متخلخل و کاربردهای آن‌ها در مدیریت حرارتی و ذخیره‌سازی انرژی الکتروشیمیایی را جمع‌بندی می‌کند.&lt;br&gt;Advanced Functional Materials | ⭐ Review&lt;br&gt;💡 This review uniquely consolidates recent progress in porous diamond frameworks, bridging synthesis routes (template-assisted CVD, template-free growth, HPHT, top-down fabrication) with structure–property relationships. Its significance lies in highlighting how these architectures overcome conventional diamond powder aggregation, enable doping and composite integration, and advance thermal management, electrochemical energy storage, sensing, and environmental remediation, while identifying challenges in scalable manufacturing and multifunctional design.&lt;br&gt;🏷 porous diamond framework · template-assisted CVD · thermal management · electrochemical energy storage · heteroatom doping</description>
-<category>porous diamond framework</category>
-<category>template-assisted CVD</category>
-<category>thermal management</category>
-<category>electrochemical energy storage</category>
-<category>heteroatom doping</category>
 </item>
 </channel>
 </rss>
