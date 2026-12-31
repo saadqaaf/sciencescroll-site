@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 00:02:43 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 01:02:13 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Anion Engineering via Perfluoroalkyl Chain Elongation for Rechargeable Magnesium Battery Electrolytes</title>
+<link>https://doi.org/10.1016/j.ensm.2026.105772</link>
+<guid isPermaLink="false">10.1016/j.ensm.2026.105772</guid>
+<pubDate>Thu, 31 Dec 2026 01:02:11 GMT</pubDate>
+<description>این مقاله مهندسی آنیون از طریق طولانی‌کردن زنجیره پرفلوروآلکیل را برای الکترولیت‌های باتری منیزیم قابل شارژ بررسی می‌کند.&lt;br&gt;Energy Storage Materials | 🔬 Research Article&lt;br&gt;🏷 magnesium battery · electrolyte · anion engineering · perfluoroalkyl chain · rechargeable</description>
+<category>magnesium battery</category>
+<category>electrolyte</category>
+<category>anion engineering</category>
+<category>perfluoroalkyl chain</category>
+<category>rechargeable</category>
+</item>
 <item>
 <title>MOF‐Constructed Dynamically Adaptive Interfaces Utilize Dual Oxygen‐Bridge to Induce Polaron Decoupling Enabling 600 C Ultra‐High Rate for Wide‐Temperature Sodium Storage</title>
 <link>https://doi.org/10.1002/aenm.72045</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 This study links lithium 
 <category>design principles</category>
 <category>performance mechanisms</category>
 <category>future prospects</category>
-</item>
-<item>
-<title>Optimal configuration and economic evaluation of hybrid energy storage systems incorporating vanadium redox flow batteries in data centers</title>
-<link>https://doi.org/10.1016/j.est.2026.126516</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126516</guid>
-<pubDate>Mon, 28 Dec 2026 17:03:02 GMT</pubDate>
-<description>این مقاله پیکربندی بهینه و ارزیابی اقتصادی سیستم‌های ذخیره‌سازی انرژی هیبریدی شامل باتری‌های جریان ردوکس وانادیم را در مراکز داده بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 vanadium redox flow · hybrid energy storage · data centers · optimal configuration · economic evaluation</description>
-<category>vanadium redox flow</category>
-<category>hybrid energy storage</category>
-<category>data centers</category>
-<category>optimal configuration</category>
-<category>economic evaluation</category>
 </item>
 </channel>
 </rss>
