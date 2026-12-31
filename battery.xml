@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 22:03:25 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 23:03:20 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Molten-Salt Force Fields Rewrite Grain Growth: Surface-Diffusion-Driven Synthesis of Low-Defect Single-Crystal High-Nickel Positive Electrodes</title>
+<link>https://doi.org/10.1021/acsnano.6c18219</link>
+<guid isPermaLink="false">10.1021/acsnano.6c18219</guid>
+<pubDate>Thu, 31 Dec 2026 23:02:50 GMT</pubDate>
+<description>این مقاله با نمک مذاب LiCl رسیدن دانه‌ها را پیش از لیتیم‌سازی جدا می‌کند و کاتد تک‌بلور Ni-rich با نقص کمتر و حفظ ظرفیت ۸۱٪ پس از ۲۰۰ چرخه به دست می‌آورد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 The novelty lies in decoupling grain ripening from lithiation using a LiCl molten-salt step that shifts diffusion from volume to surface, enabling 720 °C synthesis. Significance: this yields low-defect single-crystal high-nickel electrodes with 2.3% antisite defects and 81% retention after 200 cycles, avoiding water-washing damage and offering mechanistic insight into force-field-driven grain growth.&lt;br&gt;🏷 single-crystal Ni-rich cathode · molten-salt synthesis · grain ripening · surface diffusion · lithium-ion battery</description>
+<category>single-crystal Ni-rich cathode</category>
+<category>molten-salt synthesis</category>
+<category>grain ripening</category>
+<category>surface diffusion</category>
+<category>lithium-ion battery</category>
+</item>
+<item>
+<title>Molten Sulfur Consolidates Electrolyte Networks for High-Loading All-Solid-State Lithium–Sulfur Batteries</title>
+<link>https://doi.org/10.1021/acsnano.6c15818</link>
+<guid isPermaLink="false">10.1021/acsnano.6c15818</guid>
+<pubDate>Thu, 31 Dec 2026 23:02:43 GMT</pubDate>
+<description>این مقاله با زینتر فاز مایع به واسطه گوگرد مذاب، شبکه الکترولیت کاتد کامپوزیت را یکپارچه می‌کند و به استفاده از گوگرد بیش از ۸۰٪ در بارگذاری ۲۰ mg cm–2 دست می‌یابد.&lt;br&gt;ACS Nano | 🔬 Research Article&lt;br&gt;💡 Novelty: Molten sulfur acts as a transient liquid-phase sintering medium, consolidating ball-milled electrolyte fragments into a dense, interconnected ion-conducting network while preserving sulfur–electrolyte–carbon interfaces. Significance: It cuts cathode porosity (21.5%→9.0%) and tortuosity (1.236→1.082), promotes electrolyte crystallite growth and interfacial halide domains, and enables &amp;gt;80% sulfur utilization at 20 mg cm–2 loading—advancing high-loading all-solid-state Li–S batteries.&lt;br&gt;🏷 all-solid-state Li-S battery · molten sulfur sintering · electrolyte network · high sulfur loading · ionic conductivity</description>
+<category>all-solid-state Li-S battery</category>
+<category>molten sulfur sintering</category>
+<category>electrolyte network</category>
+<category>high sulfur loading</category>
+<category>ionic conductivity</category>
+</item>
+<item>
+<title>A Janus Dipolar Gel Microenvironment: Decoupling Ionic Dynamics and Texture‐Regulated Deposition for Durable Zinc Batteries</title>
+<link>https://doi.org/10.1002/anie-26-24037</link>
+<guid isPermaLink="false">10.1002/anie-26-24037</guid>
+<pubDate>Thu, 31 Dec 2026 23:02:12 GMT</pubDate>
+<description>ریز محیط ژل دوقطبی Janus با مولکول Pod در الکترولیت آبی روی، دینامیک حل‌پوشانی و رسوب‌گذاری بافت‌تنظیم‌شده را از هم جدا کرده و عمر باتری روی را به بیش از ۵۲۰۰ ساعت می‌رساند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in confining a non-centrosymmetric molecule into a hydrogel to create a Janus dipolar microenvironment that spatially decouples Zn2+ solvation dynamics from texture-regulated deposition. This overcomes the polarity trade-off between desolvation barriers and parasitic reactions, enabling facet-selective Zn(002) growth, 5200 h cycling, and 93.5% capacity retention after 5000 cycles, advancing durable aqueous zinc batteries.&lt;br&gt;🏷 zinc battery · Janus dipolar gel · electrolyte microenvironment · desolvation kinetics · oriented deposition</description>
+<category>zinc battery</category>
+<category>Janus dipolar gel</category>
+<category>electrolyte microenvironment</category>
+<category>desolvation kinetics</category>
+<category>oriented deposition</category>
+</item>
 <item>
 <title>Surface-Localized Microdissolution Mediates Sulfur Reduction in Aqueous Zinc−Sulfur Batteries</title>
 <link>https://doi.org/10.1021/acsenergylett.6c03344</link>
@@ -1172,42 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>hyperbaric oxygen</category>
 <category>solid-state synthesis</category>
 <category>lithium-ion battery</category>
-</item>
-<item>
-<title>Enabling High Voltage Disordered Rock-Salt Cathodes in All-Solid-State Batteries with an Earth-Abundant Oxychloride Solid Electrolyte</title>
-<link>https://doi.org/10.1039/d6ee06054d</link>
-<guid isPermaLink="false">10.1039/d6ee06054d</guid>
-<pubDate>Tue, 29 Dec 2026 17:02:27 GMT</pubDate>
-<description>این مقاله کاتدهای راک‌سالت بی‌نظم را با الکترولیت جامد اکسی‌کلرید فراوان در زمین در باتری‌های تمام‌جامد فعال می‌کند و پایداری ولتاژ بالا را نشان می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in pairing high-voltage DRX cathodes with an earth-abundant oxychloride solid electrolyte, addressing interfacial instability and nanoscale morphology challenges. Significance: enables high-capacity, cobalt-free ASSBs using cheap materials, advancing scalable, sustainable solid-state energy storage.&lt;br&gt;🏷 disordered rock-salt cathode · all-solid-state battery · oxychloride electrolyte · high voltage · earth-abundant electrolyte</description>
-<category>disordered rock-salt cathode</category>
-<category>all-solid-state battery</category>
-<category>oxychloride electrolyte</category>
-<category>high voltage</category>
-<category>earth-abundant electrolyte</category>
-</item>
-<item>
-<title>Solvation, Screening and Protons: A Quantitative Electrostatic Analysis of Prussian Blue Analogue Cathodes for Multivalent Ion Batteries</title>
-<link>https://doi.org/10.1039/d6ta08499k</link>
-<guid isPermaLink="false">10.1039/d6ta08499k</guid>
-<pubDate>Tue, 29 Dec 2026 15:02:46 GMT</pubDate>
-<description>این مقاله تحلیل الکترواستاتیکی کمّی کاتدهای Prussian blue analogue را برای باتری‌های یون چندظرفیتی بررسی می‌کند و نقش حل‌پوشانی، غربالگری و پروتون‌ها را نشان می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 This study provides a quantitative electrostatic analysis of Prussian blue analogue cathodes, examining solvation, screening, and proton effects for multivalent ion batteries (Zn²⁺, Mg²⁺, Ca²⁺, Al³⁺). Its novelty lies in quantitatively linking ion charge density to interfacial electrostatics, while its significance is guiding rational cathode design and electrolyte optimization to overcome high-charge-density limitations in post-lithium multivalent battery systems.&lt;br&gt;🏷 Prussian blue analogue · multivalent ion battery · electrostatic analysis · solvation · proton screening</description>
-<category>Prussian blue analogue</category>
-<category>multivalent ion battery</category>
-<category>electrostatic analysis</category>
-<category>solvation</category>
-<category>proton screening</category>
-</item>
-<item>
-<title>Synergistic interfacial and architectural design of ultrafine NiS2/CoS2 heterojunctions covalently encapsulated in N, S-doped porous carbon microspheres for stable high-rate sodium storage</title>
-<link>https://doi.org/10.1039/d6ta09265a</link>
-<guid isPermaLink="false">10.1039/d6ta09265a</guid>
-<pubDate>Tue, 29 Dec 2026 15:02:28 GMT</pubDate>
-<description>این مقاله طراحی هم‌افزای نانوذرات NiS2/CoS2 در کربن متخلخل دوپ‌شده با N و S را برای آند باتری سدیم-یون با پایداری و نرخ بالا ارائه می‌دهد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;💡 The novelty lies in covalently encapsulating ultrafine NiS₂/CoS₂ heterojunctions within N,S-doped porous carbon microspheres, combining interfacial heterojunction engineering with architectural confinement. This synergy buffers volume expansion, enhances conductivity, and stabilizes interfaces, enabling stable high-rate sodium storage and advancing practical SIB anode design.&lt;br&gt;🏷 NiS2/CoS2 heterojunction · sodium-ion battery · N,S-doped carbon · anode · high-rate</description>
-<category>NiS2/CoS2 heterojunction</category>
-<category>sodium-ion battery</category>
-<category>N,S-doped carbon</category>
-<category>anode</category>
-<category>high-rate</category>
 </item>
 </channel>
 </rss>
