@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 01:02:13 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 02:02:24 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Lithium Trifluoromethanesulfonate-Modified Sulfide Electrolyte Enables Low-Pressure All-Solid-State Lithium Batteries</title>
+<link>https://doi.org/10.1021/acsenergylett.6c03169</link>
+<guid isPermaLink="false">10.1021/acsenergylett.6c03169</guid>
+<pubDate>Thu, 31 Dec 2026 02:02:19 GMT</pubDate>
+<description>اصلاح مکانیکی Li6PS5Cl با LiCF3SO3 پنجره پایداری الکتروشیمیایی را گسترش داده و چرخه پایدار باتری تمام‌جامد لیتیومی را در فشار پایین ۲ مگاپاسکال ممکن می‌سازد.&lt;br&gt;ACS Energy Letters | 🔬 Research Article&lt;br&gt;💡 Novelty: Simple mechanochemical LiTf modification of Li6PS5Cl sulfide electrolyte stabilizes both cathode and anode interfaces simultaneously. Significance: Expands electrochemical stability window, quadruples critical current density to 2.2 mA cm−2, enables 2500 h cycling at only 2 MPa, and delivers 5.0 mAh cm−2 with 78% retention after 200 cycles—a practical route to durable, low-pressure, high-energy all-solid-state lithium batteries.&lt;br&gt;🏷 sulfide electrolyte · all-solid-state battery · LiCF3SO3 modification · low-pressure cycling · interfacial stabilization</description>
+<category>sulfide electrolyte</category>
+<category>all-solid-state battery</category>
+<category>LiCF3SO3 modification</category>
+<category>low-pressure cycling</category>
+<category>interfacial stabilization</category>
+</item>
 <item>
 <title>Anion Engineering via Perfluoroalkyl Chain Elongation for Rechargeable Magnesium Battery Electrolytes</title>
 <link>https://doi.org/10.1016/j.ensm.2026.105772</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 This study links lithium 
 <category>random charging segments</category>
 <category>estimation method</category>
 <category>degradation</category>
-</item>
-<item>
-<title>Design principles, performance mechanisms, and future prospects of high-entropy alloy-based materials for energy storage</title>
-<link>https://doi.org/10.1016/j.est.2026.126539</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126539</guid>
-<pubDate>Mon, 28 Dec 2026 17:03:12 GMT</pubDate>
-<description>این مقاله مروری اصول طراحی، سازوکارهای عملکرد و چشم‌اندازهای آینده مواد مبتنی بر آلیاژهای با آنتروپی بالا را برای ذخیره‌سازی انرژی بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | ⭐ Review | 🔓 Open Access&lt;br&gt;🏷 high-entropy alloys · energy storage · design principles · performance mechanisms · future prospects</description>
-<category>high-entropy alloys</category>
-<category>energy storage</category>
-<category>design principles</category>
-<category>performance mechanisms</category>
-<category>future prospects</category>
 </item>
 </channel>
 </rss>
