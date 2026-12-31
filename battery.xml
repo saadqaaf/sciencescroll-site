@@ -5,8 +5,33 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 02:02:24 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 03:02:28 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Intercalation-Site Homogenization to Mitigate Graphite Interphasial Degradation Driven by Mn2+-Catalyzed Ethylene Carbonate Decomposition</title>
+<link>https://doi.org/10.1021/jacs.6c21309</link>
+<guid isPermaLink="false">10.1021/jacs.6c21309</guid>
+<pubDate>Thu, 31 Dec 2026 03:02:23 GMT</pubDate>
+<description>این پژوهش نشان می‌دهد Mn2+ تجزیه اتیلن کربنات را در جایگاه‌های درج Li+ گرافیت کاتالیز کرده و با همگن‌سازی این جایگاه‌ها می‌توان تخریب فصل مشترک را کاهش داد.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in revealing that Mn2+ does not deposit on graphite but catalyzes ethylene carbonate reduction at Li+ intercalation sites, forming an organic overlayer that traps Mn2+ and drives interphase degradation. Significance: resolving controversies on Mn-induced anode failure, distinguishing concentration-dependent resistance mechanisms, and showing carbon-coated graphite homogenizes intercalation sites to enable durable Mn-based Li-ion batteries.&lt;br&gt;🏷 graphite anode · Mn2+ catalysis · ethylene carbonate · SEI degradation · intercalation sites</description>
+<category>graphite anode</category>
+<category>Mn2+ catalysis</category>
+<category>ethylene carbonate</category>
+<category>SEI degradation</category>
+<category>intercalation sites</category>
+</item>
+<item>
+<title>Unlocking Air-Stable O3-Type Cathodes via Oxygen Vacancy Engineering</title>
+<link>https://doi.org/10.1016/j.nanoen.2026.112770</link>
+<guid isPermaLink="false">10.1016/j.nanoen.2026.112770</guid>
+<pubDate>Thu, 31 Dec 2026 03:02:06 GMT</pubDate>
+<description>این پژوهش با مهندسی جای‌خالی اکسیژن، کاتدهای O3-type را در برابر هوا پایدار می‌کند و عملکرد و پایداری باتری‌های یونی را بهبود می‌بخشد.&lt;br&gt;Nano Energy | 🔬 Research Article&lt;br&gt;🏷 O3-type cathode · oxygen vacancy · air stability · sodium-ion battery · cathode engineering</description>
+<category>O3-type cathode</category>
+<category>oxygen vacancy</category>
+<category>air stability</category>
+<category>sodium-ion battery</category>
+<category>cathode engineering</category>
+</item>
 <item>
 <title>Lithium Trifluoromethanesulfonate-Modified Sulfide Electrolyte Enables Low-Pressure All-Solid-State Lithium Batteries</title>
 <link>https://doi.org/10.1021/acsenergylett.6c03169</link>
@@ -1185,30 +1210,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 This study links lithium 
 <category>frequency response</category>
 <category>electrode architecture</category>
 <category>AC line filtering</category>
-</item>
-<item>
-<title>Degradation-aware optimal dispatch of heterogeneous second-life battery fleets in renewable microgrids using an adaptive chaotic teaching–learning-based optimization with opposition-based learning</title>
-<link>https://doi.org/10.1016/j.est.2026.126389</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126389</guid>
-<pubDate>Mon, 28 Dec 2026 17:03:20 GMT</pubDate>
-<description>این مقاله با بهینه‌سازی آموزش-یادگیری آشفته تطبیقی و یادگیری مبتنی بر تضاد، توزیع بهینه ناوگان‌های ناهمگن باتری دست‌دوم را در ریزشبکه‌های تجدیدپذیر با در نظر گرفتن تخریب انجام می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 second-life batteries · microgrid dispatch · degradation-aware · teaching-learning optimization · opposition-based learning</description>
-<category>second-life batteries</category>
-<category>microgrid dispatch</category>
-<category>degradation-aware</category>
-<category>teaching-learning optimization</category>
-<category>opposition-based learning</category>
-</item>
-<item>
-<title>A novel state-of-health estimation method for lithium-ion batteries using random charging segment data</title>
-<link>https://doi.org/10.1016/j.est.2026.126378</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126378</guid>
-<pubDate>Mon, 28 Dec 2026 17:03:16 GMT</pubDate>
-<description>این مقاله روشی نوین برای تخمین وضعیت سلامت باتری‌های لیتیوم-یون با استفاده از داده‌های بخش‌های تصادفی شارژ ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state of health · lithium-ion batteries · random charging segments · estimation method · degradation</description>
-<category>state of health</category>
-<category>lithium-ion batteries</category>
-<category>random charging segments</category>
-<category>estimation method</category>
-<category>degradation</category>
 </item>
 </channel>
 </rss>
