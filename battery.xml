@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 05:02:32 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 06:01:32 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tuning π-Conjugation in Phenanthroline–Pyrazine Molecular Anodes Enables Superior Sodium-Ion Storage</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c05078</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c05078</guid>
+<pubDate>Thu, 31 Dec 2026 06:01:23 GMT</pubDate>
+<description>این پژوهش دو مولکول N-هتروآروماتیک π-مزدوج را برای آند باتری سدیم‌یونی بررسی می‌کند و نشان می‌دهد TATPP با مزدوج‌سازی گسترده‌تر ظرفیت و پایداری چرخه‌ای بهتری دارد.&lt;br&gt;Nano Letters | 🔬 Research Article&lt;br&gt;💡 The novelty lies in fused-conjugation engineering of two phenanthroline–pyrazine anodes, showing that TATPP&amp;#x27;s extended C═N-rich conjugated structure enhances electron delocalization and stabilizes multielectron-reduced states. Significance: TATPP delivers 263 mAh g–1 over 500 cycles and retains 133.9 mAh g–1 after 9000 cycles, demonstrating a design strategy for durable, high-rate organic sodium-ion battery electrodes.&lt;br&gt;🏷 sodium-ion battery · organic anode · π-conjugation · C=N redox · phenanthroline-pyrazine</description>
+<category>sodium-ion battery</category>
+<category>organic anode</category>
+<category>π-conjugation</category>
+<category>C=N redox</category>
+<category>phenanthroline-pyrazine</category>
+</item>
 <item>
 <title>Proactive thermal–electrical storage regulation and bi-objective capacity optimization for a data-center integrated energy system using day-ahead load profiles</title>
 <link>https://doi.org/10.1016/j.est.2026.126488</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>complex adaptive systems</category>
 <category>new energy vehicles</category>
 <category>disruption risk</category>
-</item>
-<item>
-<title>[WO3/CoWO4]@SiO2 yolk–shell heterostructure porous fibers with multiple anchoring functions as an interlayer enhance the long-cycling performance of lithium‑sulfur batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126600</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126600</guid>
-<pubDate>Tue, 29 Dec 2026 03:02:58 GMT</pubDate>
-<description>الیاف متخلخل هسته–پوسته [WO3/CoWO4]@SiO2 با عملکردهای مهار چندگانه به‌عنوان لایه میانی، پایداری چرخه طولانی باتری‌های لیتیوم–گوگرد را بهبود می‌بخشد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-sulfur battery · yolk-shell fibers · WO3/CoWO4 · SiO2 coating · interlayer</description>
-<category>lithium-sulfur battery</category>
-<category>yolk-shell fibers</category>
-<category>WO3/CoWO4</category>
-<category>SiO2 coating</category>
-<category>interlayer</category>
 </item>
 </channel>
 </rss>
