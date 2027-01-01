@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 12:01:11 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 13:01:39 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Unlocking the structure-activity correlation of first-row transition metal doped TiO2 photocatalysts for solar hydrogen production</title>
+<link>https://doi.org/10.1039/d6ta06780h</link>
+<guid isPermaLink="false">10.1039/d6ta06780h</guid>
+<pubDate>Fri, 01 Jan 2027 13:01:37 GMT</pubDate>
+<description>این پژوهش فتالیزورهای TiO2 دوپ‌شده با فلزات واسطه 3d را سنتز و برای تولید H2 خورشیدی ارزیابی می‌کند و همبستگی ساختار-فعالیت آن‌ها را روشن می‌سازد.&lt;br&gt;Journal of Materials Chemistry A | 🔬 Research Article&lt;br&gt;🏷 doped TiO2 · photocatalytic hydrogen · transition metals · structure-activity · solar H2</description>
+<category>doped TiO2</category>
+<category>photocatalytic hydrogen</category>
+<category>transition metals</category>
+<category>structure-activity</category>
+<category>solar H2</category>
+</item>
 <item>
 <title>Colloidal 2D WS2 Nanosheets Exhibiting High-Purity Single Photon Emission</title>
 <link>https://doi.org/10.1021/acs.nanolett.6c05276</link>
@@ -1201,18 +1213,6 @@ Chemical Society | ⭐ Review&lt;br&gt;🏷 hetero-motif molecular junction · h
 <category>alkyl spacer</category>
 <category>triplet dynamics</category>
 <category>framework reorganization</category>
-</item>
-<item>
-<title>Ipso/Ortho Carboamination of Aryl Partners via 1,4‐Ni/H Shift</title>
-<link>https://doi.org/10.1002/anie.9493647</link>
-<guid isPermaLink="false">10.1002/anie.9493647</guid>
-<pubDate>Thu, 31 Dec 2026 23:01:50 GMT</pubDate>
-<description>واکنش کاربوآمیناسیون ipso/ortho کاتالیزشده با نیکل از طریق جابه‌جایی 1,4-Ni/H، مسیری مستقیم برای ساخت آریل‌آمین‌های ortho-استخلاف‌شده با کنترل بالا فراهم می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;🏷 nickel catalysis · carboamination · Ni/H shift · arylamines · C-H functionalization</description>
-<category>nickel catalysis</category>
-<category>carboamination</category>
-<category>Ni/H shift</category>
-<category>arylamines</category>
-<category>C-H functionalization</category>
 </item>
 </channel>
 </rss>
