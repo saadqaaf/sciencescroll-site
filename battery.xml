@@ -5,8 +5,44 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 23:03:20 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 00:03:42 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Multiscale Engineering Strategies of Polymer Dielectrics for High‐Temperature Capacitive Energy Storage</title>
+<link>https://doi.org/10.1002/smll.77463</link>
+<guid isPermaLink="false">10.1002/smll.77463</guid>
+<pubDate>Fri, 01 Jan 2027 00:03:28 GMT</pubDate>
+<description>این مرور راهبردهای چندمقیاسی طراحی دی‌الکتریک‌های پلیمری را برای ذخیره‌سازی انرژی خازنی در دمای بالا و کاهش تلفات هدایتی جمع‌بندی می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 This review uniquely consolidates molecular, nano/microscopic, and mesoscopic regulation strategies for high-temperature polymer dielectrics, emphasizing emerging cross-scale modulation that synergistically optimizes charge injection, carrier transport, and breakdown. It provides rational design principles balancing polarization and conduction loss, and outlines machine-learning-assisted design and device-level validation, offering a reliable framework for harsh-environment capacitive energy storage.&lt;br&gt;🏷 polymer dielectrics · high-temperature capacitors · energy storage · breakdown strength · multiscale engineering</description>
+<category>polymer dielectrics</category>
+<category>high-temperature capacitors</category>
+<category>energy storage</category>
+<category>breakdown strength</category>
+<category>multiscale engineering</category>
+</item>
+<item>
+<title>Multielement Cooperation in a High‐Entropy Spinel Oxide Enables Bifunctional Nitrate Reduction and Oxygen Evolution</title>
+<link>https://doi.org/10.1002/smll.77470</link>
+<guid isPermaLink="false">10.1002/smll.77470</guid>
+<pubDate>Fri, 01 Jan 2027 00:03:17 GMT</pubDate>
+<description>اکسید اسپینلی پرآنتروپی AlFeCoNiCu با سنتز CTAB-assisted فعالیت دوکاره NO3RR و OER نشان می‌دهد و در الکترولایزر و باتری Zn-NO3 عملکرد پایدار دارد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a CTAB-assisted route yielding a homogeneous AlFeCoNiCu high-entropy spinel oxide, unlike phase-separated SDS-derived material. Significance: HEO-500 enables bifunctional nitrate reduction and oxygen evolution, achieving 92.7% Faradaic efficiency, 97.2% stability over 100 h in a zero-gap electrolyzer, and a Zn-NO3 battery with 1.57 V open-circuit voltage, demonstrating multielement cooperation for sustainable ammonia production.&lt;br&gt;🏷 high-entropy oxide · nitrate reduction · oxygen evolution · bifunctional electrocatalyst · Zn-NO3 battery</description>
+<category>high-entropy oxide</category>
+<category>nitrate reduction</category>
+<category>oxygen evolution</category>
+<category>bifunctional electrocatalyst</category>
+<category>Zn-NO3 battery</category>
+</item>
+<item>
+<title>Lattice Regulation Suppresses Fe‐Na Exchange and Accelerates Na + Diffusion in Na 2+2x Fe 2‐x (SO 4 ) 3 Cathode Materials for High‐Voltage Sodium Ion Batteries</title>
+<link>https://doi.org/10.1002/smll.77283</link>
+<guid isPermaLink="false">10.1002/smll.77283</guid>
+<pubDate>Fri, 01 Jan 2027 00:03:13 GMT</pubDate>
+<description>دوپینگ Li در کاتد Na2.4Li0.1Fe1.75(SO4)3@CNTs تبادل Fe-Na را سرکوب و نفوذ Na+ را تسریع می‌کند و ظرفیت 97.9 mAh/g و پایداری 20000 چرخه را ارائه می‌دهد.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Targeted Li+ doping at Na4/Fe sites in Na2+2xFe2-x(SO4)3 compacts the lattice, expands Na2/Na3 diffusion channels, and raises the Fe3+ migration barrier (0.972→1.327 eV), suppressing Fe-Na exchange and inactive Na4 formation. With CNTs, NLFS@C-0.10Li delivers 97.9 mAh g−1 at 0.1 C, 74.98 mAh g−1 at 50 C, and 80.08% retention after 20,000 cycles, offering a universal guideline for stabilizing polyanionic cathodes.&lt;br&gt;🏷 sodium-ion battery · polyanionic sulfate cathode · Li doping · Fe-Na exchange · Na diffusion</description>
+<category>sodium-ion battery</category>
+<category>polyanionic sulfate cathode</category>
+<category>Li doping</category>
+<category>Fe-Na exchange</category>
+<category>Na diffusion</category>
+</item>
 <item>
 <title>Molten-Salt Force Fields Rewrite Grain Growth: Surface-Diffusion-Driven Synthesis of Low-Defect Single-Crystal High-Nickel Positive Electrodes</title>
 <link>https://doi.org/10.1021/acsnano.6c18219</link>
@@ -1172,42 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>wide temperature</category>
 <category>solvation sheath</category>
 <category>polyiodide confinement</category>
-</item>
-<item>
-<title>A Venturi‐Inspired Interface Coupled With Amide Chemistry Enables Ah‐Level Aqueous Zinc‐Iodine Batteries</title>
-<link>https://doi.org/10.1002/anie-26-24546</link>
-<guid isPermaLink="false">10.1002/anie-26-24546</guid>
-<pubDate>Tue, 29 Dec 2026 21:02:41 GMT</pubDate>
-<description>یک لایه کلوئیدی الهام‌گرفته از ونتوری با شیمی آمیدی روی آند Zn، انتقال یون و پایداری را بهبود می‌بخشد و باتری‌های آبی Zn||I2 در مقیاس Ah را ممکن می‌سازد.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a Venturi-inspired colloidal crystal layer of amide-functionalized polystyrene microspheres on Zn, creating tapered 3D channels that combine structural Zn2+ transport regulation with amide chemistry that rebuilds the hydrogen-bond network and shields against polyiodide migration. Significance: this integrated interfacial strategy suppresses dendrites and side reactions, enabling 4000 h cycling, 9000-cycle Zn||I2 batteries, and Ah-scale pouch cells.&lt;br&gt;🏷 aqueous zinc-iodine battery · Venturi-inspired interface · amide chemistry · Zn dendrite suppression · Ah-level pouch cell</description>
-<category>aqueous zinc-iodine battery</category>
-<category>Venturi-inspired interface</category>
-<category>amide chemistry</category>
-<category>Zn dendrite suppression</category>
-<category>Ah-level pouch cell</category>
-</item>
-<item>
-<title>Mechanical‐Electrochemical Coupling Mechanism of Temperature Dependent Interface Evolution in High‐Energy Pouch Cells</title>
-<link>https://doi.org/10.1002/adfm.80518</link>
-<guid isPermaLink="false">10.1002/adfm.80518</guid>
-<pubDate>Tue, 29 Dec 2026 20:02:26 GMT</pubDate>
-<description>در سلول‌های کیسه‌ای NCM811||Si/C، تغییرات فشار ناشی از گذار فازی Si و دمای بالا ساختار SEI را نرم‌تر و بازه فشار برگشت‌پذیر را بزرگ‌تر می‌کند.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Novelty: First dP-dV/dQ-dV analysis linking pressure changes to α-LixSi→Li15Si4 phase transitions in Si/C electrodes, and showing temperature-driven SEI composition shifts toward flexible, low-modulus structures. Significance: Reveals mechanical-electrochemical coupling governing interfacial evolution and reversible pressure range (77.89 kPa at 45°C vs 17.02 kPa at 25°C), clarifying degradation mechanisms in high-energy pouch cells.&lt;br&gt;🏷 silicon anode · pouch cell · pressure evolution · SEI · mechanical-electrochemical coupling</description>
-<category>silicon anode</category>
-<category>pouch cell</category>
-<category>pressure evolution</category>
-<category>SEI</category>
-<category>mechanical-electrochemical coupling</category>
-</item>
-<item>
-<title>High-temperature direct solid-state synthesis of large single-crystal Ni-rich layered oxides enabled by hyperbaric oxygen</title>
-<link>https://doi.org/10.1039/d6ee06712c</link>
-<guid isPermaLink="false">10.1039/d6ee06712c</guid>
-<pubDate>Tue, 29 Dec 2026 17:02:31 GMT</pubDate>
-<description>این پژوهش سنتز مستقیم حالت جامد اکسیدهای لایه‌ای غنی از نیکل تک‌بلور بزرگ را با اکسیژن پرفشار در دمای بالا ممکن می‌سازد و پایداری ساختاری را بهبود می‌بخشد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty is using hyperbaric oxygen to enable high-temperature direct solid-state synthesis of large single-crystal Ni-rich layered oxides, overcoming oxygen-loss-driven instability that normally restricts synthesis to moderate temperatures. Significance: this route yields large single crystals with improved structural stability, offering a scalable path to higher-energy-density lithium-ion battery cathodes.&lt;br&gt;🏷 Ni-rich layered oxide · single-crystal cathode · hyperbaric oxygen · solid-state synthesis · lithium-ion battery</description>
-<category>Ni-rich layered oxide</category>
-<category>single-crystal cathode</category>
-<category>hyperbaric oxygen</category>
-<category>solid-state synthesis</category>
-<category>lithium-ion battery</category>
 </item>
 </channel>
 </rss>
