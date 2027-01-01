@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 14:01:29 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 15:01:40 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Artificial intelligence-driven molecular design for perovskite solar cells</title>
+<link>https://doi.org/10.1039/d6ee06998c</link>
+<guid isPermaLink="false">10.1039/d6ee06998c</guid>
+<pubDate>Fri, 01 Jan 2027 15:01:38 GMT</pubDate>
+<description>این مقاله مروری کاربرد هوش مصنوعی در طراحی مولکولی برای سلول‌های خورشیدی پروسکایتی را بررسی می‌کند و نقش آن در بهبود خواص مواد و عملکرد دستگاه را نشان می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | ⭐ Review&lt;br&gt;🏷 perovskite solar cells · molecular design · artificial intelligence · machine learning · interfacial engineering</description>
+<category>perovskite solar cells</category>
+<category>molecular design</category>
+<category>artificial intelligence</category>
+<category>machine learning</category>
+<category>interfacial engineering</category>
+</item>
 <item>
 <title>Unlocking the structure-activity correlation of first-row transition metal doped TiO2 photocatalysts for solar hydrogen production</title>
 <link>https://doi.org/10.1039/d6ta06780h</link>
@@ -1201,18 +1213,6 @@ Chemical Society | ⭐ Review&lt;br&gt;🏷 hetero-motif molecular junction · h
 <category>glycosylation</category>
 <category>azide-free synthesis</category>
 <category>anticoagulant</category>
-</item>
-<item>
-<title>Alkyl‐Spacer‐Directed Framework Reorganization Regulates Triplet‐State Dynamics in Phosphorescent Zn‐MOFs</title>
-<link>https://doi.org/10.1002/anie.8456986</link>
-<guid isPermaLink="false">10.1002/anie.8456986</guid>
-<pubDate>Thu, 31 Dec 2026 23:01:53 GMT</pubDate>
-<description>اسپیسرهای آلکیلی در Zn-MOFها با بازآرایی ساختاری، دینامیک حالت سه‌گانه را تنظیم کرده و عمر و بازده فسفرسانس اتاقی را به‌طور چشمگیری افزایش می‌دهند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Zn-MOF · room-temperature phosphorescence · alkyl spacer · triplet dynamics · framework reorganization</description>
-<category>Zn-MOF</category>
-<category>room-temperature phosphorescence</category>
-<category>alkyl spacer</category>
-<category>triplet dynamics</category>
-<category>framework reorganization</category>
 </item>
 </channel>
 </rss>
