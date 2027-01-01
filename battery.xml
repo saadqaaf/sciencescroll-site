@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 07:01:38 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:01:43 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dynamic Dipole‐Dipole Interactions Enable Temperature Adaptive Two‐Dimensional Orthogonal Electrolyte for Wide‐Temperature Sodium‐Ion Batteries</title>
+<link>https://doi.org/10.1002/adfm.80001</link>
+<guid isPermaLink="false">10.1002/adfm.80001</guid>
+<pubDate>Fri, 01 Jan 2027 08:01:38 GMT</pubDate>
+<description>این مقاله الکترولیت دوبعدی متعامد و سازگار با دما بر پایه PC/EB را برای باتری سدیم-یون معرفی میکند که پایداری و عملکرد گسترده دمایی را بهبود میبخشد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 Novelty: A fluorine-free, low-cost ester electrolyte using dynamic dipole-dipole interactions between PC and EB to weaken Na+ coordination, suppress PC ring-opening, and enable temperature-adaptive solvation. Significance: It delivers 82.5% retention over 1000 cycles, wide −20–60°C operation, and 92.6% retention after 400 cycles in a 1.2 Ah pouch cell, offering mechanistic insight and a practical strategy for wide-temperature sodium-ion batteries.&lt;br&gt;🏷 sodium-ion battery · wide-temperature electrolyte · dipole-dipole interaction · weak solvation · pouch cell</description>
+<category>sodium-ion battery</category>
+<category>wide-temperature electrolyte</category>
+<category>dipole-dipole interaction</category>
+<category>weak solvation</category>
+<category>pouch cell</category>
+</item>
+<item>
+<title>Taming Precursor Kinetics for Interfacial Assembly and Cathode Pinning in Durable Aqueous Zinc Batteries</title>
+<link>https://doi.org/10.1002/adfm.80569</link>
+<guid isPermaLink="false">10.1002/adfm.80569</guid>
+<pubDate>Fri, 01 Jan 2027 08:01:28 GMT</pubDate>
+<description>این پژوهش با مهندسی الکترولیت حاوی Sn4+ و همحلال آلی، هم آند و هم کاتد باتری آبی روی را تثبیت کرده و عمر چرخهای و پایداری آن را بهبود میبخشد.&lt;br&gt;Advanced Functional Materials | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using Sn4+ precursor kinetics with an organic cosolvent to create a low-water-activity microenvironment, enabling a dual-function mechanism: forming an oxide-rich hetero-SEI on the Zn anode and Sn-O pinning in the vanadium cathode. This synchronously stabilizes both electrodes, yielding 1000 h symmetric cell life and stable pouch cells, offering a generalizable strategy for durable aqueous zinc batteries.&lt;br&gt;🏷 aqueous zinc battery · electrolyte engineering · Sn4+ precursor · hetero-SEI · cathode pinning</description>
+<category>aqueous zinc battery</category>
+<category>electrolyte engineering</category>
+<category>Sn4+ precursor</category>
+<category>hetero-SEI</category>
+<category>cathode pinning</category>
+</item>
 <item>
 <title>Cross-sector dual-vector model predictive control for T-type three-level power conversion systems in battery energy storage applications</title>
 <link>https://doi.org/10.1016/j.est.2026.126529</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>electrolyte additive</category>
 <category>polyiodide shuttling</category>
 <category>zinc anode</category>
-</item>
-<item>
-<title>Unraveling the Failure Mechanism of LTO Batteries Under Pulse Discharge</title>
-<link>https://doi.org/10.1002/smll.77274</link>
-<guid isPermaLink="false">10.1002/smll.77274</guid>
-<pubDate>Tue, 29 Dec 2026 22:02:52 GMT</pubDate>
-<description>تخلیه پالسی باتری LTO ظرفیت را افزایش اما با تشکیل SEI ناکافی و ترک‌خوردگی NCM باعث افت سریع ظرفیت و افزایش خطر حرارتی می‌شود.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 The novelty lies in revealing that high-rate pulse discharge causes insufficient Li₂CO₃ SEI formation and discontinuous rest steps that interrupt LiPF₆ reduction, lowering interfacial LiF and stability. Intragranular cracking in single-crystal NCM cathodes from uneven stress at high depth of discharge drives degradation. Significance: explains rapid capacity fading and elevated thermal risk in LTO batteries, guiding battery management system design for high-power special equipment.&lt;br&gt;🏷 LTO battery · pulse discharge · SEI formation · capacity fading · thermal risk</description>
-<category>LTO battery</category>
-<category>pulse discharge</category>
-<category>SEI formation</category>
-<category>capacity fading</category>
-<category>thermal risk</category>
-</item>
-<item>
-<title>From interfacial degradation to protective reconstruction in O3-type NaNi0.33Fe0.33Mn0.33O2 via boric-acid-assisted annealing</title>
-<link>https://doi.org/10.1016/j.jechem.2026.12.028</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.12.028</guid>
-<pubDate>Tue, 29 Dec 2026 21:03:38 GMT</pubDate>
-<description>این مقاله با بازپخت کمک‌شده با اسید بوریک، تخریب سطحی را به بازسازی محافظتی در کاتد O3-type NaNi0.33Fe0.33Mn0.33O2 تبدیل می‌کند.&lt;br&gt;Journal of Energy Chemistry | 🔬 Research Article&lt;br&gt;🏷 O3-type cathode · sodium-ion battery · interfacial degradation · boric-acid annealing · protective reconstruction</description>
-<category>O3-type cathode</category>
-<category>sodium-ion battery</category>
-<category>interfacial degradation</category>
-<category>boric-acid annealing</category>
-<category>protective reconstruction</category>
 </item>
 </channel>
 </rss>
