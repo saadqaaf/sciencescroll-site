@@ -5,8 +5,32 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 00:03:42 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 01:01:41 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cross-sector dual-vector model predictive control for T-type three-level power conversion systems in battery energy storage applications</title>
+<link>https://doi.org/10.1016/j.est.2026.126529</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126529</guid>
+<pubDate>Fri, 01 Jan 2027 01:01:38 GMT</pubDate>
+<description>کنترل پیش‌بین مدل دوبرداره بین‌بخشی برای سیستم‌های تبدیل توان سه‌سطحی T-type در کاربردهای ذخیره‌سازی انرژی باتری.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 model predictive control · T-type converter · battery energy storage · dual-vector control · power conversion</description>
+<category>model predictive control</category>
+<category>T-type converter</category>
+<category>battery energy storage</category>
+<category>dual-vector control</category>
+<category>power conversion</category>
+</item>
+<item>
+<title>Lithium-ion battery state-of-health estimation using an uncertainty-aware adaptive multi-view graph neural network with temporal-frequency feature fusion</title>
+<link>https://doi.org/10.1016/j.est.2026.126530</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126530</guid>
+<pubDate>Fri, 01 Jan 2027 01:01:35 GMT</pubDate>
+<description>تخمین وضعیت سلامت باتری لیتیوم-یون با شبکه عصبی گرافی چندنمایی آگاه از عدم‌قطعیت و ادغام ویژگی زمانی-فرکانسی.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state-of-health estimation · lithium-ion battery · graph neural network · uncertainty-aware · feature fusion</description>
+<category>state-of-health estimation</category>
+<category>lithium-ion battery</category>
+<category>graph neural network</category>
+<category>uncertainty-aware</category>
+<category>feature fusion</category>
+</item>
 <item>
 <title>Multiscale Engineering Strategies of Polymer Dielectrics for High‐Temperature Capacitive Energy Storage</title>
 <link>https://doi.org/10.1002/smll.77463</link>
@@ -1184,30 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>interfacial degradation</category>
 <category>boric-acid annealing</category>
 <category>protective reconstruction</category>
-</item>
-<item>
-<title>Redox-targeting chemistry: Thermodynamic and kinetic principles for energy conversion and storage</title>
-<link>https://doi.org/10.1016/j.jechem.2026.12.027</link>
-<guid isPermaLink="false">10.1016/j.jechem.2026.12.027</guid>
-<pubDate>Tue, 29 Dec 2026 21:03:18 GMT</pubDate>
-<description>این مقاله اصول ترمودینامیکی و سینتیکی شیمی هدف‌گیری ردوکس را برای تبدیل و ذخیره‌سازی انرژی بررسی می‌کند.&lt;br&gt;Journal of Energy Chemistry | ⭐ Review&lt;br&gt;🏷 redox targeting · energy storage · thermodynamics · kinetics · energy conversion</description>
-<category>redox targeting</category>
-<category>energy storage</category>
-<category>thermodynamics</category>
-<category>kinetics</category>
-<category>energy conversion</category>
-</item>
-<item>
-<title>Hybrid Electrolyte Engineering With Synergistic Solvent–Anion–Cation Chemistry Enabling Wide‐Temperature Zn–I 2 Batteries</title>
-<link>https://doi.org/10.1002/anie.7133421</link>
-<guid isPermaLink="false">10.1002/anie.7133421</guid>
-<pubDate>Tue, 29 Dec 2026 21:02:45 GMT</pubDate>
-<description>الکترولیت هیبریدی ATTS با هم‌افزایی حلال-آنیون-کاتیون، باتری‌های Zn-I2 را در دمای گسترده از -20 تا 50 درجه سانتی‌گراد پایدار و با چرخه‌پذیری بالا فعال می‌کند.&lt;br&gt;Angewandte Chemie International Edition | 🔬 Research Article&lt;br&gt;💡 The novelty lies in a hybrid ATTS electrolyte using synergistic solvent–anion–cation chemistry: ACN lowers freezing point and boosts ion dynamics, OTF⁻ tunes Zn²⁺ solvation and forms a robust interphase, and TEA⁺ confines polyiodides. Significance: enables dendrite-free, durable Zn–I₂ batteries with 65,000 cycles, −20°C to 50°C operation, and 1.1 Ah pouch cells, advancing climate-adaptive energy storage.&lt;br&gt;🏷 Zn-I2 battery · hybrid electrolyte · wide temperature · solvation sheath · polyiodide confinement</description>
-<category>Zn-I2 battery</category>
-<category>hybrid electrolyte</category>
-<category>wide temperature</category>
-<category>solvation sheath</category>
-<category>polyiodide confinement</category>
 </item>
 </channel>
 </rss>
