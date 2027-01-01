@@ -5,8 +5,21 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 08:01:43 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 09:01:45 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Liquid-Jet APXPS Probing Anionic Synergistic–Competitive Interactions in Zn2+ Solvation Shells of Aqueous Zn-Ion Batteries</title>
+<link>https://doi.org/10.1021/jacs.6c22416</link>
+<guid isPermaLink="false">10.1021/jacs.6c22416</guid>
+<pubDate>Fri, 01 Jan 2027 09:01:43 GMT</pubDate>
+<description>طیف‌سنجی APXPS با جت مایع نشان می‌دهد Br− و OAc− در پوسته حل‌پوشانی Zn2+ هم‌افزایی و رقابت می‌کنند و با ضعیف‌کردن برهم‌کنش Zn2+-H2O، رسوب یکنواخت روی و پایداری چرخه‌ای باتری آبی Zn-ion را بهبود می‌بخشند.&lt;br&gt;Journal of the American
+Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First direct in situ liquid-jet APXPS probing of anion interactions in Zn2+ solvation shells, revealing Br– both enters the shell and enhances OAc– electron donation while competing for coordination sites. Significance: This dual-anion synergy weakens Zn2+-H2O binding, suppresses side reactions, lowers desolvation energy, and enables 10× capacity retention and −40 °C cycling, advancing anion-engineered electrolyte design.&lt;br&gt;🏷 aqueous Zn-ion battery · solvation shell · APXPS · anion synergy · electrolyte additive</description>
+<category>aqueous Zn-ion battery</category>
+<category>solvation shell</category>
+<category>APXPS</category>
+<category>anion synergy</category>
+<category>electrolyte additive</category>
+</item>
 <item>
 <title>Dynamic Dipole‐Dipole Interactions Enable Temperature Adaptive Two‐Dimensional Orthogonal Electrolyte for Wide‐Temperature Sodium‐Ion Batteries</title>
 <link>https://doi.org/10.1002/adfm.80001</link>
@@ -1196,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>ion-adsorption entropy</category>
 <category>self-cooling</category>
 <category>heat accumulation</category>
-</item>
-<item>
-<title>A Zwitterionic Arginine Hydrochloride Additive Enabling Synergistic Dual‐Electrode Interface Regulation for Long‐Life Aqueous Zinc–Iodine Batteries</title>
-<link>https://doi.org/10.1002/smll.77459</link>
-<guid isPermaLink="false">10.1002/smll.77459</guid>
-<pubDate>Tue, 29 Dec 2026 22:03:31 GMT</pubDate>
-<description>افزودنی آرژنین هیدروکلراید با تنظیم هم‌زمان رابط کاتد و آند، شاتلینگ پلی‌یدید و واکنش‌های جانبی را در باتری‌های آبی Zn-I2 سرکوب می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;💡 Arginine hydrochloride is introduced as a single, naturally derived zwitterionic additive whose three functional groups act synergistically: guanidyl groups complex polyiodides to suppress shuttling, protonated amino groups buffer pH and inhibit zinc corrosion, and carboxylate groups tune Zn²⁺ solvation for uniform deposition. This dual-electrode regulation enables 3300 h Zn||Zn cycling, 15,000-cycle Zn–I₂ stability, and practical pouch cells, offering a low-cost strategy for AZIBs.&lt;br&gt;🏷 aqueous zinc-iodine battery · arginine hydrochloride · electrolyte additive · polyiodide shuttling · zinc anode</description>
-<category>aqueous zinc-iodine battery</category>
-<category>arginine hydrochloride</category>
-<category>electrolyte additive</category>
-<category>polyiodide shuttling</category>
-<category>zinc anode</category>
 </item>
 </channel>
 </rss>
