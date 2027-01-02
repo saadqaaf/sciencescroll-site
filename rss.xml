@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 00:01:21 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 01:01:34 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Overcoming Catholyte Instability to Enable Operation of All-Solid-State Sodium-Sulfur Batteries Under Practical Conditions</title>
+<link>https://doi.org/10.1039/d6ee08249a</link>
+<guid isPermaLink="false">10.1039/d6ee08249a</guid>
+<pubDate>Sat, 02 Jan 2027 01:01:32 GMT</pubDate>
+<description>این مقاله ناپایداری کاتولیت را در باتری‌های سدیم-گوگرد تمام‌جامد بررسی کرده و راهکاری برای عملکرد آن‌ها در شرایط عملی ارائه می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in addressing catholyte instability, a key barrier to practical ASSNSB operation. Significance: enables all-solid-state sodium-sulfur batteries under realistic conditions, leveraging abundant sulfur and sodium with high energy density and safety. This advances beyond conductivity-limited Na-SSEs toward viable, scalable energy storage.&lt;br&gt;🏷 sodium-sulfur battery · all-solid-state battery · catholyte instability · solid electrolyte · practical conditions</description>
+<category>sodium-sulfur battery</category>
+<category>all-solid-state battery</category>
+<category>catholyte instability</category>
+<category>solid electrolyte</category>
+<category>practical conditions</category>
+</item>
 <item>
 <title>Parametric defect limits for tow bridging and wrinkling in automated fiber placement</title>
 <link>https://doi.org/10.1016/j.compositesb.2026.114506</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First direct in 
 <category>energy storage</category>
 <category>breakdown strength</category>
 <category>multiscale engineering</category>
-</item>
-<item>
-<title>Linkage Transformation Enhances Light‐Driven C‐S and C‐P Cross‐Coupling in a COF‐Ni Metallaphotocatalyst</title>
-<link>https://doi.org/10.1002/smll.77436</link>
-<guid isPermaLink="false">10.1002/smll.77436</guid>
-<pubDate>Fri, 01 Jan 2027 00:03:23 GMT</pubDate>
-<description>تبدیل پیوند ایمینی به آمیدی در COF-Ni جذب نور و جداسازی بار را بهبود می‌بخشد و جفت‌شدن‌های C-S و C-P را با نور مرئی تقویت می‌کند.&lt;br&gt;Small | 🔬 Research Article&lt;br&gt;🏷 COF metallaphotocatalyst · amide linkage · C-S cross-coupling · C-P cross-coupling · photoredox catalysis</description>
-<category>COF metallaphotocatalyst</category>
-<category>amide linkage</category>
-<category>C-S cross-coupling</category>
-<category>C-P cross-coupling</category>
-<category>photoredox catalysis</category>
 </item>
 </channel>
 </rss>

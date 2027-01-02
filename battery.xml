@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 00:01:21 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 01:01:34 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Overcoming Catholyte Instability to Enable Operation of All-Solid-State Sodium-Sulfur Batteries Under Practical Conditions</title>
+<link>https://doi.org/10.1039/d6ee08249a</link>
+<guid isPermaLink="false">10.1039/d6ee08249a</guid>
+<pubDate>Sat, 02 Jan 2027 01:01:32 GMT</pubDate>
+<description>این مقاله ناپایداری کاتولیت را در باتری‌های سدیم-گوگرد تمام‌جامد بررسی کرده و راهکاری برای عملکرد آن‌ها در شرایط عملی ارائه می‌دهد.&lt;br&gt;Energy &amp;amp;amp; Environmental Science | 🔬 Research Article | 🔓 Open Access&lt;br&gt;💡 The novelty lies in addressing catholyte instability, a key barrier to practical ASSNSB operation. Significance: enables all-solid-state sodium-sulfur batteries under realistic conditions, leveraging abundant sulfur and sodium with high energy density and safety. This advances beyond conductivity-limited Na-SSEs toward viable, scalable energy storage.&lt;br&gt;🏷 sodium-sulfur battery · all-solid-state battery · catholyte instability · solid electrolyte · practical conditions</description>
+<category>sodium-sulfur battery</category>
+<category>all-solid-state battery</category>
+<category>catholyte instability</category>
+<category>solid electrolyte</category>
+<category>practical conditions</category>
+</item>
 <item>
 <title>Liquid-Jet APXPS Probing Anionic Synergistic–Competitive Interactions in Zn2+ Solvation Shells of Aqueous Zn-Ion Batteries</title>
 <link>https://doi.org/10.1021/jacs.6c22416</link>
@@ -1197,18 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>high-frequency impedance</category>
 <category>noncontact monitoring</category>
 <category>temperature robustness</category>
-</item>
-<item>
-<title>Ion-adsorption entropy drives charge-induced self-cooling and suppresses heat accumulation in dual-carbon lithium-ion capacitors</title>
-<link>https://doi.org/10.1016/j.est.2026.126509</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126509</guid>
-<pubDate>Tue, 29 Dec 2026 23:02:24 GMT</pubDate>
-<description>آنتروپی جذب یون باعث خودخنک‌کنندگی القایی بار و سرکوب تجمع گرما در خازن‌های لیتیوم-یونی دوکربنی می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-ion capacitor · dual-carbon · ion-adsorption entropy · self-cooling · heat accumulation</description>
-<category>lithium-ion capacitor</category>
-<category>dual-carbon</category>
-<category>ion-adsorption entropy</category>
-<category>self-cooling</category>
-<category>heat accumulation</category>
 </item>
 </channel>
 </rss>
