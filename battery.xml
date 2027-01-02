@@ -5,8 +5,68 @@
 <link>https://sciencescroll.ir/</link>
 <description>New battery and energy-storage papers from 100+ top journals.</description>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 16:01:47 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 17:02:15 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/battery.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Physics-informed neural network with soft anode-potential constraints for safe fast-charging current prediction in lithium-ion batteries</title>
+<link>https://doi.org/10.1016/j.est.2026.126562</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126562</guid>
+<pubDate>Sat, 02 Jan 2027 17:02:13 GMT</pubDate>
+<description>این پژوهش یک شبکه عصبی فیزیک‌آگاه با محدودیت نرم پتانسیل آند برای پیش‌بینی جریان شارژ سریع ایمن در باتری‌های لیتیوم-یون ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 physics-informed neural network · fast charging · lithium-ion batteries · anode potential · current prediction</description>
+<category>physics-informed neural network</category>
+<category>fast charging</category>
+<category>lithium-ion batteries</category>
+<category>anode potential</category>
+<category>current prediction</category>
+</item>
+<item>
+<title>Interconnected nickel-cobalt-aluminum layered double hydroxide/MXene composites for high-performance supercapacitors</title>
+<link>https://doi.org/10.1016/j.est.2026.126386</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126386</guid>
+<pubDate>Sat, 02 Jan 2027 17:02:05 GMT</pubDate>
+<description>این مقاله کامپوزیت‌های به‌هم‌پیوسته هیدروکسید لایه‌ای دوگانه Ni-Co-Al/MXene را برای ابرخازن‌های با عملکرد بالا معرفی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 LDH/MXene composites · Ni-Co-Al LDH · supercapacitors · interconnected structure · electrode materials</description>
+<category>LDH/MXene composites</category>
+<category>Ni-Co-Al LDH</category>
+<category>supercapacitors</category>
+<category>interconnected structure</category>
+<category>electrode materials</category>
+</item>
+<item>
+<title>N, P dual-heteroatom synergy in 2D siloxene for high-performance asymmetric supercapacitors</title>
+<link>https://doi.org/10.1016/j.est.2026.126567</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126567</guid>
+<pubDate>Sat, 02 Jan 2027 17:02:02 GMT</pubDate>
+<description>این پژوهش هم‌افزایی دوپینگ همزمان N و P را در سیلیکسن دوبعدی برای ابرخازن‌های نامتقارن با عملکرد بالا بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 siloxene · N,P co-doping · asymmetric supercapacitors · heteroatom synergy · 2D materials</description>
+<category>siloxene</category>
+<category>N,P co-doping</category>
+<category>asymmetric supercapacitors</category>
+<category>heteroatom synergy</category>
+<category>2D materials</category>
+</item>
+<item>
+<title>Effects of super P carbon black, KS-6 graphite, carbon nanotubes, and their hybridization on activated-carbon pouch-cell supercapacitors</title>
+<link>https://doi.org/10.1016/j.est.2026.126560</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126560</guid>
+<pubDate>Sat, 02 Jan 2027 17:01:56 GMT</pubDate>
+<description>این مقاله اثر Super P، گرافیت KS-6، نانولوله‌های کربنی و هیبرید آن‌ها را بر ابرخازن‌های کیسه‌ای کربن فعال بررسی می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 supercapacitors · activated carbon · carbon black · carbon nanotubes · pouch cells</description>
+<category>supercapacitors</category>
+<category>activated carbon</category>
+<category>carbon black</category>
+<category>carbon nanotubes</category>
+<category>pouch cells</category>
+</item>
+<item>
+<title>Precursor purification coupled with Zn-salt reconstruction enables closed-pore-dominant hard carbon with fast sodium storage kinetics</title>
+<link>https://doi.org/10.1016/j.est.2026.126610</link>
+<guid isPermaLink="false">10.1016/j.est.2026.126610</guid>
+<pubDate>Sat, 02 Jan 2027 17:01:52 GMT</pubDate>
+<description>این پژوهش با خالص‌سازی پیش‌ماده و بازسازی نمک Zn، کربن سخت با غلبه حفرات بسته و سینتیک سریع ذخیره‌سازی سدیم را ایجاد می‌کند.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 hard carbon · sodium storage · closed pores · precursor purification · Zn-salt reconstruction</description>
+<category>hard carbon</category>
+<category>sodium storage</category>
+<category>closed pores</category>
+<category>precursor purification</category>
+<category>Zn-salt reconstruction</category>
+</item>
 <item>
 <title>Overcoming Catholyte Instability to Enable Operation of All-Solid-State Sodium-Sulfur Batteries Under Practical Conditions</title>
 <link>https://doi.org/10.1039/d6ee08249a</link>
@@ -1149,66 +1209,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 The novelty lies in using
 <category>phase segregation</category>
 <category>conversion reversibility</category>
 <category>lithium battery</category>
-</item>
-<item>
-<title>High-entropy alloy modified separator for high-performance lithium-sulfur batteries</title>
-<link>https://doi.org/10.1016/j.est.2026.126640</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126640</guid>
-<pubDate>Tue, 29 Dec 2026 23:02:48 GMT</pubDate>
-<description>این مقاله یک جداکننده اصلاح‌شده با آلیاژ آنتروپی بالا را برای باتری‌های لیتیوم-گوگرد معرفی می‌کند که عملکرد الکتروشیمیایی را بهبود می‌بخشد.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 lithium-sulfur battery · high-entropy alloy · modified separator · polysulfide shuttle · electrochemical performance</description>
-<category>lithium-sulfur battery</category>
-<category>high-entropy alloy</category>
-<category>modified separator</category>
-<category>polysulfide shuttle</category>
-<category>electrochemical performance</category>
-</item>
-<item>
-<title>A review of gravity energy storage: Classification framework, key technologies, and comprehensive assessment</title>
-<link>https://doi.org/10.1016/j.est.2026.126569</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126569</guid>
-<pubDate>Tue, 29 Dec 2026 23:02:41 GMT</pubDate>
-<description>این مرور، چارچوب طبقه‌بندی، فناوری‌های کلیدی و ارزیابی جامع ذخیره‌سازی انرژی گرانشی را ارائه می‌دهد.&lt;br&gt;Journal of Energy Storage | ⭐ Review&lt;br&gt;🏷 gravity energy storage · classification framework · key technologies · comprehensive assessment · energy storage</description>
-<category>gravity energy storage</category>
-<category>classification framework</category>
-<category>key technologies</category>
-<category>comprehensive assessment</category>
-<category>energy storage</category>
-</item>
-<item>
-<title>Fault diagnosis and cell traceability in battery packs via a multi-directional anomaly capture network</title>
-<link>https://doi.org/10.1016/j.est.2026.126643</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126643</guid>
-<pubDate>Tue, 29 Dec 2026 23:02:37 GMT</pubDate>
-<description>شبکه‌ای برای تشخیص خطا و ردیابی سلول در بسته‌های باتری از طریق جذب چندجهته ناهنجاری معرفی می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 battery pack · fault diagnosis · cell traceability · anomaly detection · multi-directional network</description>
-<category>battery pack</category>
-<category>fault diagnosis</category>
-<category>cell traceability</category>
-<category>anomaly detection</category>
-<category>multi-directional network</category>
-</item>
-<item>
-<title>Effects of buoyancy and aspect ratio on flow and thermal behavior during initial air injection in tunnel-type compressed air energy storage caverns</title>
-<link>https://doi.org/10.1016/j.est.2026.126391</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126391</guid>
-<pubDate>Tue, 29 Dec 2026 23:02:32 GMT</pubDate>
-<description>اثر شناوری و نسبت ابعاد بر رفتار جریان و حرارت در تزریق اولیه هوا در غارهای ذخیره‌سازی انرژی هوای فشرده تونلی بررسی می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 compressed air energy storage · cavern · buoyancy · aspect ratio · air injection</description>
-<category>compressed air energy storage</category>
-<category>cavern</category>
-<category>buoyancy</category>
-<category>aspect ratio</category>
-<category>air injection</category>
-</item>
-<item>
-<title>Temperature-robust state-of-charge estimation for lithium-ion batteries via noncontact high-frequency impedance monitoring</title>
-<link>https://doi.org/10.1016/j.est.2026.126514</link>
-<guid isPermaLink="false">10.1016/j.est.2026.126514</guid>
-<pubDate>Tue, 29 Dec 2026 23:02:28 GMT</pubDate>
-<description>روشی مقاوم به دما برای تخمین وضعیت شارژ باتری لیتیوم-یونی از طریق پایش غیرتماسی امپدانس فرکانس بالا ارائه می‌شود.&lt;br&gt;Journal of Energy Storage | 🔬 Research Article&lt;br&gt;🏷 state-of-charge estimation · lithium-ion battery · high-frequency impedance · noncontact monitoring · temperature robustness</description>
-<category>state-of-charge estimation</category>
-<category>lithium-ion battery</category>
-<category>high-frequency impedance</category>
-<category>noncontact monitoring</category>
-<category>temperature robustness</category>
 </item>
 </channel>
 </rss>
