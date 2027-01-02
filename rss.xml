@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 01:01:34 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 02:01:30 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Upconversion nanoparticle-based lateral flow immunoassays: optical enhancement strategies and biomedical applications</title>
+<link>https://doi.org/10.1016/j.ccr.2026.218976</link>
+<guid isPermaLink="false">10.1016/j.ccr.2026.218976</guid>
+<pubDate>Sat, 02 Jan 2027 02:01:28 GMT</pubDate>
+<description>این مقاله مروری راهبردهای تقویت نوری در ایمونواسی‌های جریان جانبی مبتنی بر نانوذرات تبدیل رو به بالا و کاربردهای زیست‌پزشکی آن‌ها را بررسی می‌کند.&lt;br&gt;Coordination Chemistry Reviews | ⭐ Review&lt;br&gt;🏷 upconversion nanoparticles · lateral flow immunoassay · optical enhancement · biosensing · biomedical diagnostics</description>
+<category>upconversion nanoparticles</category>
+<category>lateral flow immunoassay</category>
+<category>optical enhancement</category>
+<category>biosensing</category>
+<category>biomedical diagnostics</category>
+</item>
 <item>
 <title>Overcoming Catholyte Instability to Enable Operation of All-Solid-State Sodium-Sulfur Batteries Under Practical Conditions</title>
 <link>https://doi.org/10.1039/d6ee08249a</link>
@@ -1196,18 +1208,6 @@ Chemical Society | 🔬 Research Article&lt;br&gt;💡 Novelty: First direct in 
 <category>pyraclostrobin</category>
 <category>plant disease</category>
 <category>fungicide delivery</category>
-</item>
-<item>
-<title>Multiscale Engineering Strategies of Polymer Dielectrics for High‐Temperature Capacitive Energy Storage</title>
-<link>https://doi.org/10.1002/smll.77463</link>
-<guid isPermaLink="false">10.1002/smll.77463</guid>
-<pubDate>Fri, 01 Jan 2027 00:03:28 GMT</pubDate>
-<description>این مرور راهبردهای چندمقیاسی طراحی دی‌الکتریک‌های پلیمری را برای ذخیره‌سازی انرژی خازنی در دمای بالا و کاهش تلفات هدایتی جمع‌بندی می‌کند.&lt;br&gt;Small | ⭐ Review&lt;br&gt;💡 This review uniquely consolidates molecular, nano/microscopic, and mesoscopic regulation strategies for high-temperature polymer dielectrics, emphasizing emerging cross-scale modulation that synergistically optimizes charge injection, carrier transport, and breakdown. It provides rational design principles balancing polarization and conduction loss, and outlines machine-learning-assisted design and device-level validation, offering a reliable framework for harsh-environment capacitive energy storage.&lt;br&gt;🏷 polymer dielectrics · high-temperature capacitors · energy storage · breakdown strength · multiscale engineering</description>
-<category>polymer dielectrics</category>
-<category>high-temperature capacitors</category>
-<category>energy storage</category>
-<category>breakdown strength</category>
-<category>multiscale engineering</category>
 </item>
 </channel>
 </rss>
