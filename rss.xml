@@ -5,8 +5,20 @@
 <link>https://sciencescroll.ir/</link>
 <description>New papers from 100+ top journals, with Persian summaries and keywords.</description>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 17:02:15 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 18:01:19 GMT</lastBuildDate>
 <atom:link href="https://sciencescroll.ir/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Spin Selectivity Induced by Noncollinear Spins in Rashba Wires</title>
+<link>https://doi.org/10.1021/acs.nanolett.6c05868</link>
+<guid isPermaLink="false">10.1021/acs.nanolett.6c05868</guid>
+<pubDate>Sat, 02 Jan 2027 18:01:08 GMT</pubDate>
+<description>این مقاله سازوکاری برای گزینش‌پذیری اسپینی در سیم‌های کوانتومی راشبا با اسپین‌های غیرهم‌خط در سطح فرمی معرفی می‌کند و گزینش‌پذیری تا حدود ۱۰٪ را نشان می‌دهد.&lt;br&gt;Nano Letters | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 Rashba quantum wires · spin selectivity · noncollinear spins · spin-orbit coupling · pseudospin engineering</description>
+<category>Rashba quantum wires</category>
+<category>spin selectivity</category>
+<category>noncollinear spins</category>
+<category>spin-orbit coupling</category>
+<category>pseudospin engineering</category>
+</item>
 <item>
 <title>Physics-informed neural network with soft anode-potential constraints for safe fast-charging current prediction in lithium-ion batteries</title>
 <link>https://doi.org/10.1016/j.est.2026.126562</link>
@@ -1200,18 +1212,6 @@ Chemical Society | 🔬 Research Article | 🔓 Open Access&lt;br&gt;🏷 hydrog
 <category>nodal-line semimetal</category>
 <category>near-infrared optics</category>
 <category>spin-orbit coupling</category>
-</item>
-<item>
-<title>Efficient in-situ recovery of critical metals from deep-sea polymetallic nodules</title>
-<link>https://doi.org/10.1093/nsr/nwag808</link>
-<guid isPermaLink="false">10.1093/nsr/nwag808</guid>
-<pubDate>Fri, 01 Jan 2027 19:01:28 GMT</pubDate>
-<description>این مقاله با درج قلیایی در چارچوب‌های فلز-آلی دوبعدی، شناسایی برنامه‌پذیر و جداسازی خالص منگنز، کبالت و نیکل از گره‌های پلی‌متالیک اعماق دریا را ممکن می‌سازد.&lt;br&gt;National Science Review | 🔬 Research Article&lt;br&gt;🏷 polymetallic nodules · critical metals · metal-organic frameworks · alkali-metal intercalation · metal separation</description>
-<category>polymetallic nodules</category>
-<category>critical metals</category>
-<category>metal-organic frameworks</category>
-<category>alkali-metal intercalation</category>
-<category>metal separation</category>
 </item>
 </channel>
 </rss>
